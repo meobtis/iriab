@@ -9,22 +9,23 @@ script: iast
 source_pdf: "Vol. 4 (2001) [rev.4Aug2010].pdf"
 omitted: "Introduction, the Kern–Nanjio comparison passage, notes and apparatus are not reproduced (footnote numbers dropped)."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 recto
 
 1 .. .. (m)[eyā] .. .. .. [yāsu lok](a)dhā .. .. .. [th]āgatā[ḥ] arhantaḥ samya-ksaṃbuddhā [ba] .. + + + + + + + + + +
-2 .. .. (l)[o] .. .. .. (p)[āyai] .. .. .. .. .. .. [kāyasyārthāya] .. (t)[āya s]ukhāya (d)[e] + + + + + + + + +
-3 .. .. (bh)[i](n)[ir](h)[āra]nirdeśavivi○.. .. [t]u .. .. .. .. .. .. .. .. .. .. .. .. .. .. (n)[i]-(r)[ukt]yu[p]ā .. + + + + + + + + + + + +
-4 .. .. .. [neka](dh)[ā]tvāśayā[nā]○.. [śay](aṃ) .. .. .. .. .. .. .. .. .. .. .. [va] .. .. .. .. .. .. [rve śā] + + + + + + + + + + + + +
-5 .. [y]ā[na]m [ā]rabhyā satvā[nā](ṃ) .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. [yā]na(ṃ) sarvajñatā + + + + + + + + + + + +
-6 .. [nadarśa] .. .. .. .. panam e[va satvā] .. .. .. .. .. .. .. .. .. .. .. .. .. .. [nda]rśa[nāvatā] .. + + + + + + + + + + + +
+2 .. .. (l)[o] .. .. .. (p)[āyai] .. .. .. .. .. [kāyasyārthāya] .. (t)[āya s]ukhāya (d)[e] + + + + + + + + +
+3 .. .. (bh)[i](n)[ir](h)[āra]nirdeśavivi○.. .. [t]u .. .. .. .. .. .. .. .. .. .. (n)[i]-(r)[ukt]yu[p]ā .. + + + + + + + + + + +
+4 .. .. [neka](dh)[ā]tvāśayā[nā]○.. [śay](aṃ) .. .. .. .. .. .. .. .. [va] .. .. .. .. [rve śā] + + + + + + + + + + + +
+5 .. [y]ā[na]m [ā]rabhyā satvā[nā](ṃ) .. .. .. .. .. .. .. .. .. .. .. .. [yā]na(ṃ) sarvajñatā + + + + + + + + + + + +
+6 .. [nadarśa] .. .. .. .. panam e[va satvā] .. .. .. .. .. .. .. .. .. .. .. [nda]rśa[nāvatā] .. + + + + + + + + + + +
 
 verso
 
-1 ṇa[m] eva satvānāṃ deśitavanto [yair a]pi [śā] .. [dva]tīp[u]tra [satvais teṣām a]tītānān tathā + + + + + + + + + + + + +
+1 ṇa[m] eva satvānāṃ deśitavanto [yair a]pi [śā] .. [dva]tīp[u]tra [satvais teṣām a]tītānān tathā + + + + + + + + + + + +
 2 [m anti]kāt sa dharmaḥ [śr]utas te 'pi .. [rve] .. tta .. (y)[ās sa]mya[ksa](ṃ)bodherr lābhino 'bhūvan* [y]e + + + + + + + + + + + +
-3 bhaviṣyanti [daśa]s[u] dikṣv aprame○[yāsv a] .. .. [y]ā[su l]oka(dh)[āt](u)-[ṣu tath]āgatā + + + + + + + + + + + + +
+3 bhaviṣyanti [daśa]s[u] dikṣv aprame○[yāsv a] .. .. [y]ā[su l]oka(dh)[āt](u)-[ṣu tath]āgatā + + + + + + + + + + + +
 4 (h)[i](t)[ā] .. bahu[ja]nasu○[kh]āya [lo]kānu[ka](ṃ)p(ā)yai [maha]to janak[ā] + + + + + + + + +
 5 [ya] .. .. (n)[ā](ṃ) ca [ma]nuṣyāṇāṃ ca ye n[ā](n)[ā]bhinir(h)[ā] .. (n)i(rd)[e] .. [v]ividhahetukāra[ṇ](a) + + + + + + + + + + + +
 6 [kau] .. [l](y)[ai]r [n]ānādhimuktānāṃ satvā[n]ām ane[kadhā] .. .. yā(n)[ām] āśaya[ṃ] vi(d)[itv]ā dharmaṃ de[ś](a) + + + + + + + + + + + +

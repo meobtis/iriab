@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translations, discussion and notes are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## I. Inscription on the pedestal of the Prajñāpāramitā bronze
@@ -23,7 +24,7 @@ plain: true
 
 ## III. Inscription on the pedestal of the Buddha Viśvabhū bronze
 
-/1/ # saṃ 99 deyadharmo yaṃ śākyabhikṣu acintamittra
+/1/ # sam 99 deyadharmo yaṃ śākyabhikṣu acintamittra
 /2/ tathā sārdhaṃ vīryamittrena bhagavāṃ viśvabhaḥ
 
 ## IV. Inscription on the pedestal of the bronze in the Rubin Museum of Art

@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010]A______Vol. IX (2006) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 (1 recto) [auspicious symbol] karmavibhaṅgasūtra ||
@@ -19,7 +20,7 @@ plain: true
 
 ‹2.13› atha sa Bhagavā[n pū] .[vā]+ + + + + + + + + + + + + + + (1v.2) + + [ya] prāvikṣat* sāvadānaṃ Śrāvastīm piṇḍāya caran* yena Śukamānava○Taudeyaputrasya niveśanan tenopasaṅkrāntas <|>
 
-‹2.16› tena khalu punaḥ sama .[e] + + + + + + + + + + + + + + + + (1v.3) + + + śaṅkhakukuro goṇikāstṛte paryaṅke niṣaṇṇaḥ | asyāntaropadhāna○yāṃ kāṃsapātryāṃ śālimāṃsodanaṃ paribhuṃkte <|> adrākṣīt* śaṃkhakukuro Bha[ga] .. + + + + + + + + + + + + + +
+‹2.16› tena khalu punaḥ sama .[e] + + + + + + + + + + + + + + + (1v.3) + + + śaṅkhakukuro goṇikāstṛte paryaṅke niṣaṇṇaḥ | asyāntaropadhāna○yāṃ kāṃsapātryāṃ śālimāṃsodanaṃ paribhuṃkte <|> adrākṣīt* śaṃkhakukuro Bha[ga] .. + + + + + + + + + + + + +
 
 ‹4.5› + (1v.4) + + + + [n](*) śaṅkhakukuram etad avocat* |
 
@@ -29,7 +30,7 @@ plain: true
 
 ‹4.10› tena khalu punaḥ samayena Śuko māṇavas Taudeyaputrau bahinirgato [']bhūn* <|>kenac[i]d [e]v. k. r. ṇ. yen. <|>
 
-‹4.12› [athā](1v.6) + + + + + + .. s Taudeyaputraḥ | adrākṣīt* Śuko māṇavas Taudeyaputraḥ śaṅkhakukuram adhastāt paryaṅkastha dārusyandanikāyāṃ niṣarṇṇaṃ dṛṣṭvā ca punar antarjanaṃ āmantrayate |
+‹4.12› [athā](1v.6) + + + + + + .. s Taudeyaputraḥ | adrākṣīt* Śuko māṇavas Taudeyaputraḥ śaṅkhakukuram adhastāt paryaṅkastha dārusyāndanikāyāṃ niṣarṇṇaṃ dṛṣṭvā ca punar antarjanaṃ āmantrayate |
 
 ‹6.2› "kene;(2r.1) + + + + + + + + + k[i]ñcid uktaḥ <|>"
 
@@ -49,7 +50,7 @@ evam u○kte śaṅkhakukkuro 'bhiṣiktaḥ kupita caṇḍībhūta (')nāttama
 
 "evaṃ Bhagavaṃ |"
 
-‹8.7› "sacet* Śuko māṇavas Taudeyaputro (')smiṃ sama[y]e [k]ā[l]aṃ k. r[y]ād yathā (2r.6) + +.[i]kṣiptaḥ | evaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgatiṃ vinipātan narakeṣūpapadyate | tathā hy anena mamāntike citta pradūṣitaṃ <|> cittapradūṣaṇa he[to] + + + + + + + + + + (2v.1) + +[t pa]ram maraṇād apāyadurgatiṃ vinipātan narakeṣūpapadyante ||"
+‹8.7› "sacet* Śuko māṇavas Taudeyaputro (')smiṃ sama[y]e [k]ā[l]aṃ k. r[y]ād yathā (2r.6) + +.[i]kṣiptaḥ | evaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgatiṃ vinipātan narakeṣūpapadyate | tathā hy anena mamāntike citta pradūṣitaṃ <|> cittapradūṣaṇa he[to] + + + + + + + + + (2v.1) + +[t pa]ram maraṇād apāyadurgatiṃ vinipātan narakeṣūpapadyante ||"
 
 ‹8.13› athānyatamo bhikṣus tasyām velāyāṃ gāthā bhāṣate ||
 
@@ -66,7 +67,7 @@ cittapradūṣaṇa[he]. [o] .. + .. .[ti] [d]u g. [ti] <||>
 "āgamat māṇavaḥ <|>"
 "mā bhavatā Gautamena{ṃ} śaṅkhakukkura kiñcid uktaḥ <|>"
 
-"ihāhaṃ māṇava pū;(2v.5) + + + .. [sya] pātracīvaram ādāya Śrāvastīm piṇḍāya prāvikṣat* <|> sā○vadānaṃ Śrāvastīm piṇḍāya caran yena tava niveśanaṃs tenopasaṃkrāntaḥ <|> upāsaṃkramya dvāramūle sthita (2v.6) + + + + + + + + + śaṅkhakukkuro goṇikāstṛte mañcake (')dhiruhe (')syāntaropadhānāyāṃ kāṃsa{ṃ}pātryāṃ śālimāṃsodana paribhuṅkte | adrākṣīc chaṃkhakukkurau māṃ dvāramūle sthitan dṛṣṭvā ;(3r.1) + + + + + + + + + + [v]. vadāmi |
+"ihāhaṃ māṇava pū;(2v.5) + + + .. [sya] pātracīvaram ādāya Śrāvastīm piṇḍāya prāvikṣat* <|> sā○vadānaṃ Śrāvastīm piṇḍāya caran yena tava niveśanaṃs tenopasaṃkrāntaḥ <|> upāsaṃkramya dvāramūle sthita (2v.6) + + + + + + + + śaṅkhakukkuro goṇikāstṛte mañcake (')dhiruhe (')syāntaropadhānāyāṃ kāṃsa{ṃ}pātryāṃ śālimāṃsodana paribhuṅkte | adrākṣīc chaṃkhakukkurau māṃ dvāramūle sthitan dṛṣṭvā ;(3r.1) + + + + + + + + + + + [v]. vadāmi |
 
 ‹12.2› 'etad api śaṅkha na damayasi yad api bhokkārād bukāram āgataḥ |'
 
@@ -92,11 +93,11 @@ evam ukte śaṅkhakukkuro 'bhiṣiktaḥ kupitaś caṇḍībhūto (')nāttaman
 
 ‹14.13› 'saced bhavāc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeya adhirohatu [go] + + + + + + + '
 
-‹14.15› + + + .. [te] || (3v.2) + + + haṃ cainam evaṃ vada
+‹14.15› + + + .. [te] || (3v.2) + + + haṃ cainam evam vada
 
 ‹14.16› 'saced bhavāc chaṅkhakukkuro 'smākaṃ pūrvikāyāṃ jā;○tau pitābhūt Taudeyaḥ paribhuṃjīta bhavān asyāntaropadhānāyāṃ kāṃsapātryāṃ śālimāṃso[d]. [n]. + + + [kṣ]. te |'
 
-‹16.3› bhuktava(3v.3) + +[na]m evaṃ vada <|>
+‹16.3› bhuktava(3v.3) + +[na]m evam vada <|>
 
 ‹16.4› 'saced bhavāc chaṅkhakukkuro 'smākaṃ pūrvikāyāṃ jātau pi○tābhūt Taudeya puttau 'smākaṃ maraṇasamaye satta svāpateyaṃ nopadarśitan tad upadarśaya' upadarśayiṣyati |"
 
@@ -104,7 +105,7 @@ evam ukte śaṅkhakukkuro 'bhiṣiktaḥ kupitaś caṇḍībhūto (')nāttaman
 
 ‹16.11› "saced bhavān śaṅkhakukkuro (')smākaṃ pū(3v.5) + + + + .[au] pitābhūt Taudeya adhiroha goṇikāstṛtaṃ paryaṅkam <|>"
 
-‹18.1› adhiru;○ham cainam evam āha |
+‹18.1› adhiru;○haṃ cainam evam āha |
 
 ‹18.2› "saced bhavān* śaṅkhakukkuro 'smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyaḥ paribhuñjatu bhavān* (3v.6) + + + + + + + ..ṃ [kāṃ]sapātryāṃ śālimāṃsodanam paribhuktavān"
 

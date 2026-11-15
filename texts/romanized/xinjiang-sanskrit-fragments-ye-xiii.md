@@ -5,6 +5,7 @@ editor: "Ye Shaoyong"
 edition: "ARIRIAB XIII (2010), pp. 87–110"
 manuscript: "Twenty Sanskrit manuscript fragments recently found in Xinjiang: 1 Avadānaśataka (Avś I 2.7–3.13); 2–4 Saddharmapuṇḍarīkasūtra (SP(KN) 101.8–102.14; 231.3–232.7; 250.12–254.3); 5+6 Saddharmapuṇḍarīkasūtra (SP(KN) 386.4–389.6; Or.15009/219 + SHT 4458; fragment 5 in bold); 7 Saddharmapuṇḍarīkasūtra(?) (SP(KN) 486.11–487.6); 8–9 Suvarṇabhāsottamasūtra, same manuscript (Suv(N) 77.4–79.1; 184.1–187.3); 10–15 Pañcaviṃśatisāhasrikā Prajñāpāramitā (PvsP I-1 102.18–103.10, 104.23–105.28; I-2 49.20–25, 53.24–54.6; I-2 114.11–25, 115.18–27; II-III 134.21–135.21, 137.18–138.19; IV 160.12–19, 161.24–28; V 169.12–30, VI-VIII 1.4–18); 16 Suvikrāntavikrāmiparipṛcchā Prajñāpāramitā (SuPP 118.14–119.10, 119.27–120.22); 17 Sadāprarudita story (cf. AAA 946.11–947.1, 948.9–949.5; AsP 497.3–18, 499.2–500.5); 18–20 unidentified"
 conventions: "() restored akṣara(s); [] akṣara(s) whose reading(s) is(are) uncertain; ‹› omitted (part of) akṣara(s) without gap in the manuscript; « » interlinear insertion; {} superfluous akṣara(s); + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; • dot for punctuation; ◦ gap for punctuation; : visarga used as punctuation; ' avagraha (if not written in the manuscript, added in brackets); ○ string hole; ḫ upadhmānīya"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XIII (2010).pdf"
 omitted: "Introduction, parallels (the editor's quoted parallel passages), footnotes, the fragments list, the abbreviations and bibliography are not reproduced. Transcribed from the page images (the OCR text used only as a cross-check); anusvāra ṃ and plain m are kept as printed; bold type (fragment 5) is shown as ** **. Footnote numbers are omitted."
@@ -98,7 +99,7 @@ verso
 6 /// + + + .āṃ pādena saṃprakaṃpayet* ◦ kṣipeya[ṃ] kṣetrakoṭey.[ṃ] [n](a) .. + + ///
 7 /// + + + + [pa]ścakāle sudāruṇe • ya idaṃ sūtra bhāṣeyā tat tu [du] + ///
 8 /// + + + traṃ nirvṛ[t]as[m]i mamātyayāt* + + .. + li[kh]e [v]āpi idaṃ (d)[u] + ///
-9 /// + + + + + + .. sya puṃn[y]. .. + + + + + + + + + + + + + + + + + ///
+9 /// + + + + + + .. sya puṃṇ[y]. .. + + + + + + + + + + + + + + + + + ///
 10 /// + + + + + + + .. + + + + + + + + + + + + + + + + + + + + ///
 
 ## Fragment 5 (in bold) + 6
@@ -110,7 +111,7 @@ recto
 **b /// + + + + + + + .. .. [ya](ṃ) bhag(a)vāṃ ima[ṃ] .. + + + + + + + ///**
 **c /// + + + + + + + + .. ma[ñju]śrīpramu .. + .. + + + + + + ///**
 **d /// + + + .. [bh](i)[kṣūṇ](ām bhi)kṣ(u)ṇyā(ṃ) [u]pāsakā[n](ā)ṃ u[p]. + + + + + + ///**
-e /// (n)uṣy(ā)n(āṃ) tathāgata ṛ[d]dhiprātihāryaṃ kar[o]ti .. .. [t]. [s](ar)[v]v. .. .. .. .. ///
+e /// (n)uṣy(ā)ṇ(āṃ) tathāgata ṛ[d]dhiprātihāryaṃ kar[o]ti .. .. [t]. [s](ar)[v]v. .. .. .. .. ///
 f /// [ma]hāsatvānāṃ bhagavantam etad avocuḥ vayaṃ (bh)gavāṃ idaṃ dharma[pa] ///
 g /// + .. .e (sthi)ta [n]irghoṣa[ṃ] saṃśrā[v]ayiṣ(y)āma .. norupta[kuś]. .. .. + ///
 h /// + + + + .. [m]a ata hu bhagavāṃ teṣ[ā](ṃ) .. ma k. .. + .. + + + + ///
@@ -141,7 +142,7 @@ t /// + + .. gatasya [yath]ā[s]u .. + [h]. r. .. + + + ///
 u /// + [g]atā ratna{r}vṛkṣamūlani{ṃ}ṣaṃṇā sinhā[s]a .. + ///
 v /// + + [c]āritrapramukha asaṃkhyeyāṃ bodhisa + ///
 w /// .. r. ḥ pariṣāḥ sadevagandharvvamānuṣāsu[r].///
-x /// .. sūtre nigamanapari«va»rt[t]o (n)ām[a] saptā ///
+x /// .. sūtre nigamanapari‹va›rt[t]o (n)ām[a] saptā ///
 y /// .. sarvvasūtrāṇam attam a + + + + + ///
 z /// skhalitaṃ mana{ṃ}ḥ
 
@@ -242,7 +243,7 @@ z /// .. m asamasamaś ca bhagavan dharmacakkra
 
 recto
 1 /// ntipāramit[āyāṃ] [n]i + + ///
-2 /// ni ma[ma] da[ṇḍ]śastr. + + ///
+2 /// ni ma[ma] da[ṇḍśastr]. + + ///
 3 /// .. [y]āṃ [kṣ]ā[nty]ā [•] pra[tiṣṭh]. + ///
 4 /// + + [k]. rttavyaṃ [evaṃ] hi .. ///
 5 /// + + .. .. .. .. + + + ///
@@ -384,7 +385,7 @@ z bdho hṛdaya ca + ///
 verso
 1 .. [śāś ca] mahāpuru ///
 2 ś ca avain[i]kāś ca bu ///
-3 anuta[re]na : dharma ///
+3 anuta[re]ṇa : dharma ///
 4 [t]asya jātā saṃhṛ[ṣ]. ///
 5 varūpasya arthā .. + ///
 6 tat tad eva te .. .. + ///

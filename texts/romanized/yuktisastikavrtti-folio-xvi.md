@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, Tibetan text and Tibetan apparatus, footnotes and notes are not reproduced. The editor's Tibetan column is left out."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVI p. 234 -->
@@ -33,7 +34,7 @@ r1 ▾pasvabhāvad bhaven nānyathety evam upādāya vā pratītya vā <|>
 katham **avagatārthasya** <|>
 
 kāryāṇām aparyavamānatvāt* ekaikasya ca ○ kāryasyānekapratyayatvād ekaikasya ca pratyayasya nirūpyamāṇasya vādi saṃsāravat kāraṇasāmagriparasparāyāḥ ○ paryantādarśanāt kāryārambhabhayadarśinaḥ kāraṇasāmagriparasparasyo-
-r2 pārjitānekapratyaya(jātakāryasyā)▾tma-lābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya<ṃ> prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam <an>abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgam tityoktoḥ saṃsāram prahātukāmasya śithilīkṛtātma-snehasya | evam **ava(gatārthasya** tata)
+r2 pārjitānekapratyaya(jātakāryasyā)▾tma-lābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya<ṃ> prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam <an>abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgaṃ tityoktoḥ saṃsāraṃ prahātukāmasya śithilīkṛtātma-snehasya | evam **ava(gatārthasya** tata)
 r3 ▾uttarakālaṃ **viviktatā** yujyate | na prāk* |
 
 <!-- ARIRIAB XVI p. 236 -->
@@ -48,7 +49,7 @@ r5 **▾śrutamātrāvalaṃbinaḥ <|>**
 **ye na kurvanti puṇyāni**
 **hatās te puruṣādhamāḥ | (31)**
 
-lau○kika eva hi paramārthasthitvā saṃvṛddhāviparītavyavadānapakṣasya pratyātmādhitaśūnyatāmatatvasya puṇyapu○ṇyayor akāraṇaṃ nyāyaḥ |
+lau○kika eva hi paramārthasthitvā saṃvṛddhāviparītavyavadānapakṣasya pratyātmādhitaśūnyatāmatatvasya puṇyāpu○ṇyayor akāraṇaṃ nyāyaḥ |
 
 <!-- ARIRIAB XVI p. 237 -->
 ye tu pratyātmam anavetya śūnyatāṃ śūnyatāśabdaśravaṇamātr(aṃ
@@ -59,7 +60,7 @@ v1 a)▾pahanti | na cāpy annaśrutimātraṃ ji○ghatsāṃ | tannikāyasevay
 
 **hatās [t](e) puruṣ[ā]dhamā iti |**
 ekāntākuśala○pravṛttyā puruṣādhamatvam eṣāṃ |
-ata eva[ñ cai]tad doṣaṃ parijihīrṣatā bhagavatā śrotṝ[ā](ṃ saṃvṛtisatyād
+ata eva[ñ cai]tad doṣaṃ parijihīrṣatā bhagavatā śrotṝṇ[ā](ṃ saṃvṛtisatyād
 v2 aparihī)▾[n]ārthaṃ pūrvam eva tāvad
 
 **gatayaś ca samākhyātāḥ {|}**
@@ -70,7 +71,7 @@ pañcagatayo bhagavatā yatra sthitvā satvāḥ karmāṇi kurvanti [ta](tta)t-
 **tatsvabhāvaparijñān(am**
 **anutpādaś ca deśitaḥ ||) (32cd)**
 
-v3 ▾gatyādayo hi pratītyasamutpannatvāt svabhāvānutpannās **tatsvabhāva-parijñānaṃ** mārgaḥ | mārga○jñāna-labhyo gatyādīnāṃ **anutpādaś ca deśitaḥ** |
+v3 ▾gatyādayo hi pratītyasamutpannatvāt svabhāvānutpannās **tatsvabhāva-parijñānaṃ** mārgaḥ | mārga○jñāna-labhyo gatyādīnām **anutpādaś ca deśitaḥ** |
 
 <!-- ARIRIAB XVI p. 238 -->
 tad evam ubhayātmikāyā[n de]śa{ṃ}nāyāṃ vyavasthitāyāṃ | kā khalv atra ○ deśanā kāryānurodhapravṛttā kā nu khalv ārthānurodhapravṛtteti | atra vicāre niścīya(t)[e] |

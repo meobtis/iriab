@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, notes, the editor's variant readings of K, M, S and T (given under each verse), footnotes and bibliography are not reproduced. In the printed edition the verse number is not given in the manuscript for verse 6; the editor adds the verse numbers in (// n //) as printed."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVI p. 260 -->
@@ -34,13 +35,13 @@ yuṣmākam eva svam idaṃ hi sarvaṃ na svābhimāno mama kaścid attra : (//
 ity adbhutā yasya bhavanty abhīkṣṇaṃ saṃbuddha[2r4]bhāvānuguṇā vitarkāḥ (/)
 taṃ bodhisatvātiśayaṃ vadanti buddhā mahāsatvam aci○ntyasatvāḥ (// 12 //)
 
-evaṃ sa dānapratipattiśūraḥ karoti kāye (')pi na jātv apekṣām* /
+evaṃ sa dānapratipattiśūraẖ karoti kāye (')pi na jātv apekṣām* /
 tasyāprayatnād upayānti śuddhiṃ karmmāṇi vākkāyamanomayāni • (// 13 //)
 
-viśuddhakarmmā ca hitaṃ pareṣāṃ[2r5]m āyāsaduḥkhena vinā karoti •
-itthaṃ ca ś/mantyāyam abhiprapanno nayānaye kauśa○laṃ abhyupaiti • (// 14 //)
+viśuddhakarmmā ca hitaṃ pareṣāṃ[2r5]m āyāsaduẖkhena vinā karoti •
+itthaṃ ca ś/mantyāyam abhiprapanno nayānaye kauśa○lam abhyupaiti • (// 14 //)
 
-bhūyastaraṃ prāpya phalaṃ sa dānāt saddharmmadānena tataḥ karoti •
+bhūyastaraṃ prāpya phalaṃ sa dānāt saddharmmadānena tataẖ karoti •
 bhavāndhakāre bhramatāṃ janānāṃ sūryodayāt spaṣṭataraṃ prakāśam* (// 15 //)
 
 sādhāraṇā lokahitārtha[2r6]siddhis sarvajñabhāvābhyudayapratiṣṭhā •
@@ -49,11 +50,11 @@ ato (')sya puṇyākṣayatābhyudeti pra○bheva bhānor udayasthitasya • (//
 ity adbhutā dānamayā guṇaughā ye bodhisatvābharaṇībhavanti •
 yasmāt tadīyaṃ parikarmma cittaṃ dānasya kāruṇyapurassarasya • (// 17 //)
 
-āyu[2r7]ḫpratibhānabalādi bauddhaṃ niṣpādayeyaṃ jagatām anena /
-satvā mayā cāmiṣasaṃgrhītā saddharmmapāttrāṇy api me bhaveyuḥ (// 18 //)
+āyu[2r7]ḫpratībhānabalādi bauddhaṃ niṣpādayeyaṃ jagatām anena /
+satvā mayā cāmiṣasaṃgṛhītā saddharmmapāttrāṇy api me bhaveyuḥ (// 18 //)
 
-ity annadānaṃ pratidāti vidvān na tas svasampattiparigrahāya :
-pānāny api kleśatṛśaś śamāya lokasya lokārthacaro dadāti • (// 19 //)
+ity annadānaṃ pratidāti vidvān na tas svasaṃpattiparigrahāya :
+pānāny api kleśatṛṣaś śamāya lokasya lokārthacaro dadāti • (// 19 //)
 
 bauddhasya caivarddhivi[2r8]ceṣṭitasya nirvāṇasaukhyasya ca sarvalokaḥ (/)
 lābhī kathaṃ syād iti lokanātho yānaṃ mahāyānamatir ddadāti (// 20 //)
@@ -63,7 +64,7 @@ saṃbuddhavarṇasya ca hemabhāso lajjāmayasyaiva ca bhūṣaṇasya (/)
 niṣpattaye vastravidhīn udāraṃ • satkṛtya kālānuguṇāṃ dadāti (// 21 //)
 
 saṃbodhimaṇḍāsanam āsanā[2r9]ni • śayyāś ca śayyāttrayam īkṣamāṇas (/)
-sarvajñacakṣuḥpratilabdhaye ca caityeṣu rathyāsu ca dīpadānaṃ (// 22 //)
+sarvajñacakṣuẖpratilabdhaye ca caityeṣu rathyāsu ca dīpadānaṃ (// 22 //)
 
 vādyāni divyaśrutisaṃgrahārtha[m*] saṃbuddhaśīlāya ca gandhadānaṃ •
 sabhāprapārāmavihāragehāṃ ccharaṇyadānābhimukho dadāti • (// 23 //)
@@ -81,16 +82,16 @@ sa dāsadānāni sadā dadāti dāsānudāsān aparāṅ karo .i (// 25 //)
 dhyānārtham utpādya tapovanāni saddharmmakoṣāya ca vittakoṣam* (/)
 munīndrarājyāya dadāty akhinno rājyāni cājñāpanamaṇḍitāni • (// 27 // = M, S 28)
 
-dadāti puttrān duhittrīẖ pryaś ca bodhipriyatvād anavadyadānam* (/)
-ekāntasaddharmmaratipryaś ca krīḍā[2v3]viśeṣān ratihetubhūtān* (// 28 // = M, S 26)
+dadāti puttrān duhittrīẖ pṛyaś ca bodhipriyatvād anavadyadānam* (/)
+ekāntasaddharmmaratipṛyaś ca krīḍā[2v3]viśeṣān ratihetubhūtān* (// 28 // = M, S 26)
 
 cakrāṅkitābhyāṃ caraṇottamābhyāṃ saṃbodhimaṇḍākramaṇotsukatvāt* (/)
 sa nirvicāraś caraṇapradānaṃ lokārthaniṣpattikaro dadāti • (// 29 //)
 
-duẖkhāpagāyāṃ atiśīghragāyāṃ magnasya lokasya kathan nu dadyām* (/)
+duẖkhāpagāyām atiśīghragāyāṃ magnasya lokasya kathan nu dadyām* (/)
 saddharmmahastān iti sa pradatte hastān vikoṣāmburuhaprakāśān* (// 30 //)
 
-śraddhe[2v4]ndriyādeḥ paripūraṇārtham sa karṇanāsādi dadāty akhinnaḥ (/)
+śraddhe[2v4]ndriyādeḥ paripūraṇārthaṃ sa karṇanāsādi dadāty akhinnaḥ (/)
 cakṣuś ca cakṣur vimalīkariṣya○n lokasya sarvāvaraṇaprahāṇāt* (// 31 //)
 
 utkṛtya māṃsāni saśoṇitāni dadāti kāruṇyavaśena nāthaḥ (/)
@@ -124,7 +125,7 @@ na yācakānām upaghātadānaṃ yadvā bhaved vipratipattihetuḥ (// 40 //)
 nākāladānaṃ sa dadāti kiñcid dadāti kāle viṣame (')pi naiva :
 na devabhāvāya na rājyahetor nna hīnayānaspṛhayālubhāvā • (// 41 //)
 
-nāsau [2v9] mukhālokanayā dadāti • na kīrttiśabdāya na hāsyahetoḥ (/)
+nāsau [2v9] mukhālokanayā dadāti • na kīrttiśabdāya na hāsyahetoẖ (/)
 paryāyam etac ca mamaiva naivaṃ • yadvā vihiṃsāsahitaṃ pareṣām (// 42 //)
 
 sarvajñabhāvāpariṇāmitaṃ vā • sadgarhitaṃ vā sa dadāti naiva (/)
@@ -132,10 +133,10 @@ tato (')sya tat pāramitābhidhānam* parāṃ viśuddhiṃ samupaiti dānaṃ (
 
 <!-- ARIRIAB XVI p. 265 -->
 dānodbhavaṃ tasya ca puṇyarāśiṃ • lokāt samagrā[2v10]n api piṇḍitāni (/)
-puṇyāni naivābhibhavanti yasmāt lokottamatvaṃ sa tato (')bhyupaiti • // (44 //)
+puṇyāni naivābhibhavanti yasmāt* lokottamatvaṃ sa tato (')bhyupaiti • // (44 //)
 
 paṃcasv abhijñāsu ca niścitātmā lokāya yad varṣati dānavarṣam* (/)
-samantatas tasya kutaḥ pramāṇaṃ parikṣayo vā satataḥ pravṛtteḥ // (45 //)
+samantatas tasya kutaẖ pramāṇaṃ parikṣayo vā satataẖ pravṛtteḥ // (45 //)
 
 tad akṣayāṇāṃ jagatāṃ hitāya jñānasya hetuś ca tad akṣayasya •
 ttraidhātukena kṣayiṇā [2v10 ends] (na tac ca saṃlipyate vyomavad ambudena // 46 //)

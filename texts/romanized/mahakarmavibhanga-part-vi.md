@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. Footnote reference numbers are omitted. The text is given in the order of the printed pages; each block is headed by an HTML comment naming the printed page and the manuscript (MS[A] on odd, MS[B] on even printed pages, pp. 20–83). Photographic plates are omitted."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB VI p. 20 · MS[A]: No. 4–20 -->
@@ -33,7 +34,7 @@ yan karma tasminn eva janmāntare deśāntaragatasya vipacyate || śubhā vā <|
 
 a) yathā {{ga}}Bhagavān* kathayati || (15v.2)
 
-+ + [p]ūrvaṃ bhikṣavaḥ Jāmbūdvīpe manuṣyāṇām aparimāṇaṃ āyur bhavati ||
++ + [p]ūrvaṃ bhikṣavaḥ Jāmbūdvīpe manuṣyāṇām aparimāṇam āyur bhavati ||
 
 yathā;○nyatarasmiṃ, asti Jambūdvīpe Mahākośalī nāma nagaraṃ Maitrāyajño nāma sārthavāhaputro babhūva || sa pañca(15v.3) + + sahāyaparivṛtaḥ udyānaṃ gataḥ | taiś ca sahāyair uktaḥ |
 
@@ -50,7 +51,7 @@ tasya ○ mātā āha ||
 sa māttar vacane(27r.5)na n«i»vṛtaḥ |
 
 sa «bhū»ya udyānaṃ gataḥ | sahāyair uktaḥ |
-"tam ertham vijñāpayāmi |"
+"tam erthaṃ vijñāpayāmi |"
 tena "tathā°°°ṣṭv" iti pratisrutaṃ |
 sa bhūyo mātaraṃ gatvā āgacchati |
 bhū;(27v.1){bhū}yaś ca mātā āpādapatanān nivarttitaḥ | evaṃ tṛtīya«m a»pi |
@@ -62,7 +63,7 @@ tayā sarvasvajanaṃ gṛ;○hya āpādapatanāc cattartham api nivṛrttitaḥ
 
 sa «kā»lāntareṇa bhūya udyānaṃ gataḥ | (27v.3) sahāyair uktaḥ |
 "tava doṣād vaya«m a»pi na gacchā;;○maḥ | pṛcchāmo vayaṃ | trayodasyā gamiṣyāma" iti |
-tena mātar aviditam eva ba;(27v.4)hi{{bhādā ni}}rbhir bhāṇḍā nirgamitaṃ | tasya gamana○kāle praṣṭhitasya mātā dvāre pādapatanaṃ kṛtvā ṣṭhitvā "putra na gantavyaṃ" iti |
+tena mātar aviditam eva ba;(27v.4)hi{{bhādā ni}}rbhir bhāṇḍā nirgamitaṃ | tasya gamana○kāle praṣṭhitasya mātā dvāre pādapatanaṃ kṛtvā ṣṭhitvā "putra na gantavyam" iti |
 sa kru(27v.5)ddho māttaḥ p«ā»daṃ mastake datvā atikrāntaḥ samudrakulañ ca gataḥ |
 
 <!-- ARIRIAB VI p. 23 · MS[B]: No. 1–1697 -->
@@ -100,18 +101,18 @@ sa tābhir uktaḥ |
 
 <!-- ARIRIAB VI p. 26 · MS[A]: No. 4–20 -->
 
-sa tasmāt* kālāntareṇa ○nirgataḥ | sa bhūyo gacchan nagaraṁ paśyiti | rūpyamayena prākāreṇa | ārā;(28v.3)masaṁpannaṁ | vanasaṁpanna || pūrvavad yāvat* | ○ taśmād apy aṣṭau 'psaraso nirgatāḥ | tābhir apy asau gṛhya pravesataḥ | sa tā;(28v.4)bhi sārddha bahūni varṣāṇi krīḍi<ta>vān* | bahūni ○ «va»rṣaśatāni | bahūti varṣasahaśrāṇi | bahūni <va>rṣaśataśahaśrāṇi | krīḍitavān* (28v.5)| pūrvavat* |
+sa tasmāt* kālāntareṇa ○nirgataḥ | sa bhūyo gacchan nagaraṁ paśyiti | rūpyamayena prākāreṇa | ārā;(28v.3)masaṃpannaṁ | vanasaṁpanna || pūrvavad yāvat* | ○ taśmād apy aṣṭau 'psaraso nirgatāḥ | tābhir apy asau gṛhya pravesataḥ | sa tā;(28v.4)bhi sārddha bahūni varṣāṇi krīḍi<ta>vān* | bahūni ○ «va»rṣaśatāni | bahūti varṣasahaśrāṇi | bahūni <va>rṣaśataśahaśrāṇi | krīḍitavān* (28v.5)| pūrvavat* |
 
-tato (')pi kālāntareṇa nirgataḥ | bhūyaś ca pa«rya»ta nagaraṁ paśyanti | vaidūryamayena prākāreṇa | ārāmasaṁpanna «vanasaṁpannaṃ» puṣkariṇī(29r.1)saṁpanna | dhūpitadhūpannaṃ | «mu»ktapuṣpā<va>kīrṇṇa | ava{{ca}}saktapaṭadāmakalāpaṃ | tasmād api ṣoḍa{{pa}}śāpsaraso nigatāḥ | tābhir api sārdhaṃ bahū;(29r.2)ni {{ṣa}}varṣāṇi krīḍitavān* | pūrvavat* |
+tato (')pi kālāntareṇa nirgataḥ | bhūyaś ca pa«rya»ta nagaraṁ paśyanti | vaidūryamayena prākāreṇa | ārāmasaṁpanna «vanasaṁpannaṃ» puṣkariṇī(29r.1)saṃpanna | dhūpitadhūpannaṃ | «mu»ktapuṣpā<va>kīrṇṇa | ava{{ca}}saktapaṭadāmakalāpaṃ | tasmād api ṣoḍa{{pa}}śāpsaraso nigatāḥ | tābhir api sārdhaṃ bahū;(29r.2)ni {{ṣa}}varṣāṇi krīḍitavān* | pūrvavat* |
 sa tā○bhir uktaḥ |
-"āryaputra tavāyaṃ pṛth(i)vīpradeśo 'pūrvaḥ | asmād vihārāt tena na (29r.3) nirgantavyaṃ <|> atha nirgacchasi {|} sarvathā utara;○mukhena na gantavyaṃ" iti |
-sa <ta>smāt kālāntareṇa nirgataḥ | bhūyaḥ {|} paryata;(29r.4)mānaḥ | sphaṭikamayena prākāreṇa nagaraṃ | ○ tathaivārāmasaṁpannaṃ | vanasaṁpannaṃ | puṣka<ri>ṇīsaṁpannaṃ | dhūpitadhūpannaṃ | mu;(29r.5)kta<pu>ṣpāvakīrṇṇaṃ avasaktapaṭadāmakā«lā»paṁ | tasmād api dvātriṃśad apsaraso nirgatāḥ | tābhir api sārddhaṃ {|} bahūni varṣāṇi bahūni varṣaśa(29v.1)tāni | bahūni varṣaśatasahaśrāṇi krīḍitavān* |
+"āryaputra tavāyaṃ pṛth(i)vīpradeśo 'pūrvaḥ | asmād vihārāt tena na (29r.3) nirgantavyam <|> atha nirgacchasi {|} sarvathā utara;○mukhena na gantavyam" iti |
+sa <ta>smāt kālāntareṇa nirgataḥ | bhūyaḥ {|} paryata;(29r.4)mānaḥ | sphaṭikamayena prākāreṇa nagaraṃ | ○ tathaivārāmasaṁpannaṃ | vanasaṃpannaṃ | puṣka<ri>ṇīsaṁpannaṃ | dhūpitadhūpannaṃ | mu;(29r.5)kta<pu>ṣpāvakīrṇṇaṃ avasaktapaṭadāmakā«lā»paṃ | tasmād api dvātriṃśad apsaraso nirgatāḥ | tābhir api sārddhaṃ {|} bahūni varṣāṇi bahūni varṣaśa(29v.1)tāni | bahūni varṣaśatasahaśrāṇi krīḍitavān* |
 sa tābhir apy uktaḥ |
 "āryaputra tavāyaṃ pṛthivīpradeśaḥ {|} apūrvaḥ | asmād vihārāt tena na ni(29v.2)gantavyaṃ | atha nirgacchasi {|} utarāmukhena na ○ gantavyaṁm" iti ||
 
 <!-- ARIRIAB VI p. 28 · MS[A]: No. 4–20 -->
 
-sa tāsāṁ pramādād ratikhiṃṇo nirgataḥ <|> utarābhimukhena ga;(29v.3)cchan* kaṇṭakāṭavī prapannaḥ | atha kṛṣṇāyase○na prākāreṇa nagaraṃ paśyati | sa tatra praviṣṭaḥ <|> praviṣṭamātrasya ca nagaradvāraṃ pithi(29v.4)taḥ | {m}ūrdhvaṃ paś<y>ati | prākāre varddhate | bhairavañ ca ;○ śabdaṃ śṛṇoti | tatraṣṭhaś cintayati | 'kim etad' iti | sa tatra gataḥ | atha pasyati pu(29v.5)ruṣasyāsidharaṃ cakraṃ śiraṃsa cchinatti |
+sa tāsāṁ pramādād ratikhiṃṇo nirgataḥ <|> utarābhimukhena ga;(29v.3)cchan* kaṇṭakāṭavī prapannaḥ | atha kṛṣṇāyase○na prākāreṇa nagaram paśyati | sa tatra praviṣṭaḥ <|> praviṣṭamātrasya ca nagaradvāraṃ pithi(29v.4)taḥ | {m}ūrdhvaṃ paś<y>ati | prākāre varddhate | bhairavañ ca ;○ śabdaṃ śṛṇoti | tatraṣṭhaś cintayati | 'kim etad' iti | sa tatra gataḥ | atha pasyati pu(29v.5)ruṣasyāsidharaṃ cakraṃ śiraṃsa cchinatti |
 sa {{bhītta}} bhītaḥ pṛcchati |
 "kim etad bho puruṣa |"
 nairayikapuruṣaḥ prāha |
@@ -121,9 +122,9 @@ Mai(30r.1)trāyajñāha |
 sa kathayati |
 "asmin{a} Jābudvīpe Mahākosalī nāma naga{{ta}}raṃ | tatrāhaṃ mahāsārthavāhaput.. (30r.2) abhūt* | sa pañcabhiḥ sahāyasataiḥ sahodyā○naṁ gataḥ |
 te kathayanti <|>
-'tava pitā sārthavāhaḥ | asmākaṃ pūrvapuruṣāstaṃ pūrvaṃga«..» kṛ;(30r.3)tvā deśāntarāṇi gatvā dravyopārjaṇāni kurva○nti | Suvarṇṇabhūmi Siṃhaladvīpañ ca prabhṛtini «ca» dvīpāṃtarāṇi paśyanta | vayam api tva;(30r.4)yā pūrvaṃgamena deśāntaraṁ paśyāma' iti |
+'tava pitā sārthavāhaḥ | asmākaṃ pūrvapuruṣāstaṃ pūrvaṃga«..» kṛ;(30r.3)tvā deśāntarāṇi gatvā dravyopārjaṇāni kurva○nti | Suvarṇṇabhūmi Siṃhaladvīpañ ca prabhṛtīni «ca» dvīpāṃtarāṇi paśyanta | vayam api tva;(30r.4)yā pūrvaṃgamena deśāntaraṁ paśyāma' iti |
 'va;○yam api gacchāma' iti pratiśrutaṁ |
-so (')haṃ gṛhaṃ gatvā mātaraṃ āpṛṣṭavān* |
+so (')haṃ gṛhaṃ gatvā mātaram āpṛṣṭavān* |
 'aham eva (30r.5) deśāntaraṃ gamiṣyāmīti |'
 mātā me āha |
 'put[r]a tava pitā samudram avatīrṇṇā deśāntara gata eva kālagataḥ | tvam
@@ -138,7 +139,7 @@ ekaputrakaḥ | prabhūta gṛ(30v.1)he dravyan tiṣṭhati na gantavyam' iti |
 'mayā na gacchāmīti' pratiśrutaṃ |
 evaṃ dvitiyaṃ <tṛ>tīyaṃ {{tṛtīyaṃ}} catutham apy āpādapatanan nivarttitaḥ |
 kālāṃta(30v.2)reṇāhaṃ bhūyo (')pi udyānaṃ gataḥ <|> sahāyair ukta○ḥ |
-'avasyaṃ gantavyaṃ' iti |
+'avasyaṃ gantavyam' iti |
 'gamiṣyāmīti mayā' pratiśrutaṁ |
 atha mama praṣṭhitasya (30v.3) mātā dvāre pādapadanaṃ kṛtvā ṣṭhitā |
 'putra nā○rhasi māṃ parityaktum' iti |
@@ -146,7 +147,7 @@ tasyā aha mastake pādaṃ datvā prakrāntaḥ |
 
 so (')haṃ pañcabhi (30v.4) sahāyaśatyaiḥ {|} sārddha śamudrakūla gataḥ |
 a○ṣṭā«ṅga»samanvāgataḥ poṣadhaṃ gṛhya samudram avatīrṇṇaḥ <|>
-Svavarṇṇabhūmipraṣṭh«i»tānāṃ asmā(30v.5)kaṃ viṣamavātādyāhataḥ | poto vinaṣṭhaḥ <|> te śarva kālagatāḥ | aharṇṇa bahubhi divasaiḥ | kathañcan samudrād utīrṇṇaḥ |
+Svavarṇṇabhūmipraṣṭh«i»tānām asmā(30v.5)kaṃ viṣamavātādyāhataḥ | poto vinaṣṭhaḥ <|> te śarva kālagatāḥ | aharṇṇa bahubhi divasaiḥ | kathañcan samudrād utīrṇṇaḥ |
 
 atha prapī[ḍ]amā[n].(31r.1)+ + + + + + + .. na prākāreṇa nagaraṃ |
 ārāmasa(ṃ)pannaṃ | vanasapannaṃ | puṣkarīṇīsa{{ṃ}}panna «|»
@@ -156,10 +157,10 @@ tasmāc catasro 'psa○raso nirgatā «tābhi»ḥ pra<ve>sito asmin* | yāva t�
 <!-- ARIRIAB VI p. 32 · MS[A]: No. 4–20 -->
 
 sārddhaṃ bahūni vaṣāṇi ba;(31r.3)+ + + + + + + bahūni varṣasataśrā;○ṇi | bahūni varṣaśataśahaśrāṇi krīḍitaṁ |
-tataḥ kālāntareṇa nirgacchan* {||} pa(31r.4)+ + + + + + ..m | pūrvavat tasmād apsa○raso nigatāḥ <|> tābhiḥ pravesito (')smi <|> yāva tābhir api sārddhaṃ bahūni varṣāṇi ;(31r.5)+ + + + + + + + | bahūni varṣaśahaśrāṇi | bahūni varṣaśatasahasrāṇi {|} kīḍitaṃ |
+tataḥ kālāntareṇa nirgacchan* {||} pa(31r.4)+ + + + + + ..ṃ | pūrvavat tasmād apsa○raso nigatāḥ <|> tābhiḥ pravesito (')smi <|> yāva tābhir api sārddhaṃ bahūni varṣāṇi ;(31r.5)+ + + + + + + + | bahūni varṣaśahaśrāṇi | bahūni varṣaśataśahasrāṇi {|} kīḍitaṃ |
 evaṃ vaidūryamayaṃ <|> tasmād api ṣoḍasāpsaraśau nirgatāḥ | (31v.1) + + + + + + + t. |
 tasmād api ṇirgataḥ | sphatikamayaṃ nagaraṃ paśyāmi | pū«r»vavat tasma dvātri(ṃ)śad apsaraso nirgatāḥ | tābhir api saha tatheva krī;(31v.2)+ + + + + + + [k]aṇṭakāṭavī prapannaḥ yā○vad <|>
-āyasaṃ nagaraṃ paśyāmi | so (')haṃ atra praviṣṭaḥ <|> praviṣṭaśya me dvāraṃ pithitaṃ | atra ca pū(31v.3)+ + + + + + + raṃ cakraṁ siraśi pariva○rttamānaṁ pa«śyā»mi | tatra ca mamātrāvaṣṭhi«ta»sya śirasi asidhāraṃ cakraṃ saṃkrāntaṃ | yad ahaṃ mātta(31v.4)+ + + + + + + nivṛrttaḥ | atāṅgasama○nvāgatañ ca po<ṣa>dhaṃ gṛhītaṁ | tasya kramano vipākena cattaṣu mahānagareṣu pratyekasvargasva(31v.5)+ + + + + + .. māttaḥ siraśi pādaṃ datvā gataḥ | taśya karmmaṇo vipākena «ma»māsidhāraṁ
+āyasaṃ nagaraṃ paśyāmi | so (')haṃ atra praviṣṭaḥ <|> praviṣṭaśya me dvāraṃ pithitaṃ | atra ca pū(31v.3)+ + + + + + + raṃ cakraṁ siraśi pariva○rttamānaṁ pa«śyā»mi | tatra ca mamātrāvaṣṭhi«ta»sya śirasi asidhāraṃ cakraṃ saṃkrāntaṃ | yad ahaṃ mātta(31v.4)+ + + + + + + nivṛrttaḥ | atāṅgasama○nvāgatañ ca po<ṣa>dhaṃ gṛhītaṁ | tasya kramano vipākena cattaṣu mahānagareṣu pratyekasvargasva(31v.5)+ + + + + + .. māttaḥ siraśi pādaṁ datvā gataḥ | taśya karmmaṇo vipākena «ma»māsidhāraṁ
 
 <!-- ARIRIAB VI p. 34 · MS[A]: No. 4–20 -->
 
@@ -185,7 +186,7 @@ Maitrāyajño bhī[t]a[ḥ s]aṃvignaḥ | sarveṇa bhāvena mātāpitroḥ pr
 <!-- ARIRIAB VI p. 36 · MS[A]: No. 4–20 -->
 
 ūrddhaṃ bhavāgravitatām adharasya (')vīciṃ
-tiryagpradhān aganitān a(32v.1)pi lokadhātūn* |
+tiryagpradhān aganiṭān a(32v.1)pi lokadhātūn* |
 ā[tma]«nsva» rāsuraṇaroragabhūtakāye
 satvāni yāny upagatāni svakhī bhavantu ||
 
@@ -203,7 +204,7 @@ atha tac cakram aspṛśamāṇa śirasi nityakālam evopari vihāyasi s[th]ita�
 
 <!-- ARIRIAB VI p. 38 · MS[A]: No. 4–20 -->
 
-'yady asti mama kiñcit* puṇyaphalaṃ {|} pradānena vā śīlena vā brahmacaryeṇa vā pativratatvena vā tena puṇyaphalena mama ;(33r.2) putrasya yatra tatra sthitasya mā kiñcit* pāpaṃ bhavatu ○ |'
+'yady asti mama kiñcit* punyaphalaṃ {|} pradānena vā śīlena vā brahmacaryeṇa vā pativratatvena vā tena puṇyaphalena mama ;(33r.2) putrasya yatra tatra sthitasya mā kiñcit* pāpaṃ bhavatu ○ |'
 tena ca tasya śivam āsīt* ||
 
 b) yathā Syāmajātake saviṣeṇa saraṇa viddhasya Śyāmakumārasya (33r.3) mātāpitror āśīrvacanena śalyaś ca {| ..} nirgato vi○ṣañ ca nastaṃ mṛtaś ca saṃjīvita{ṃ}ḥ | tadvat tasyāpi āśīr āsīt* ||
@@ -220,7 +221,7 @@ b) yathā Śyāmajātake saviṣeṇa śareṇa viddhasya Śyāmakumārasya māt
 
 <!-- ARIRIAB VI p. 40 · MS[A]: No. 4–20 -->
 
-manasā anukaṃpete | a;(33r.5)dhosī bata no putro {d}hārmi[k]eṇa karmaguṇena na ca kiñcit pāpaṃ karma karoti |"
+manasā anukaṃpete | a;(33r.5)dhosī bata no putro [d]hārmi[k]eṇa karmaguṇena na ca kiñcit pāpaṃ karma karoti |"
 sarvaṁ sūtraṃ yojyaṃ ||
 
 yathā ca Śithālakasūtre Bhagavatā uktaṃ |
@@ -251,7 +252,7 @@ tathā andhau mātāpitarau hastibhūtena paripālitau <|>
 anyeṣu Jātaka(33v.5)śateṣu ca |
 
 f) atha Bhagavān* prāptakālaṁ bhikṣūn āmantrayate |
-"syād evaṃ bhikṣavo yusmākam anyaḥ sa tena kālena tena samayena Maitreyajñā nāma sārthavāhapu(34r.1)tro babhūveti {|} naivaṃ draṣṭavyaṃ <|> ahaṃ sa tena kālena tena samayena Maitraiyajñā nāma sārthavāhaputra āsīt* | tasmāt tarhi bhikṣavo mama vacana śra<dda>ddhānair buddhe sagau(34r.2)ravair bhavitavyaṃ{t*} | dharmme sa(ṃ)ghe sagauravair bhavitavyaṃ ○ || mātāpitṛsv ācāryopādhyāyeṣu sageravai bhavitavyaṁ | evaṃ vo bhikṣava śikṣitavyaṁ | (34r.3) ya evaṃ deśāntaragata sukha duḥkha pratyanubhavati ○ |
+"syād evaṃ bhikṣavo yusmākam anyaḥ sa tena kālena tena samayena Maitreyajñā nāma sārthavāhapu(34r.1)tro babhūveti {|} naivaṃ draṣṭavyaṃ <|> ahaṃ sa tena kālena tena samayena Maitraiyajñā nāma sārthavāhaputra āśīt* | tasmāt tarhi bhikṣavo mama vacana śra<dda>ddhānair buddhe sagau(34r.2)ravair bhavitavyaṃ{t*} | dharmme sa(ṃ)ghe sagauravair bhavitavyaṃ ○ || mātāpitṛsv ācāryopādhyāyeṣu sageravai bhavitavyaṁ | evaṃ vo bhikṣava śikṣitavyaṁ | (34r.3) ya evaṃ deśāntaragata sukha duḥkha pratyanubhavati ○ |
 yathā Metreyajñena deśāntaragatena tasminn eva janmani prat<y>ekasvarga pratyekanarakañ cā(34r.4)nubhūtaṁ | ya evaṃ deśāntaragataḥ {sugataḥ} sukhaṃ du○ḥkhaṃ pratyanubhavati {{ḥ}} |"
 
 idaṃ krama deśāntaravipakṣaṃ ||
@@ -312,7 +313,7 @@ h) (35r.1)+ + + + + + ..
 [ya]thā Maitreyajñaḥ sārthavāhaputra āca«tu»{nta}rtha nivṛtto mātur vacanena catuṣu mahāna{{rake}}gareṣu pratyekasvargasukham anubhūtavān* | na tu tasya (35r.2) + + + + + + + + + [t].ṣ[v] api sāṃdṛṣṭikaḥ phala○vipākaḥ |
 
 i) kathaṃ Bhagavati mātapitṛṣu ca cittapradoṣo narakāya bhavati | ucyat{{y}}e |
-Devada(35r.3)+ + + + + + + + + + [t].to 'vīcau mahāna○rake patitaḥ |
+Devada(35r.3)+ + + + + + + + + + + [t].to 'vīcau mahāna○rake patitaḥ |
 
 <!-- ARIRIAB VI p. 47 · MS[B]: No. 1–1697 -->
 
@@ -320,7 +321,7 @@ tathā ca Tagaraśikhī nāma{ḥ} pratyekabuddhaḥ <|> durbhikṣe daridrapuru
 evaṃ bhavi;(18v.6)+ + + + + + + [ś ci]ttaprasādasya phalavipākaḥ ||
 
 h) kathaṃ mātāpitṛṣu <|>
-yathā Maitrāyajñaḥ sārthavāhaputra ācaturthyāṃ pratinivṛtto{r} mātur vacanena caturṣu mahānagareṣu pratyekasvargasu;(19r.1)+ + + + + + + [kṣa]bījam |
+yathā Maitrāyajñaḥ sārthavāhaputra ācaturthyām pratinivṛtto{r} mātur vacanena caturṣu mahānagareṣu pratyekasvargasu;(19r.1)+ + + + + + + [kṣa]bījam |
 evaṃ mātāpitṛṣv api sāndṛṣṭikaḥ phalavipāka iti |
 
 i) kathaṃ Bhagavato mātāpitṛṣu cittapradoṣeṇa narakagamanaṃ bhavati <|> ucyate |
@@ -334,7 +335,7 @@ tathā Sindhuviṣaye Rorukā nāma nagaraṃ | tatra Śikhyaṇḍī rājaputra
 + + [ṃ] Bhagavati mātāpi○tṛṣu ca cittapradoṣeṇa narakagamanaṁ bhavati |
 
 j) tena kāraṇena {na} kiñcin nāṣṭi nānākara(35r.5)+ + + +
-+ + + + + + + + + ..gavān* | naikakalpaśataśahasropārjitaḥ kusalamūlaṃ saṃbhūtaḥ {|} saṃbhāro 'nupennasya mārgas<y>opo dayitā {|} buddho bodhā(35v.1)+ + + + + + + +
++ + + + + + + + + ..gavān* | naikakalpaśataśahasropārjitaḥ kusalamūlaṃ saṁbhūtaḥ {|} saṃbhāro 'nupennasya mārgas<y>opo dayitā {|} buddho bodhā(35v.1)+ + + + + + + +
 + + + + + + ..'pramāṇaphalavipākaḥ | ante ca nirvāṇaṃ | mātrāpitror mokṣāmārgo 'viditaḥ |
 
 api ca na sarva mātāpitror vacanaṃ kāryaṃ (35v.2) + + + + + + + + + + + + ..
@@ -347,7 +348,7 @@ ata eva Bhagavatā pra(35v.4)+ + + + + + + + .. [t].kaḥ pravrājayitavya{ṃ}�
 tathā Sindhuviṣa;○ye Raurukaṃ nāma nagaraṃ <|> tatra Śikhaṇḍī rā{{jā}}japutraḥ pitaraṃ ghātayitvā narake patitaḥ |
 evaṃ Bhagavati mā(19r.3)+ + + + cittapradūṣaṇena narakagamanaṃ bhavati |
 
-j) tena kāraṇena kiṃ nā○sti nānākaraṇam ucyate ||
+j) tena kāraṇena kiṃ nā○sti nānākaraṇaṃ ucyate ||
 mahāntaṃ nānākaraṇaṃ <|> Bhagavān anekakalpaśatasahasropārjitakuśalamū(19r.4)+ + .[ūta]saṃbhāraḥ {|} anutpannasya mārgasyotpādayitā bodhāya mārgan de;○śayati | tasmiṃ kṛtaṃ prasādaḥ aprameyaphalavipākaḥ <|> ante ca nirvāṇaṃ <|> mātāpitroḥ mokṣamārga avi(19r.5)+ +
 |
 
@@ -357,7 +358,7 @@ ata eva Bhagavatā pratiṣiddhaḥ na mātāpitṛghātakaḥ pravrājayitavya�
 
 <!-- ARIRIAB VI p. 50 · MS[A]: No. 4–20 -->
 
-(35v.5) + + + + + + + .. [t].ra ācāryopādhyāyāś ca |
+(35v.5) + + + + + + .. [t].ra ācāryopādhyāyāś ca |
 
 kathaṃ «sa»masamāḥ | nanu Bhagavatā uktaṃ |
 "mātrāpitrauḥ putrasnehaḥ yāva{{ta}}d asthimajjam āścitya tiṣṭhati | (36r.1) ata eva mātāpitṛ{{syā}}bhyo 'nanaujñātasya nāsti pravrajyā" |
@@ -425,7 +426,7 @@ dīrgharātraṃ rājā cakravarttī mātaraṃ pitaraṃ vā svayaṃ vā skand
 tasya karmaṇo vipākena rājā cakravarttī hastyaśvaratnāni pratilabhati |"
 anenāpi kā(20r.3)+ + + + samā mātāpitaraḥ ācāryopādhyāyāśra <|>
 
-api sv anyatra nānā○karaṇaṃ | gṛhasthānāṃ mātāpitṛpravrajitāḥ pūjyāḥ <|> pravrajitānām ācāryopādhyāyā evaṃ pūjyanīyāḥ |
+api ṣv anyatra nānā○karaṇaṃ | gṛhasthānāṃ mātāpitṛpravrajitāḥ pūjyāḥ <|> pravrajitānām ācāryopādhyāyā evam pūjyanīyāḥ |
 
 <!-- ARIRIAB VI p. 60 · MS[A]: No. 4–20 -->
 
@@ -474,6 +475,7 @@ yathā ca āryaGavāmpatinā Svavarṇṇabhūmyā yojanaśataṃ janapado 'bhip
 yathā cārya Maheṃdr«e»ṇa Si<ṃ>haladvīpe Vibhīṣaṇaprabhṛtayo rākṣasāḥ sama(38r.2)ye sthāpitāḥ | deś{{c}}aś cābhiprasāditaḥ |
 yathā cĀdi;○varddhaśatake sūtraṃ āryaPūrṇṇena Saurppārake nagare pañcopāśakaśatāny abhiprasāditāni | ca;(38r.3)ndanamālaś ca vihāraḥ kāritaḥ |
 yathā ca Bhagavān* ○ pañca bhikṣuśataiḥ sārddhaṃ v«i»hāyasaṃ tatra gato janakāyaś cābhip.sādita«ḥ» |
+api ca {|} kim ekai(38r.4)kasya bhikṣo nāmag.[h].[n]e[n]. k.tena <|> yataḥ p[r]ati Bhagavā○n
 
 <!-- ARIRIAB VI p. 67 · MS[B]: No. 1–1697 -->
 
@@ -492,7 +494,7 @@ api ca kim ekaikasya bhikṣoḥ nāmagrahaṇena kṛtena <|> yataḥ Bhagavān
 "mātāpitaraḥ pañca sthānāni pratyāśaṃsamānāḥ putram i[c].. .[i] + + .[o]pādhyāyās tu kāruṇyā(38r.5)[n] .[i]r[v]. .. .. .[i] + + + + + + + + + + + + raṇena mātāpitṛbhya ācāryopādh<y>āyāḥ prativiśiṣṭatarā i[t]i" <|>
 
 + + + + + + + + ..vān
-"mama ca bhikṣa(38v.1)[v]. [v].[c]. .. .r. .. + + + + + + + .r.[sā] .. .. + .. [ḥ] [dha]rmm. saghe mātāpitṛṣu ācāryopādhyāyeṣu paraḥ prasādaḥ kāryaḥ tad vo + + + + + + .. [tr]a[ṃ] hitāya svadhyā(38v.2)ye"ti ||
+"mama ca bhikṣa(38v.1)[v]. [v].[c]. .. .r. .. + + + + + + .r.[sā] .. .. + .. [ḥ] [dha]rmm. saghe mātāpitṛṣu ācāryopādhyāyeṣu paraḥ prasādaḥ kāryaḥ tad vo + + + + + + .. [tr]a[ṃ] hitāya svadhyā(38v.2)ye"ti ||
 
 33. k[a]t[a]m[a]t karma yena samanvāgateḥ pu○dgalaḥ pūrvaṃ sukhito bhūtvā paścād duḥkhito bhavati || [u] .. ..
 
@@ -501,7 +503,7 @@ api ca kim ekaikasya bhikṣoḥ nāmagrahaṇena kṛtena <|> yataḥ Bhagavān
 <!-- ARIRIAB VI p. 69 · MS[B]: No. 1–1697 -->
 
 eta(21r.4)+ + + t. Bhagavān*
-"mātāpitarau pañca sthānāni pratyāśaṃsamānāḥ putram i○cchati | ācāryopādhyāyās tu kāruṇya nirvāṇaṃ dharmam deśayati | anenāpi kāraṇena mātāpitṛbhyaḥ ācā;(21r.5)+ + dhyāyāḥ prativiśiṣṭatarā iti" ||
+"mātāpitarau pañca sthānāni pratyāśaṃsamānāḥ putram i○cchati | ācāryopādhyāyās tu kāruṇya nirvāṇaṃ dharmaṃ deśayati | anenāpi kāraṇena mātāpitṛbhyaḥ ācā;(21r.5)+ + dhyāyāḥ prativiśiṣṭatarā iti" ||
 
 ata evam āha Bhagavān* <|>
 "mama ○ bhikṣavo vacanaṃ śraddadhā{nā}naiḥ buddhe Bhagavati para prasādaḥ kāryaḥ dharme saṃghe mātāpitṛṣu ācāryopā(21r.6)+ + + raḥ prasādaḥ kāryaḥ <|> tad vo bhaviṣyati {|} dīrgharātraṃ hitāya sukhāyeti" || ◎ ||
@@ -539,10 +541,10 @@ ihaikatyo dānaṃ samāpitaṁ mātra samānaḥ kṛ○cchena dadāti « | » 
 <!-- ARIRIAB VI p. 73 · MS[B]: No. 1–1697 -->
 
 śmaśāne utsṛṣṭaḥ <|> tatrāpi ca mātur e○kastanāt kṣīraṃ pragharati | tenaiva puṇyānubhāvena <|>
-vivṛddhaś ca Bhagavatā gatvā pravrājitaḥ | etac ca sarvam anu(21v.6)+ + + + + + ..bhikṣūṇām kathitaṃ |
+vivṛddhaś ca Bhagavatā gatvā pravrājitaḥ | etac ca sarvam anu(21v.6)+ + + + + + ..bhikṣūṇām kathitam |
 "evam anena pūrva kṣīradhenur jātaḥ prasādena dattā paścād vipratisāraṃ sa(ṃ)vṛttaṃ | tasyaidaṃ karmaphalaṃ | yas tv asau pūrvakaś cittaprasādas tad evāsya mokṣabī;(22r.1)+ <|>"
 
-+ + + + + + + [h]ānagaryāṃ Īśvaro gṛhapatiputras tena bhṛtyānāṃ haste sarvaṃ dhanañ caturdiśaṃ vāṇijyāya preṣitaṃ | tac ca sarva deśāntaragataṃ vinaṣṭaṃ | sarvañ ca parakarmakaraḥ saṃvṛttaḥ ||
++ + + + + + [h]ānagaryāṃ Iśvaro gṛhapatiputras tena bhṛtyānāṃ haste sarvaṃ dhanañ caturdiśaṃ vāṇijyāya preṣitaṃ | tac ca sarva deśāntaragataṃ vinaṣṭaṃ | sarvañ ca parakarmakaraḥ saṃvṛttaḥ ||
 
 idaṃ karma (22r.2) + + + + + + [to] bhūtvā paścād duḥkhito bhavati || ||
 
@@ -552,7 +554,7 @@ ihaikatyo dānaṃ samādāpitaḥ (22r.3) + + + .[r].tijānīte | kṛcchreṇa
 
 <!-- ARIRIAB VI p. 74 · MS[A]: No. 4–20 -->
 
-kule(39v.3)ṣūtpadyate | tasya paścā te bhogā abhivṛddhiṃ gaccha○ti ḥ |
+kule(39v.3)ṣūtpadyate | tasya paścā te bhogā abhivṛddhiṃ gacchaṃ○ti ḥ
 
 atrāthĀniruddhasyāvadānaṃ vaktavyaṁ | tena kila Rājagṛhe sāmakataṇḍalabhaktam Upāri(39v.4)ṣṭhasya pratyekabuddhasya piṇḍapāto dattaḥ | taddi<vasa>m e○va rājñā tuṣṭenāṣṭo mahāgrāmā dattāḥ | tac ca paścimaṁ dāridraṁ | yathā taseva vyākaraṇaṁ Pūrvāpa(39v.5)rāntake Sūtre |
 
@@ -560,7 +562,7 @@ atrāthĀniruddhasyāvadānaṃ vaktavyaṁ | tena kila Rājagṛhe sāmakataṇ
 
 kuleṣūpapadyate | tasya paścāt te bhogā abhivṛddhiṃ gacchati |
 
-(22r.4) + [th]Āniruddhasyāvadāna vaktavyaṃ | tena kila Rājagṛhe nagare śyāmā○katandulabhaktaṃ | Upāriṣṭasya pratyekabuddhasya piṇḍapāto dattaḥ <|> taddivasam eva rājñā tuṣṭena aṣṭau mahadgrā(22r.5)+ dattā | tac ca paścimaka dāridryaṃ <|> yathā tasyaiva karaṇaṃ || Pūrvāparānte Sū○tre <|>
+(22r.4) + [th]Āniruddhasyāvadāna vaktavyaṃ | tena kila Rājagṛhe nagare śyāmā○kataṇḍulabhaktaṃ | Upāriṣṭasya pratyekabuddhasya piṇḍapāto dattaḥ <|> taddivasam eva rājñā tuṣṭena aṣṭau mahadgrā(22r.5)+ dattā | tac ca paścimaka dāridryaṃ <|> yathā tasyaiva karaṇaṃ || Pūrvāparānte Sū○tre <|>
 
 <!-- ARIRIAB VI p. 76 · MS[A]: No. 4–20 -->
 
@@ -607,13 +609,13 @@ adra Bhaddīye nagare Miṇḍhakaprabhūtīnāṃ ca caturṇṇān dānapatīn
 
 tac chrutvā Prasenaji tadahaṅ gataḥ | tenoktam
 "asmākaṃ pūrvarājabhis te dī(22v.3)+ + [ḥ] sthāpitā iti"
-gṛhapatinā tasya tato gṛhyāñjalipūro dattaḥ | a○ṅgāraḥ saṃvṛtāḥ | rājñā bhūyo gṛhapater dattā suvarṇṇa saṃvṛttaṃ ||
+gṛhapatinā tasya tato gṛhyāñjalipūro dattaḥ | a○ṅgāraḥ saṁvṛtāḥ | rājñā bhūyo gṛhapater dattā suvarṇṇa samvṛttaṃ ||
 atha rājā Prasenajit{a} vismayajātaḥ gatvā Bha(22v.4)+ + + + [v].dayati ||
 Bhagavān āha ||
 "puṇyanirjātā gṛhapater iti na grā○hyaṃ" |
 sarvañ ca tadānupūrveṇa kathitaṃ |
 
-evam eṣa yathā dātā bhavati {|} duḥkhena yācitaḥ samānaḥ pratijānāti <|> du(22v.5)+ + + + + .. tvā cittaṃ prasādayati | tena hetunā pūrvaṃ daridro bhūtvā ○ paścāt mahādhano bhavati ||
+evam eṣa yathā dātā bhavati {|} duḥkhena yācitaḥ samānaḥ pratijānāti <|> du(22v.5)+ + + + + + .. tvā cittaṃ prasādayati | tena hetunā pūrvaṃ daridro bhūtvā ○ paścāt mahādhano bhavati ||
 
 idaṃ karma yena pudgalaḥ pūrvaṃ duḥkhito bhūtvā paścāt sukhito bhavati || ||
 
@@ -627,7 +629,7 @@ atra Bhadrike nagare Miṇḍhakaprabhṛtīnāṃ caturṇṇāṃ dānapatīn�
 
 atra Vinayāvadānaṃ vaktavyaṃ ḥ
 
-idaṃ karmma yena samanvāgataḥ pūrvamñ ca paścāt sukhito bhavati || ||
+idaṃ karmma yena samanvāgataḥ pūrvaṃñ ca paścāt sukhito bhavati || ||
 
 36. katamat* karmma yena samanvāgataḥ pu(41r.2)dgalaḥ pūrvañ ca paścāc ca duḥkhito bhavati | ucya;○te |
 
@@ -640,7 +642,7 @@ Bhagavān āha |
 sa prāha |
 "mayā Bhagavan na kadācin necchāmīty uktaṃ pūrvaṃ |"
 Bhagavān āha |
-"vatsa ucyatāṃ necchāmi Bhavattavaḥ sarvāṇi dāsyāmi |"
+"vatsa ucyatāṃ necchāmi Bhavattavaḥ sarvāni dāsyāmi |"
 
 <!-- ARIRIAB VI p. 81 · MS[B]: No. 1–1697 -->
 
@@ -663,7 +665,7 @@ Bhagavān āha |
 
 <!-- ARIRIAB VI p. 82 · MS[A]: No. 4–20 -->
 
-tena ikṣulobhena hararṣeṇa (41v.2) 'nicchāmīty' uktaṃ | Bhagavatā sarvāṇi dattāni |
+tena ikṣulobhena hararṣeṇa (41v.2) 'nicchāmīty' uktaṃ | Bhagavatā sarvāni dattāni |
 āryĀ○nandaḥ pṛcchati |
 "Bhagavān* kim idaṃ |"
 Bhagavān āha |
@@ -731,7 +733,7 @@ Column D:
 3 mithyādṛṣṭi 10 trīvrahīnavarṇṇa
 
 The other side:
-1 [Va]jrasūcim uktaṃ | kharo dvādasajarmmāṇi ṣaṣṭ<<i>>jarmmāṇi [s]ūkaraḥ svānabhi saptajarmmāṇi jāyate .. ji .. .. .. rkaḥ | nirmalo nirhākaṅkāṃraṇisaṃgo [n]i +
+1 [Va]jrasūcīm uktaṃ | kharo dvādasajarmmāṇi ṣaṣṭ<<i>>jarmmāṇi [s]ūkaraḥ svānabhi saptajarmmāṇi jāyate .. ji .. .. .. rkaḥ | nirmalo nirhākaṅkāṃraṇisaṃgo [n]i +
 2 + grahaḥ | rāgadveṣavirnimuktaṃ māṇanda brāhmaṇa vidu[ḥ] | jitātmā yatti bhavati pañca jitvā .. .. .. ndr[i]yaḥ | tapasā tapaso jāto brahmacaryeṇa brāhmaṇa ..
 3 na te ṣā brahmaṇī mātā te ca lokasya brāhmaṇāḥ | śīla○śocayaṃ brahma tasmāt .. .. .. ākāraṇaṁ || kṣāntyādi guṇayutkaṃ tyaktaṃ daṇḍādinirāmiśaḥ
 4 vadantr<<i>> saṃghabhūtāni karuṇaṃ brahmalakṣaṇaṁ || ahiṃ○sā brahmacaryañ ca viśuddhāśrāśrapirigrahaḥ | phaleṣu na samarthañ ca sa brāhmaṇo kiṃ śra kala

@@ -5,6 +5,7 @@ editor: "Noriyuki Kudo"
 edition: "ARIRIAB XIV (2011), pp. 25–33 [Transliteration of the Nepalese Manuscript A (3); text pp. 25–31, to be continued]"
 manuscript: "Nepalese manuscript A (MS[A], dated saṃvat 531; with the Notebook transcribing it, No. 5-265, microfilm B94/3, National Archives of Nepal, as described by the editor); folios 66r.1–68v.1 here; margin numbers SL = Sylvain Lévi 1932 page.line"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; ; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed; (66r.2) etc. = folio/line; SL159 etc. = Lévi's page.line in the margin"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XIV (2011).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
@@ -49,7 +50,7 @@ Bhagavān āha | "a(67r.1)lponsukai yusmābhir bhavitavyaṃ | upāsakāḥ śar
 yathā jñāsyanti tathā kariṣyanti |"
 etad darśayati | "yad evad dharmaśarīram etad yusmābhiḥ paripālayitavyaṃ |
 (67r.2) upāśakā bahuvyagrā <|> asamarthā dharmmadhāraṇaṃ karttuṃ ○ | anena
-dhāritenāham cirasthitiko bhavisyāmī"ti |
+dhāritenāhaṃ cirasthitiko bhaviṣyāmī"ti |
 
 SL159.18 yathā ca Devāvattarasūtre |
 

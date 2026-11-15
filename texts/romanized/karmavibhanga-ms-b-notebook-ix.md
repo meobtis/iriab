@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010]A______Vol. IX (2006) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus (including the 'MS: x → y' variant lines) are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 p. 1 (right page)
@@ -20,9 +21,9 @@ karmavibhaṅgaḥ ||
 2 ***ñja***ro goṇikāstṛtāt paryaṅkād avatīrya yenānyastamapurāṇavāsagṛ
 3 ***haṃ*** tenopa***saṅ***krānta upasaṃkramya catura paryaṅkapā***du***kāt pāda . . . .
 4 . . . . . . tamadhyañ ca mukhatuṇḍakeno(pa)jighra<<ti>> yatiḥ yataḥ
-5 śuko mā***ṇa***vas taudeyaputro kṛtākṛtasya hi***raṃ***ṇyasuvar***ṇa***sya catu
+5 śuko mā***ṇa***vas taudeyaputro kṛtākṛtasya hi***raṃ***ṇyasuva***rṇa***sya catu
 6 ro lohīsaṃghāṭān adhigatavān madhyā***c ca*** sauva . . . kamaṇḍalu***m***\* |
-7 atha śuko mā***(ṇa)***vas taudeyaputras ta***tsu***var***ṇaṃ*** gopayitvā hṛ
+7 atha śuko mā***(ṇa)***vas taudeyaputras ta***tsu***va***rṇaṃ*** gopayitvā hṛ
 8 ṣṭatuṣṭodagraprītisaumanasya jāto śrāvastyā niṣkramya yena bhaga
 9 vāṃs tenopa***saṅ***krāntas tena khalu samaye . . . . vān aneka***śa***tāyāṃ
 10 bhikṣuparṣadi purastān niṣa***ṇṇo*** dharma***ṃ*** deśayati | adrākṣīc chukaṃ mā
@@ -46,10 +47,10 @@ p. 3
 5 yaputraṃ bha***vān*** idam avocat\*, kacci***n*** ***mā***ṇava tat tathaiva yathā mayā śaṅkha
 6 ku***ñja***ro vyā bho gautama tat tathaiva, yathā bha***ga***vatā gautamena śa
 7 ṅkhaku***ñja***ro vyākṛtaḥ | anyad api tāvad vaya***ṃ*** bhagavantaṃ gautamaṃ pṛcchema ka
-8 ñcid eva pradeśaṃ saced avakāśaṃ kuryāt pra***śna***sya vyākar***aṇa*** . . . . . yadyad eva
+8 ñcid eva pradeśaṃ saced avakāśaṃ kuryāt pra***śna***sya vyāka***raṇa*** . . . . . yadyad eva
 9 ***kāṅ***kṣasi | ko bho gautama ko hetuḥ ka***ḥ*** pratyayo yenehaike satvā alpā
 10 yuṣo pi dīrghāyuṣo pi bahvābādhā § api § alpābādhā § api § du
-11 rvar***ṇā*** § api suvar***ṇā*** a***pi*** ***ma***heśākhyā api nīcaku
+11 rva***rṇā*** § api suva***rṇā*** a***pi*** ***ma***heśākhyā api nīcaku
 12 līnā api § uccakul***īnā*** api anādeyavākyā api āde
 13 yavākyā api § alpabhogā api mahābhogā § api duṣprajñā § a
 14 pi mahāprajñā § api ka(5A) [rest is omitted]

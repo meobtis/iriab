@@ -5,6 +5,7 @@ editor: "Oskar von Hinüber (no. on Nārāyaṇa bronze: reading by H. Falk)"
 edition: "ARIRIAB XII (2009), pp. 3–6"
 manuscript: "Inscriptions on bronzes (Bordier collection, Geneva; private collection, Paris; bronze no. XV of 'Die Palola Ṣāhis') and unpublished inscriptions from Thalpan, Harban, Thor I, Chilās V and Kashmir Smast; text printed in italics"
 conventions: "# = siddhaṃ-sign; ( ) uncertain or editorial; [ ] damaged; + lost akṣara; /right side/ and /back side/ = side of the pedestal; | | = daṇḍas as printed"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XII (2009).pdf"
 omitted: "Introduction, translations, discussion, notes and comparison passages quoted from other inscriptions are not reproduced."
@@ -21,7 +22,7 @@ Paris bronze (plates 4a–4f):
 
 Bronze no. XV (plates 5a, 5b), complete inscription:
 
-deyadharmo yaṃ śrī āddāyās tathā s/right side/ārdhaṃ sarvasatvānā(ṃ)
+deyadharmo yaṃ śrī āddāyās tathā s/right side/ārdham sarvasatvānā(ṃ)
 
 Thalpan 524:5:
 
@@ -29,7 +30,7 @@ Thalpan 524:5:
 
 Harban 28:1:
 
-devī śrī vidabhaprasu ś(r)ĭ vuradhakvag(u)tāvana
+devī śrī vidabhaprasu ś(r)ĭ vuraḍhakvag(u)tāvana
 
 Thor I 83:3:
 

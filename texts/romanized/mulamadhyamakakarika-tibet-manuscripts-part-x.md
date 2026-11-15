@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 Around 4 folios from the beginning are lost.
@@ -17,16 +18,16 @@ Around 4 folios from the beginning are lost.
 bhavanti yebhyas te[ṣ]v e[ṣa] bhūteṣv api na vidyate · || (IX.10) ○
 darśanaśravaṇādīni vedanādīni cāpy atha ·
 na vidyate ced yasya sur na vidyante imāny api · || (IX.11)
-prāk ca yo ○ darśanādibhyaḥ sāmpratam cordhvam eva ca ·
+prāk ca yo ○ darśanādibhyaḥ sāṃprataṃ cordhvam eva ca ·
 na vidyate 'sti nāstīti nivṛttā tattra kalpa(nāḥ ||◎|| IX.12
 ‹(5?)a2› ᵛv)[y](a)[va]sthitaparīkṣā nāma navamaṃ ||◎||
 
-yadīndhanaṃ bhaved agnir ekatvaṃ kartṛkarmmanoḥ ‹·› ○
+yadīndhanaṃ bhaved agnir ekatvaṃ kartṛkarmmaṇoḥ ‹·› ○
 anyaś ced indhanād agnid indhanād apy ṛte bhavet* || (X.1)
 nityapradīpta eva syād apradīpanahetukaḥ ‹·›
-punarārambhavaiyarthyam e⟨vaṃ⟩ cākarmmakaḥ sati · || (X.2)
+punarāraṃbhavaiyarthyam e⟨vaṃ⟩ cākarmmakaḥ sati · || (X.2)
 parattra nirapekṣatvād apradīpanahetuka(ḥ ·
-‹(5?)a3› ᵛpu)narārambhavaiyarthyaṃ nityadīpte prasajyate · (X.3)
+‹(5?)a3› ᵛpu)narāraṃbhavaiyarthyaṃ nityadīpte prasajyate · (X.3)
 tatraitat syād iddhyamānam indhanaṃ bhavatīti [ce]t* ○
 keneddhyatām indhanaṃ tat tāvanmāttram idaṃ yadā · ||(X.4)
 anyo na prāpyate 'prāpto na dhakṣyaty adahan punaḥ ‹·›
@@ -35,15 +36,15 @@ anya evendhanād agnir indhanaṃ prāpnuyād ya[d]i (·)
 ‹(5?)a4› ᵛ[str](ī) saṃprāpnoti puruṣaṃ puruṣaś ca striyaṃ yathā ·|| (X.6)
 anya evendhanād agniḥ prāpnuyāt kāmam indha○naṃ ·
 agnīndhane yadi syātām anyonyena tiraskṛte · (X.7)
-yadīndhanam apekṣyāgnir apekṣyāgnim yadīndhanaṃ ·
+yadīndhanam apekṣyāgnir apekṣyāgniṃ yadīndhanaṃ ·
 katarat pūrvva○niṣpannaṃ yad apekṣ(y)āgnir indhanaṃ · (X.8)
-yadīndhanam apekṣ(y)āgnir agneḥ siddhasya sādha(naṃ* ·)
+yadīndhanam apekṣ(y)āgnir agneḥ siddhasya sādha(nam* ·)
 ‹(5?)a5› ᵛ[bha]viṣyatīndhanaṃ cāpi bhaviṣyati niragnikam* || (X.9)
-yo 'pekṣya siddhyate bhāvas taṃ e⟨⟨vā⟩⟩pekṣya siddhyati · ○
+yo 'pekṣya siddhyate bhāvas tam e⟨⟨vā⟩⟩pekṣya siddhyati · ○
 yadi yo 'pekṣitavyaḥ sa siddhyatām* kam apekṣya kaḥ || (X.10)
 yo 'pekṣya siddhyate bhāvas so 'siddho 'pekṣate kathaṃ · ○
 athāpy apekṣate siddhas tv apekṣāsya na yujyate · || (X.11)
-apekṣ⟨y⟩endhanam agnir na nānapekṣyāgnir indhanaṃ* · )
+apekṣ⟨y⟩endhanam agnir na nānapekṣyāgnir indhanam* · )
 ‹(5?)a6› ᵛ[a]pekṣyendhanam agnin na nānapekṣyāgniṃ indhanaṃ · (X.12)
 āgacchaty anyato nāgnir indhane 'g[n]ir na vidyate · ○
 athendhanaṃ śeṣam uktaṃ gamyamānagatāgataiḥ || (X.13)
@@ -61,30 +62,30 @@ saṃsār[o] 'na[va]ragro hi [nāsyād]ir (n)ā[pi] (paścimam* ||XI.1
 ta]smān nātropapadyaṃt(e) pūrvvāpa[rasahakkramāḥ ||] (XI.2)
 [pūrvvaṃ ○ jātir yyadi] (bha)[vej jarā]maraṇa[m uttara](ṃ) ·
 nirjarā maraṇā jātir bhavej jāyeta cāmṛtaḥ ‹||› (XI.3)
-paścā(j) jātir yyadi bhavej [ja]○rāmaraṇam āditaḥ ·
-āhaitukam ajātasya syāj jarāmara(ṇaṃ kathaṃ* || XI.4
-‹(5?)b3› ᵛna jarāma)(raṇaṃ c]aiva [jā]tiś ca sa[ha] yujyate ·
+paścā⟨j⟩ jātir yyadi bhavej [ja]○rāmaraṇam āditaḥ ·
+āhaitukam ajātasya syāj jarāmara(ṇaṃ katham* || XI.4
+‹(5?)b3› ᵛna jarāma)[raṇaṃ c]aiva [jā]tiś ca sa[ha] yujyate ·
 mriyeta jāyamānaś ca syāc cāhaitukatobhayo(ḥ) ‹||› (XI.5)
-[ya]○tra na prabha[va]nty e[te] (pū)(rvvāpa)(ra)[sahakkramā](ḥ) ‹·›
+[ya]○tra na prabha[va]nty e[te] (pū)[rvvāpa](ra)[sahakkramā](ḥ) ‹·›
 prapañca[yanti] tāṃ jātiṃ taj jarāmaraṇaṃ ca kiṃ · ‹||› (XI.6)
 kāryyaṃ ca kāraṃṇa caiva la○kṣyaṃ lakṣaṇam eva ca · {||}
 vedanā vedakaś caiva santy arthā (ye ca ke) [cana] · ‹||› (XI.7)
 ‹(5?)b4› ᵛ(pūrvā na vidyate koṭi)[ḥ sa]ṃ[sārasya] (na keva)[laṃ] ·
 sarvve]ṣām eva dharmmānāṃ pūrvā koṭī na vidyate ||◎|| (XI.8)
-pū○rvvāpa[ra]koṭipar[ī](kṣā) nām(ai)[kādaśama](ṃ) ||◎||
+pū○rvvāpa[ra]koṭiparī[kṣā] nām(ai)[kādaśama](ṃ) ||◎||
 
 svayaṃ kṛtaṃ parakṛtaṃ dvābhyāṃ kṛtam ahaitukaṃ ·
 duḥkham ity eka icchā○nti tac ca kāryyan na yujyate · || (XII.1)
 svayaṃ [kṛtaṃ] yadi bhavet* pratītya na [tato bha]ve[t*] ‹·›
-‹(5?)b5› ᵛ(skandhān imān amī skandhāḥ saṃbhavanti pratītya hi || XII.2)
-[yady amī]bhya ime 'nye syur ebhyo v(āk)m(ī) pa[re ya]di · ○
+‹(5?)b5› ᵛ(skandhān imān amī skandhāḥ sambhavanti pratītya hi || XII.2)
+[yady amī]bhya ime 'nye syur ebhyo vā⟨mī⟩ pa[re ya]di · ○
 bhavet parakṛtaṃ duḥkhaṃ parair ebhir a[mī] kṛtāḥ ‹||› (XII.3)
 svapudga[lakṛ]taṃ [duḥkha]ṃ yadi duḥkhaṃ punar vvinā ·
 svapudgalaḥ sa kata[mo] ○ yena duḥkhaṃ svayaṃ kṛtaṃ · || (XII.4)
 parapu[dgala]jaṃ duḥkhaṃ yadi ya[smai] (pradī)[yate] ‹·›
 ‹(5?)b6› ᵛ( pareṇa kṛtvā tad duḥkhaṃ sa duḥkhena vinā kutaḥ || XII.5)
 [para]pud(g)alajaṃ duḥkhaṃ yadi kaḥ parapudgalaḥ ·
-○ vinā (du)[ḥkhena] yaḥ kṛtvā (paras)[m]ai prahiṇoti] (ta)[t*] ||XII.6
+○ vinā (du)[ḥkhena] yaḥ kṛtvā (paras)m[ai prahiṇoti] (ta)[t*] ||XII.6
 svayaṃ kṛtasyāpra)[siddher duḥkha]ṃ [parakṛtaṃ kutaḥ ] ‹·›
 [pa]ro [h]i [duḥ]○kham [yat kuryāt tat tasya] syāt svayaṃ [kṛ]taṃ [·||] (XII.7)
 (na tāva)[t svakṛta]ṃ [d](uḥkhaṃ na hi tenaiva tat kṛtam ·)
@@ -93,17 +94,17 @@ svayaṃ kṛtasyāpra)[siddher duḥkha]ṃ [parakṛtaṃ kutaḥ ] ‹·›
 
 ‹7a1› ᵛna pratyayasamutpannaṃ nāpratyayasamutthitaṃ ·
 asti yasmād idaṃ karmma tasmāt karttāpi nāsty ataḥ ‹||› (XVII.29)
-karmma ○ cen nāsti karttā kutaḥ syāt ka(r)mmaja(ṃ) phala(ṃ) ·
+karmma ○ cen nāsti karttā ca kutaḥ syāt ka(r)mmaja(ṃ) phala(ṃ) ·
 [asaty atha phal](e) bhoktā kuta e[va] bhaviṣyati · ‹||› (XVII.30)
-yathā ni(r)mmi(takaṃ) [śāstā] ○ ni(r)mm(i)[m](ī)(ta)(rddhisampadā ·
-nirmito nirmmitā)nya(ṃ) sa ca ni(rm)i(takaḥ) punaḥ ||XVII.31)
+yathā ni(r)mmi(takaṃ) [śāstā] ○ ni(r)mm(i)[m](ī)[ta](rddhisampadā ·
+nirmito nirmimītā)nya(ṃ) sa ca ni(rm)i(takaḥ) punaḥ ||XVII.31)
 ‹7a2› ᵛtathā nirmmitakākāraḥ karttā yat karmma tat kṛtaṃ ·
 tadyathā nirmmitenāśco ‹nirmito› nirmmitas tathā || (XVII.32)
 kleśāḥ karmmā○ṇi dehāś ca karttāraś ca phalāni ca ·
-gandharvvanagarākārā marīcisvapnasannibhā(ḥ) · ||◎|| (XVII.33)
+gandharvvanagarākārā marīcisvapnasannibhā⟨ḥ⟩ · ||◎|| (XVII.33)
 dharmmadharmaparīkṣā nā○ma saptadaśaṃ ||◎||
 
-ātmā skandhā yadi bhaved udayavyayabhā(g) bh(vet* ·)
+ātmā skandhā yadi bhaved udayavyayabh(āg) bh(vet* ·)
 ‹7a3› ᵛskandhebhyo 'nyo yadi bhaved bhaved askandhalakṣaṇaḥ || (XVIII.1)
 ātmany asati cātmīyaṃ kuta eva bhaviṣyati ·
 nirmma○mo nirahaṃkāraḥ śamād ātmātmanīyayoḥ ◊ (XVIII.2)
@@ -120,7 +121,7 @@ nivṛttam abhidhātavyaṃ nivṛttaś cittagoca[r](aḥ ·)
 sarvvan tathyaṃ na vā tatthyaṃ tathyaṃ cātatthyam eva ca · {||} ○
 naivātatthyaṃ naiva tathya{ṃ}m etat tad buddhaśāsanaṃ · ‹||› (XVIII.8)
 aparapratyayaṃ śāntaṃ prapañcair aprapañcitaṃ ·
-nirvvikalpa○ṃ anānārtham etat tatvasya lakṣaṇaṃ || (XVIII.9)
+nirvvikalpa○m anānārtham etat tatvasya lakṣaṇaṃ || (XVIII.9)
 pratītya yad yad bhavati na hi tāvat tad eva ta(t* ·)
 ‹7a6› ᵛ(nacā)[nya]d api tat [ta]smān nocchedo na śāśvataṃ · || (XVIII.10)
 anekārtham anānārtham etat tatvasya lakṣaṇaṃ · ○
@@ -136,7 +137,7 @@ pratyutpanno 'nāgataś ca syatāṃ katham apekṣya taṃ · ‹||› (XIX.2)
 anapekṣya punaḥ siddhi○r nātītaṃ vidyate yayoḥ ‹·›
 pratyutpanno 'nāgataś ca tasmāt kālo na vidyate · ‹||› (XIX.3)
 etenaivā[v](aśiṣṭau dvau) ᵛkkramena parivarttakau ·
-‹7b2› uttamādhamamaddhyādīṃś ekatvādīṃś ca lakṣayet* ‹||› (XIX.4)
+‹7b2› uttamādhamamaddhyādīn ekatvādīṃś ca lakṣayet* ‹||› (XIX.4)
 nāsthito gṛhyate kālaḥ ○ sthitaḥ kālo na gṛhyate ·
 yo gṛhyetāgṛhītaś ca kālaḥ prajñapyate kathaṃ · || (XIX.5)
 kālaṃ pratītya bhāvaś cet kālo ○ bhāvād ṛte kutaḥ ‹·›
@@ -146,11 +147,11 @@ na ca kaś cana bhāvo 'sti kutaḥ kālo bhaviṣyati · ||◎|| (XIX.6)
 hetoś ca pratyayānāṃ ca sāmagryā jāyate yadi ‹·›
 phalam asti ca [sāmagryāṃ] ○ sāmagryā{ṃ} jāyate katham* || (XX.1)
 hetoś ca pratyayānāṃ ca sāmagryā jāyate yadi ·
-phalaṃ nāsti ca sāmagryaṃ ○ sāmagryā jāyate kathaṃ · || (XX.2)
+phalaṃ nāsti ca sāmagryāṃ ○ sāmagryā jāyate kathaṃ · || (XX.2)
 hetoś ca pratyayānāṃ ca sāmagryā⟨m⟩ asti cet phalaṃ ·
 ‹7b4› [gṛ](hyeta nanu) ᵛsāmagryāṃ sāmagryāṃ ca na gṛhyate · || (XX.3)
-hetoś ca pratyayānāṃ ca sāmagryā nāsti cet phalam* ‹·›
-he[ta]vaḥ ○ pratyayāś ca {s}syur ahetupratyayaiḥ samā(ḥ) || (XX.4)
+hetoś ca pratyayānāṃ ca sāmagryāṃ nāsti cet phalam* ‹·›
+he[ta]vaḥ ○ pratyayāś ca {s}syur ahetupratyayaiḥ samā⟨ḥ⟩ || (XX.4)
 hetu⟨ṃ⟩ phalasya datvā ca yadi hetur nniruddhyate ·
 yad dattaṃ yan niruddhaṃ ○ ca hetor ātmadvayaṃ bhavet* ‹||› (XX.5)
 hetuṃ phalasyādatvā ca yadi hetur niruddhyate ·
@@ -161,24 +162,24 @@ pūrvvam evātha sāmagryāḥ phalaṃ prādurbhaved yadi ·
 hetupratyayani○rmuktaṃ phalam āhaitukaṃ bhavet* ‹||› (XX.8)
 niruddhe cet phalaṃ hetau hetoḥ saṃk[kra]maṇ(a)ṃ (bhavet* ·)
 ‹7b6› ᵛpūrvvajāta[sya] hetoś ca punarjanma prasajyate · ‹||› (XX.9)
-janayet phalam utpannaṃ niruddh[ā]stamgataḥ kathaṃ ·
+janayet phalam utpannaṃ niruddh[ā]staṃgataḥ kathaṃ ·
 hetus tiṣṭhann ipi kathaṃ phalena janayed (vṛ)taḥ ‹||› (XX.10)
 athāvṛtaḥ phalenāsau katamaṃ jana○yet phalaṃ ·
 na hy ad[ṛṣṭvā ca dṛṣṭv]ā ca hetur janaya[te] phalaṃ · || (XX.11)
 ‹(8)a1› n(ātītasya hy atītena ᵛphalasya saha het)[u]nā ·
-nājātena na jātena saṅgatir jātu vidyate · ‹||› (XX.12)
+nājātena na jātena sangatir jātu vidyate · ‹||› (XX.12)
 nājātasyāpy ajātena phalasya saha he○tunā ·
 nātītena na jātena saṃgatir jātu vidyate · ‹||› (XX.13)
 na jātasya hi jātena phalasya saha hetunā ·
-nājātena na naṣṭena ○ [saṃ]gati(r) [j]ātu vi]dya[te] ‹||› (XX.14)
+nājātena na naṣṭena ○ [saṃ]gati(r) [jātu vi]dya[te] ‹||› (XX.14)
 .. .. .. .. .. .. .. .. na pha[la]sya sa[ha he]tunā ·
 ‹(8)a2› nā[sty] ajātasya jā[te]na ᵛ.. .. .. .. .. .. .. .. ·
 asatyāṃ saṃgatau hetuḥ kathaṃ janayate phalaṃ ‹·›
 satyāṃ vā saṃgatau hetuḥ kathaṃ janayate ○ phalaṃ || (XX.15)
 hetuḥ phalena śunyaś cet kathañ janayate phalaṃ ‹·›
 hetuḥ phalenāśūnyaś cet kathañ janayate phalaṃ ‹||› (XX.16)
-phalaṃ notpadyate 'śū○nyaṃ aśūnyan na nirotsyate ·
-ani(ru)[ddha]m anutpannam aśūnyaṃ tad bhaviṣyati · ‹||› (XX.17)
+phalaṃ notpadyate 'śū○nyam aśūnyan na nirotsyate ·
+ani(ru)[ddha]ṃ anutpannam aśūnyaṃ tad bhaviṣyati · ‹||› (XX.17)
 katham utpatsyate śūnyam ᵛ(kathaṃ śūnyaṃ niro)tsyate ·
 ‹(8)a3› śūnyam apy aniruddhan tad anutpannaṃ prasajyate · ‹||› (XX.18)
 hetoḥ phalasya caikatvaṃ na hi jātū○papadyate ·
@@ -189,7 +190,7 @@ phalaṃ svabhāvasadbhūtaṃ kiṃ hetur janayiṣyate ·
 ‹(8)a4› phalaṃ svabhāvāsadbhūtam* ᵛ(kiṃ hetur janayi)ṣyati · (XX.21)
 na cājanayamānasya hetutvam upapadyate ·
 hetutvānupapa{r}ttau ca phalaṃ kasya bhavi○ṣyati · || (XX.22)
-na ca pratyayahetūnāṃ iyam ātmānam ātmanā ·
+na ca pratyayahetūnām iyam ātmānam ātmanā ·
 yā sāmagrī janayate kathaṃ janayate phalaṃ · ‹||› (XX.23)
 na sāmagrīkṛ○taṃ tasmān nāsāmagrīkṛtaṃ phalaṃ ·
 asti pratyayasāmagrī kuta eva phalaṃ vinā ||◎|| (XX.24)

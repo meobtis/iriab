@@ -9,17 +9,18 @@ script: iast
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010]A______Vol. IX (2006) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
-(1 recto, in the middle) oṃ namaḥ śrī mahāboddhāya |
+(1 recto, in the middle) oṃ namaḥ śṛī mahāboddhāya |
 Karmavibhaṃgasūtra ||
 evaṃ kukkurasūtra || ||
 
-‹2.1› (1v.1) .. namaḥ śrī mahāboddhāya |
+‹2.1› (1v.1) .. namaḥ śṛī mahāboddhāya |
 
 ‹2.11› evaṃ mayā śrutam ekasmiṃ samaye Bhagavāṃ Śrāvastyāṃ viharati sma <|> Jetavane mahāvihāre 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārddhaṃ |
 
-‹2.13› atha sa Bhagavān pūrvāhne nivāsya pā + + + (1v.2)[raṃ ā]dāya Śrāvastīm piṇḍāya prāvikṣat sāvadānaṃ Śrāvastīm piṇḍāya caran* <|> yena ŚukamāṇavaTaudeyaputrasya niveśanaṃ tenopasaṃkrāṃtas <|>
+‹2.13› atha sa Bhagavān pūrvāhne nivāsya pā + + + (1v.2)[ram ā]dāya Śrāvastīm piṇḍāya prāvikṣat sāvadānaṃ Śrāvastīm piṇḍāya caran* <|> yena ŚukamāṇavaTaudeyaputrasya niveśanaṃ tenopasaṃkrāṃtas <|>
 
 ‹2.16› tena khalu punaḥ samayena Śukasya mānavasya Taudeyaputrasya niveśane śa + + + (1v.3)ro goṇikāstṛte paryaṅkaṃ niṣaṇṇaḥ | asyāntaropadhyānāyāṃ kāṃsapātryā(ṃ) śālimāṃsodanaṃ paribhuṅkte | adrākṣīt* śaṅkhakukuro Bhagavaṃtaṃ dvāramūle dṛṣṭvā ca punar bukkati |
 
@@ -44,18 +45,18 @@ evam ukte śaṅkhakuku .. (1v.8) (')bhiṣiktaḥ kupitaḥ caṇḍībhūto ('
 "evaṃ Bhagavan* |"
 ‹8.7› "sacet* Śuko māṇavas Taudeyaputro 'smiṃ samaye (1v.11) kālaṃ kuryād yathā bhallo nikṣipta evaṃ kāyasya bhedāt paraṃ maraṇād apāyadurgativinipātaṃ narakeṣūpapadyate | tathā hy ane{{..}}na mamāntike citta(ṃ) pradūṣitaṃ | cittapradūṣaṇahetor evam ihaike satvāḥ kā(2r.1)yabhedāt param maraṇād apāyadurgativinipātaṃ narakeṣūpapadyante |"
 ‹8.13› athānyatamo bhikṣus tasyāṃ velāyāṃ gāthā bhāṣate |
-‹8.14› praduṣṭacittaṃ dṛṣṭvaiva ekatyaṃ iha pudgalaṃ |
-etam arthaṃ vyākārṣīṃ {|} śāstā bhikṣu(2r.2)gaṇāntike ||
+‹8.14› praduṣṭacittaṃ dṛṣṭvaiva ekatyam iha pudgalaṃ |
+etam artham vyākārṣīṃ {|} śāstā bhikṣu(2r.2)gaṇāntike ||
 idānīṃ bata doṣo (')yaṃ kālaṃ kurvīta māṇavaḥ |
 narakeṣūpapadyate cittaṃ hy etena dūṣitaṃ |
 ‹10.1› yathā hy ucitaṃ nikṣiptaṃ evam eva tathāgate |
 cittapradūṣaṇahetos sa<tvā> gacchanti durgatiṃ ||
-‹10.3› atha (2r.3) Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta upasaṃkramya Bhagavatā sārddhaṃ saṃmukhaṃ saṃmodanīṃ vividhāṃ kathāṃ vyatisāryaikānte niṣaṇṇaḥ | Śuko māṇavas Taudeyaputro Bhagavantaṃ etad avo(2r.4)cat* |
+‹10.3› atha (2r.3) Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta upasaṃkramya Bhagavatā sārddhaṃ saṃmukhaṃ saṃmodanīṃ vividhāṃ kathāṃ vyatisāryaikānte niṣaṇṇaḥ | Śuko māṇavas Taudeyaputro Bhagavantam etad avo(2r.4)cat* |
 ‹10.8› "āgamad bhavān* Gauttama asmākaṃ niveśanaṃ |"
 "āgaman māṇava |"
 "mā bhavatā Gautameṇa{ṃ} śaṅkhakukkuraṃ kiṃcid uktaḥ |"
 ‹10.11› "ihāhaṃ māṇava pūrvāhṇe nivāsya pātracīvaram ādāya Śrāvastīm piṇḍā(2r.5)ya prāvikṣaṃ <|> sāvadānaṃ Śrāvastīm piṇḍāya caran yena tava niveśanaṃ tenopasaṃkrānta upasaṃkrāmya dvāramūle sthita āsaṃ | tadāsau māṇava te śaṅkhakukkuro goṇikāstṛte mañcake (')dhiruhe (')syānta(2r.6)ropadhānāyāṃ kāṃsapātryāṃ śālimā(ṃ)sodanaṃ paribhu(ṃ)kte | adrākṣīc chaṅkhakukkuro māṃ dvāramūle sthitaṃ dṛṣṭvā bukkarim akarot tadāham eva vadāmi |
-‹12.2› 'etad api śaṅkha na damayasi yad api bhokkārā(2r.7)d bukkāram āgataḥ |'
+‹12.2› 'etad api śaṅkha na damayasi yad api bhokārā(2r.7)d bukkāram āgataḥ |'
 evam ukte śaṅkhakukkuro 'bhiṣiktaḥ kupitaś caṇḍībhūto (')nāttamanā goṇikāstṛtāt paryaṅkād avatīryādhastāt paryaṅkastha dārusyandanikāyāṃ niṣaṇṇaḥ |"
 ‹12.7› "kiṃ punar bha(2r.8)vān* Gautama śaṅkhakukkuram asmākaṃ pūrvasyāṃ jātau jānīte |"
 ‹12.9› "alaṃ māṇava tiṣṭha mā me etam arthaṃ pariprākṣīr mā te bhaviṣyati āghātaś cākṣāntiś ca cetaso daurmaṇasyaṃ |"
@@ -72,7 +73,7 @@ a{r}ddhā va māṇava {|} yāvat trir apy etam arthenālabdhāḥ |
 ‹16.4› 'saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo yat te 'smākaṃ maraṇasamaye satta svāpateyaṃ nopadarśitaṃ tad upadarśaya <|>'
 upada(2v.6)rśayiṣyati |"
 ‹16.8› atha Śuko māṇavas Taudeyaputro Bhagavato bhāṣita{{ṃ}}m udgṛhya paryavāpya yena svakaṃ niveśanaṃ tenopasaṃkrānta upasaṃkramya śaṅkhakukkuram idam avocat* |
-"saced bhavāṃc chaṅkhakuk(2v.7)kuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇikāstṛtaṃ paryaṅkam <|>"
+"saced bhavāṃc chaṅkhaku(2v.7)kkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇikāstṛtaṃ paryaṅkam <|>"
 adhirūḍho 'dhiruhaṃ cainam evam āha |
 ‹18.2› "saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Tau(2v.8)deyaḥ paribhuñjatu bhavān asyātaropadhānāyāṃ kāṃsapātryāṃ śālimāṃsodanaṃ <|>"
 paribhuktavān* | bhuktavantaṃ cainam evam āha |
@@ -83,7 +84,7 @@ yataḥ Śuko māṇavas Taudeyaputro kṛtākṛtasya hiraṇyasuvarṇṇasya 
 ‹21.4› tena khalu samayena Bhagavān anekaśatāyāṃ bhikṣuparṣadi purastān niṣaṇṇo dharmaṃ deśayati | adrākṣīc Chukaṃ māṇavaṃ Taudeyaputraṃ dūrād evāgacchantaṃ <|> dṛṣṭvā ca punar bhikṣūn āmantrayati (3r.3) sma |
 "paśyatha yūyaṃ bhikṣavaḥ Śukaṃ māṇavaṃ Taudeyaputraṃ dūrata evāgacchantaṃ |"
 "evaṃ Bhagavan* |"
-"sacec Chuko māṇavas Taudeyaputro 'smin samaye kālaṃ kuryād yathā bhallo nikṣipta <|> evaṃ kāyasya (3r.4) bhedāt* sugatau svargalokadeveṣūpapadyate | tathā hy anena mamāntike cittaṃ prasāditaṃ cittaprasādanā hetor bhikṣava evaṃ ihaike satvāḥ kāyasya bhedāt sugatau svargalokadeveṣūpapa(3r.5)dyante |"
+"sacec Chuko māṇavas Taudeyaputro 'smin samaye kālaṃ kuryād yathā bhallo nikṣipta <|> evaṃ kāyasya (3r.4) bhedāt* sugatau svargalokadeveṣūpapadyate | tathā hy anena mamāntike cittaṃ prasāditaṃ cittaprasādanā hetor bhikṣava evam ihaike satvāḥ kāyasya bhedāt sugatau svargalokadeveṣūpapa(3r.5)dyante |"
 ‹21.15› athānyatamo bhikṣus tasyāṃ velāyāṃ gāthāṃ bhāṣate |
 ‹21.16› prasannacittaṃ dṛṣṭvaiva ekatyam iha pudgalaṃ |
 ‹23.1› etam arthaṃ vyākārṣīc chāstā bhikṣugaṇāntike |
@@ -148,7 +149,7 @@ asti karma tiryagyonyupapattisaṃvarttanīyaṃ |
 40. asti pudgalo yasyāyuḥ kṣīṇaṃ na karma{ḥ} |
 42.
 43.
-43a. asti pudgalo yasya nāyuḥ kṣīṇaṃ na karmāṇi ca | api tu kleśāḥ kṣīṇā bhavanti |
+43a. asti pudgalo yasya nāyuḥ kṣīṇaṃ na karmāni ca | api tu kleśāḥ kṣīṇā bhavanti |
 ‹33.1› 44. asti pudgalaḥ kāyena sukhi(4r.6)to na cittena |
 45. asti pudgalo yaś cittena sukhī na kāyena |
 46. asti pudgalaḥ kāyena ca sukhī cittena ca |

@@ -6,6 +6,7 @@ edition: "ARIRIAB VI (2003), pp. 89–124 (article 'A Trilingual Edition of the 
 manuscript: "G/N = Gilgit/Nepalese version (Gilgit MS. D2, with D3, and Nepalese MSS.); O = Khādaliq MS. ('Kashgar' MS., St. Petersburg); SIP = Petrovsky Collection fragment SIP/10, fols. 320–324; Khā = fragment from Khādaliq (cf. Wille 2000); F = Farhād-Bēg MS.; Lü = Lüshun Museum fragments A-9, A-10"
 conventions: "+ lost akṣara; .. illegible akṣara; [ ] damaged akṣara; ( ) restored akṣara; < > omitted akṣara; { } superfluous akṣara; {{ }} erased akṣara; ○ and ● string-hole / punch-hole marks; * virāma; ' avagraha; ///  lacuna at the edge of a fragment; [] gap in the line; (D2.75a2), (263a1) etc. folio/line references of the manuscripts (printed as small subscripts); ~...~ words printed in smaller type below the line (interlinear insertions); (= 1) etc. verse numbers. Page-margin line counters (5, 10, 15 …) of the printed article are not reproduced; footnote reference numbers are removed."
 script: iast
+proofread: "second pass against page images, 2026-11-15"
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, Tibetan and Chinese versions, translation, notes, apparatus, indexes and tables are not reproduced. Transcribed from the page images (scanned PDF, no text layer); the printed signs are kept, but see the report for reading uncertainties (anusvāra/m, number of + marks in damaged lines)."
 plain: true
@@ -51,7 +52,7 @@ evam ukte bhagavān Maṃjuśriyaṃ kumārabhūtam eta(320b1)d avaucat* catur�
 
 **Khā (frag. from Khādaliq)** (cf. Wille 2000: 84) 62a1~
 
-[eva]m ukte bhagavān Manyu[śr](i) .. (k)u .. [r](a) .. (62a2)[tam etad a] .. + + + + + + + + + + + + .. [t](e)na bo[dh]isatve[na ma]hāsa[tven]âyaṃ dha[rma]paryāyaḥ paścime kāle sa[ṃ]prakā[śayita] .. (62a3) ka[ta]me[ṣ](u) .. .. ..
+[eva]m ukte bhagavān Manyu[śr](i) .. (k)u .. [r](a) .. (62a2)[tam etad a] .. + + + + + + + + + + + + + + .. [t](e)na bo[dh]isatve[na ma]hāsa[tven]âyaṃ dha[rma]paryāyaḥ paścime kāle sa[ṃ]prakā[śayita] .. (62a3) ka[ta]me[ṣ](u) .. .. ..
 
 **F (Farhād-Bēg)** 14b7~
 
@@ -99,7 +100,7 @@ yadā Maṃjuśrīr bodhisatvau mahāsatvo ~jā(320b5)to + vati · nirjāto bhav
 
 **Khā (frag. from Khādaliq)** (cf. Wille 2000: 85) 62a5~
 
-.. .. + [ny]u .. (b)[odh]i[sat]v(o) + + + + ~+ + + + .. + +~ [to] bhava .. .. .. .. .. + + + ~+ +~ (62a6) (t)i (d)ā .. [bhūmim] anuprāp[t]aḥ anu[tr](as)[t](a)[mānasaḥ] .. .. + + + + + + + + + [ny](u)[śrī bodhi] .. .. .. .. .. ~+ + + + + +~ (62b1) bhi[rajyat]i · [k]vaci dharme carati [ya] .. .. .. [ca dha] .. .. .. .. .. + + + + + + +.. .. [ti a]ya[ṃ] (e) .. .. .. .. .. + + + + + + + (62b2) [ka]lpanatā · ~avipa[r]ikal[p]ana[tā]~ + .. .. .. .. + + + + + +
+.. .. + [ny]u .. (b)[odh]i[sat]v(o) + + + + ~+ + + + + .. + +~ [to] bhava .. .. .. .. .. + + + ~+ +~ (62a6) (t)i (d)ā .. [bhūmim] anuprāp[t]aḥ anu[tr](as)[t](a)[mānasaḥ] .. .. + + + + + + + + [ny](u)[śrī bodhi] .. .. .. .. .. ~+ + + + + +~ (62b1) bhi[rajyat]i · [k]vaci dharme carati [ya] .. .. .. [ca dha] .. .. .. .. .. + + + + + +.. .. [ti a]ya[ṃ] (e) .. .. .. .. .. + + + + + + (62b2) [ka]lpanatā · ~avipa[r]ikal[p]ana[tā]~ + .. .. .. .. + + + + + +
 
 **F (Farhād-Bēg)** 15a3~
 
@@ -107,39 +108,39 @@ yadā Manyuśrīr bodhisatvo (15a4) mahāsatvo ~jātā bhava○ti · .. rjātā 
 
 **Lü (Lüshun Museum)** A-9 (Recto) (cf. Jiang 1997: 70~71) A-9a1~
 
-(A-9a1) /// + + + + + + + + + + + + + + + + + + + + h(ā) + + + + + + + + /// (A-9a2) /// + + + + + + + + + + + + + + + + t(i) [yath]ābh(ū)[t]. + + + + + + ///
+(A-9a1) /// + + + + + + + + + + + + + + + + + + + + h(ā) + + + + + + + + /// (A-9a2) /// + + + + + + + + + + + + + + + + + t(i) [yath]ābh(ū)[t]. + + + + + + ///
 
 ## XIII § 5 (KN.275.11~276.11)
 
 **G/N (Gilgit/Nepalese version)**, based upon D2. 75a6~
 
-katamaś ca Maṃjuśrī(D2.75a7)r bodhisatvasya mahāsatvasya gocaraḥ? yadā Maṃjuśrī bodhisatvo mahāsatvo na rājānaṃ sevate na rājaputrān na rājamahāmātrān na rājapuruṣān sevate na bhajate na paryupāsate nôpasaṃkrāmati nâ(D2.75a8)nyatīrthyāṃś carakaparivrājakâjīvikanirgranthān na kāvyaśāstraprasṛtān satvān sevate na bhajate na paryupāste / na lokāyatamantradhārakā na lokāyatikān sevate na bhajate na paryupāste na ca tais sā(D2.75a9)rddhaṃ saṃstavaṃ karoti / na caṇḍālān na mauṣṭikān na saukarikān na kaukuṭikān na mṛgalubdhakān na mānsikān na naṭanṛtyakān na jhallān na mallān* yāni pareṣāṃ ratikrīḍāsthānāni tāni nôpasaṃkramate na ca taiḥ sā(D2.75b1)rddhaṃ saṃstavaṃ karoti / anyatrôpasaṃkrāntānāṃ kālena kālaṃ dharmaṃ bhāṣate taṃ cānisṛto bhāṣate / śrāvakayānīyāṃś ca bhikṣubhikṣuṇyupāsakôpāsikān na sevate na bhajate na paryupāste na ca taiḥ sārdhaṃ saṃstavaṃ karo(D2.75b2)ti / na ca taiḥ samavadhānagacaro bhavati / caṃkrame vā vihāre vā mālāvihāre vā anyatrôpasaṃkrāntānāṃ câiṣāṃ kālena kālaṃ dharmaṃ bhāṣate taṃ cānisṛto bhāṣate / ayaṃ Maṃjuśrīr bodhisatvasya mahāsatvasya gocaraḥ //
+katamaś ca Maṃjuśrī(D2.75a7)r bodhisatvasya mahāsatvasya gocaraḥ? yadā Maṃjuśrī bodhisatvo mahāsatvo na rājānaṃ sevate na rājaputrān na rājamahāmātrān na rājapuruṣān sevate na bhajate na paryupāsate nôpasaṃkrāmati nâ(D2.75a8)nyatīrthyāṃś carakaparivrājakâjīvikanirgranthān na kāvyaśāstraprasṛtān satvān sevate na bhajate na paryupāste / na lokāyatamantradhārakā na lokāyatikān sevate na bhajate na paryupāste na ca tais sā(D2.75a9)rddhaṃ saṃstavaṃ karoti / na caṇḍālān na mauṣṭikān na saukarikān na kaukuṭikān na mṛgalubdhakān na mānsikān na naṭanṛtyakān na jhallān na mallān* yāni pareṣāṃ ratikrīḍāsthānāni tāni nôpasaṃkramate na ca taiḥ sā(D2.75b1)rddhaṃ saṃstavaṃ karoti / anyatrôpasaṃkrāntānāṃ kālena kālaṃ dharmaṃ bhāṣate taṃ câniśṛto bhāṣate / śrāvakayānīyāṃś ca bhikṣubhikṣuṇyupāsakôpāsikān na sevate na bhajate na paryupāste na ca taiḥ sārdhaṃ saṃstavaṃ karo(D2.75b2)ti / na ca taiḥ samavadhānagacaro bhavati / caṃkrame vā vihāre vā mālāvihāre vā anyatrôpasaṃkrāntānāṃ câiṣāṃ kālena kālaṃ dharmaṃ bhāṣate taṃ câniśṛto bhāṣate / ayaṃ Maṃjuśrīr bodhisatvasya mahāsatvasya gocaraḥ //
 
 **O (Khādaliq MS. = "Kashgar" MS.)** 263b7~
 
-katamaḥ punar ~ucya(264a1)te~ bodhisatvasya ~[]~ gocaraḥ yadā Maṃjuśrīr bodhisatvo mahāsatvo na rājānaṃ sevati na rāja(264a2)putrān ~na rājāmatyā~ na rājamahāmātrā na rājaporuṣān sevati · <na bhajati> na paryupāsati · ~[]~ nâ(264a3)nyatīrthikān ~sevati~ · ~na~ carakāṃ ~na~ parivrrājakāṃ ~n~âjīvikā ~na~ nigranthān ~sevati~ · na kāvyaśā(264a4)strapravṛtān sa○tvān sevati na bhajati na paryupāsati · na lokāyatamantradhāra(264a5)[k]ā[n] ~satvān sevati~ · na lokāyatikān* ~na vāmalokāyatikān satvān~ sevati na (264a6) bhajati : na paryupāsati · na ca tebhi · sārdhaṃ saṃstavaṃ karoti · na ca{ṃ}ṇḍālān ~sevati~ · na [m]o(264a7)ṣṭikān* na sokarikān ~satvān sevati~ · na kokuṭikān* ~na saun{n}ikān~ na nâurabhrrikān* na mṛgalubdhakān* (264b1) na māṃsikān* na śākunikān na jālagrāhakān ~satvān sevati~ · na bhajati · na paryupāsati · na (264b2) naṭān ~sevati~ na [n]āṭakā na nṛtyakān* na jallān na mallān* ~na yāni kānicit~ pare(264b3)[ṣ]ā[m a]saṃvṛtānāṃ <satvānāṃ> krrīḍā~hāsya~ratisthānāni tatra nôpasaṃkrramati · na ca tebhis ~[]~ saṃ(264b4)stavaṃ karauti ~na ca ○ tebhi sārdhaṃ samavadhānagocaro bhavati~ · anyatrâupasaṃkrrāntānāṃ kā(264b5)lena ~[]~ dharmaṃ bhāṣati : tac cāniśṛto bhāṣati · śrāvakayānikāṃś ca bhikṣubhikṣuṇyupāsakôpāsik[ā](264b6)n na sevati na bhajati na paryupāsati · na ca tebhi sārdhaṃ saṃstavaṃ karoti · na ca tebhi · ~sārdhaṃ~ 
-sama(264b7)vadhānagocarau bhavati · ārāme vā vihāre vā caṃkkrrame vā mālāvihāre vā ~na samago(265a1)caravihārī bhavati~ · na ca tebhiḥ sārdhaṃ samavadhānaṃ ~paryeṣati~ · anya<tra> upasaṃkrrāntānāṃ (265a2) câiṣāṃ kālena ~[]~ dharmaṃ bhāṣati · tac cāniśṛto ~lābhasatkāre~ bhāṣaty ayaṃ Maṃjuśrī bodhisa(265a3)tvasya mahāsatvasya ~prathamo~ gocaraḥ
+katamaḥ punar ~ucya(264a1)te~ bodhisatvasya ~[]~ gocaraḥ yadā Maṃjuśrīr bodhisatvo mahāsatvo na rājānaṃ sevati na rāja(264a2)putrān ~na rājāmatyā~ na rājamahāmātrā na rājaporuṣān sevati · <na bhajati> na paryupāsati · ~[]~ nâ(264a3)nyatīrthikān ~sevati~ · ~na~ carakāṃ ~na~ parivrrājakāṃ ~n~âjīvikā ~na~ nigranthān ~sevati~ · na kāvyaśā(264a4)stṛpravṛtān sa○tvān sevati na bhajati na paryupāsati · na lokāyatamantradhāra(264a5)[k]ā[n] ~satvān sevati~ · na lokāyatikān* ~na vāmalokāyatikān satvān~ sevati na (264a6) bhajati : na paryupāsati · na ca tebhi · sārdhaṃ saṃstavaṃ karoti · na ca{ṃ}ṇḍālān ~sevati~ · na [m]o(264a7)ṣṭikān* na sokarikān ~satvān sevati~ · na kokuṭikān* ~na saun{n}ikān~ na nâurabhrrikān* na mṛgalubdhakān* (264b1) na māṃsikān* na śākunikān na jālagrāhakān ~satvān sevati~ · na bhajati · na paryupāsati · na (264b2) naṭān ~sevati~ na [n]āṭakā na nṛtyakān* na jallān na mallān* ~na yāni kānicit~ pare(264b3)[ṣ]ā[m a]saṃvṛtānāṃ <satvānāṃ> krrīḍā~hāsya~ratisthānāni tatra nôpasaṃkrramati · na ca tebhis ~[]~ saṃ(264b4)stavaṃ karauti ~na ca ○ tebhi sārdhaṃ samavadhānagocaro bhavati~ · anyatrâupasaṃkrrāntānāṃ kā(264b5)lena ~[]~ dharmaṃ bhāṣati : tac câniśṛto bhāṣati · śrāvakayānikāṃś ca bhikṣubhikṣuṇyupāsakôpāsik[ā](264b6)n na sevati na bhajati na paryupāsati · na ca tebhi sārdhaṃ saṃstavaṃ karoti · na ca tebhi · ~sārdhaṃ~ 
+sama(264b7)vadhānagocarau bhavati · ārāme vā vihāre vā caṃkkrrame vā mālāvihāre vā ~na samago(265a1)caravihārī bhavati~ · na ca tebhiḥ sārdhaṃ samavadhānaṃ ~paryeṣati~ · anya<tra> upasaṃkrrāntānāṃ (265a2) câiṣāṃ kālena ~[]~ dharmaṃ bhāṣati · tac câniśṛto ~lābhasatkāre~ bhāṣaty ayaṃ Maṃjuśrī bodhisa(265a3)tvasya mahāsatvasya ~prathamo~ gocaraḥ
 
 **SIP (1)** (Petrovsky Collection: SIP/10, fol. 321 = BB. 33, p. 214, fol. No. 17) 321a2~
 
-katamaḥ punar ~ucyate~ bodhisatvasya ~[]~ gocaraḥ yadā Maṃjuśrīr bodhisatvo mahā[sa](tvo) (321a3) na rājānaṃ sevati na rā○japutrān ~na rājāmātyān~ na rājamahāmātrān na rājapauruṣān sevati na bhaja[ti] ( · ) (321a4) na paryupāsati · ~[]~ nânya○tīrthikān ~sevati~ · ~na~ carakān ~na~ parivrājakān ~n~âjīvikān ~na~ nigrranthān ~seva[t]i ( · )~ (321a5) na kāvyaśāstraprasṛtān satvān sevati <na> bajati · na paryupāsati · na lokāyatamaṃtradhārakān ~satvān sevati ( · )~ (321a6) na lokāyatikān* ~na vāmalokāyatikān satvān~ sevati · na bhajati · na paryupāsati · na ca tebhiḥ sārdhaṃ saṃstavaṃ (321b1) karauti · na caṇḍālān ~sevati~ · na [m]auṣṭikān* na saukarikān ~sevati~ · {n}na kaukuṭikān* ~na saunikān~ n(')orabhrikān* na mṛga(321b2)lubdhakān* na māṃsikān* ~na śākunikān na jālagrrāhakān satvān sevati~ · na bhajati · na paryupāsati · na naṭān ~se(321b3)vati~ na nāṭakān na nṛtyakā○n* na jalān na mallān* ~na yāni kānicit~ pareṣām ~asaṃvṛtānāṃ satvānāṃ~ krīḍā~hā(321b4)sya~ratisthānāni tatra nô○pasaṃkramati · na ca tebhis ~[]~ saṃstavaṃ karoti · ~na ca tebhiḥ sārdhaṃ samavadhānagaucaro [bha](321b5)vati~ · anyatrôpasaṃkrāntānāṃ kālena ~[]~ dharmaṃ bhāṣati · tac cāniśṛto bhāṣati · śrrāvakayānikāṃś ca bhikṣubhikṣu(321b6)nyupāsakôpāsikān na sevati na bhajati na paryupāsati · na ca tebhiḥ sārdhaṃ saṃstavaṃ karoti · na ca tebhiḥ ~sārdhaṃ~ samavadhānagaucaro bhavati · ārāme vā vihāre [v]ā [c]aṃkkra ///
+katamaḥ punar ~ucyate~ bodhisatvasya ~[]~ gocaraḥ yadā Maṃjuśrīr bodhisatvo mahā[sa](tvo) (321a3) na rājānaṃ sevati na rā○japutrān ~na rājāmātyān~ na rājamahāmātrān na rājapauruṣān sevati na bhaja[ti] ( · ) (321a4) na paryupāsati · ~[]~ nânya○tīrthikān ~sevati~ · ~na~ carakān ~na~ parivrājakān ~n~âjīvikān ~na~ nigrranthān ~seva[t]i ( · )~ (321a5) na kāvyaśāstraprasṛtān satvān sevati <na> bajati · na paryupāsati · na lokāyatamaṃtradhārakān ~satvān sevati ( · )~ (321a6) na lokāyatikān* ~na vāmalokāyatikān satvān~ sevati · na bhajati · na paryupāsati · na ca tebhiḥ sārdhaṃ saṃstavaṃ (321b1) karauti · na caṇḍālān ~sevati~ · na [m]auṣṭikān* na saukarikān ~sevati~ · {n}na kaukuṭikān* ~na saunikān~ n(')orabhrikān* na mṛga(321b2)lubdhakān* na māṃsikān* ~na śākunikān na jālagrrāhakān satvān sevati~ · na bhajati · na paryupāsati · na naṭān ~se(321b3)vati~ na nāṭakān na nṛtyakā○n* na jalān na mallān* ~na yāni kānicit~ pareṣām ~asaṃvṛtānāṃ satvānāṃ~ krīḍā~hā(321b4)sya~ratisthānāni tatra nô○pasaṃkramati · na ca tebhis ~[]~ saṃstavaṃ karoti · ~na ca tebhiḥ sārdhaṃ samavadhānagaucaro [bha](321b5)vati~ · anyatrôpasaṃkrāntānāṃ kālena ~[]~ dharmaṃ bhāṣati · tac câniśṛto bhāṣati · śrrāvakayānikāṃś ca bhikṣubhikṣu(321b6)nyupāsakôpāsikān na sevati na bhajati na paryupāsati · na ca tebhiḥ sārdhaṃ saṃstavaṃ karoti · na ca tebhiḥ ~sārdhaṃ~ samavadhānagaucaro bhavati · ārāme vā vihāre [v]ā [c]aṃkkra ///
 
 **SIP (2)** (Petrovsky Collection: SIP/10, fol. 323 = BB. 33, p. 266, fol. No. 70) 323a2~
 
-katamaḥ punar ~ucyate~ bodhisatvasya ~[]~ gocaraḥ yadā Manyuśrīḥ bodhisatvo [ma](323a3)hāsatvo na rājānaṃ se○vati na rā .. .. trā<<n ~na rā>>[jā]mātyān~ na rājamahāmātrān na rājapauruṣā(323a4)[n seva]ti na bhajati na paryupāsati ~[]~ [nânya]tīrthikān ~sevati~ · ~na~ carakān ~na~ parivrājakān ~n~âjī(323a5)vikān ~[na]~ nigrranthān ~sevati~ na kāvyaśā[s].. .. .. tān satvān sevati na bhajati · na par(yu)pāsati (323b1) .. .. .. [yatamantra] .. .. .. [n*] .. + + + + + + (l)okāyatikān ~na vāmalokāyatikān satvān~ se(323b2)[vati · na] bhajati na paryu[pā]sati · .. .. .. ..ḥ sā(r)dhaṃ saṃstavaṃ karoti na caṇḍālān ~sevati~ na mauṣṭi(323b3)[kān na sauka]rikān ~seva○ti~ · na kau[k](ku)
-+ [k]ā[n ~<na saunikān>~ nâu]ra[bhr]ikān na mṛgalubdhakān* na mānsikān ~na śākuni(323b4)kān~ na [jā]lagrrāhakān satvān sevati · na bhajati na paryu[p]ā[sa]ti · [na naṭān ~sevati na nāṭakān~ na (n)[ṛ](323b5)tyakā[n na ja]llā[n na] mallān* ~na yāni kā<ni>cit~ pareṣām ~asaṃ[v]ṛ .. .. .. ..[ānā]ṃ~ k[r]ī[ḍā~h]ā[sya]~ratis[th]ā ///
+katamaḥ punar ~ucyate~ bodhisatvasya ~[]~ gocaraḥ yadā Manyuśrrīḥ bodhisatvo [ma](323a3)hāsatvo na rājānaṃ se○vati na rā .. .. trā<<n ~na rā>>[jā]mātyān~ na rājamahāmātrān na rājapauruṣā(323a4)[n seva]ti na bhajati na paryupāsati ~[]~ [nânya]tīrthikān ~sevati~ · ~na~ carakān ~na~ parivrājakān ~n~âjī(323a5)vikān ~[na]~ nigrranthān ~sevati~ na kāvyaśā[s].. .. .. tān satvān sevati na bhajati · na par(yu)pāsati (323b1) .. .. .. [yatamantra] .. .. .. [n*] .. + + + + + (l)okāyatikān ~na vāmalokāyatikān satvān~ se(323b2)[vati · na] bhajati na paryu[pā]sati · .. .. .. ..ḥ sā(r)dhaṃ saṃstavaṃ karoti na caṇḍālān ~sevati~ na mauṣṭi(323b3)[kān na sauka]rikān ~seva○ti~ · na kau[k](ku)
++ [k]ā[n ~<na saunikān>~ nâu]ra[bhr]ikān na mṛgalubdhakān* na mānsikān ~na śākuni(323b4)kān~ na [jā]lagrrāhakān satvān sevati · na bhajati na paryu[p]ā[sa]ti · [na naṭ]ān ~sevati na nāṭakān~ na (n)[ṛ](323b5)tyākā[n na ja]llā[n na] mallān* ~na yāni kā<ni>cit~ pareṣām ~asaṃ[v]ṛ .. .. .. ..[ānā]ṃ~ k[r]ī[ḍā~h]ā[sya]~ratis[th]ā ///
 
 **Khā (frag. from Khādaliq)** (cf. Wille 2000: 85) 62b2~
 
-.. .. + + + + + + [t](e) bodhi[s](a) .. .. .. .. + + + + + + (62b3) bodhisa[tv]o [mahā]sa .. + .. .. ○ .. .. [v](a) .. + + + + .. .. .. .. .. [n na rājama] .. .. trā .. [r](ā) + + + + (62b4) sevat[i] .. .. [jati na] .. .. ○ .. .. [ti n]ānya[t](ī) + + + + + {n} ~na~ carakān ~na~ parivrājakā[n ~n~]āj[īv]ikā[n ~na~] .. + + .. + + (62b5) na kā[vya] .. .. [p](ra + + + + .. + + + + [jati na par]yupāsati na [lo]kāyitamantradhārakān ~satvān sevati~ na lokāyat[i]kā .. + (62b6) [vāmalo] + + + + + + + + + + + + jati na paryupāsati · na ca te[bh]iḥ sārdhaṃ saṃsta[va]ṃ karo[ti na caṇ]ḍālā(n ~s)e~ .. .. .. +
+.. .. + + + + + + [t](e) bodhi[s](a) .. .. .. .. + + + + + + (62b3) bodhisa[tv]o [mahā]sa .. + .. .. ○ .. .. [v](a) .. + + + + .. .. .. .. .. [n na rājama] .. .. trā .. [r](ā) + + + + (62b4) sevat[i] .. .. [jati na] .. .. ○ .. .. [ti n]ānya[t](ī) + + + + + {n} ~na~ carakān ~na~ parivrājakā[n ~n~]āj[īv]ikā[n ~na~] .. + + .. + + (62b5) na kā[vya] .. .. [p](ra) + + + + .. + + + + [jati na par]yupāsati na [lo]kāyitamantradhārakān ~satvān sevati~ na lokāyat[i]kā .. + (62b6) [vāmalo] + + + + + + + + + + + jati na paryupāsati · na ca te[bh]iḥ sārdhaṃ saṃsta[va]ṃ karo[ti na caṇ]ḍālā(n ~s)e~ .. .. .. +
 
 **F (Farhād-Bēg)** 15a7~
 
-katama punaḥ ~ucyate~ Manyuśrī (15a8) bodhisatvasya ~[]~ gocaraḥ yadā Manyuśrī bodhisatvo mahāsatv(o) na rājānā(ṃ) sevati : na rājaputrāṃ na ~rājāmātyā :~ (15b1) na rājamahāmātrāṃ na rājapuruṣāṃ sevati · na bhajatti · na paryupāsati · ~[]~ nânyatīrthikā ~sevati · [n]a~ caraka ~na~ parivrāja(15b2)ka ~n~âjīvikanigranthāṃ ~sevati~ · na kāv(y)aśāstrapra[bh]ṛtāṃ <satvāṃ> sevati · na bhajati na paryupāsati · na lokāyitamantradhāra(15b3)kā ~(satvāṃ)~ sevati na (lokāy)i(t)ikā ~na (vā)malokā{ṃ}yitikā satvāṃ~ sevati · na bajati [· na] paryupāsati · na ca tebhi (15b4) sārddha[ṃ s](aṃ)stavaṃ ka(r)[ot](i) · na ○ (caṇḍā)lā(ṃ) ~sevati~ na moṣṭikam* na sokarikān ~sevati~ · na kokuṭikāṃ · ~na sonikāṃ · na ora[b]ri(15b5)kā(ṃ)~ na (mṛ)galub(dha)[k]ā(ṃ) · [na] ○ [māṃs]ikā[n]* na śākunt{u-}ikā : na jālagrāhakāṃ satvāṃ sevati · na bhajati · na paryupāsa(15b6)ti na [na](ṭān s)evati na nāṭa(kāṃ) na nṛtyakāṃ na jallān na mallā(ṃ) ~na yāni kānicit~ pareṣā(ṃ) ~asaṃvṛttānāṃ satvānāṃ~ krī(15b7)ḍā~hāsya~ratisthā(nāni ta)[ttra] nôpasaṃkramati na ca tebhi ~[]~ saṃstavaṃ karoti ~[na]~ ca tebhi [sār](ddhaṃ) samavadhānagoca(15b8)ro bhavati [:] anyatrôpasaṃkrāntāṃnāṃ kālena ~[]~ dharma(ṃ) bhāṣati tac cāniśrito bhā[ṣ]ati śrāvakayānikā[ṃ]ś ca bhikṣubhi(16a1)kṣuṇi-upāsakôpāsikāṃ na sevati · na bhajati · na paryupāsati · na ca tebhi sārddhaṃ saṃstavaṃ karoti na ca tebhiḥ ~sārddha(ṃ)~ samavadhā(16a2)nagocaro bhavati · ārame vā{ṃ} · vihāre vā (caṃ)krame vā{ṃ} mālāvihāre vā{ṃ} ~na samagocaravihārī bhavati na ca tebhi (16a3) sārddhaṃ sa(ma)vadhā[na]ṃ paryeṣa[tt]i~ (anyatrôpa)saṃkkrāntānāṃ c(') eṣā(ṃ) kālena ~[]~ dharma(ṃ) bhāṣati · ta(ṃ) cāniśṛt[o] ~lābhasatkāre~ bhāṣaty a(16a4)yaṃ (Ma)[n]yuśrī (bodhi)satva○(sya ~pratha~)mo gocaraḥ //
+katama punaḥ ~ucyate~ Manyuśrī (15a8) bodhisatvasya ~[]~ gocaraḥ yadā Manyuśrī bodhisatvo mahāsatv(o) na rājānā(ṃ) sevati : na rājaputrāṃ na ~rājāmātyā :~ (15b1) na rājamahāmātrāṃ na rājapuruṣāṃ sevati · na bhajatti · na paryupāsati · ~[]~ nânyatīrthikā ~sevati · [n]a~ caraka ~na~ parivrāja(15b2)ka ~n~âjīvikanigranthāṃ ~sevati~ · na kāv(y)aśāstrapra[bh]ṛtāṃ <satvāṃ> sevati · na bhajati na paryupāsati · na lokāyitamantradhāra(15b3)kā ~(satvāṃ)~ sevati na (lokāy)i(t)ikā ~na (vā)malokā{ṃ}yitikā satvāṃ~ sevati · na bajati [· na] paryupāsati · na ca tebhi (15b4) sārddha[ṃ s](aṃ)stavaṃ ka(r)[ot](i) · na ○ (caṇḍā)lā(ṃ) ~sevati~ na moṣṭikam* na sokarikān ~sevati~ · na kokuṭikāṃ · ~na sonikāṃ · na ora[b]ri(15b5)kā(ṃ)~ na (mṛ)galub(dha)[k]ā(ṃ) · [na] ○ [māṃs]ikā[n]* na śākunt{u-}ikā : na jālagrāhakāṃ satvāṃ sevati · na bhajati · na paryupāsa(15b6)ti na [na](ṭān s)evati na nāṭa(kāṃ) na nṛtyakāṃ na jallān na mallā(ṃ) ~na yāni kānicit~ pareṣā(ṃ) ~asaṃvṛttānāṃ satvānāṃ~ krī(15b7)ḍā~hāsya~ratisthā(nāni ta)[ttra] nôpasaṃkramati na ca tebhi ~[]~ saṃstavaṃ karoti ~[na]~ ca tebhi [sār](ddhaṃ) samavadhānagoca(15b8)ro bhavati [:] anyatrôpasaṃkrāntāṃnāṃ kālena ~[]~ dharma(ṃ) bhāṣati tac câniśrito bhā[ṣ]ati śrāvakayānikā[ṃ]ś ca bhikṣubhi(16a1)kṣuṇi-upāsakôpāsikāṃ na sevati · na bhajati · na paryupāsati · na ca tebhi sārddhaṃ saṃstavaṃ karoti na ca tebhiḥ ~sārddha(ṃ)~ samavadhā(16a2)nagocaro bhavati · ārame vā{ṃ} · vihāre vā (caṃ)krame vā{ṃ} mālāvihāre vā{ṃ} ~na samagocaravihārī bhavati na ca tebhi (16a3) sārddhaṃ sa(ma)vadhā[na]ṃ paryeṣa[tt]i~ (anyatrôpa)saṃkkrāntānāṃ c(') eṣā(ṃ) kālena ~[]~ dharma(ṃ) bhāṣati · ta(ṃ) câniśṛt[o] ~lābhasatkāre~ bhāṣaty a(16a4)yaṃ (Ma)[n]yuśrī (bodhi)satva○(sya ~pratha~)mo gocaraḥ //
 
 **Lü (Lüshun Museum)** A-9 (Recto) (cf. Jiang 1997: 70~71) A-9a3~
 
-(A-9a3) /// + + + + ś ca Manyu(śr)ī [bo]dhi[sa]tvasya ~[]~ (go)ca[raṃ ya]dā Ma .. + + + + /// (A-9a4) /// + + na [a]nyatīrtthi(ka)ś ca[ra]ka[par](i)vrājakāṃ ~(na)~ [ca nirgra] .. + + + + + /// (A-9a5) /// .. + .. m(ṛ)galubdhakāṃ [na] naṭā[ṃ] ~na~ na○ṭṭa[kā]n na jha[l]lā na [ma](ll)[ā] + + + + /// (A-9a6) /// ~upasaṃkramatā~ u[pasaṃkr](āntā)nāṃ ○ kā[l]e(na dha)[rma](ṃ) [bhā]ṣa(t)[i] (ta)[c c]. + + + /// (A-9a7) /// saṃstava(ṃ) [ka]roti : na [c](a) tebhi sā(r)ddha(ṃ sa)○ma .. .. .. .. .. .. .. .. .. .. .. + .. /// (A-9a8) /// + .. .. yaṃ Manyuśrī bodhisatvas(ya) + + + ṃ
+(A-9a3) /// + + + + ś ca Manyu(śr)ī [bo]dhi[sa]tvasya ~[]~ (go)ca[raṃ ya]dā Ma .. + + + + /// (A-9a4) /// + + na [a]nyatīrtthi(ka)ś ca[ra]ka[par](i)vrājakāṃ ~(na)~ [ca nirgra] .. + + + + + /// (A-9a5) /// .. + .. m(ṛ)galubdhakāṃ [na] naṭā[ṃ] ~na~ na○ṭṭa[kā]n na jha[l]lā na [ma](ll)[ā] + + + + + /// (A-9a6) /// ~upasaṃkramatā~ u[pasaṃkr](āntā)nāṃ ○ kā[l]e(na dha)[rma](ṃ) [bhā]ṣa(t)[i] (ta)[c c]. + + + /// (A-9a7) /// saṃstava(ṃ) [ka]roti : na [c](a) tebhi sā(r)ddha(ṃ sa)○ma .. .. .. .. .. .. .. .. .. .. .. + .. /// (A-9a8) /// + .. .. yaṃ Manyuśrī bodhisatvas(ya) + + + ṃ
 
 ## XIII § 6 (KN.277.1~10)
 
@@ -149,7 +150,7 @@ katama punaḥ ~ucyate~ Manyuśrī (15a8) bodhisatvasya ~[]~ gocaraḥ yadā Man
 
 **O (Khādaliq MS. = "Kashgar" MS.)** 265a3~
 
-punar aparaṃ Maṃjuśrīr bodhisatvo mahāsatvau na mātṛ(265a4)grrāmasya (')nyata○rânyataram anunayanimittaṃ gṛhyâbhīkṣṇaṃ dharmaṃ deśayati · (265a5) na ca mātṛgrā○syâbhīkṣṇaṃ darśanakāmo bhavati · na ca ku{śa}leṣûpasaṃkrramitvā dā(265a6)ri<kā>ya vā kanyāya vā vadhūkāya vâbhīkṣṇam ābhāṣṭavyaṃ manyate · nâ~bhīkṣṇam~ pratisa<m>mo(265a7)dayitavyaṃ manyate · <na ca paṇḍakasya dharmaṃ deśayati · > na ca paṇḍakebhi sārdhaṃ saṃstavaṃ karoti · na ~tāṃ~ {·} pratisammoda(265b1)yati · ~nâikabhikṣur ekapaṇḍaka antargṛhe praviśaty anyatra tathāgatânusmṛtiṃ bhāvaya(265b2)māna~ · na câi<ka>ko bhaikṣārthāya antargṛhe praviśaty anyatra tathāgatânusmṛtiṃ bhāvaya(265b3)māna · ~sacet punar mātṛgrāmasya dharmaṃ deśayati~ na ca mātṛgramena sārdhaṃ saṃsta(265b4)vaṃ karoti · na ○ tāṃ pratisammodayati · nâikabhikṣur ekapaṇḍaka antargṛhe (265b5) praviśaty anyatra tathāgatânusmṛtiṃ bhāvayamāna · sacet punar mātṛgrāmasya dharmaṃ deśa(265b6)yati · sa nântamaśo ~dharmasaṃsargenâpi~ <na dharmasaṃrāgeṇâpi> dharmaṃ deśayati · kaḥ punar vāda strīsaṃrāgeṇânta(265b7)maśo dantāvaḍīm apy upadarśayati · kaḥ punar vāda audārikaṃ ~vā~ mukhavikāraṃ kuryāt* ~[]~ na ca śrāma(266a1)ṇerīm ~[]~ na bhikṣuṇīm ~[]~ na kumārikā sādīyati · na ca tebhi {·} sārdhaṃm ~abhīkṣṇâlāpa~saṃlāpaṃ ka(266a2)roti · ~na samānacārikāṃ karoti~ · ~[]~ pratisaṃlyānagurukaś ca bhavati · abhīkṣṇaṃ ~[]~ pratisaṃlyā(266a3)naṃ sevati · ayaṃ ~[]~ Maṃjuśrīr bodhisatvasya mahāsatvasya dvitīyo gocaraḥ
+punar aparaṃ Maṃjuśrīr bodhisatvo mahāsatvau na mātṛ(265a4)grrāmasya (')nyata○rânyataram anunayanimittaṃ gṛhyâbhīkṣṇaṃ dharmaṃ deśayati · (265a5) na ca mātṛgrāma○syâbhīkṣṇaṃ darśanakāmo bhavati · na ca ku{śa}leṣûpasaṃkrramitvā dā(265a6)ri<kā>ya vā kanyāya vā vadhūkāya vâbhīkṣṇam ābhāṣṭavyaṃ manyate · nâ~bhīkṣṇam~ pratisa<m>mo(265a7)dayitavyaṃ manyate · <na ca paṇḍakasya dharmaṃ deśayati · > na ca paṇḍakebhi sārdhaṃ saṃstavaṃ karoti · na ~tāṃ~ {·} pratisammoda(265b1)yati · ~nâikabhikṣur ekapaṇḍaka antargṛhe praviśaty anyatra tathāgatânusmṛtiṃ bhāvaya(265b2)māna~ · na câi<ka>ko bhaikṣārthāya antargṛhe praviśaty anyatra tathāgatânusmṛtiṃ bhāvaya(265b3)māna · ~sacet punar mātṛgrāmasya dharmaṃ deśayati~ na ca mātṛgramena sārdhaṃ saṃsta(265b4)vaṃ karoti · na ○ tāṃ pratisammodayati · nâikabhikṣur ekapaṇḍaka antargṛhe (265b5) praviśaty anyatra tathāgatânusmṛtiṃ bhāvayamāna · sacet punar mātṛgrāmasya dharmaṃ deśa(265b6)yati · sa nântamaśo ~dharmasaṃsargenâpi~ <na dharmasaṃrāgeṇâpi> dharmaṃ deśayati · kaḥ punar vāda strīsaṃrāgeṇânta(265b7)maśo dantāvaḍīm apy upadarśayati · kaḥ punar vāda audārikaṃ ~vā~ mukhavikāraṃ kuryāt* ~[]~ na ca śrāma(266a1)ṇerīm ~[]~ na bhikṣuṇīm ~[]~ na kumārikā sādīyati · na ca tebhi {·} sārdhaṃm ~abhīkṣṇâlāpa~saṃlāpaṃ ka(266a2)roti · ~na samānacārikāṃ karoti~ · ~[]~ pratisaṃlyānagurukaś ca bhavati · abhīkṣṇaṃ ~[]~ pratisaṃlyā(266a3)naṃ sevati · ayaṃ ~[]~ Maṃjuśrīr bodhisatvasya mahāsatvasya dvitīyo gocaraḥ
 
 **F (Farhād-Bēg)** 16a4~
 
@@ -163,7 +164,7 @@ pu[na] paraṃ Ma(nyuśrī bodhi)[sa] + /// (A-9a9) /// + mā[tṛgr]ā[masya] a
 
 **G/N (Gilgit/Nepalese version)**, based upon D2. 75b7~
 
-punar aparaṃ Maṃjuśrī bodhisatvo mahāsatvo sarvadharmām (D2.75b8) śūnyām vyavalokayati yathāvatpratiṣṭhitān aviparītasthāyino yathābhūtasthitān acalān akaṃpyān avivartyān aparivartyān sadā yathābhūtasthitān ākāśasvabhāvān niruktivyavahāravivarjitān ajātān abhūtān asaṃbhūtān asaṃtān asaṃskṛtān asaṃtānān asantâbhilāpena (')pravyāhṛtān asaṃgasthānasthitān saṃjñāviparyāsaprā(D2.75b9)durbhūtān / evaṃ hi Maṃjuśrīr bodhisatvo mahāsatvo (')bhīkṣṇaṃ sarvadharmān vyavalokayann anena vihāreṇa viharan bodhisatvo mahāsatvo gocarasthito bhavaty ayaṃ Maṃjuśrīr bodhisatvasya mahāsatvasya (D2.76a1) dvitīyo gocaraḥ //
+punar aparaṃ Maṃjuśrī bodhisatvo mahāsatvo sarvadharmāṃ (D2.75b8) śūnyāṃ vyavalokayati yathāvatpratiṣṭhitān aviparītasthāyino yathābhūtasthitān acalān akaṃpyān avivartyān aparivartyān sadā yathābhūtasthitān ākāśasvabhāvān niruktivyavahāravivarjitān ajātān abhūtān asaṃbhūtān asaṃtān asaṃskṛtān asaṃtānān asantâbhilāpena (')pravyāhṛtān asaṃgasthānasthitān saṃjñāviparyāsaprā(D2.75b9)durbhūtān / evaṃ hi Maṃjuśrīr bodhisatvo mahāsatvo (')bhīkṣṇaṃ sarvadharmān vyavalokayann anena vihāreṇa viharan bodhisatvo mahāsatvo gocarasthito bhavaty ayaṃ Maṃjuśrīr bodhisatvasya mahāsatvasya (D2.76a1) dvitīyo gocaraḥ //
 
 **O (Khādaliq MS. = "Kashgar" MS.)** 266a3~
 
@@ -171,7 +172,7 @@ punar aparaṃ (266a4) Maṃjuśrī · bodhi○satvo mahāsatvaḥ sarvadharmā�
 
 **F (Farhād-Bēg)** 16b7~
 
-(16b7) punar apara(ṃ) Manyuśrī bo(dhi)satvo ma(hā)satvaḥ sarvvadharmā(ṃ) śūnyā(ṃ) vyavalokayati yāthāvapratiṣṭhitā na (vipar)ītasthāyino : yathā(16b8)bhūtasthitā na calā na kampikā : na nivarttā na parivarttā sadā yathābhūtasthitā ākāśasvabhāvā : ~sarvvadharmā :~ nirukti(17a1)vyavahāravivarjitāṃ : na jātāṃ na bhūtāṃ : <na> saṃbhūtāṃ · ~[]~ na saṃskṛtāṃ : ~na saṃkhyātāṃ~ : na saṃtā : nâsa<ṃ>tāṃ : asato (')bhilāpâpravyā(17a2)hṛtā ~asaktā~ : asaṃgasthānasthitāṃ : ~abhāvāṃ : asvabhāvāṃ~ : saṃjñāviparyāsaprādurbhūtāṃ ~ete sarvadharmā~ · evaṃ hi Manyu(17a3)śrī bodhisatvo mahāsatva(ḥ sarvadha)r(m)ā(n a)bhīkṣṇa<ṃ> vyavalokayamāno etena vihāreṇâbhīkṣṇa<ṃ> viharamāṇo bodhisatvo ma[hā]satva gocare (17a4) sthito bhavati ayaṃ Manyu○(śrī b)o(dhisa)tvasya mahāsatvasya dvitīyo gocaraḥ
+(16b7) punar apara(ṃ) Manyuśrī bo(dhi)satvo ma(hā)satvaḥ sarvvadharmā(ṃ) śūnyā(ṃ) vyavalokayati yāthāvapratiṣṭhitā na (vipar)ītasthāyino : yathā(16b8)bhūtasthitā na calā na kaṃpikā : na nivarttā na parivarttā sadā yathābhūtasthitā ākāśasvabhāvā : ~sarvvadharmā :~ nirukti(17a1)vyavahāravivarjitāṃ : na jātāṃ na bhūtāṃ : <na> saṃbhūtāṃ · ~[]~ na saṃskṛtāṃ : ~na saṃkhyātāṃ~ : na saṃtā : nâsa<ṃ>tāṃ : asato (')bhilāpâpravyā(17a2)hṛtā ~asaktā~ : asaṃgasthānasthitāṃ : ~abhāvāṃ : asvabhāvāṃ~ : saṃjñāviparyāsaprādurbhūtāṃ ~ete sarvadharmā~ · evaṃ hi Manyu(17a3)śrī bodhisatvo mahāsatva(ḥ sarvvadha)r(m)ā(n a)bhīkṣṇa<ṃ> vyavalokayamāno etena vihāreṇâbhīkṣṇa<ṃ> viharamāṇo bodhisatvo ma[hā]satva gocare (17a4) sthito bhavati ayaṃ Manyu○(śrī b)o(dhisa)tvasya mahāsatvasya dvitīyo gocaraḥ
 
 **Lü (Lüshun Museum)** A-9 (Verso) (cf. Jiang 1997: 72~73) A-9b2~
 
@@ -187,7 +188,7 @@ idaṃ (D2.76a2) sūtraṃ prakāśetu anolīno viśāradaḥ // (= 1)
 ācāragocaraṃ rakṣed asaṃsṛṣṭa śucir bhavet* /
 varjeyā saṃstavaṃ nityaṃ rājaputreṣu rājabhiḥ // (= 2)
 ye câpi rājapuruṣāḥ kuryāt tehi na saṃstavaṃ /
-cāṇḍālamauṣṭikaiś cā(D2.76a3)pi tīrthikaiś câpi sarvaśaḥ // (= 3)
+cāṇḍālamauṣṭikaiś câ(D2.76a3)pi tīrthikaiś câpi sarvaśaḥ // (= 3)
 adhimānī na seveta vinaye câgame sthitān* /
 arhantasaṃmatān bhikṣūn duḥśīlāṃś ca vivarjayet* // (= 4)
 bhikṣuṇī varjayen nityaṃ hāsyasaṃlāpagocarān* /
@@ -225,7 +226,7 @@ varjaye saṃstavaṃ nityaṃ rājaputrebhi rājabhiḥ (= 2)
 (17a7) rājñaḥ pu(r)u(ṣa ye) bhonti na tebhiḥ kurya saṃstavam*
 caṇḍāler moṣṭikaiś câpi tīrthikebhiś ca sarvvaśaḥ 3
 adhimānī na seveta āgame vi(17a8)naye sthitāṃm*
-arhantasamma{ṃ}ttāṃ bhikṣu duśīlā(ṃ)ś ca vivarjayet* 4
+arhantasaṃma{ṃ}ttāṃ bhikṣu duśīlā(ṃ)ś ca vivarjayet* 4
 bhikṣuṇyo varjaye nityaṃ hāsyasaṃlāpagocarā
 upāsikā(17b1)ś ca varjeta prakaṭā yā (')vanasthitāṃ 5
 yā nirvṛtti(ṃ) gavaiṣanti dṛṣṭadharme{ṣu} upāsikāḥ
@@ -236,7 +237,7 @@ varjaye saṃstavaṃ tābhir ācāra-m-ayam ucyate 6
 (A-9b5) /// [a]tha khalu bhagavāṃ etad evaṃ (arthaṃ) ○ (bhūya)so mā[tra](yā) saṃ[dar](śa)[yi] /// (A-9b6) /// + kāśetu anolīno viśāradaḥ (= 1)
 ā○cārag[o]caraṃ rakṣ[e] .. .. + + + /// (= 2)
 (A-9b7) /// + + + .. ṇḍālamauṣṭikaiś câpi tī○<rthi>kebhiś ca sarvvaśaḥ // (= 3)
-+ + + + + + ///
++ + + + + ///
 (A-9b8) /// + + + + [h]ā(sya)sa[ṃ]lāpagocara :
 upāsikāṃś ca varjeyāṃ [pr]. + + + + /// (= 5)
 
@@ -244,7 +245,7 @@ upāsikāṃś ca varjeyāṃ [pr]. + + + + /// (= 5)
 
 **G/N (Gilgit/Nepalese version)**, based upon D2. 76a5~ (D3. 115a1)
 
-yaś cainam upasaṃkramya dharmaṃ pṛcche (')grabodhaye /
+yaś câinam upasaṃkramya dharmaṃ pṛcche (')grabodhaye /
 tasya bhāṣet sadā vīro anolīno aniśri(D2.76a5)taḥ // (= 7)
 strī paṇḍakāś ca ye satvāḥ saṃstavaṃ tair vivarjayet /
 kuleṣu câpi vadhukāḥ kumāryāś ca vivarjayet* // (= 8)
@@ -255,7 +256,7 @@ māṃsaṃ sūnāya vikrenti saṃstavaṃ tair vivarjayet* / (= 10)
 strīpoṣakāś ca ye satvā varjayet tehi saṃstavaṃ /
 naṭai jhallakamalleṣu ye cânye tādṛśā bhavet* // (= 11)
 vāramu(D2.76a7)khyā na seveta ye cânye bhogavṛttayaḥ /
-pratisammodanāṃ tehi sarvaśaḥ parivarjayet* // (= 12)
+pratisaṃmodanāṃ tehi sarvaśaḥ parivarjayet* // (= 12)
 yadā ca dharmaṃ deśeyā mātṛgrāmasya paṇḍitaḥ /
 na câikaḥ praviśet tatra nâpi hāsya sthito bhavet* // (= 13)
 yadā pi praviśed grā(D2.76a8)maṃ bhojanârthī punaḥ punaḥ /
@@ -321,7 +322,7 @@ vāramukhyān na sevetta ye cânnye [bho]gamṛtti(17b6)kā{ṃ}ḥ
 prati[saṃ]modanaṃ (t)e[ṣ]ā(ṃ) sa(r)[vva](śa)[ḥ] parivarjayet* 12
 yadā ca deśaye dharma mātṛgrāmasya paṇḍitaḥ
 na eko praviśit tatra nâpi (17b7) hāsya sthi(to) bhavet* 13
-yadā pi praviśed ghrāmaṃ bhojanārth[ī] punaḥ punaḥ
+yadā pi praviśed ghrāmaṃ bhojanârth[ī] punaḥ punaḥ
 dvitīyaṃ bhikṣu [marg]e[ta bu]ddhaṃ vā samanusmaret* 14
 ācāra(17b8)gocaro hy eṣa prathamo me prakāśitaḥ
 viharanti sukhaṃ yena dhārenti sūtram īdṛśam* 15
@@ -332,7 +333,7 @@ viharanti sukhaṃ yena dhārenti sūtram īdṛśam* 15
 tasya [bh]āṣi .. + + + + /// (= 7)
 (A-9b10) /// + + + + + + + + + + + + + + + + [ṃ] kauśa{ṃ}lyā h(') ā + + + + + + + ///
 (A-9b11) (= 9)
-/// + + + + + + + + + + + + + + + + + + + s(tr)ī(p)[o] + + + + + + + /// (= 11)
+/// + + + + + + + + + + + + + + + + + + + s(tr)ī(p)[o] + + + + + + /// (= 11)
 (A-10-a.a1) /// .. s[e]veyāṃ [ye] ca anye tathā .. /// (= 12)
 (A-10-a.a2) /// .. bhave[t]* 13
 yadā pi prave[ś]e /// (= 14)
@@ -354,7 +355,7 @@ gocaro yādṛ(D2.76b2)śas teṣāṃ tac chṛṇotha prakāraśaḥ // (= 18)
 yadā (268a3) na (')carate dharme hīna-utkṛṣṭamadhyame ·
 saṃskṛtâsaṃskṛte câpi bhūtâbhūte ca sarvaśaḥ (268a4) 16
 strī ti n(') ā○carate dhīra · puruṣo ti na kalpayet*
-sarvadharmā ajātatvād gave(268a5)santau na paśyati 17
+sarvadharmā ajātatvād gave(268a5)ṣantau na paśyati 17
 ācāro <hi> ayaṃ ukto bodhisatvāna sarvaśaḥ
 gocaro yādṛśas teṣāṃ (268a6) tau śṛṇautha prakāśa{n}tau 18
 
@@ -390,7 +391,7 @@ viparītasaṃjñībhi ime vikalpitā a(D2.76b3)saṃta santā ti abhūta bhūta
 anutthitā câpi ajāta dharmā jātā (')va bhūtā viparītakalpitāḥ // (= 20)
 ekâgracittāḥ susamāhitāḥ sadā Sumerukūṭaṃ yatha susthitāś ca /
 evaṃ sthitāś câpi hi tā nirīkṣe(D2.76b4)d ākāśabhūtān imi sarvadharmā // (= 21)
-sadā pi ākāśasamān asārakān animjitā manyanavarjitāś ca /
+sadā pi ākāśasamān asārakān aniṃjitā manyanavarjitāś ca /
 sthitā hi dharmā imi nityakālam ayaṃ gocaro ucyati paṇḍitānāṃ // (= 22)
 
 **O (Khādaliq MS. = "Kashgar" MS.)** 268a6~
@@ -401,7 +402,7 @@ vipari(268b1)tasaṃjñībhir eme vikalpitā asanta santêti abhūta <bhūta>ta�
 anusthitā câpi ajāta (268b2) dharmā <sthi>têbhi bhūtā viparītakalpitāḥ 20
 ekâgracittaḥ susamāhitaḥ sabhā Sume(268b3)rukūṭêva susaṃsthitâtmā ·
 eva<ṃ> sthito citta nirīkṣayeyam ākāśabhūtā imi sa(268b4)rvadharmā (= 21)
-sadā hi ○ ākāśasamā hy asārakā animjatā manyanavarjitāś ca :
+sadā hi ○ ākāśasamā hy asārakā aniṃjatā manyanavarjitāś ca :
 sthi(268b5)ta sarvadharmās ta<tha> nityakālam aya gocaro ucyati sūratānām* 22
 
 **SIP** (Petrovsky Collection: SIP/10, fol. 324 = BB. 33, p. 215, fol. No. 18) 324b5~
@@ -432,7 +433,7 @@ sthita sarvvadharmat tatha nityakālam aya gocaro ucyati sūratānā (22)
 
 **G/N (Gilgit/Nepalese version)**, based upon D2. 76b4~ (D3. 115a10~)
 
-īryāpathaṃ yo imu rakṣamā(D2.76b5)no bhaveta bhikṣū mama nirvṛtasya /
+īryāpathaṃ yo imu rakṣamā(D2.76b5)ṇo bhaveta bhikṣū mama nirvṛtasya /
 prakāśayet sūtram idaṃ hi loke na câpi saṃlīyana tasya kācit* // (= 23)
 kālena ca cintayamāna paṇḍitaḥ praviśya layanaṃ tatha ghaṭṭayitvā /
 vipaśya dharmaṃ i(D2.76b6)mu sarva yoniśo utthāya deśeta alīnacittaḥ // (= 24)
@@ -442,7 +443,7 @@ anye pi ca gṛhapati brāhmaṇāś ca parivārya sarve (')sya sthitā bhavanti
 **O (Khādaliq MS. = "Kashgar" MS.)** 268b5~
 
 īryāpathaṃ yo (268b6) mama rakṣamāṇo bhaveta bhikṣur mama nirvṛtasya ·
-prakāśayet sūtra bahujanasya na ca (268b7) līnacitto bhaviyaḥ kādācit* 23
+prakāśayet sūtra bahūjanasya na ca (268b7) līnacitto bhaviyaḥ kādācit* 23
 kālena ca cintayamāna paṇḍitaḥ praviśitva lenaṃ (269a1) tatha dvāra khaṭṭayet*
 vipaśya dharmā imi sarvi yauniśaṃ vyutthāya so deśayi nau ca līya(269a2)ti 2<4>
 rājāna tasya prakaro<ṃ>ti rakṣā ye rājāputrāś ca śṛṇo<ṃ>ti dharmam*

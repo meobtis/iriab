@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, footnotes, and the parallel Sanskrit (Av(V)), Tibetan and Chinese texts quoted for comparison are not reproduced. Verso line 6 is printed at the top of the next page (p. 116)."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVII p. 115 -->
@@ -23,7 +24,7 @@ plain: true
 3 verso
 1 /// .. satṛṣṇā • sparśa[t]ṛṣṇā • dharmatṛṣṇā • ceti
 2 /// . pādānāṃ katamat catvāry upādānā
-3 /// + pādānāṃ ātmopādānañ ceti iyaṃ
+3 /// + pādānām ātmopādānañ ceti iyaṃ
 4 /// + [ta]tra katamo bhavaḥ trayo bhavāḥ kā
 5 /// .. ..vapratyayā jātiḥ tatra katamā
 

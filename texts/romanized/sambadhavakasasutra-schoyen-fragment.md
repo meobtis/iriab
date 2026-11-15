@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, parallel texts (Pāli, Chinese), discussion, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## Transliteration
@@ -25,7 +26,7 @@ verso
 1 /// .. vakasya cittaṃ bhavati yad uta ○ gardhāt* .. + + [ṣa] āyuṣmaṃta ārye dharma[v]inaye [y]. .. + + + .. + + .. ḥ sa evaṃ vigatagardho vigatavyāpādaḥ upasthitasmṛtiḥ saṃprajānavihā
 2 /// + .. [m]ārūḍho buddhānusmṛtiṃ bhā○vayati ayam āyuṣmaṃtas tena bhagavatā jānatā paśyatā tathāgatenārhatā samyaksaṃbuddhena saṃbādhe avakāśe viśeṣādhigama ākhyātaḥ ekāya
 3 /// + .. [ddha]ye śokaparidravāṇāṃ sa○matikkramāya duḥkhadaurmanasyānām astaga[m]āya nyāyyasya dharmasyādhigamāya • punar apara[m]. yuṣmaṃta āryaśrāvako dharmam ākārataḥ samanusmarati
-4 /// + + .. dṛṣṭiko nirjvara ākā◉lika aupanāyika aihidarśikaḥ pratyātmavedanīyo vijñaiḥ yasmin samaye āryaśrāvaka evaṃ dharmam ākārataḥ samanusmarati pūrvvavat* na ta ..[i]
+4 /// + + .. dṛṣṭiko nirjvara ākā○lika aupanāyika aihidarśikaḥ pratyātmavedanīyo vijñaiḥ yasmin samaye āryaśrāvaka evaṃ dharmam ākārataḥ samanusmarati pūrvvavat* na ta ..[i]
 
 ## Reconstruction
 

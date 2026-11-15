@@ -9,17 +9,18 @@ script: iast
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## Transliterated Text
 
 First folio (Seki, p. 31)
 
-(1) [...]r[i]grhītā bhāva-svabhāva-kuś[a]lā p[a]ra[mārtha-]
+(1) [...]r[i]gṛhitā bhāva-svabhāva-kuś[a]lā p[a]ra[mārtha-]
 (2) [...]na-saṃbhṛta-yāna-pātrā paramādbhutāṃ sugata-bodhi
 (3) [...]ṭake apakvi yatha vāri vaheya ke cij jñātavyu
 (4) [...]ti durbalatvāt pa[r]i[pakv]i vāri ghaṭake vaha=
-(5) [...] bhedanād gayam (w.r. for bhay°) upaiti ca [sva]st[i] gehaṃ ((...)) kiñ cāpi
+(5) [...] bhedanād gayam (w.r. for bhay°) upaiti ca [sva]st[i] geham ((...)) kiñ cāpi
 (6) [...]b[a]hulo siya bodhisatvo prajñā-vihīnu vilayaṃ laghu prāpuṇāti
 
 Next folio (Seki, p. 30)

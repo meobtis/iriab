@@ -6,6 +6,7 @@ edition: "ARIRIAB XI (2008), pp. 105–151"
 manuscript: "Newly identified Sanskrit manuscript of the Mūlamadhyamakakārikā with Buddhapālita's commentary from Tibet; folio markers as printed, e.g. (23?)a1"
 conventions: "() restored; [] damaged; ⟨ ⟩ editorial additions; ⟨⟨ ⟩⟩ and {{ }} as printed (insertions/deletions); { } superfluous; ○ string hole; * virāma; ▽ start of a manuscript line; + lost akṣara; .. illegible akṣara; • and || punctuation; (VII.5) verse numbers; ṃ (anusvāra) distinguished from m as in the manuscript"
 script: iast
+proofread: "second pass against page images, 2026-11-15"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Tibetan parallel texts (right column), footnotes, introduction, additional bibliography and corrigenda are not reproduced; bold/italic typography of the printed edition is not marked."
 plain: true
@@ -24,7 +25,7 @@ maulo janayate punaḥ ⟨||⟩ (VII.4)
 iha vijñānādyānāṃ dharmmāṇā(ṃ) yo
 (23?)a2 ['nya]tamo dharmma utpadya(te) ▾ [sa] ātmanāpaṃcadaśa utpadyate • (1)sa dharmmas (2)tasya dharmmas[ya] ⟨utpādaḥ • (3)tasya dharmasya sthitiḥ • (4)tasya dharmasya bhaṅgaḥ • (5)tasya dharmasya samanvāgamaḥ • (6)tasya dharmasya jarā • (7)iha yady asau dharmaḥ śubho bhavati • tasya dharmasya samyagvimuktiḥ • athāsau dharmaḥ kṛṣṇo bhavati • tasya dharmasya⟩ mitthyāvimuktiḥ (8)tathā yady asau dharmmo nai○ryyāṇiko bhavati • tasya dharmmasya nairyyāṇikatā • athāsau dharmmaḥ anairyyāṇiko bhavati • tasya dharmasya ○ anairyyāṇikatā eṣa tavit parīvāro nāma •
 
-idānīṃ (9)(u)tpādasyotpāda[ḥ] (10)[s](th)i(teḥ sthitiḥ •) (11)[bhaṃgasya]
+idānīm (9)(u)tpādasyotpāda[ḥ] (10)[s](th)i(teḥ sthitiḥ •) (11)[bhaṃgasya]
 (23?)a3 bhaṃga[ḥ](•) ▾ (12)samanvāgamasya samanvāgamaḥ (13)jarāyāḥ jarā • (14)vimukter vvimuktiḥ ⟨•⟩ mitthyāvimukter mmitthyāvimu○ktiḥ (15)nairyyāṇikatāyāḥ nairyyāṇikatā • anairyyāṇikatāyāḥ aneryyāṇikatā • eṣa parīvārapa○rīvāro nāma • evaṃ dharmma utpadyamāna ātmanāpaṃcadaśa u[tpa](dyate ||
 (23?)a4 tatra yo mūlotpāda) ▾ eṣa ātmānam ekaṃ muktvā taṃ dharmmam ātmanā caturddaśaṃ yathāpadiṣṭam utpādayati • tam api mūlo○tpādaṃ kevalam utpādotpāda utpādayati • ataḥ parasparata utpattir bhavatīti nānāvasthā bhava{{tī}}ti ○ evaṃ mūlasthitiḥ sthiti{ḥ}sthiteḥ sthitir bhavati • sthiti{ḥ}sthi[tir api m](ūlasthiteḥ sthitir
 (23?)a5 bhavati • )▾mūlabhaṃgo bhaṃgabhaṃgasya bhaṃgo bhavati • ⟨⟨bhaṃga⟩⟩bhaṃgo 'pi mūlabhaṃgasya bhaṃgo bhavati • ato 'ttrā○pi nānavasthā bhavatīti • || (VII.4)
@@ -36,15 +37,15 @@ maulenājanitas taṃ ○ te
 sa kathaṃ janayiṣyati • (VII.5)
 
 yady utpādotpāda[ḥ] m(ū)l(o)[tpā](dam
-(23?)a6 utpādayaty eṣa ta utpādotpādo) ▾ [maulotpādenā]janitaḥ kathaṃ mūlotpādam janayiṣyati • svayam ajānataḥ || (VII.5)
+(23?)a6 utpādayaty eṣa ta utpādotpādo) ▾ [maulotpādenā]janitaḥ kathaṃ mūlotpādaṃ janayiṣyati • svayam ajānataḥ || (VII.5)
 
-attrāha • ○ utpādita eva mūlotpādenotpādotpādaḥ mūlotpādam janaya{{iṣya}}ti nājāta iti ⟨•⟩ ucyate •
+attrāha • ○ utpādita eva mūlotpādenotpādotpādaḥ mūlotpādaṃ janaya{{iṣya}}ti nājāta iti ⟨•⟩ ucyate •
 sa te maulena jani○to
 maulaṃ ja[na]yate yadi •
 maulaḥ sa te⟨⟨nā⟩⟩janita(s
 tam utpādayate katham* || VII.6
 
-(23?)b1 yadi sa te ▽ utpādotpādo m)[ūlotpā](dena janitas taṃ) [mūlotpādam utpā](da)[yati] ( • sa mūlotpādas tenotpādotpādenāja)-○nitaḥ [kathaṃ] (taṃ utpādotpādaṃ janayiṣyati • evaṃ sati tau parasparāśritau bhavataḥ • na parasparāśritau prakalpyeyātām* • VII.6
+(23?)b1 yadi sa te ▽ utpādotpādo m)[ūlotpā](dena janitas taṃ) [mūlotpādam utpā](da)[yati] ( • sa mūlotpādas tenotpādotpādenāja)-○nitaḥ [kathaṃ] (tam utpādotpādaṃ janayiṣyati • evaṃ sati tau parasparāśritau bhavataḥ • na parasparāśritau prakalpyeyātām* • VII.6
 
 (23?)b2 āha • utpadyamāna evotpāda ▽ utpā)[do]tpādam u[tpāda]ya(t)[i] (• nājā)[ta iti • ucy]ate •
 
@@ -98,7 +99,7 @@ pradīpaḥ svaparātmānau
 saṃprakāśayate yadi •
 tamo 'pi svaparātmānau
 cchā○dayiṣyaty asaṃśayaṃ • ⟨||⟩ (VII.12)
-iha • pradīpa{ḥ}s tamasaḥ pratipakṣe varttate yady api pradīpaḥ svaparātmānau ○ prakāśayati ⟨•⟩ a{{..}}saṃśayam idaṃ pra(sajyate yat ta)mo 'pi [sva]pa[rā]tmānau cchādayatīti
+iha • pradīpa{ḥ}s tamasaḥ pratipakṣe varttate • yady api pradīpaḥ svaparātmānau ○ prakāśayati ⟨•⟩ a{{..}}saṃśayam idaṃ pra(sajyate yat ta)mo 'pi [sva]pa[rā]tmānau cchādayatīti
 (24?)a5 ⟨•⟩ na [ca ta](maḥ) ▽ [svapar]ātmānau cchādayati • yadi hi cchādayet paravat tamo 'pi nopalabhye[ta • tama]so n[opalabdhi](r) nn(i)tya(ṃ) ○ bhāvopalabdhiḥ syāt* ⟨•⟩ na ca nityam upalabhyaṃte bhāvāḥ tasmān na tamaḥ svaparātmānau cchādayati • saty evaṃ
 
 pradīpo ○ 'pi na tamaḥpratipakṣaḥ svaparātmānau prakāśa[yati] • [ta]ttra yad uktaṃ pradīpavad [utpā](da)ḥ
@@ -108,16 +109,16 @@ pradīpo ○ 'pi na tamaḥpratipakṣaḥ svaparātmānau prakāśa[yati] • [
 [anutpanno] 'yam utpādaḥ
 svā[tmā](na)ṃ [janayet kathaṃ] • (VII.13ab)
 [kathaṃ] ○ hi nām[ānutpanna] utpādaḥ asan svā[tmānaṃ janayet*] (• atha vā) [anutpannasyāsa](ta ātmānaṃ ko janayet* •)
-(24?)b1 ▽.. .. .. .. .. .. .. .. + + + + + + + + + + + + + +
-+ + + + + + + + + + + ○ + + + + + + + + +
-+ + + + + + + + + + + + + + + + + + + + +
-+ + + + + + + + + + + + + ○ + + + + + + +
+(24?)b1 ▽.. .. .. .. .. .. .. .. + + + + + + + + + + + + +
++ + + + + + + + + + + ○ + + + + + + + +
++ + + + + + + + + + + + + + + + + + + +
++ + + + + + + + + + + + ○ + + + + + + +
 + + + + + + + +
-+ .. .. .. .. .. .. .. .. .. .. ..
-.. .. .. .. .. ..
++ .. .. .. .. .. .. .. .. .. .. .. .. .. .. ..
+.. .. .. .. ..
 
 (24?)b2 ▽+ + + + + .. .. .. .. + + + + + + + + +
-+ .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. ○
++ .. .. .. .. .. .. .. .. .. .. .. .. .. .. ○
 
 (yad uktam utpādaḥ param utpādayatīti tad api nopapa)[dyate] ⟨•⟩ ya[di] ⟨⟨[evam] (utpādaḥ)⟩⟩ (pa)[raṃ utp](ā)[day](ati) ⟨•⟩ sa [para utpā](denotpādayitavya) ○ u[tpanno vā utpadya](ta anutpannaṃ votpadyamānaṃ vā • tatra
 notpadyamānaṃ notpannaṃ
@@ -225,7 +226,7 @@ nā[sth]itas [t]i[ṣṭhate] bhāva(ḥ) ○
 [na] ti[ṣṭha]te tiṣṭhamā[na]ḥ
 (VII.22abc)
 
-.. tā(van nā)sthito bhāvas tiṣṭhati ⟨•⟩ kutaḥ ⟨•⟩ sthānāsthānayor vvirodhāt* ⟨•⟩ ○ sthito 'pi bhāvo na tiṣṭhati [na] tiṣṭha[te] tiṣṭhamānaḥ .. .. .. .. .. .. .. .. + +
+.. tā(van nā)sthito bhāvas tiṣṭhati ⟨•⟩ kutaḥ ⟨•⟩ sthānāsthānayor vvirodhāt* ⟨•⟩ ○ sthito 'pi bhāvo na tiṣṭhati [na] tiṣṭha[te] tiṣṭhamānaḥ .. .. .. .. .. .. .. + +
 + + + +
 
 2 folios are lost.
@@ -249,7 +250,7 @@ asa[to] 'pi ○ [na] (bhāva)[sya] (nirodha upapadya)[te] •
 (VII.31)
 kiṃ hy asato ni○(ru)[ddhyate] (tadyathā) [dvitī]yaṃ śira{{..}}ḥ (a)vidyamānaṃ ⟨na⟩ śakyaṃ cchettum iti • (VII.31)
 
-29a3 [yad apy u](ktam nirodhasya)▽ nirodha ity attra brūmaḥ
+29a3 [yad apy u](ktaṃ nirodhasya)▽ nirodha ity attra brūmaḥ
 
 na svātmanā nirodhasya
 nirodho na parātmanā • (VII.32ab)
@@ -266,14 +267,14 @@ svātmāna(ṃ janayet katham* •)
 jāte kiṃ janyate punar (VII.13) iti •
 
 tathā ⟨nirodho 'py aniruddho vā svātmānaṃ nirodhayed niruddho vā svātmānaṃ nirodhayet* • tatra⟩ yadi nirodhaḥ aniruddhaḥ svā○[tmānaṃ] nirodhayatī[ti] (ka)[lpyate] • tat katham ida[m upa]patsyate ⟨•⟩ yadā aniruddho nirodha eva na bhavati • asaṃś ca ○ katham asa[nta]m ātmāna[ṃ] niruṃndhya .. ⟨•⟩ atha niruddhaḥ svātmānaṃ nirodhayatīti ka[lpya](te)
-29a5 ▽ tad{{ā}} api katham upapatsyate • ko 'sau niruddhasya punaḥ svātmā aniruddhaḥ yaṃ nirodhayet* ⟨•⟩ ○ (evaṃ) tāvan na svātmanā nirodhasya niro[dha] upapadyate •
+29a5 ▽ tad{{ā}} api katham upapatsyate • ko 'sau niruddhasya punaḥ svātmā aniruddhaḥ yam nirodhayet* ⟨•⟩ ○ (evam) tāvan na svātmanā nirodhasya niro[dha] upapadyate •
 pa[rātmanā]p[i] nopapadyate • [ta]tho[kta]ṃ
 anya utpā○daya[ty] (e)[naṃ]
 yady utpādo '[na]vasthitiḥ ⟨•⟩
 athānutpeda utpannaḥ
 sarvvam u[tpadya](tāṃ tatheti •
 VII.19)
-29a6 ▽tathaiva ⟨nirodho 'py anyena vā nirodhena nirodhyeta vinā vānyena nirodhena nirodhyeta • tatra⟩ yadi nirodho 'nyena nirodhena nirodhyate • saty evam anavasthā prasajyate • ○ s[o] 'py anye[na] ni[ro]dhya[te] so 'py anyenety aṃ[to] na [s]yāt* ⟨•⟩ na (c)ai(ta)d i[ṣṭaṃ] • (ta)[smā]n nirodhasya nirodha upapa○dyate •
+29a6 ▽tathaiva ⟨nirodho 'py anyena vā nirodhena nirodhyeta vinā vānyena nirodhena nirodhyeta • tatra⟩ yadi nirodho 'nyena nirodhena nirodhyate • saty evam anavasthā prasajyate • ○ s[o] 'py anye[na] ni[ro]dhya[te] so 'py anyenety aṃ[to] na [s]yāt* ⟨•⟩ na (c)ai(ta)d i[ṣṭaṃ] • (ta)[smā]n na nirodhasya nirodha upapa○dyate •
 
 atha mataṃ vi[nai]va nirodhe[na] niruddhya[ta ity attra brū](maḥ)
 29b1 ▽tathā sa⟨r⟩vvaṃ niruddhyatāṃ •
@@ -420,7 +421,7 @@ prāpnuyāt kāmam indhanam* ⟨•⟩
 agnīndhane yadi syātāṃ
 anyonyena ti○raskṛte • (X.7)
 
-kāmaṃ tāvakena manorathena {•} anyo 'p(i) (sa)[nn i](ndhanād agn)i(ḥ) [prā]pnu[yā]d evendhanaṃ yathā strī pu[ru](ṣaṃ ○ saṃprāpnoti puruṣaś ca) [stri](ya)ṃ • yadi (agnīndhane str)[īpuruṣ](avad an)[yo](nyena tiraskṛte
+kāmaṃ tāvakena manorathena {•} anyo '(p)i (sa)[nn i](ndhanād agn)i(ḥ) [prā]pnu[yā]d evendhanaṃ yathā strī pu[ru](ṣaṃ ○ saṃprāpnoti puruṣaś ca) [stri](ya)ṃ • yadi (agnīndhane str)[īpuruṣ](avad an)[yo](nyena tiraskṛte
 (36?)b5 syā)[tā](ṃ) • ▽ yadā tv iddhyamānāvasthāyām eveyaṃ cintā pravarttate • tadā kuta etad upapatsyate • agni○r indhanaṃ prāpnuyād iti ||
 
 attrāha • mā bhūd ana[yo]r (e)kat[vam anyatva](ṃ ca) [||] tad eva cāttra nyāyyaṃ • yad anayo[r nai]○(katvaṃ vā nā)[nyatva](ṃ ve)[ti] (• tāvad agnīndhanayoḥ prasiddhir bhavati //
@@ -491,7 +492,7 @@ tadyathā kenacid mūḍhacittena) ○ (ga)[ndh]arvva(nagaraṃ naga)[ra]m i[t]i
 (42?)b3 ye [tu] śūnyatā (a)[p]i ▽śūnyeti paśyanti • teṣāṃ {..} tatvadṛ⟨⟨(ṣṭīnāṃ)⟩⟩
 (ś)ū(n)y(a)[tāsi](d)[dhi](ḥ ||) ◎ || (XIII.8)
 
-(śū)nya[tāparī](k)[ṣā] (tt)[r](a)[yo(daśamaṃ) [pra]kara○[ṇam] || ◎ ||
+(śū)nya[tāparī](k)[ṣā] (tt)[r](a)[yo](daśamaṃ) [pra]kara○[ṇam] || ◎ ||
 
 (āha na svabhāva)śūny[ā] bhāvā vidyanta eva bhāv(e)[ṣu] [s]va[bhāvāḥ] ⟨•⟩ [kutaḥ] ⟨•⟩ [sa](ṃ)sar[ggā]⟨⟨pa⟩⟩deśāt* ⟨•⟩ iha tattra ○ tattra bhagavatābhihitaṃ • ttrayāṇāṃ rūpavi[jñāna](ca)[kṣ](uṣāṃ saṃgat)iḥ
 (42?)b4 sparśa iti • (tathā) ▽ śabdaśrotra{{śabda}}vijñānādīnām api • tathokta[m a]nunayapratighāvidyāsaṃyojanena saṃyu○kta iti • na [cāsati bhāva]svabhāve saṃsargga upapadyate • kathaṃ hi nāma [n]iḥs(v)abhāvānāṃ bhāvānāṃ saṃsarggaḥ ○ syāt* ⟨•⟩ tasmād vidyate bhāvasvabhāva iti ||
@@ -566,13 +567,13 @@ hetuḥ) [phal](e)[na śūnyaś c](e)[t
 katha]ṃ [janaya]te pha[la]ṃ •
 (XX.16ab)
 
-+ + .. .. .. .. .. .. .. .. ○ + + + + + + + + + + + + +
-+ + + + + + + + + + + + + +
++ + .. .. .. .. .. .. .. ○ + + + + + + + + + + +
++ + + + + + + + + + + + +
 + .. .. .. .. .. .. .. .. .. .. .. .. + +
-○ .. .. .. .. .. .. .. .. .. .. .. .. + + .. .. .. .. .. .. ..
+○ .. .. .. .. .. .. .. .. .. .. .. .. .. + + .. .. .. .. .. ..
 + + .. .. .. + + + + + + + +
 
-(68?)b2 ▽+ + + + + + + + + + + + + + +
+(68?)b2 ▽+ + + + + + + + + + + + + +
 +.. .. .i .. .. .. .. + + .. .. .. .. .. .. .. .. .. .. ○ +
 + + .. .. .. .. .. .. .. .. + dadhny eva na[va]nītaṃ [bha]rati no[da](kā)[t*] ⟨•⟩ tasmān naita(d u)pa[padya]t(e) • śū[nya]ḥ pha[lā](tmanā) ○ he[t]u[ḥ] pha(lañ) [ja](na)[ya]tī(t)i (•)
 
@@ -602,6 +603,6 @@ ta[ttraitat syāt* śūn]yaṃ phala[m u]tpadyate ca niruddh[y]ate [cety a]ttra 
 (yat phalaṃ svabhāvena) ○ (śūnyam ātmanāpra)[s](i)[ddh](aṃ tat katham u)[tpatsya](te kathaṃ) [nirotsyate] •
 [atha] .. .. .. .. + + + + + + + .. .. .. .. .. .. ..
 ○ .. .. .. + + + + + + .. .. .. + .. .. + +
-+ .. .. .. .. .. .. .. .. + + + + + + + + + + + + +
++ .. .. .. .. .. .. .. + + + + + + + + + + + +
 
 (the end)

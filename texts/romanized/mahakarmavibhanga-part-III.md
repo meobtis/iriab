@@ -9,17 +9,18 @@ script: iast
 source_pdf: "Vol. 3 (2000) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, footnotes (textual notes, parallels) and appendix are not reproduced. Facsimile placeholders are omitted."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## MS[A]: No. 4–20
 
 atha Suko māṇavaṣ Ṭaudeyaputro yena Bhaga○vāṣ ṭenopasaṁkrāntaḥ |
-upasaṃkramya Bhagavatā sārddha saṁmukhaṃ saṁmmādani saraṃjanī (7r.3) vividhā kathā vyatisāyokrānte nikharṇṇaḥ. e○te nikharṇṇaṃ Suko māṇavaṁ{ṣ} Ṭaudeyaputra Bhagavān ida<<m a>>vocat* |
+upasaṃkramya Bhagavatā sārddha saṁmukhaṃ saṃmmādanī saraṃjanī (7r.3) vividhā kathā vyatisāyokrānte nikharṇṇaḥ. e○te nikharṇṇaṃ Suko māṇavaṁ{ṣ} Ṭaudeyaputra Bhagavān ida<<m a>>vocat* |
 "ka[ñc]it māṇa<<va>> (ta)t tathaivaṁ"
 "(7r.4) jath<<ā>> Bhagavatā Gautameṇa saṃkhaḥ kuku<ro> vyā○kṛtaḥ | anya<<d a>>pi tāvad vayaṁ Bhagavantaṁ Gautamaṁ pṛcchema kañcid eva prade(7r.6)śaṁ, saced avakāśaṃ kuryāt* praśnavyākaraṇāya" |
 "pṛccha māṇava yadyad evā<<ka>><ṃ>kṣasi |"
 "ko bho Gautame hetu, kaḥ (7v.1) pratyayo yenai<<he>>ke satvā alpāyuṣo 'pi, dīrghāyuṣo (')pi, bahvābādhā api, anyābādhā api | durvvarṇṇā api, suvarṇṇā a<<pi>>, alpeśākhyā api, maheśa(7v.2)khyā api | nīcakulīnā apy, acce kulīnā ○ api, anādeyavākyā apy, ādiya vākyā api | alpabhojñā api, mahābhojñā api | (7v.3) dvaḥ prajñā api, mahāprajñā api | kasya nu ○ bho Gautama karmaṇo vipākenedaṃ satvānāṃ nānātvaṃ prajñāyāt* |"
-" tena hi māṇava śṛ(7v.4)ṇu sādhu ca susthu ca manasikuru bhāṣiṣye | ○ vicitrakarmā suvicitrakleśā vicitracitrā śuvicitradesaṇā |"
+" tena hi māṇava śṛ(7v.4)ṇu sādhu ca suṣṭhu ca manasikuru bhāṣiṣye | ○ vicitrakarmā suvicitrakleśā vicitracitrā śuvicitradesaṇā |"
 yathoktaṁ (7v.5) Bhagavatā Śukasya māṇavasya Taudeya putrasyāsvalāpa nasya māṇavasya |
 "(8r.1) karmasvakān ahaṃ māṇava satvān vadāmi, karmadāyādān{a} karmayonī n* karmapratiśaraṇān*, karma māṇava satvān vibhajanti | yad idaṃ hīnot{a}kṛstu [madh]ya(8r.1){motta}matāyāṃ ||
 1. aṣṭi karma alpāyuḥsaṃvatta○nīyaṁ |
@@ -33,7 +34,7 @@ yathoktaṁ (7v.5) Bhagavatā Śukasya māṇavasya Taudeya putrasyāsvalāpa na
 9. aṣṭi karma ṇaca kulasaṃvarttaṇīyaṁ |
 10. aṣṭi karmma uccakulin* saṁ(8r.5)varttaṇīyaṁ |
 11. aṣṭi karmma alpabhogasaṃvarttaṇīyaṃ |
-12. aṣṭi karmma mahābhogasaṁvarttanīyaṁ |
+12. aṣṭi karmma mahābhogasaṁvarttaṇīyaṁ |
 13. aṣṭi karmma duḥprajñasa varttaṇīyaṁ |
 14. aṣṭi karmma mahāprajña(8v.1)saṃvarttaṇīyaṃ |
 15. aṣṭi karma ṇarakau papattisaṃvarttaṇīyaṃ |
@@ -41,7 +42,7 @@ yathoktaṁ (7v.5) Bhagavatā Śukasya māṇavasya Taudeya putrasyāsvalāpa na
 17. aṣṭi karmma yamalokopapa<<ti>>saṃvarttaṇīyaṃ |
 18. aṣṭi (8v.2) karmma asuralokopapatisaṃvartta ṇīyaṁ |
 19. a○ṣṭi karmma manukho papatisaṁvarttaṇīyaṁ |
-20. aṣṭi karmma <<kāmāvacara>>devopapatisaṁvarttaṇīyaṃ |
+20. aṣṭi karmma <<kāmāvacara>>devopapatisaṁvarttaṇīyaṁ |
 21. (8v.3) aṣṭi karmma rūpāvacaradevopapatisaṁva○rttaṇīyaṁ |
 22. aṣṭi karmma ārūpāvacara devopapatisaṁvarttaṇīyaṁ |
 23. aṣṭi karma (8v.4) kṛtaṃ nopacitaṃ |
@@ -100,39 +101,39 @@ yathoktaṁ (7v.5) Bhagavatā Śukasya māṇavasya Taudeya putrasyāsvalāpa na
 
 ## MS[B]: No. 1–1697
 
-(4v.2)atha Suko mā{{va}}ṇavas Taudeyaputro Bhagavāṃs tenopasaṃkrānta, upasa(ṃ)kr. .. + + + + .[ā]rdha sammukhaṃ (4v.3) + + ..nī saṃrajani vividhāṃ kathāṃ vyatisāryokānte niṣarṇṇaḥ. ekānta○;niṣarṇṇaṃ Sukaṃ māṇavam Taudeyaputram Bhagavānn idam avocat*.
+(4v.2)atha Suko mā{{va}}ṇavas Taudeyaputro Bhagavāṃs tenopasaṃkrānta, upasa(ṃ)kr. .. + + + + .[ā]rdha sammukhaṃ (4v.3) + + ..nī saṃrajanī vividhāṃ kathāṃ vyatisāryokānte niṣarṇṇaḥ. ekānta○;niṣarṇṇaṃ Sukaṃ māṇavam Taudeyaputram Bhagavānn idam avocat*.
 "kaccit* māṇava tat tathaiva yathā mayā śaṅkhakukkuro vyā(4v.4)+ +"
 ".. bho Gautama tat tathaiva yathā bhavatā Gautamena śaṅkhakukkuro vyā○kṛtaḥ | anyad api tāvad vayam Bha<<ga>>vantaṃ Gautamaṃ pṛcchema kañcid eva pradeśaṃ, saced avakāśaṃ kuryāt prasnasya vyā[ka]..(4v.5)+ +"
 "+ + + + .. [ya]dyad eva kāṃkṣasi |"
-"ko bho Gautama <<ko>> hetuḥ, ka pratyayo ○ yenehaike satvā alpāyuṣo (')pi, dīrghāyuṣo (')pi, bahvābādhā api, alpābādhā api, durvarṇṇā api, suvarṇṇā a(4v.6)+ + + + + + + ..hesākhyā api, nīcakulīnā api, uccakulīnā-m api, anādeyavākyā api, ādeyavākyā api, alpabhogā api, mahābhogā api, duṣprajñā api, mahāprajñā api, ka(5r.1)+ + + + + + + + + v[i]pākenedaṃ satvānāṃ nānātvaṃ prajñāyate ||"
+"ko bho Gautama <<ko>> hetuḥ, ka pratyayo ○ yenehaike satvā alpāyuṣo (')pi, dīrghāyuṣo (')pi, bahvābādhā api, alpābādhā api, durvarṇṇā api, suvarṇṇā a(4v.6)+ + + + + + + ..heśākhyā api, nīcakulīnā api, uccakulīnā-m api, anādeyavākyā api, ādeyavākyā api, alpabhogā api, mahābhogā api, duṣprajñā api, mahāprajñā api, ka(5r.1)+ + + + + + + + + v[i]pākenedaṃ satvānāṃ nānātvaṃ prajñāyate ||"
 tatra Bhagavāṃ Śukaṃ māṇavakaṃ Taudeyaputram idam avocat* ||
-"karmavibhaṅgan te māṇavaka dharmaparyāyaṃ deśayiṣyāmi || tat* śṛṇu sādhu ca suṣṭhu ca (5r.2) + + + + + + + + +"
+"karmavibhaṅgan te māṇavaka dharmaparyāyaṃ deśayiṣyāmi || tat* śṛṇu sādhu ca suṣṭhu ca (5r.2) + + + + + + + +"
 "eva]ṃ] Bhagavann" iti Śuko māna<va>ko <Tau>deyaputro Bhagavataḥ pra○tyaśauṣīt* ||
 Bhagavān idam avocat* ||
 "karmasvakān ahaṃ māṇava satvān vadāmi || karmadāyādā karmayonayaḥ karmma(5r.3)+ + + + + + + +ṇava satvān vibhajati || yad idaṃ hīnotkṛṣṭamadhyamatā○yāṃ ||
 tadyathā |
 1. asti karmmālpāyu<ḥ>saṃvattanīyaṃ |
 2. asti karma dirghāyussaṃvatta{{ya}}nīyaṃ |
-3. asti karma bahvābādha saṃvartta;(5r.4)+ + |
-4. asti karma alpābādha saṃvarttanīyaṃ ||
-5. asti karma durvarṇṇasaṃvartta○nīyaṃ |
+3. asti karma bahvābādha samvartta;(5r.4)+ + |
+4. asti karma alpābādha samvarttanīyaṃ ||
+5. asti karma durvarṇṇasamvartta○nīyaṃ |
 6. asti karma prāsādikasaṃvarttanīyaṃ ||
 7. asti karma alpeśākhyasaṃvarttanīyaṃ ||
 8. asti karma maheśākhya;(5r.5)+ + rttanīyaṃ ||
-9. asti karmma nīcakulopapattisaṃvarttanīyaṃ |
+9. asti karmma nīcakulopapattisamvarttanīyaṃ |
 10. asti karma ○ uccakulopapattisaṃvarttanīyaṃ ||
-11. asti karma alpabhogasaṃvarttanīyaṃ ||
-12. asti karmma mahābhogasaṃvarttanīyaṃ <|>
-13. (5r.6)+ + [ka]rmma du[ṣ]prajñā saṃvarttanīyaṃ ||
-14. asti karma mahāprajñā saṃvarttanīyaṃ ||
-15. asti karma narakopapa{r}tti saṃvarttanīyaṃ ||
+11. asti karma alpabhogasamvarttanīyaṃ ||
+12. asti karmma mahābhogasamvarttanīyaṃ <|>
+13. (5r.6)+ + [ka]rmma du[ṣ]prajñā samvarttanīyaṃ ||
+14. asti karma mahāprajñā samvarttanīyaṃ ||
+15. asti karma narakopapa{r}tti samvarttanīyaṃ ||
 16. asti karmma tirya{ka}gyonyupapattisaṃvarttanī ..ṃ [|
-17. as].i karmma preta loko(5v.1)+ + .. saṃvarttanīyaṃ |
-18. asti karmma asuralokopapa{r}ttisaṃvartta{{yaṃ}}nīyaṃ ||
-19. asti karmma manuṣyopapattisaṃvarttanīyaṃ ||
+17. as].i karmma preta loko(5v.1)+ + .. samvarttanīyaṃ |
+18. asti karmma asuralokopapa{r}ttisamvartta{{yaṃ}}nīyaṃ ||
+19. asti karmma manuṣyopapattisamvarttanīyaṃ ||
 20 asti karmma kāmāvaca<<ra>>devopapattis.[m]v. .. + + [||
-21. as]t[i] karma rūpāva(5v.2)+ + + vopapattisaṃvarttanīyaṃ |
-22. asti karmma ārūpyāvacaradevopapatti○saṃvartta nīyaṃ ||
+21. as]t[i] karma rūpāva(5v.2)+ + + vopapattisamvarttanīyaṃ |
+22. asti karmma ārūpyāvacaradevopapatti○samvartta nīyaṃ ||
 24. asti karmma upacitaṃ na kṛtaṃ ||
 23. asti karma kṛta nopacitaṃ ||
 25. asti karma kṛtaṃ upacitañ ca ||
@@ -140,8 +141,8 @@ tadyathā |
 27. asti karmma yena samanvāgataḥ pudgalaḥ nara○keṣv āyuḥ kṣapayitvā narakeṣv evopapadyate ||
 28.
 29. asti karma yena samanvāgataḥ pudgalo narakeṣūpapannamātra e(5v.4)+ + + + +
-30. + + .. rma tiryagatopapatti saṃvarttanīyaṃ ||
-30. asti karma niya○topapatti saṃvarttanīyaṃ ||
+30. + + .. rma tiryagatopapatti samvarttanīyaṃ ||
+30. asti karma niya○topapatti samvarttanīyaṃ ||
 32. asti karmma deśāntaravipakṣaṃ ||
 33. asti karma yena sa{{mva}}manvāgataḥ pudgalaḥ pūrvaṃ su(5v.5)+ + + + + + + ḥkhito bhavati ||
 34. asti karmma yena samanvāgataḥ pu○dga{{ta}}laḥ pūrvaṃ duḥkhito bhūtvā paścāt sukhito bhavati ||
@@ -162,10 +163,10 @@ asti karma yena samanvāgataḥ pudgalaḥ daridro bhavati matsarī ||
 46. asti pudgalaḥ ○ kāyena ca sukhī cittena ca ||
 47. asti pudgalau naiva kāyena sukhī na cittena ||
 48. asti karma yena samanvāgataḥ pudgala (6r.4) + pāyeṣūpapannaḥ abhirūpo bhavati snigdhakāyaḥ snigdhacchaviḥ na○yanābhirāmo darśanīyaḥ <|>
-49. asti karmma yena samanvāgataḥ pudgalo <'>pāyeṣūpapannaḥ durvarṇno bhavati rūkṣakāyo (6r.5) + ra darśanaḥ pratikūladarśanaḥ |
+49. asti karmma yena samanvāgataḥ pudgalo <'>pāyeṣūpapannaḥ durvarṇṇo bhavati rūkṣakāyo (6r.5) + ra darśanaḥ pratikūladarśanaḥ |
 50. asti karma yena samanvāgataḥ pudga○laḥ {|} apāyeṣūpapannaḥ durgandho bhavati {|} jihvendriyo bhavaty avyaktendriyaḥ <|>
 51. daśānām akuśalānāṃ karmapathānāṃ (6r.6) + + kena daśānām bāhyānāṃ bhāvānām abhivṛddhiḥ prajñāyate |
-51A. daśānāṃ kuśalānāṃ karmapathānāṃ vipākena {|} daśānāṃ bāhyānāṃ bhāvānāṃ vipattiḥ prajñāyate |
+51A. daśānāṃ kuśalānāṃ karmapathānāṃ vipākena {|} daśānāṃ bāhyānāṃ bhāvānām vipattiḥ prajñāyate |
 62. daśān.s.ṃśā .. .. .. .. .[ait].āñ[j].lika(6v.1)+ + ||
 63. d.śānuśaṃsās tathāgatacaityavandanāyāḥ ||
 64. daśānusaṃśāc chatrapradāne |

@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XV (2012).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The article is printed in Devanāgarī; this file is a transliteration into IAST of the printed Devanāgarī, by the converter."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XV p. 195 -->

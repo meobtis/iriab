@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, translation, notes, apparatus and the comparative extracts from the Prātimokṣasūtra of other schools (the 'Cf.' passages) are not reproduced. Numbers of lost akṣaras (+) are counted from the printed page and may be off by one in long runs."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVI p. 48 -->
@@ -34,14 +35,14 @@ recto
 verso
 1 {pu}nar bhikṣuḥ aka[l](p)i(ya)kārakasya mātṛgrāmas[y]. + + ///
 2 ẖ paṃcābhir vācābhi(r dha)[r](ma)[m d]eśaye anyatra vijña .. .. ///
-3 + + + + + + + + + + + + [y](a)[ḥ] punar bhikṣuḥ a .. ///
-4 + + + + + + + + + + + + + (r)[m](aṃ) vāceyā [pā] + ///
-5 + + + + + + + + + + + + + + [s]aṃpa[n](n). + + ///
+3 + + + + + + + + + + + [y](a)[ḥ] punar bhikṣuḥ a .. ///
+4 + + + + + + + + + + + + (r)[m](aṃ) vāceyā [pā] + ///
+5 + + + + + + + + + + + + + [s]aṃpa[n](n). + + ///
 
 (60) : Plate 16
 recto
-1 + + + + + + + + + + + + + + + + + + +
-2 + + + + + + + + + + + + + + + + + + +
+1 + + + + + + + + + + + + + + + + +
+2 + + + + + + + + + + + + + + + + +
 3 + + + + + ○ + + [bh]ūt(a)bhāṣaṇā[y]. .. +
 4 ttikā (•) 7 || yaḥ punar bhikṣur jānaṃ bhikṣu(s)y.
 5 dauṣṭhulya āpattim āpannā anupasaṃpaṃ[n].-
@@ -55,8 +56,8 @@ verso
 <!-- ARIRIAB XVI p. 50 -->
 (61) : Plate 17
 recto
-1 + + + + + + + + .. .. ta[ṃ] pudgal. + + + + + +
-2 + + + + .. [t]ikā • 9 || yaḥ puna + + + + +
+1 + + + + + + + .. .. ta[ṃ] pudgal. + + + + + +
+2 + + + + .. [t]tikā • 9 || yaḥ puna + + + + +
 3 se prātim[o]kṣ[e] ○ sūtre uddiśyamā[ne] + + + +
 4 kiṃ punar imebhiḥ āyuṣmaṃto «bahu»~~bhiḥ~~ kṣudrānukṣudrebh[i]ḥ
 5 śikṣāpadebhir uddiṣṭebhir yāvad eva bhikṣūṇāṃ kaukṛ-
@@ -65,27 +66,27 @@ verso
 2 sya bhikṣusya śikṣāvigarhaṇatāyai{ḥ} pāyattikā : 10 (||)
 3 bījagrāmabhū○tagrāmapātāpa + + + + +
 4 + + + + .. kā : 11 || ajñāvāda[v]i + + + + + +
-5 + + + + + + .. jjhayaṇa « .[ī] ///» .e + + + + + + + +
+5 + + + + + + .. jjhayaṇa « .[ī] ///» .e + + + + + + +
 
 <!-- ARIRIAB XVI p. 51 -->
 (62) : Plate 18
 recto
-1 + + + + + + + .. bhikṣur jāna[ṃ] s[āṃ] + + + + + +
+1 + + + + + + .. bhikṣur jāna[ṃ] s[āṃ] + + + + + +
 2 + + + + ś. maṃcaṃ vā pīṭhaṃ vā biṃb. [dh]. + + + + +
 3 vā kurcaṃ vā b[i]ṃ○bopadhānaṃ vā pra[j]ñ. + + + + +
-4 vā prajñāpayitvā vā tato p<r>akrameyā noddhare noddha-
-5 rāpaye vā anāmaṃtritaṃ vā prakrameyā pāya-
+4 vā prajñāpayitvā vā tato p<r>akkrameyā noddhare noddha-
+5 rāpaye vā anāmaṃtritaṃ vā prakkrameyā pāya-
 verso
 1 ttikā : 14 || yo punar bhikṣuḥ sāṃghike bhikṣuvihāre aṃ-
 2 tośayyāṃ prajñapayitvā vā prajñapayitvā vā tato
 3 prakramen [n]od[dh]are○n noddhar[ā]
-4 + + + + nāmaṃtritaṃ vā prakkrame .. + + + + + + +
-5 + + + + + + .. r (bh)ik(ṣu)ḥ bhikṣusya .. + + + + + + + +
+4 + + + + nāmaṃtritaṃ vā prakkrame .. + + + + + +
+5 + + + + + .. r (bh)ik(ṣu)ḥ bhikṣusya .. + + + + + + +
 
 <!-- ARIRIAB XVI p. 52 -->
 (63) : Plate 19
 recto
-1 + + + + + + (k)ṣu [v](i)[h]āre nikaḍ[ḍh]e + + + + + + +
+1 + + + + + (k)ṣu [v](i)[h]āre nikaḍ[ḍh]e + + + + + +
 2 + + + .. [n]. hi bhikṣu tti vā vad[e]yā .. + + + +
 3 y[o] punar bhi[k]ṣuḥ ○ sāṃghike bhikṣuvi[h]. + + + +
 4 prajñaptāya śayyāya paścād āgatv[ā] madhy. +
@@ -94,13 +95,13 @@ verso
 1 so (')nyena prakkramiṣyati • etad eva pratyayaṃ .. + +
 2 nānyaṃ imaṃ ta[s]ya bhikṣusya udvādatāye pāy. + +
 3 17 || yaḥ [p](u)○nar bhikṣuḥ sāṃ[gh]. + + + +
-4 + + + [vih]āyasā sapādikāye + + + + + +
-5 + + + .[e] ..[ṃ] .e vā pīṭhe vā abhi .. + + + + + +
+4 + + + [vih]āyasā sapādikāye + + + + +
+5 + + + .[e] ..[ṃ] .e vā pīṭhe vā abhi .. + + + + +
 
 <!-- ARIRIAB XVI p. 53 -->
 64 : Plate 20
 recto
-1 + .. + + .t. kā • 18 || yaḥ + + + + + +
+1 + .. + + .t. kā • 18 || yaḥ + + + + +
 2 saprā[ṇa] .. [n]odakena tṛṇaṃ vā mṛ[tti] + + +
 3 [v]ā [siṃce]d vā [s]. ○ cāpayed vā pāy[a] .. + +
 4 mahallake bh[i]kṣuṇā vihāraṃ cchādā«pa»yamāṇ. +
@@ -219,7 +220,7 @@ verso
 2 me eṣo cchando akṛtāny etāni karmāṇi du .. .. .. .. ..
 3 karmāṇi • nā[h]a○m eteṣā karmāṇāṃ ccha + + + + +
 4 .. .i pāyattikā • 45 || yo punar bhi + + + +
-5 + + + e ehi āvusa sahitakā [gr]. + + + + + +
+5 + + + e ehi āvusa sahitakā [gr]. + + + + +
 
 Folios 72~81 are published in Karashima 2008: 72~77.
 
@@ -482,7 +483,7 @@ verso
 
 98 : Plate 45
 recto
-1 ~~[pa]dhāritam*~~ ime kho punar āyuṣmaṃto sātirekapaṃcā-
+1 [pa]~~dhāritam*~~ ime kho punar āyuṣmaṃto sātirekapaṃcā-
 2 śa śaikṣakā dharmāḥ sūtre anvardhamāse prātimokṣe udde-
 3 śam āgacchaṃti • ○ parimaṇḍalanivāsanaṃ nivā-
 4 sayitavyaṃ śikṣā karaṇīyam* <1> || parimaṇḍalaṃ cī-
@@ -546,7 +547,7 @@ verso
 (1)[1]5 : Plate 49
 recto
 1 + + + t. rāhulaṃ s[u]gataputram* varcaghaṭesmin i
-2 + ~~[dh]~~. nāpi «ti» vācāṃ atibahū me • tasmā samagrā sati-
+2 + [~~dh~~]. nāpi «ti» vācāṃ atibahū me • tasmā samagrā sati-
 3 tās sagauravā bhūtvānyamanyeṣu paricaratha dharmarā-
 4 jaṃ adhiga«mi»ṣya .. ○ acy(u)taṃ padaṃ viśokaṃ • buddho vipa-
 5 śyī upagamya pāṭal[ī] : śikhī pu[ṃ]ṇḍarī + .. m(ū)le
@@ -567,15 +568,15 @@ recto
 2 + + + .. lā mahā + + .ā .. lokāgrādhipatī ..
 3 + + (r)mākhyātāni «+ +» {•} ni + + sūtra vistareṇa kṛtaṃ saṃ-
 4 gh(e)na po[ṣ](a) + ○ ārabhadhvaṃ niṣk[ra]madhvaṃ yujyadhvaṃ b[u]-
-5 ddhaśāsane • dhunātha mṛ .. + .ai + + + + + + + +
-6 ku[ṃ]ja[r]. + .[o «hy a»]smin dharmavina .. + + + + + + + + +
+5 ddhaśāsane • dhunātha mṛ .. + .ai + + + + + + +
+6 ku[ṃ]ja[r]. + .[o «hy a»]smin dharmavina .. + + + + + + + +
 
 <!-- ARIRIAB XVI p. 85 -->
 verso
 1 .. ṣya[t]. + + .. jātis. + ///
 2 yasyā(r)th. (s)[ū](t)[r](a)m uddiṣṭaṃ ya ..
 3 lam anurakṣ[eth](a) ○ + [laṃ]vā camarī yathā • kṣ. m. bhavatu
-4 + + r.. dev. .. + .. na .. .. jinānāṃ vardhatu pūjā
+4 + + r.. dev. .. + .. na .. .. .. jinānāṃ vardhatu pūjā
 5 + + + + + .. .e [ci]ra[m*] + + .. ca [de]śitā dharmā yena ..
 6 + + + + + + + + + + + + .. .. + + + .. catvāri sutīrthe + +
 
@@ -585,7 +586,7 @@ A
 1 uddiṣṭā kho punar āyuṣmaṃto dvau dharmaś cānudharma-
 2 ś ca ○ tatrāyuṣmaṃtānāṃ pṛcchā-
 3 mi ○ kaś cātra pariśuddhā dvitī-
-4 yakaṃ pi tṛtīyakaṃ pi āyuṣmaṃtānāṃ pṛccham.
+4 yakaṃ pi tṛtīyakaṃ pi āyuṣmaṃtānāṃ pṛcchām.
 5 kaś cātra pariśuddhāḥ pariśuddhā (')trāyuṣma[ṃ] +
 B
 Blank

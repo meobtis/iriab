@@ -5,6 +5,7 @@ editor: "Noriyuki Kudo"
 edition: "ARIRIAB XII (2009), pp. 21–27"
 manuscript: "Nepalese manuscript A (MS[A], accession no. 4-20, dated saṃvat 531 = 1410/11 C.E., as described by the editor); folios 61r.3–62v.2 here; margin numbers SL = Sylvain Lévi 1932 page"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; ; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed; (61r.3) etc. = folio/line; SL153 etc. = Lévi's page in the margin"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XII (2009).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
@@ -13,14 +14,14 @@ plain: true
 
 <!-- ARIRIAB XII p. 23 -->
 SL153 (61r.3) śa(ṃ)khakṣīramuṇāla;○kundakumudaprasmarahāraprabhaiḥ
-sugrurṇṇāgurudhūpadurddinatalaiś cañcalyatākādharaiḥ |; (61r.4)
+sugruṃṇāgurudhūpadurddinatalaiś cañcalyatākādharaiḥ |; (61r.4)
 ślāghyair ddhātudharair vanandharanibhair bhayasya śaṁbhūṣi○tā
 tam vande suraṇāgayakṣamakuṭāvyāghṛṣṭapādaṃ muni(ṃ) ||
 
 jayatu saddharma ity āha bhikṣo (61r.5) śrutasomā ||
 
-asti ka(r)ma alpāyu{|}«samvarttanīyaṃ |»
-asti karmma alpāyuḥsaṃvattanīyam i«ti» | karmagati(r) yathānyāyāṃ vistareṇa
+aṣṭi ka(r)ma alpāyu{|}«samvarttanīyaṃ |»
+aṣṭi karmma alpāyuḥsaṃvattanīyam i«ti» | karmagati(r) yathānyāyāṃ vistareṇa
 vibhaktā <|>
 
 daśānuśa(ṃ)sāḥ pravakṣā ā;(61v.1)raṇyakatve |

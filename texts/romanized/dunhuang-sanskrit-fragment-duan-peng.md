@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and commentary are not reproduced. Footnote numbers removed."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## 464: 18-recto

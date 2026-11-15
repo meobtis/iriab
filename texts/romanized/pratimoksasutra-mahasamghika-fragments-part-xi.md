@@ -6,6 +6,7 @@ edition: "ARIRIAB XI (2008), pp. 71–88 (text on pp. 72–87)"
 manuscript: "Fragments of a Sanskrit Prātimokṣasūtra manuscript with a Bactrian colophon (allegedly from Bamiyan), Gilgit-Bamiyan type I, probably 6th/7th century; Plates 1–24 (the Bactrian colophon is Plate 25); includes a folio by a different scribe, probably a supplement to Folio 106 recto"
 conventions: "() restored akṣara(s); [] damaged akṣara(s); <> omitted (part of) akṣara(s) without gap in the MS.; {} superfluous akṣara(s) or a daṇḍa; ~~ ~~ erased akṣara(s); ○ a space-filler; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; «» interlinear or marginal insertion; /// the line continues beyond the fragment; (72) etc. = folio number; ← marks a correction"
 script: iast
+proofread: "second pass against page images, 2026-11-15"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Introduction, parallel passages from the Tatia edition (Cf. lines), footnotes, the Bactrian colophon and Sims-Williams's appendix are not reproduced. Transcribed from the page images (OCR used as a guide); anusvāra printed as ṃ throughout; strike-through shown as ~~ ~~."
 plain: true
@@ -27,7 +28,7 @@ verso
 
 (73) : Plate 2
 recto
-1 + + + + + .. v(a)ṃ asyād vacanīy[o] .. + + + +
+1 + + + + + .. v(a)m asyād vacanīy[o] .. + + + +
 2 + + + [h]. mā bhagavato abhyācakṣa [a] + + +
 3 + .. t[e]na aṃ○tarāyikā ceva āvusā [dh]. + +
 4 + [n]ā antarāyikā dharmā uktā bhagavatā a[la](ṃ) +
@@ -42,7 +43,7 @@ verso
 (74) : Plate 3
 recto
 1 + + + + + + + [s](a)[rg]āye yāvat traitī + +
-2 + + + + .. [h]y(a)~~yaṃ~~māno samanubhāṣaṃ. +
+2 + + + .. [h]y(a)~~ya~~māno samanubhāṣam. +
 3 + + (s)[tu](ṃ) ○ pratiniḥsare i +
 4 + .. no ce pratiniḥsare so bhikṣ[u] +
 5 + + greṇa saṃghena ukṣipitavya[m*]
@@ -51,11 +52,15 @@ verso
 2 yo punar bhikṣur jānaṃtaṃ bhikṣuḥ samagreṇa [s]. +
 3 [na] dharmato vina○yato ukṣiptaṃ apra[t]i +
 4 + + di tathākārī akṛtānudharmaṃ taṃ pā .. +
-5 + + + + + + .. .iḥsaraṃto saṃbhuṃje vā saṃ + +
+5 + + + + + .. .iḥsaraṃto saṃbhuṃje vā saṃ + +
 
 [75] : Plate 4
 recto
 1 + + (t)[t](ikā · ) [4]9 || śramaṇuddeśo py evaṃ va[d]. + +
+2 .. .. vusā bhagavato dharmaṃ deśitam. [jā] ..
+3 yathā i○me aṃtarāyik. + + + +
+4 bhagavatā [t]ā[ṃ] pratiṣevato nālam a[ṃ]tarā ..
+5 ye sau śramaṇuddeśo bhikṣuhi evam asyā
 verso
 1 d vacanīyo mā āvusā śramaṇuddeśa evaṃ vade
 2 hi mā bhagavaṃtaṃ abhyācakṣa asatā du[rgṛ](h)[ī]
@@ -99,7 +104,7 @@ recto
 4 dīyitavyaṃ nīlaṃ vā kardamaṃ vā «kāla»śāmaṃ vā tato ca bhikṣu
 5 anādāye navacīvaraṃ paribhuṃjeyā pāyattikā 51 ||
 verso
-1 yo punar bhikṣuḥ anyatra adhyārāmaṃ vā adhyāvasātham vā
+1 yo punar bhikṣuḥ anyatra adhyārāmaṃ vā adhyāvasāthaṃ vā
 2 ratanaṃ vā ratanasaṃmataṃ vā udgṛhṇe vā udgṛhṇāpaye
 3 vā pāyattikā · ○ 52 || ākāṃkṣamāṇena bhikṣuṇā
 4 addhyārāme vā addhyāvāse«the» vā ratanaṃ vā ratanasaṃmataṃ
@@ -114,8 +119,8 @@ recto
 5 māsaṃ varṣāṇāṃ ity ete ardhātikā māsāḥ paridā
 verso
 1 ghakālasamayo evaṃ glānaḥ evaṃ karmaḥ evaṃ vāto
-2 evaṃ vṛṣṭī evaṃ adhvāna evaṃ gamanasamayo aya
-3 ṃ atra samayo ○ yo punar bhikṣuḥ jānaṃ saprāṇa
+2 evaṃ vṛṣṭī evam adhvāna evaṃ gamanasamayo aya
+3 m atra samayo ○ yo punar bhikṣuḥ jānaṃ saprāṇa
 4 kaṃ udakaṃ paribhuṃjeyā pāyattikā · 54 || yo pu
 5 nar bhikṣuḥ acelakasya vā acelikāya vā pari
 
@@ -142,20 +147,20 @@ recto
 5 kā · 61 || yo punar bhikṣur bhikṣusya talaśaktikā –
 verso
 1 yaṃ āpadyeyā pāyattikā · 62 || yo punar bhikṣu
-2 r jānaṃ bhikṣusya dauṣṭhulyaṃ āpattiṃ āpannaṃ kuṃ~~[ca]~~
+2 r jānaṃ bhikṣusya dauṣṭhulyaṃ āpattim āpannaṃ kuṃ~~[ca]~~
 3 adhyācīrṇaṃ pra○ticchādayeyā mā me pare
-4 jānimsu tti vā vadyeyā iti āpatti praticchā
+4 jāniṃsu tti vā vadyeyā iti āpatti praticchā
 5 danake pāyattikā 63 || yo punar bhikṣuḥ
 
 (102) : Plate 11
 recto
 1 /// + ṣyāmīti śikṣā karaṇīyaṃ ·
 2 /// .. [n/k/t]asyāgilānasya dharmaṃ deśa
-3 /// [ś](i)kṣā karaṇīyaṃ* na niṣaṃṇo
+3 /// [ś](i)kṣā karaṇīyam* na niṣaṃṇo
 4 /// .. gilānakasya na nīcāsane
 5 /// + [ne] niṣaṃnasya na pādukārū
 verso
-1 /// + .. sya na uccaṃghike niṣaṃna
+1 /// + .. sya na uccaṃghike niṣaṃṇa
 2 /// + .. saṃmukhāveṣṭhitasya nosa
 3 /// pallasthitāye niṣaṇṇasya na
 4 /// na śastrapāṇisya nāgilā
@@ -181,7 +186,7 @@ recto
 2 pṛcchāmi kaś cātra pariśuddhā dvitīyakaṃ pi tretīya
 3 kaṃ pi āyu○ṣmaṃtānāṃ pṛcchāmi kaś cātra pari
 4 śuddhāḥ pariśuddhātrāyuṣmaṃtānāṃ yasmāt tūṣṇī e
-5 vaṃ etad dhārayāmi · ime kho punar āyuṣmaṃto
+5 vam etad dhārayāmi · ime kho punar āyuṣmaṃto
 verso
 1 saptādhikaraṇaśamathā dharmā sūtre anvardhamāsaṃ
 2 prātimokṣoddeśaṃ āgacchaṃti · ye hy utpannotpa
@@ -200,12 +205,12 @@ verso
 1 ṣmaṃtānāṃ pṛcchāmi kaś cātra pariśuddhāḥ dvetīy(a) + +
 2 tīyakaṃ pi āyuṣmaṃtānāṃ pṛcchāmi kaś cātra pa
 3 riśuddhāḥ pari○(ś)[u]ddhātrāyuṣmaṃtānāṃ yasmā
-4 t tūṣṇī evaṃ etad dhārayāmi · ime kho punar ā
+4 t tūṣṇī evam etad dhārayāmi · ime kho punar ā
 5 yuṣmaṃto d[v]au dharmau aniyatau dharmo ca anudha
 
 [10]6 : Plate 14
 recto
-1 (r)[m]. ca · sūtr. anvardha(m)[ā]se prātimokṣoddeśaṃ āga
+1 (r)[m]. ca · sūtr. anvardha(m)[ā]se prātimokṣoddeśam āga
 2 cchaṃti · dharmo nāma «yo» ubhayato vinayaḥ anu
 3 dharmo nāma yā ○ tatra pratipattiḥ uddiṣṭaṃ kho
 4 punar āyuṣma(ṃ)to pariveṇikā dharmāḥ uddi
@@ -235,7 +240,7 @@ verso
 
 108 : Plate 16
 recto
-1 anaddhyācāraṃ śikṣā karaṇīyaṃ* kṣāṃtiḥ paramaṃ
+1 anaddhyācāraṃ śikṣā karaṇīyam* kṣāṃtiḥ paramaṃ
 2 tapo {s} titikṣā nirvāṇaṃ paramaṃ vadaṃti buddhāḥ
 3 na hi pravrajitaḥ paropaghātī śramaṇo bhava
 4 ti paraṃ vihiṃ○sayaṃta iti · || ayaṃ ta
@@ -245,8 +250,8 @@ verso
 1 nirarbude bhikṣusaṃghe saṃkṣiptena prathamaṃ
 2 prātimokṣaṃ subhāṣitaṃ · anopavādī anopa
 3 ghātī prāti○mokṣe ca saṃvaro mātrajñatā ca
-4 bhaktesmiṃ prāṃtaṃ ca śayanāsanaṃ* adhicitte
-5 ca-m-āyogo etad buddhānu śāsanaṃ iti · ayaṃ
+4 bhaktesmiṃ prāṃtaṃ ca śayanāsanam* adhicitte
+5 ca-m-āyogo etad buddhānu śāsanam iti · ayaṃ
 6 tasya bhagavataḥ śikhisya tathāgatasyārhataḥ
 
 109 : Plate 17
@@ -263,7 +268,7 @@ verso
 3 kṣiptena ○ prathamaṃ prātimokṣaṃ subhā
 4 ṣitaṃ · sarvapāpasyākaraṇaṃ kuśalasyopasaṃ
 5 padā · svacittaparyodamanaṃ etad buddhāna śā
-6 sanaṃ iti · || aya[ṃ] tasya bhagavato krakusu
+6 sanam iti · || aya[ṃ] tasya bhagavato krakusu
 
 110 : Plate 18
 recto
@@ -271,29 +276,29 @@ recto
 2 cirābhisaṃbuddho nirarbude bhikṣusaṃghe saṃkṣiptena
 3 prathamaṃ prātimokṣaṃ subhāṣitaṃ · yathā hi bhra
 4 maro ○ puṣpaṃ varṇagandhaṃ aheṭhayaṃ
-5 praḍeti rasaṃ ādāya evaṃ grāme mu
+5 praḍeti rasam ādāya evaṃ grāme mu
 6 niś caret* na pareṣāṃ vilomāni na pareṣāṃ
 verso
-1 kṛtākṛtaṃ* ātmanas tu sa[m]īkṣeta kṛtāni akṛtā
+1 kṛtākṛtam* ātmanas tu sa[m]īkṣeta kṛtāni akṛtā
 2 ni ceti · ayaṃ tasya bhagavataḥ kanakamunisya ta
 3 thāgatasyārhataḥ ○ samyaksaṃbuddhasya acirābhisaṃ
 4 buddho nirarbude bhikṣusaṃghe saṃkṣiptena prathamaṃ prā
-5 timokṣaṃ subhāṣitaṃ · nāsti dhyānaṃ aprajñasya pra
+5 timokṣaṃ subhāṣitaṃ · nāsti dhyānam aprajñasya pra
 6 jñā nāsti adhyānato · yasya dhyānaṃ ca prajñā ca
 
 111 : Plate 19
 recto
-1 sa vai nirvāṇasaṃtike · tatrāy. .. .. + + + +
+1 sa vai nirvāṇasantike · tatrāy. .. .. + + + +
 2 ti iha prājñasya bhikṣuṇo · indriyair gu
 3 pti saṃtuṣṭi[ḥ] ○ prātimokṣe ca saṃvaro · mi
-4 traṃ bhajate kalyāṇaṃ śuddhājīvaṃ ataṃtritaḥ pra
+4 traṃ bhajate kalyāṇaṃ śuddhājīvam ataṃtritaḥ pra
 5 tisaṃstaravartī ca ācārakuśalo bhavet* ta
 6 + + [p](r)āmodyabahulo bhikṣuḥ nirvāṇasyai
 verso
 1 + + (n)t(i)k. iti · || ayaṃ tasya bhagavato kāśyapa
 2 sya tathāgatasyārhataḥ samyaksaṃbuddhasya aci
 3 rābhisaṃbuddho [n]i○rarbuddhe bhikṣusaṃghe saṃkṣipte
-4 na prathamaṃ prā○timokṣaṃ subhāṣitaṃ*
+4 na prathamaṃ prā○timokṣaṃ subhāṣitam*
 5 cakṣūṇāṃ saṃvaro sādhu sādhuḥ śrotreṇa saṃ
 6 varo ghrāṇena saṃ[va]r(a)[ḥ] + +
 
@@ -308,7 +313,7 @@ recto
 verso
 1 [bh](i)[k]ṣus(aṃ)[gh](e) sa(ṃ)kṣ(i)pt(e)na prathamaṃ prātimokṣa(ṃ) subhā +
 2 taṃ · 8 || kṣāntī anopavāde abhicittaṃ ca akara
-3 ṇaṃ ca · prāpa[dya] bhramaro ca nāsti dhyānaṃ cakṣuṣā
+3 ṇaṃ ca · prāpa[ḍya] bhramaro ca nāsti dhyānaṃ cakṣuṣā
 4 cāpi saṃvaro · ○ etāni prātimokṣaṇī
 5 saṃbuddhānāṃ ca śrīmatāṃ kīrtitāny aprameyā
 6 ṇi śarīrāntimadhāriṇāṃ* kṣāntivādī bha
@@ -324,29 +329,29 @@ recto
 verso
 1 śikṣagauravābhiratāḥ śi[kṣ](ā)yāṃ tīvracchandā ś[ik]ṣ(ā)
 2 kāmā vimuc[y]aṃti · anumātravadyadarśī yathā
-3 pi camaraṃ [na mu](ṃ)cati bālaṃ* abhimaraṇaṃ ā
-4 gamenti karonti bāleṣv anurakṣāṃ* evaṃ ji
+3 pi camaraṃ [na mu](ṃ)cati bālam* abhimaraṇaṃ ā
+4 gamenti karonti bāleṣv anurakṣām* evaṃ ji
 5 [na]śāsanakarāḥ anuśikṣaṃti divā ca rātrau ca ·
 
 114 : Plate 22
 recto
-1 .. [n/pi] maraṇaṃ āgame[n]ti karonti śikṣāya anurakṣ. ḥ
+1 .. [n/pi] maraṇam āgame[n]ti karonti śikṣāya anurakṣ. ḥ
 2 yācata keci vimuktā ye mucyaṃti ye «ca» vimokṣyaṃti
 3 śīlaṃ pratiṣṭhahitvā etaṃ dvāraṃ vimokṣasya · śīlaṃ
-4 pratiṣṭhahitv(ā) ○ [s]ro[t]āpattiphalaṃ taṃ eva sakṛdā
+4 pratiṣṭhahitv(ā) ○ [s]ro[t]āpattiphalaṃ tam eva sakṛdā
 5 gāmi atha vā ca anāgāmī tad eva traividyatāṃ
-6 prāptaṃ* prathamaṃ phalaṃ dvitīyaṃ na durla[bh]o + +
+6 prāptam* prathamaṃ phalaṃ dvitīyaṃ na durla[bh]o + +
 verso
 1 [t]. .. śu[d]dh. .. m. nā tritīyaṃ cāpi caturthaṃ labhati ś. ..
 2 [gu]rubhikṣuḥ ye cāpi cchidrakārī bhavaṃti śikṣāy(a)
 3 khaṇḍacaritrā○ni niḥsṛtā bhavaṃti imāya ā
 4 dāya prajñāya · smara«tha» elapatranāgaṃ kokālika
 5 + .. devadattaṃ ca · (śi)kṣāya khaṇḍayitvā virāgi
-6 + + .. .. mahānirayaṃ* śikṣāgurūṇa a ..ṃ
+6 + + .. .. mahānirayam* śikṣāgurūṇa a ..ṃ
 
 (1)[1]5 : Plate 23
 recto
-1 + + + t. rāhulaṃ s[u]gataputraṃ* varcaghaṭesmin i
+1 + + + t. rāhulaṃ s[u]gataputram* varcaghaṭesmin i
 2 + [~~dh~~]. nāpi «ti» vācāṃ atibahū me · tasmā samagrā sati
 3 tās sagauravā bhūtvānyamanyeṣu paricaratha dharmarā
 4 jaṃ adhiga«mi»sya .. ○ acy(u)taṃ padaṃ viśokaṃ · buddho vipa
@@ -356,7 +361,7 @@ verso
 1 .[r]. k. su .. + hmaṇo buddho + ///
 2 nyagrodhamūle puna kāśya[p]. ///
 3 saptamo muni[r ma]○hāmu[n](i)ḥ śākyamuniḥ «sa» gautamo ·
-4 sukhaṃ buddhānaṃ utpādaḥ sukhaṃ dharmasya deśanā sukhaṃ
+4 sukhaṃ buddhānam utpādaḥ sukhaṃ dharmasya deśanā sukhaṃ
 5 (saṃ)ghas(y)a sāmagrī samagrāṇāṃ tapaḥ sukhaṃ etā ..
 6 + + + + [n]irdiṣṭaṃ pu[r](u)ṣadamyasārathinā · yatra [s].
 
@@ -364,16 +369,16 @@ verso
 recto
 1 + + + [t]ā sikṣaṃ .. + + + ///
 2 + + + .. lā mahā + + ///
-3 + + ṃ ākhyātāni · ni + + ///
+3 + + m ākhyātāni · ni + + ///
 4 gh(e)na po[ṣ](a) + ○ āra + ///
 5 ddhaśāsane · dhunātha mṛ + ///
 6 ku[ṃ]ja .. + .[o «hy a»]smin dharmavina .. ///
 verso
 1 .. ṣya[t]. + + .. jātis. + ///
-2 yasyā(r)th. (s)[ū](t)[r](a)ṃ uddiṣṭaṃ ya +
-3 laṃ anurakṣa[th](a) ○ [laṃ]vā ca ..
+2 yasyā(r)th. (s)[ū](t)[r](a)m uddiṣṭaṃ ya +
+3 lam anurakṣa[th](a) ○ [laṃ]vā ca ..
 4 + + r.. dev. .. .. .. na .. .. + ///
-5 + + + + + .. .e [ci]ra[ṃ*] + + ///
+5 + + + + + + .. .e [ci]ra[m*] + + ///
 6 + + + + + + + .. .. .. + + + + ///
 
 A folio written by a different scribe (a supplement to Folio 106 recto?) : Plate 24
@@ -381,7 +386,7 @@ A
 1 /// ṣmaṃto dvau dharmaś cānudharma
 2 /// (○) tatrāyuṣmaṃtānāṃ pṛcchā
 3 /// (○) kaś cātra pariśuddhā dviti
-4 /// [k]aṃ pi āyuṣmaṃtānāṃ pṛcchāṃ[y a]
+4 /// [k]aṃ pi āyuṣmaṃtānāṃ pṛcchām[y a]
 5 /// .āḥ pariśuddhātrāyuṣma[ṃ] +
 B
 missing

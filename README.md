@@ -11,6 +11,8 @@ the pages. Introductions, translations, notes and apparatus are not reproduced. 
 Volumes XVIII (2015) onward and the StPSF volume have a text layer and were converted from it; volumes 1–XVII are image
 scans, transcribed from the page images. Transcriptions of damaged manuscripts use editorial signs (`*` virāma, `[ ]`,
 `+`, `..`, `◯`), so the files are marked `plain: true`: show them as printed, without interpreting Markdown.
-Serial editions are in one file per instalment (`-part-<volume>`).
+The transcriptions of the scanned volumes had a second pass against the page images (files marked `proofread`); each
+correction is logged in `errata/<file>.tsv`. Some readings, chiefly ṃ against m and the number of `+` or `..` in
+lacunae, remain hard to settle at scan quality. Serial editions are in one file per instalment (`-part-<volume>`).
 
 See [CATALOG.md](CATALOG.md) for the list.

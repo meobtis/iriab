@@ -5,6 +5,7 @@ editor: "Saerji"
 edition: "ARIRIAB XIV (2011), pp. 35–57"
 manuscript: "Continuation of the edition of further Ratnaketuparivarta fragments in Upright Gupta script (see ARIRIAB XIII); this instalment edits fragments 3, 4, 5 (folio 40), 6+7, 8, 9, 10 and 11, each recto and verso (fragment 4 recto and fragment 11 verso with lines labelled w–z and v–z), together with the Tibetan and Chinese versions and the Kurumiya parallels; only the Sanskrit transliteration of the fragments is given here"
 conventions: "() restorations in a gap; [] damaged akṣara(s); <> omission of (part of) an akṣara without gap in the ms; <<>> interlinear insertion; {} superfluous (part of) akṣara; + one destroyed akṣara; ... indefinite number of lost akṣaras; .. one illegible akṣara; . illegible part of an akṣara; /// beginning or end of a fragment when broken; * virāma; ○ string hole. Punctuation (ms., ed., rec. alike): - ; • ; : ; ‖. In fragments 6+7 two fragments are printed side by side in each line, the second after a second ///"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XIV (2011).pdf"
 omitted: "The Sanskrit parallels (Kurumiya's edition), the Tibetan and Chinese versions, the Tibetan textual notes, the editor's footnotes (including their superscript reference numbers in the text), the acknowledgement and the list of abbreviations are not reproduced. Earlier instalments: ARIRIAB XI and XIII."
@@ -23,7 +24,7 @@ recto
 7. /// + + + hi ca me cetayitebhiḥ yāva alam ehi ca me saṃjñakṛtebhiḥ yāva alam ehi ca
 8. /// + .. ritebhiḥ āgato hi ca me saṃsaritebhiḥ anta karomy aha saṃsari[tā]nāṃm* 5 ‖ tadyathā :
 9. /// raja jaha • śamyathā • śamyathā • śamyatha • gaganavama svāha ‖ dhā[v]amāna gītasvareṇa
-10. /// māraputrāṇāṃ ime gāthā ime mantrapadā bhāṣiṃsuḥ te paṃcāśa mārakumārakāḥ pa
+10. /// māraputrāṇāṃ ime gātha ime mantrapadā bhāṣiṃsuḥ te paṃcāśa mārakumārakāḥ pa
 
 verso
 1. /// [m] āhuḥ ‖ ṛddhyāta-pāramigā[tha] sugatasya putrāḥ saṃsāri saṃsaranadoṣa ime ca
@@ -43,13 +44,13 @@ recto
 - w /// + + + + + + + + + .y. ka(ṃ)pitu 1 ā(ś)v. .. ///
 - x /// ha(ṃ) tyaji sarvval[o]kaṃ 2 mayā atīte kṛtaduṣka ///
 - y /// yā ca tyakta ratha aśvahastivibhūṣaṇā ā[bh]. ///
-- z /// putradhītarā īśvaryarājya tyaji bodhikāraṇaḥ ///
+- z /// putradhītarā iśvaryarājya tyaji bodhikāraṇaḥ ///
 
 verso
 1. /// + ca carmalohita[prā] svajīvitaṃ tyakta hitāya .. ///
 2. /// + vita kṛtaṃ mayā duṣkara dharmaheto ko śakya [kṣ]i ///
 3. /// .. to pi na (')bhūṣi k[r]odha{ṃ}ḥ kaḥ śakya mahyaś ca vadhā ///
-4. /// + + + + + + + + + + ya jīvitaṃ 9 .i .. + ///
+4. /// + + + + + + + + + ya jīvitaṃ 9 .i .. + ///
 5. /// + + + + + + + + + + + + .. + + + + ///
 
 ## Fragment 5
@@ -97,7 +98,7 @@ verso
 3. /// (sa)rvvamāraviṣayabalapramarda[n]. + /// /// .. sarvvabalavaiśāradyabuddhaviṣay. + + + ///
 4. /// kuśalapakṣavivṛddhiḥ ativīrya a + /// /// .. kārī ○ sarvvaśatruparapravādinigṛ .. + + ///
 5. /// (ka)[l]ikalahabandhanavigrahavivā + /// /// a○nāvṛṣṭa akālaśītoṣṇa .. + + ///
-6. /// + ā varjanakārī sarvvakṣatriya .. + /// /// varja○nārakṣaṇakārī sarvvac(a)[tu] + + ///
+6. /// + ā varjanakārī sarvvakṣatriya .. + /// /// varja○nārakṣanākārī sarvvac(a)[tu] + + ///
 7. /// + + + + [k]ārī kudṛṣṭipraśa[mana] + /// /// [kā]rī sarvvagṛhagrāmanigamanagararāṣ[ṭ]r[a] + + ///
 8. /// + + + + + + + .. sarvvasas[ya] + /// /// + phaladhānyoṣadhasampadyanākārī sarvva .. + ///
 9. /// + + + + + + + + + + + + + + /// /// (v)[ī]ryakāntapra[t]i(bh)[ā]navardhanākārī sarvva .. .. ///

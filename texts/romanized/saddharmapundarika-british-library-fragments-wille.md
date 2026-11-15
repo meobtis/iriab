@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VII (2004) [rev.4Aug2010].pdf"
 omitted: "Introduction, parallels, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## 1) IOL Khot 25/5
@@ -84,18 +85,18 @@ verso
 recto  
 1 <i>vā a[haṃ yu]</i> + .. .. [t]. sthā[n]. p[ratibhūr ahaṃ vo] .. .. .. .. .. .. .. .. [yā]nā[ni yadi] bhiy[u]jya .. + + + +  
 2 <i>[n n]i .āpa[n](ah)[e]</i> + [r evaṃ ce] .āṃ .. .. .. [yāmi e] .. .. .. ..ḥ [s]atvā [trī]ṇi yā[nā]ni āryāṇi [c](ā) + + + + +  
-3 <i>mahā[r]ā</i> .. .y. + [sama] .ā[g]. ◯ tāni cā(k)[ṛpa] .. (n)[i] .. [tebhir bhavaṃtaḥ] satvā tṛbhir yānaiḥ .ī .. + + + + + +  
-4 <i>tha pa .. .. [r].</i> y[iṣya] + + ndr[i] .. [ba] .. [bodhya]ṃga[dhyāna]v[i]m[o]kṣasa[mā]dhi-samāpa[ttibh](i)ś ca .. + + + + + + +  
+3 <i>mahā[r]ā</i> .. .y. + [sama] .ā[g]. ◯ tāni cā(k)[ṛpa] .. (n)[i] .. [tebhir bhavaṃtaḥ] satvā tṛbhir yānaiḥ .ī .. + + + + +  
+4 <i>tha pa .. .. [r].</i> y[iṣya] + + ndr[i] .. [ba] .. [bodhya]ṃga[dhyāna]v[i]m[o]kṣasa[mā]dhi-samāpa[ttibh](i)ś ca .. + + + + + +  
 5 <i>nubha .. .y. ..</i> [mahā] .. .. yu[ṣm]e .. .. [sau]ma<na>syena [sa]manvāgatā bhavi[ṣya]tha tatra śāradva[tī] + + + +  
 6 <i>[tv]āḥ .. .i</i> + + + .. .. .. .i .. .. (th)[ā]gatasya loka[pitus]ya bhāṣitam abhiśraddadhāsyaṃti śra .. + + + +  
 
 verso  
-1 + + + + + + + + + + + + + + + + .. tatra kecit satvā paraghoṣa[śr]avādhimuktā ātmaparani[rv](ā) + + + + +  
+1 + + + + + + + + + + + + + + .. tatra kecit satvā paraghoṣa[śr]avādhimuktā ātmaparani[rv](ā) + + + + +  
 2 + + + + + + + + + + + + .. .. .. prati[ve]dhārthaṃ pratyātmi[k]aṃ parin[i]rvāṇam iti kṛtvā .. + + + + +  
-3 + + + + + + + + ◯ [te u]cyaṃt[i śr]āvakayānam ākāṃkṣamāṇāḥ śrāvakayānī[y]. + + + + +  
+3 + + + + + + + ◯ [te u]cyaṃt[i śr]āvakayānam ākāṃkṣamāṇāḥ śrāvakayānī[y]. + + + + +  
 4 + + + + + + + + + + ◯ .. [ma tata ā]dīptād agārād anyatare bāladārakā pa[ś]. + + + + +  
-5 + + + + + + + + + + + + + + .. rāṇi ca sa[tvān]y a[n]āc[ā]rya[k]a<ṃ> jñānam ākāṃkṣamāṇāḥ + + + + +  
-6 + + + + + + + + + + + + + (r)i .. .. .. + + [he] .. .. [t]yayāvabodhārtha<ṃ> tathāgata[sya] + + + + +  
+5 + + + + + + + + + + + + + .. rāṇi ca sa[tvān]y a[n]āc[ā]rya[k]a<ṃ> jñānam ākāṃkṣamāṇāḥ + + + + +  
+6 + + + + + + + + + + + + (r)i .. .. .. + + [he] .. .. [t]yayāvabodhārtha<ṃ> tathāgata[sya] + + + + +  
 
 ## 7) Khad.044 [Or.8212.1697(A); early Turkestan Brāhmī script]
 
@@ -105,7 +106,7 @@ recto
 3 /// .. tvā tasyāṃ vel(ā) ///  
 4 /// + [n]. gaṅgānadīvā[l]. ///  
 5 /// .. rhān samyaksaṃbu ///  
-6 /// [m]y(a)[kṣaṃ]buddhasya aśī .. ///  
+6 /// [m]y(a)[ksaṃ]buddhasya aśī .. ///  
 
 verso  
 1 /// kakoṭinayutaśatasa[h]. ///  
@@ -158,4 +159,4 @@ z /// .. bhāṣat[i] nityakālam* na cāpi [saṃ] ///
 verso  
 1 /// .. te artha niruktayaś ca yathā ca taṃ .. ///  
 2 /// [la]m asaṃtrasaṃnto pariṣāya mad[dhy]e 8 .. ///  
-3 /// .. .. .[o] .i + + + + .. + + + + + + + ///  
+3 /// .. .. .[o] .i + + + + .. + + + + + + ///  

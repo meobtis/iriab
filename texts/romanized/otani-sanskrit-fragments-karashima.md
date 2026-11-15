@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes, apparatus and parallel passages are not reproduced. Transcribed from the page images (scanned PDF); the number of + marks in damaged lines is approximate."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## 1) Suvarṇaprabhāsottamasūtra: No. 622a (P.4a3) at Ryukoku University
@@ -18,15 +19,15 @@ plain: true
 Nob. 24.17~26.11 (III vs. 16~24)
 
 1 /// tāni ca bhave .. ///
-  Lü. Recto 1: + + + + + + + + + + + [ma]ntu duḥkhāḥ .. + + + + + + + [ṇa] .. + + + + + + + + + + + + + + + ///
+  Lü. Recto 1: + + + + + + + + + + + [ma]ntu duḥkhāḥ .. + + + + + + [ṇa] .. + + + + + + + + + + + + + + + + ///
 2 /// + ta sarvvaṃ deśa[y]i + ///
-  Lü. Recto 2: + + + + + + + + + + + + + + + + + yaṃ ca me pā + + + + .. .. .. .[ṛ] + + + + + + + + + + + + + + ///
+  Lü. Recto 2: + + + + + + + + + + + + + + + yaṃ ca me pā + + + + .. .. .. .[ṛ] + + + + + + + + + + + + + + ///
 3 /// + + tamanyena [y]. ///
-  Lü. Recto 3: jānantā yas tu p(ā)[p](aṃ) (k)ṛ + + + + [ś](v)aryaṃmadamatte + + + + + .. .. .. + + + + + + + + + + + + + + + + + ///
+  Lü. Recto 3: jānantā yas tu p(ā)[p](aṃ) (k)ṛ + + + + [ś](v)aryaṃmadamatte + + + + .. .. + + + + + + + + + + + + + + ///
 4 /// + + + .[ā] .. kṛtaṃ ma ///
-  Lü. Recto 4: vyākulac[e] .. sā [ · ] duści + + + + .. .. .. [t]ena + + + + .[ā] + + + + .. + + + + + + .[tu] + + + + + + + + ///
+  Lü. Recto 4: vyākulac[e] .. sā [ · ] duści + + + + .. .. .. .. [t]ena + + + + .[ā] + + + + .. + + + + + .[tu] + + + + + + + ///
 5 /// + + + + k. taṃ ma ///
-  Lü. Recto 5: anāryajanasaṃsargai [ī] + + + + + + + ○ + + .. .. [ṭh]ya[dā]ridra[do]ṣ. .. + .. s tu pāpa + + + + + + + ///
+  Lü. Recto 5: anāryajanasaṃsargai [ī] + + + + + + ○ + + .. .. [ṭh]ya[dā]ridra[do]ṣ. .. + .. s tu pāpa + + + + + + ///
 6 ///
 7 ///
 8 ///
@@ -43,15 +44,15 @@ Nob. 28.8~30.6 (III vss. 36~42); 33.4 (III vs. 57/58 b)
 4 ///
 5 ///
 6 /// + + + + .. kame ///
-  Lü. Verso 6: da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + + ///
+  Lü. Verso 6: da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + ///
 7 /// + + + + sreṣu [k]ṛ ///
-  Lü. Verso 7: d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + + ///
+  Lü. Verso 7: d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + ///
 8 /// + [r]. tnākarai padai + ///
-  Lü. Verso 8: s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + + ///
+  Lü. Verso 8: s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + ///
 9 /// [y]. balabodhya .. ///
-  Lü. Verso 9: d(dh). g[u] .. + + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + ///
+  Lü. Verso 9: d(dh). g[u] .. + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + + ///
 10 /// janmasakaṭai viv[i] ///
-  Lü. Verso 10: + + + + + + + + + + + + + [p]ratideśayā[m](i) + + + + + .. .. + + + + + + + + + + + + + + + + ///
+  Lü. Verso 10: + + + + + + + + + + + + + [p]ratideśayā[m](i) + + + + + .. .. + + + + + + + + + + + + + + + + + + + ///
 
 ## 2) Suvarṇaprabhāsottamasūtra: No. 624a (P.18d7) at Ryukoku University
 
@@ -75,7 +76,7 @@ Nob. 87.7~88.9
 ### Verso
 
 Nob. 92.4~12
-6 /// + + .. .. + + + + + + + + + ///
+6 /// + + .. .. + + + + + + + + ///
 7 /// + + jñ(apt)[o bh](a)[viṣ](ya) .. + + + ///
   Lü. Verso* 7: ucyapragrahīto nānālaṃ .. + + + ///
 8 /// .. .[i] ..ā + .. sya manuṣya + ///
@@ -91,7 +92,7 @@ Nob. 92.4~12
 
 KN. 365.1~366.1
 
-(1) /// + + + .. .. + + + + + + + + + ///
+(1) /// + + + .. .. + + + + + + + + ///
 (2) /// + + [m] upare ca d[e]vā [b]rahm[ā] + + ///
 (3) /// + [ī]dṛśa tasyā bhoti yo bodhi[s]. ///
 (4) /// + ye śrāvak[ā]h̲ .. [nt]i jinasya pu(t)[r](ā) ///
@@ -103,13 +104,13 @@ KN. 365.1~366.1
 
 KN. 367.11~368.3
 
-(1) /// .. .. .. + + + + + + + + + ///
+(1) /// .. .. .. + + + + + + + + ///
 (2) /// .. ya[kṣ]. + + + + + + + + ///
 (3) /// mā bhaviṣyanti [r]ājā pi rājapu ///
 (4) /// .ā darśanakā .. [bh]aviṣyanti sa .. ///
 (5) /// .. hapa[ta] .. naigamajāna .. ///
 (6) /// (buddh)āpi bhagavantā ta[sya] darśa + + ///
-(7) /// + + .. .. + + + + + + + + + ///
+(7) /// + + .. .. + + + + + + + + ///
 
 ## 4) Āryaśrīmahādevīvyākaraṇa: now in the Lüshun Museum?
 
@@ -120,16 +121,16 @@ KN. 367.11~368.3
 2' /// <<dhi[sa]tvena ma(hāsatv)ena >>
 3 + + + + + + + + + + + + + + ca bodhisatvena ma(hāsatve)na ·
 3' /// << .. na ca b[o]dhisatve(na mahā)satvena>>
-4 + + + + + + + + + + + + + + + + + na · Vajrāpā(ṇinā ca) bodhisa
+4 + + + + + + + + + + + + + + + + na · Vajrāpā(ṇinā ca) bodhisa
 5 + + + + + + + + + + + + + + + + + + tvena mahāsatvena · evaṃ Sa
 6 + + + + + + + + + + + + + + + + + satvena · Sarvapuṇyalakṣaṇa
 7 + + + + + + + + + + + + + + · Candrasūryatrailokyadhāriṇā ca
 8 + + + + + + + + + + + + tīrthamaṃgaladhāriṇā ca bodhisatve
-9 + + + + + + + + + + + + + (m)ārabhūtena bo(dh)i(satvena) mahā
-10 + + + + + + + + + + + + + [sa]tvair mahāsa(t)[vai](ḥ atha khalv āry)Âva
-11 + + + + + + + + + + + + + (tv)[o] yena bha[g](avāṃs te)[na] (')pasaṃ
-12 + + + + + + + + + + + + + + + + (ndy)[âi]kāṃte nyaṣīda Śrīr api ca
-13 + + + + + + + + + + + + + + + + + + .. [pa]saṃkram[y]a [bha]
+9 + + + + + + + + + + + + (m)ārabhūtena bo(dh)i(satvena) mahā
+10 + + + + + + + + + + + + [sa]tvair mahāsa(t)[vai](ḥ atha khalv āry)Âva
+11 + + + + + + + + + + + + (tv)[o] yena bha[g](avāṃs te)[na] (')pasaṃ
+12 + + + + + + + + + + + + + + + (ndy)[âi]kāṃte nyaṣīda Śrīr api ca
+13 + + + + + + + + + + + + + + + + + .. [pa]saṃkram[y]a [bha]
 
 ## 5) Anantamukhanirhāradhāraṇī: now in the Lüshun Museum?
 

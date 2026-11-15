@@ -9,11 +9,12 @@ script: iast
 source_pdf: "Vol. XV (2012).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XV p. 105 -->
-SL161.5 (68v.1) yathā ca Bhagavān* dharmaprītyarthaṃ Nandakasya bhikṣādharmaśramaṇīyopasaṃkrāntaḥ |
-yathā c○pasthāpakasūtre uktaṃ |
+SL161.5 (68v.1) yathā ca Bhagavān* dharmaprītyarthaṃ Nandakasya bhikṣādharmasramaṇīyopasaṃkrāntaḥ |
+yathā cÔpasthāpakasūtre uktaṃ |
 
 <!-- ARIRIAB XV p. 106 -->
 "paryeṣetha (68v.2) bhikṣavaḥ | upasthāpayati dharmañ ca me dhārayi○kṣati | sūtraṃ geyaṃ vyākaraṇaṃ itivṛttaṃ gāthodānaṃ <|> evan navāṅgaśāsanaṃ yo mama dhāra(68v.3)yati tam mārgatha | na mātāpitṛsaṃbhava{ta}sya śa○rīrasya {|} upasthākaṃ mārgayati <<|
@@ -34,31 +35,31 @@ yathā ca Mahādevasūtre uktaṃ |
 
 <!-- ARIRIAB XV p. 108 -->
 evaṃ sarvasūtraṃ vaktavya |
-bhikṣuṇīnāṃ Agra<tā>sūtre (70r.2) uktaṃ <|>
+bhikṣuṇīnām Agra<tā>sūtre (70r.2) uktam <|>
 evam upāsakānām upāsikānām Agratāsūtre; ○ uktaṃ |
 
-tathā Catuṣparṣadasūtraṃ <|>
+tathā Catusparṣadasūtraṃ <|>
 
 <!-- ARIRIAB XV p. 110 -->
-SL162 "bhikṣavaḥ | vyakto vinītaḥ | <viśāradaḥ> bahuśrutaḥ | dharmakathikaḥ | dharmārthaprati(70r.3)pannaḥ saṃgha<ṃ> śobhayati <|> bhikṣuṇī upāśakaḥ | upā○sikā bhikṣavaḥ | vyaktā vinītā viśāradā bahuśrutā dhārmakathā dharmmānudharmapratipannā saṃ(70r.4)gham śo<<bha>>yati |"
+SL162 "bhikṣavaḥ | vyakto vinītaḥ | <viśāradaḥ> bahuśrutaḥ | dharmakathikaḥ | dharmārthaprati(70r.3)pannaḥ saṃgha<ṃ> śobhayati <|> bhikṣuṇī upāśakaḥ | upā○sikā bhikṣavaḥ | vyaktā vinītā viśāradā bahuśrutā dhārmakathā dharmmānudharmapratipannā saṃ(70r.4)ghaṃ śo<<bha>>yati |"
 tad api sūtraṃ vaktavyaṃ |
 
 SL162.5 api ca | eka○pudgale (')pi tāvac ca āsmākaṃ vītarāga aprameya {|} dakṣiṇa <|>
 yathā uktaṃ Ugrasūtre |
 
 <!-- ARIRIAB XV p. 111 -->
-pasya Ugra (70r.5) bhikṣu cīvareṇa prāvṛtena apramāṇaṃ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ |
+pasya Ugra (70r.5) bhikṣu cīvareṇa prāvṛtena apramāṇaṁ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ |
 tathā pi(70v.1)ṇḍapāta{{sya}}śayanāsanaglānapratyayabhaiṣajya paribhukt<v>ā apramāṇaṃ samādhim upasaṃpadya viharati |
-tadyathā | Ugra <gṛha>pate sāṃ<bahulā> mahānadya {|} ekībhāvaṃ gacchaṃti
+tadyathā | Ugra <gṛha>pate sām<bahulā> mahānadya {|} ekībhāvam gacchamti
 
 <!-- ARIRIAB XV p. 112 -->
-<|> na śakyaṃ tad udakaṃ (70v.2) parisaṃkhyetuṃ |
-SL162.12 atha ca punar aprameyo 'saṃkhyeyo ma○hān udakaskandha iti saṃkhyā gacchanti |
-katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī <|> (70v.3) na śakyaṃ tadudakaṃ parisaṃkhyātuṃ |
+<|> na sakyaṃ tad udakaṃ (70v.2) parisaṃkhyetuṃ |
+SL162.12 atha ca punar aprameyo 'saṁkhyeyo ma○hān udakaskandha iti saṁkhyā gacchanti |
+katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī <|> (70v.3) na śakyaṃ tadadukam parisaṃkhyātuṃ |
 atha ca punar apra○meyo 'saṃkhyeyo mahān udakaskandhaḥ sakhyāṃ gacchati |
-evam eva Ugra pasya bhikṣuś cīvaraṃ paribhu(70v.4)jann apramāṇaṃ samādhim upasaṃpadya viharati |
-evaṃ pi○ṇḍapātaśayanāsanaglānabhaiṣajyaṃ paribhujann apramāṇaṃ samādhim upasa(ṃ)padya viharati | apramāṇa(70v.5)s tasya puṇyasya puṇyābhiṣyandasya kuśalābhiṣyandasya sukhasyāhāraḥ |
-evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattaṃ aprameyaphalaṃ bhavati | tathā ārāmadāna(71r.1)vihāradānāni |
+evam eva Ugra pasya bhikṣuś cīvaram paribhu(70v.4)jann apramāṇaṃ samādhim upasaṃpadya viharati |
+evam pi○ṇḍapātaśayanāsanaglānabhaiṣajyaṃ paribhujann apramāṇaṁ samādhim upasa(ṃ)padya viharati | apramāṇa(70v.5)s tasya puṇyasya puṇyābhisyandasya kuśalābhisyandasya sukhasyāhāraḥ |
+evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattam aprameyaphalaṃ bhavati | tathā ārāmadāna(71r.1)vihāradānāni |
 
 <!-- ARIRIAB XV p. 113 -->
 SL163 Velāmasūtre | Dakṣiṇāsūtre vistaraḥ pratyavagantavyaḥ |

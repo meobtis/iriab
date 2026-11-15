@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes, variant readings and apparatus are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## Transliteration
@@ -31,7 +32,7 @@ plain: true
 4 /// .[i]kāmayā 1 40 ye a[ś]vagarbhasya ka[r]i[ns]u s[t]ūpān karketa .[ān m]u[k]ti[m]a
 5 /// .. nīle • te sarvi bodhāya[-m-a]bhūṣi lābhina • 42 ye [c]āpi śailebhi karinsu
 6 /// + ye devadārus[y]a kari[ns]u s[t]ūpān ye dā[rusa]ṃ[gh]ā[tama]yāś ca kecit* 3 40 i
-7 /// + + .[e]ṇa ku[r]vinsu [j]ina[s]ya stūpaṃ .. {{ uddaśyā • pāṃsusya ca •}}
+7 /// + + .[eṇ]a ku[r]vinsu [j]ina[s]ya stūpaṃ .. {{ uddaśyā • pāṃsusya ca •}}
 
 ## Restoration
 

@@ -6,6 +6,7 @@ edition: "ARIRIAB XI (2008), pp. 31–35 (text on pp. 31 and 33)"
 manuscript: "Pedestal of a Bodhisatva (Cakravartin Buddha type) from Mathurā, two lines, Kuṣāṇa period (photographs from Isao Kurita); and the pedestal inscription of a Bodhisatva excavated at Saheth-Maheth (Śrāvastī), three lines, re-read from published photographs"
 conventions: "( ) as printed (resolved/uncertain akṣara); [ ] damaged; + lost akṣara; ] or [ at line edge = break; text is printed in italics"
 script: iast
+proofread: "second pass against page images, 2026-11-15"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, discussion, notes, and D. R. Sahni's earlier reading are not reproduced."
 plain: true
@@ -29,7 +30,7 @@ sarvasatvānām [hitāya
 asārakā ca bhogānāṃ
 sarāma + yakuśala
 
-mātāpitrau purask[ṛ]ca
+mātāpitrau puraskṛca
 + + +] tha vicakṣaṇaṃ
 + + +] jīvitasya ca
 cayakuśalamacīni

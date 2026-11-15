@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010].pdf"
 omitted: "Introduction, identifications (the 'Cf.' notes giving parallels), footnotes, bibliography and the index are not reproduced. Entries for which Wille gives no transliteration (nos. 1, 3, 15, 21, 35–67, 73–75, 78) are only noted."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 ## 1. Manuscript remains from the northern Silk Road
@@ -290,19 +291,19 @@ c /// .. .. ///
 
 recto
 1 /// + .. <i>paṇḍit[o]</i> + + + + + + + + + + + + + + + [13] vaṇ[i]g vā ///
-2 /// + .. <i>ni pariva</i> .. + + + + + + + + + + + + .. d dhārayet pā[ṇ]. ///
-3 /// ○ <i>15 su[k].</i> + + + + + + + + + + + + [t]. .. ca • yad v[ai] .i ///
-4 /// ○ <i>nā sādhu sā[dhu]</i> + + + + + + + + + + + + + [s]u[ka]raṃ pāpam ā ///
-5 /// + <i>pacyate</i> • yadā .. + + + + + + + + + + .. [c]ch(a)ti [1]8 pāpo ///
-6 /// <i>.[āp](a)m atha pāpāni</i> .. + + + + + + + + + + + + + + + .. .. + + ///
+2 /// + .. <i>ni pariva</i> .. + + + + + + + + + + + .. d dhārayet pā[ṇ]. ///
+3 /// ○ <i>15 su[k].</i> + + + + + + + + + + + [t]. .. ca • yad v[ai] .i ///
+4 /// ○ <i>nā sādhu sā[dhu]</i> + + + + + + + + + + + + [s]u[ka]raṃ pāpam ā ///
+5 /// + <i>pacyate</i> • yadā .. + + + + + + + + + .. [c]ch(a)ti [1]8 pāpo ///
+6 /// <i>.[āp](a)m atha pāpāni</i> .. + + + + + + + + + + + + + .. .. + + ///
 
 verso
-1 /// <i>.āc cet puruṣaḥ pā[p].</i> + + + + + + + + + + + + + [nd]. .. + .. .u ///
-2 /// <i>[n]aṃ punaḥ punaḥ</i> .. + + + + + + + + + + + + .[y]. saṃcayaḥ 22 .. ///
-3 /// ○ <i>kurvataḥ p[u]</i> + + + + + + + + + + + + + [lpa]m api kṛta[ṃ] pā .. ///
+1 /// <i>.āc cet puruṣaḥ pā[p].</i> + + + + + + + + + + + + [nd]. .. + .. .u ///
+2 /// <i>[n]aṃ punaḥ punaḥ</i> .. + + + + + + + + + + + .[y]. saṃcayaḥ 22 .. ///
+3 /// ○ <i>kurvataḥ p[u]</i> + + + + + + + + + + + + [lpa]m api kṛta[ṃ] pā .. ///
 4 /// ○ <i>viṣaṃ koṣṭha</i> + + + + + + + + + + + + + .. [ṇyaṃ] paralo[k]e .. ///
-5 /// + + [5] <i>adaṇḍe</i> + + + + + + + + + + + + + + .. .. .. m anya ///
-6 /// + + <i>[nā] vā pa .[i]</i> + + + + + + + + + + + + + + + .. .. sudā[r]. .. ///
+5 /// + + [5] <i>adaṇḍe</i> + + + + + + + + + + + + + .. .. .. m anya ///
+6 /// + + <i>[nā] vā pa .[i]</i> + + + + + + + + + + + + + .. .. sudā[r]. .. ///
 
 26) IOL Toch 400 (H. 149 unnumbered): Catuṣpariṣatsūtra, cf. CPS E.20-25
 
@@ -437,14 +438,14 @@ recto
 1 /// + .. r. .. .. cā mā bhu .. + + [y]ā tā mi + [5] sth. n. c. pare kṣa .. + ///
 2 /// .. kī puṇyavivṛddhi n[e] ś. .. .. + .. [n]aimi[t]tik. n tarhi [m]araṇonmu[kh]o + ///
 3 /// + .. .i .. ..ṃ m. .. <u>..</u> svastho vā sṛjati [n]i[ya]taṃ vindati phalam* a ///
-4 /// + + + + + + + + .. .. .. [kā]lātītaśmaśrur ākulavilambaveṣṭanaḥ [sne](ha) ///
-5 /// + + + + + + + + + + + + d. ś. .. r[d]inavadanaḥ śvāsapradhvā pr. .. ///
+4 /// + + + + + + + .. .. [kā]lātītaśmaśrur ākulavilambaveṣṭanaḥ [sne](ha) ///
+5 /// + + + + + + + + + + + d. ś. .. r[d]inavadanaḥ śvāsapradhvā pr. .. ///
 6 /// + + + + + + + + + + + + + + + .āyād asārādita .. + + ///
 
 verso
-u /// + + + + + + + + + + + + + .. yādya prayacchā[m]y [e] + + ///
-v /// + + + + + + + + + + .. [l]. .. bhaktimahato yady asti te[n]. ///
-w /// + + + + + + + .. .y. [d]. yitvā samīpasaṃsthaṃ puruṣam āhūya prati ///
+u /// + + + + + + + + + + + + .. yādya prayacchā[m]y [e] + + ///
+v /// + + + + + + + + + .. [l]. .. bhaktimahato yady asti te[n]. ///
+w /// + + + + + + .. .y. [d]. yitvā samīpasaṃsthaṃ puruṣam āhūya prati ///
 x /// .. .. y. m. .. śc[i]ma vyāpāraḥ gaccha [k]u[kū]ṭārāmaṃ gatvā madvaca .. ///
 y /// rasyāśokasya rajña .. .. + .. [ma] vi[bh](a)[v](a)ḥ [‖] tathā niyu[j]ya[t]. ///
 z /// .. [ṣā]s. .e[v]a rājña[ḥ] (pratiśrut)v(ā) [t]a[d] arddh(āma)[l](a)[k](a)m ā(d)[ā]ya k[u] .. ///
@@ -455,14 +456,14 @@ Reconstruction of r3 (by the editor): yadi nyāyāvāptaṃ vibhavam i[h](a) –
 
 recto (fol. [30])
 1 + gra āttamanā prīti + ///
-2 [ṭ]yaṃ anupradattaḥ .. [nt]e .. ///
+2 [ṭ]yam anuprradattaḥ .. [nt]e .. ///
 3 jitasena bhagav. .. .. .. ///
 4 abhūvan* sa cānta[ḥ] + ///
 5 p[rravr](aj)ā .. yitvā .. + ///
 
 verso
 1 [m evam ā] .. : ayaṃ + + ///
-2 [ne] pravrajito 'bh[ū]t* [a] + ///
+2 [ne] pravrrajito 'bh[ū]t* [a] + ///
 3 yā pa[rik]irtit(aṃ) [a] .. ///
 4 apari[m]itaiḥ ka[l]p[ai]ḥ .. ///
 5 [lo]ke bhaviṣyati ⟨⟨·⟩⟩ vidyā ///
@@ -478,7 +479,7 @@ recto
 verso
 1 + + [t](a)bhaye su[v](arṇa)[b](ra)hme brahmaghauṣe brahmadhyuṣite • sarv[ā] .. + + + + + + + + +
 2 + + .ā catuṣa .. (buddha) ○ kauṭībhāṣite • nama[ḥ] sarvasiddh[ānāṃ] + + + + + + +
-3 [as]y(ā) dhāraṇyā (bhāṣya) ○ māṇāyā sarve te buddhā bhaga[v]. .. .. + + + + + + + +
+3 [as]y(ā) dhāraṇyā (bhāṣya) ○ māṇāyā sarve te buddhā bhaga[v]. .. .. + + + + + + +
 4 dhu sādhu satpuru .. + m imām evaṃrūpā gaṃbhīrāṃ dhāraṇī bhā .. + + + + + + + +
 
 71) Kha. i.121 [IOL San 553; SS 43]: Śūraṃgamasamādhisūtra
@@ -566,7 +567,7 @@ recto
 2 ma purataḥ sthitaḥ [pr]āṃjalībhūtaṃ te ā[h]uḥ paśyā[m]o [bhaga]van* paśyāma su[g]ata eṣa bhoḥ punar bhikṣavo rājā śubha .. +
 3 ho mama śāsane bhikṣubhā ○ va[n]e āsi[tv]ā śālendrarājā [n]āma tathāgato loke bhaviṣyaty arhān saṃyaksaṃbuddho vi ..
 4 [c]. + ṇasaṃpanna[ḥ] sugato ○ lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyānāṃ buddho bhagavā .. +
-5 stīrṇavatyāṃ loka[dhā]tau [<u>abh]yu(d)[g](a)</u>tarājā nāma sa kalpo bha[v]iṣyati : [ta]sya bhoḥ punar bh[ik](ṣa)[v]aḥ śālendrarā .. ..
+5 stīrṇavatyāṃ loka[dhā]tau [a<u>bh]yu(d)[g](a)</u>tarājā nāma sa kalpo bha[v]iṣyati : [ta]sya bhoḥ punar bh[ik](ṣa)[v]aḥ śālendrarā .. ..
 6 .. thāgatasyā[pr](a) <u>.. yo bodh[i]</u>satvasaṃgho bha[vi]ṣya[ti] apra[m](e)[y](a)ś cāsya śrāva[ka]saṃgho [bhavi] <u>.. ..</u>
 
 verso
@@ -582,8 +583,8 @@ verso
 80) Saddharmapuṇḍarīkasūtra (Huang 1958, plate 76, fragment 8; Xikeqin Mingwu near Karashahr)
 
 recto
-v /// + + + + + + + + .. [s]. .. + .. [d](a)rśa .. + + + .[m]. [bh]āv. + + + + .. + + + ///
-w /// + + + (bodhisatvagaṇa)par[iv]ṛto bodhisatvagaṇapuraskṛ[o] ekav[i]ṃśati d(ivase) ///
+v /// + + + + + + + + + .. [s]. .. + .. [d](a)rśa .. + + + .[m]. [bh]āv. + + + + .. + + + ///
+w /// + + + (bodhisatvagaṇa)par[iv]ṛto bodhisatvagaṇapuraskṛt[o] ekav[i]ṃśati d(ivase) ///
 x /// + + + + + .. m āga[mi]ṣy[ā]m[i] āgatva ca [ta]sya [dha]rmabhāṇakasya sāntike taṃ dharma .. .. + ///
 y /// .. .. .. .. .. tt(e)jayiṣyāmi saṃprraharṣayiṣyāmi [dhā]raṇīṃ cāsya dāsyāmi yathā [s]. .. .. + ///
 z /// .. .. [ṣ]yat[i] na cās[y]a manuṣyāmanuṣyā vā [a]vatārap[r]e .. + + + [r]aṃ na lapsya .. + .. .. + ///
@@ -593,5 +594,5 @@ verso
 2 /// .. [ṇa]kānām ārakṣānugu[ptyā] dhāraṇipadāni bhāṣi[ṣ]y(ā)m(i) [t]. .. māni bhagav. .. .. ///
 3 /// + .. .. tadyathā • adaṇḍe • daṇḍāpat[i]vate • daṇḍāvarte • daṇḍāvartani • da[ṇḍakuśal](e) ///
 4 /// + + + + + .. .i • buddhapa[ś](ya)ne • [sarvvadh]āraṇi-āvarttane • sarvvabhāṣyāva[r]ta .. .. + ///
-5 /// + + + + + + + + + + + + + .. kṣi[t]e (•) [a]saṃge • [saṃ] .. pagate • tri-adh(va)[saṃga]tu[l]y(a)[p](r)ā .. + ///
-6 /// + + + + + + + + + + + + + + + + + + + + + + + te .. + + (v)i(kr)īḍi + + + + + + + + ///
+5 /// + + + + + + + + + + + + .. kṣi[t]e (•) [a]saṃge • [saṃ] .. pagate • tri-adh(va)[saṃga]tu[l]y(a)[p](r)ā .. + ///
+6 /// + + + + + + + + + + + + + + + + + + + + + + te .. + + (v)i(kr)īḍi + + + + + + + + ///

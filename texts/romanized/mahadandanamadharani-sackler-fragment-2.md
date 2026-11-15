@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, footnotes, and the parallel Sanskrit (Mś(I)), Tibetan and Chinese texts quoted for comparison are not reproduced."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVII p. 113 -->

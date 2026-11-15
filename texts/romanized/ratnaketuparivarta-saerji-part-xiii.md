@@ -5,6 +5,7 @@ editor: "Saerji"
 edition: "ARIRIAB XIII (2010), pp. 111–120"
 manuscript: "Further fragments of the Ratnaketuparivarta found among the Institute's photocopies, in Upright Gupta script; some probably belong to the same manuscript as the folio published in ARIRIAB XI (2008), two probably to other manuscripts of the Ratnaketuparivarta. This instalment edits fragments 1 and 2 (each recto and verso, nine lines), together with the Tibetan and Chinese versions; only the Sanskrit transliteration of the fragments is given here"
 conventions: "() restorations in a gap; [] damaged akṣara(s); {} superfluous (part of) akṣara; + one destroyed akṣara; .. one illegible akṣara; . illegible part of an akṣara; /// beginning or end of a fragment when broken; * virāma; ○ string hole. Punctuation (ms., ed., rec. alike): • ; : ; ‖"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XIII (2010).pdf"
 omitted: "Introduction, the Sanskrit parallel (Kurumiya's edition), the Tibetan and Chinese versions, the Tibetan textual notes, and the list of abbreviations are not reproduced. Further fragments: see the Saerji instalment in ARIRIAB XIV."
@@ -54,7 +55,7 @@ verso
 3. + + + + + + + + h(i)tam[u] .ikarkaṭikādaṇḍamahatāṃ avabhāse .. ///
 4. + + + .. sā padmadi[vya] paṃci yojana ucyatvena saṃdṛśya[t]i ///
 5. + .. .. va bhavate sā padma ardhayoja○ṇaṃ devap[ut]re .. + ///
-6. .. tva iha bhūmisthitāḥ te imāṃ śloka śṛ○ṇonti: ‖ eko + + ///
+6. .. tva iha bhūmisthitās te imāṃ śloka śṛ○ṇonti: ‖ eko + + ///
 7. haiva mā gacchati satva sā .. .. dvipadāna agro varadharmakośo dva[y]. + ///
 8. tṛ-adhvajñāni .. + + + [d](e)śako trātāra sarvvajagati hitaṃ karo + + ///
 9. .. khai ca .. .. + + + + + r[m]acakṣu catvāri pariṣa iha ad[ya] .. + + ///

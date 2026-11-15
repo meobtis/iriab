@@ -9,6 +9,7 @@ script: iast
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, abbreviations, notes and apparatus (incl. variants from the other versions) are not reproduced. Anusvāra is given as ṃ throughout."
 plain: true
+proofread: "second pass against page images, 2026-11-15"
 ---
 
 <!-- ARIRIAB XVI p. 218 -->
@@ -88,7 +89,7 @@ drumaśākhām ālambya maitreyaṃ janayiṣyati || (31) [K.32cd; C.32cd; G.32c
 niṣkrami(3a2)ṣyati pārśvāc ca dakṣiṇāṃse narottamaḥ | [K.33ab; C.33ab; G. – ]
 abhrakūṭād yathā sū○ryo nirgataś ca prabhāsyate || (32) [K.33cd; C.33cd; G. – ]
 kariṣyati jagālokaṃ sanarāmaravanditaḥ | [K.34ab; C. – ; G. – ]
-alipto garbhapaṅkena padmaṃ caiva (3a3) yathāmbunā || (33) [K.34cd; C.34cd; G.33ab]
+alipto garbhapaṅkena padmaṃ caiva (3a3) yathāmbunā || (33) [K.34cd; C.34ab; G.33ab]
 traidhātukam idaṃ sarvvaṃ prabhayā pūrayiṣyati | [K.34ef; C.34cd; G.33cd]
 prī○to 'tha taṃ sahasrākṣo devarājā śacīpatiḥ || (34) [K. – ; C.35ab; G.34ab]
 grahīṣyati kumāraṃ taṃ jāyamānaṃ narottamaṃ | [K. – ; C.35cd; G. – ]
@@ -104,7 +105,7 @@ na punar āgamiṣyāmi nirvvāṣyāmi nirāsravaḥ || (38) [K.36ab; C.39ab; G
 <!-- ARIRIAB XVI p. 223 -->
 divyāsvarāṇi puṣpāṇi prakṣepsyanti divaukasaḥ || (39) [K.37ab; C.40ab; G. – ]
 svetañ cāsya mahacchattraṃ hemadaṇḍaṃ manoramaṃ | [K.37cd; C.40cd; G.38ab]
-vicitraṃ ratnakhacitaṃ dhārayiṣyanti mūrddhani || (40) (3b1) [K. – ; C. – ; G. – ]
+vicitraṃ ratnakhacitaṃ dārayiṣyanti mūrddhani || (40) (3b1) [K. – ; C. – ; G. – ]
 pusar gṛhītvā maitreyaṃ devarājā sacīpatiḥ | [K. – ; C. – ; G. – ]
 prasādajāto jagannāthaṃ mātuhaste pradāsyati || (41) [K. – ; C. – ; G. – ]
 manoramāṃ ca śivikāṃ nānāratnavibhūṣitāṃ | [K.39ab; C.42ab; G.40ab]
@@ -113,7 +114,7 @@ tatas tūryasahasreṣu vādyamāneṣu tatpuraṃ | [K.40ab; C.43ab; G.41ab]
 pravi○ṣṭamātre maitreye puṣpavṛṣṭiḥ patiṣyati || (43) [K.40cd; C.43cd; G.41cd]
 tasmin dine subhe nāryaḥ prasaviṣyanti tatpure | [K.41ab; C.44ab; G. – ]
 sarvvās tā {ja}(3b3)janayiṣyanti putrān* kṣemeṇa svastinā || (44) [K.41cd; C.44cd; G. – ]
-dṛṣṭvaiva putraṃ subrahmā ○ dvātriṃśadvaralakṣaṇaṃ | [K.42ab; C.45ab; G.42ab]
+dṛṣṭvaiva putraṃ subrahmā ○ dvātriṅśadvaralakṣaṇaṃ | [K.42ab; C.45ab; G.42ab]
 pratyavekṣya sumantreṣu tataḥ prīto bhaviṣyati || (45) [K.42cd; C.45cd; G.42cd]
 gatidvayaṃ kumārasya yathā mantreṣu (3b4) dṛśyate | [K.43ab; C.46ab; G.43ab]
 narādhipaś cakravarttī buddho vā dvipadottamaḥ || (46) [K.43cd; C.46cd; G.43cd]
@@ -129,7 +130,7 @@ vistaraṃ viṅśahastāni tato (3b6) (')rddham mukhaṃ maṇḍalaṃ || (49)
 aśītibhiś catu<r>bhiś ca sahasraiḥ saṃpuraskṛtaḥ | [K.47ab; C.50ab; G.47ab]
 māṇavānāṃ sa maitreyo mantrān adhyāpayiṣyati || (50) [K.47cd; C.50cd; G.47cd]
 tataḥ saṃkho mahārājā yūpam ucchrāpayiṣyati | [K.48ab; C.51ab; G.48ab]
-ṣoḍaśavyāma(4a1)vistāraṃ ūrddhvaṃ vyāmasahasrakaṃ || (51) [K.48cd; C.51cd; G.48cd]
+ṣoḍaśavyāma(4a1)vistāram ūrddhvaṃ vyāmasahasrakaṃ || (51) [K.48cd; C.51cd; G.48cd]
 saptaratnamayaṃ yūpaṃ brāhmaṇebhyaḥ pradāsyati | [K.49cd; C.52ef; G. – ]
 tañ ca ratnamayaṃ yūpaṃ dattamātram manoramaṃ || (52) [K.50ab; C.53ab; G.50ab]
 brāhmaṇānāṃ sahasrāṇi vikariṣyanti tatkṣaṇaṃ | [K.50cd; C.53cd; G.50cd]
@@ -139,8 +140,8 @@ kṛtsnaṃ vicintya ○ saṃsāraṃ pravra[jyā]ṃ rocayiṣyati | [K.51cd; 
 <!-- ARIRIAB XVI p. 225 -->
 yatv ahaṃ pravrajitveha spṛśeyam amṛtaṃ padam || (54) [K.52ab; C.55ab; G.52ab]
 vimocayeyaṃ janatāṃ vyādhi(4a3)mṛtyujarābhayāt |{|} [K.52cd; C.55cd; G.52cd]
-aśītibhiś caturbhiś ca sahasraiḥ sampu○raskṛtaḥ || (55) [K.53ab; C.56ab; G.53ab]
-niḥkramiṣyati maitreyaḥ pravrajyāṃ agrapudgalaḥ | [K.53cd; C.56cd; G.53cd]
+aśītibhiś caturbhiś ca sahasraiḥ saṃpu○raskṛtaḥ || (55) [K.53ab; C.56ab; G.53ab]
+niḥkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ | [K.53cd; C.56cd; G.53cd]
 nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣya(4a4)ti || (56) [K.54ab; C.57ab; G.54ab]
 pañcāśadyojanās tasya ūrddhva[ṃ] śākhāḥ samudgatāḥ <|> ○ [K.54cd; C.57cd; G.54cd]
 ṣaṭkrośaviṭapānyāni vivṛtāni samantataḥ || (57) [K.54ef; C.57ef; G. – ]
@@ -148,8 +149,8 @@ tasya mūle niṣaṇṇo (')sau maitreyo dvipadottamaḥ | (4a5) [K.55ab; C.58a
 anuttarāṃ śivāṃ bodhiṃ jitvā mārān avāpsyati || (58) [K.55cd; C.58cd; G.55cd]
 aṣṭāṅgo○petayā vācā tataḥ sa puruṣottamaḥ | [K.56ab; C.59ab; G.57ab]
 deśayiṣyati saddharmaṃ sarvvaduḥkhāpahaṃ śivaṃ || (59) [K.56cd; C.59cd; G.57cd]
-duḥkhaṃ duḥ(4a6)khasamutpādaṃ duḥkhasya samatikramaṃ | [K.57ab; C.60ab; G.58cd]
-āryāṃ cāṣṭāṅgikaṃ mārggaṃ kṣemanirvvāṇagāminaṃ || (60) [K.57cd; C.60cd; G.59ab]
+duḥkhaṃ duḥ(4a6)khasamutpādaṃ duḥkhasya samatikramam | [K.57ab; C.60ab; G.58cd]
+āryāṃ cāṣṭāṅgikaṃ mārggaṃ kṣemanirvvāṇagāminam || (60) [K.57cd; C.60cd; G.59ab]
 prasannāṃ janatāṃ dṛṣṭvā satyāni kathayiṣyati | [K.58ab; C.61ab; G.58ab]
 taṃ cāsya dharmmaṃ saṃśrutya pratipadya(4b1)nti śāsane || (61) [K.58cd; C.61cd; G.59cd]
 supuṣpite {{tā}} ca udyāne sannipāto bhaviṣyati | [K.59ab; C.62ab; G.60ab]
@@ -159,16 +160,16 @@ paripūrṇṇaṃ yojanaśataṃ paryantasya bhaviṣyati || (62) [K.59cd; C.62
 tataḥ śrutvā narapatiḥ saṃkho rājā mahāyaśāḥ | [K.60ab; C.63ab; G.61ab]
 dattvā dāna(4b2)m asaṃkhyeyaṃ pravrajyāṃ rocayiṣyati || (63) [K.60cd; C.63cd; G.61cd]
 aśītibhiś caturbhiś ca ○ sahasraiḥ parivāritaḥ | [K.61ab; C.64ab; G.62ab]
-narādhipo (')pi niṣkramya pravrajyāṃ upayāsyati || (64) [K.61cd; C.64cd; G.62cd]
+narādhipo (')pi niṣkramya pravrajyām upayāsyati || (64) [K.61cd; C.64cd; G.62cd]
 anenaiva pramāṇena mānavā(4b3)nāṃ puraskṛtaḥ | [K.62ab; C.65ab; G.63ab]
 maitreyasya pitā caiva pravrajyān niṣkrami○ṣyati || (65) [K.62cd; C.65cd; G.63cd]
 tato gṛhapatis tasya sudhano nāma viśrutaḥ | [K.63ab; C.66ab; G.64ab]
 pravrajiṣyati dharmmātmā sahasraiḥ parivāritaḥ || (66) (4b4) [K.63cd; C.66cd; G.64cd]
 strīratnam atha saṃkhasya viśākhā nāma viśrutā | [K.64ab; C.67ab; G.65ab]
-aśītyā ca ○ caturbhiś ca sahasraiḥ sampuraskṛtā || (67) [K.64cd; C.67cd; G.65cd]
-nārī{{ma}}bhi«ḥ saha» niṣkramya pravrajyāṃ upayāsyati | [K.64ef; C.67ef; G.65ef]
+aśītyā ca ○ caturbhiś ca sahasraiḥ saṃpuraskṛtā || (67) [K.64cd; C.67cd; G.65cd]
+nārī{{ma}}bhi«ḥ saha» niṣkramya pravrajyām upayāsyati | [K.64ef; C.67ef; G.65ef]
 prāṇināṃ tatra samaye sa(4b5)hasrāṇi śatāni ca || (68) [K.65ab; C.68ab; G.66ab]
-pravrajyāṃ upayāsyanti maitreyasyā○nuśāsane | [K.65cd; C.68cd; G.66cd]
+pravrajyām upayāsyanti maitreyasyā○nuśāsane | [K.65cd; C.68cd; G.66cd]
 tataḥ kāruṇikaḥ śāstā maitreyo dvipadottamaḥ || (69) [K.66ab; C.69ab; G.68ab]
 samitiṃ vyavalokyātha idam a(4b6)rthaṃ pravakṣyati | [K.66cd; C.69cd; G.68cd]
 
@@ -178,9 +179,9 @@ arthato lokanāthena spṛṣṭāḥ saddharmmadhātunā | [K.67cd; C.70cd; G.6
 ropitā mokṣamārggeva nikṣiptā mama śāsane || (71) [K.67ef; C.70ef; G.69ef]
 cchattra(5a1)dhvajapatākābhir ggandhamālyānulepanaiḥ | [K.68ab; C.71ab; G.70ab]
 kṛtvā śākyamuneḥ pūjām āgatā mama śāsane || (72) [K.68cd; C.71cd; G.70cd]
-kuṃkumodakasekena candanena vilepanaṃ | [K.69ab; C.72ab; G.72ab]
+kuṃkumodakasekena candanena vilepanam | [K.69ab; C.72ab; G.72ab]
 kṛtvā śākyamuneḥ stūpe (5a2) āgatā mama śāsane || (73) [K.69cd; C.72cd; G.72cd]
-datvā saṃghāya dānāni cīvaraṃ pā○nabhojanaṃ <|> [K.72ab; C.75ab; G.71ab]
+datvā saṃghāya dānāni cīvaram pā○nabhojanaṃ <|> [K.72ab; C.75ab; G.71ab]
 vicitraṃ glānabhaiṣajyam āgatā mama śāsane || (74) [K.72cd; C.75cd; G.71cd]
 buddhaṃ dharmmañ ca saṃghañ ca gatvā tu śaraṇatrayaṃ (5a3) sadā |
 [K.70ab; C.73ab; G.75bc]
@@ -188,7 +189,7 @@ kṛtvā kuśalaṃ karmma āgatā mama śāsane || (75) [K.70cd; C.73cd; G.75ef
 śikṣā○padāṃ samādāya śākyasiṃha«sya» śāsane |{|} [K.71ab; C.74ab; G.73ab]
 pratipālya yathābhūtam āgatā mama śāsane <||> (76) [K.71cd; C.74cd; G.73cd]
 caturddaśīṃ pañcada(5a4)śīṃ pakṣasyehāṣṭamīn tathā | [K.73ab; C.76ab; G.74cd]
-prātihārakapa«kṣa»ñ ca aṣṭāṅgam○ susamāhitāḥ | [K.73cd; C.76cd; G.74ef]
+prātihārakapa«kṣa»ñ ca aṣṭāṅgaṃ○ susamāhitāḥ | [K.73cd; C.76cd; G.74ef]
 upavāsam upoṣitvā āgatā mama śāsane || (77) [K.73ef; C.76ef; G. – ]
 
 <!-- ARIRIAB XVI p. 228 -->
@@ -213,7 +214,7 @@ catvāraś ca mahārājāḥ śakraś ca tridaśādhipaḥ | [K.80ab; C.83ab; G.
 <!-- ARIRIAB XVI p. 229 -->
 brahmā devagaṇaiḥ (5b4) sārddhaṃ pūjān tasya kariṣyati || (86) [K.80cd; C.83cd; G.84cd]
 utpalaṃ kumudaṃ padmaṃ puṇḍarī○kaṃ sugandhikaṃ | [K.81ab; C.84ab; G.85ab]
-agurum candanaṃ caiva divyaṃ mālyaṃ patiṣyati || (87) [K.81cd; C.84cd; G.85cd]
+aguruṃ candanaṃ caiva divyaṃ mālyaṃ patiṣyati || (87) [K.81cd; C.84cd; G.85cd]
 cailakṣepaṃ kariṣyanti devaputrā maharddhi(5b5)kāḥ | [K.82ab; C.85ab; G.86ab]
 taṃ lokanātham udvīkṣya praviśantaṃ purottamaṃ ○ || (88) [K.82cd; C.85cd; G.86cd]
 pathi bhūmyāstaraṇaṃ tatra mṛdus tūlapicūpamā | [K.83ab; C.86ab; G.89ab]
@@ -264,4 +265,4 @@ dhunīta mṛtyunaḥ sainyaṃ na○ḍāgāram iva kuñjaraḥ ||
 yo hy asmin dharmmavinaye apramattaś ca bhaviṣyati |
 prahāya jātisaṃsā(6b6)raṃ duḥkhasyāntaṃ kariṣyati ||
 
-|| maitreyavyākaraṇaṃ samāptaṃ || ||
+|| maitreyavyakāraṇaṃ samāptaṃ || ||

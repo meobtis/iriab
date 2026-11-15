@@ -5,6 +5,7 @@ editor: "Noriyuki Kudo"
 edition: "ARIRIAB XIII (2010), pp. 75–85 [Transliteration of the Nepalese Manuscript A (2); text pp. 75–83, to be continued]"
 manuscript: "Nepalese manuscript A (MS[A], dated saṃvat 531; with the Notebook transcribing it, No. 5-265, microfilm B94/3, National Archives of Nepal, as described by the editor); folios 62v.2–66r.1 here; margin numbers SL = Sylvain Lévi 1932 page.line"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; ; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed; (62v.3) etc. = folio/line; SL155 etc. = Lévi's page.line in the margin"
+proofread: "second pass against page images, 2026-11-15"
 script: iast
 source_pdf: "Vol. XIII (2010).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
@@ -19,8 +20,8 @@ yathā uktaṃ Bhagavatā Abhidharme Bālakāṇḍasūtre |
 <!-- ARIRIAB XIII p. 76 -->
 ekacittaprasādasya vipāko varṇṇi(62v.3)taḥ | yadi Ānaṃda saṃsāre saṃsarataḥ {|}
 ekacitta○prasādasya vipākena saptakṛtvaḥ pariṇirmitavaśavarttiṣu devaputro
-rājyaṃ kārayataḥ | (62v.4) saptakṛto nirmāṇaratiṣu | saptakṛtva(ḥ) susite○ṣu |
-saptakṛtvo yāmeṣu deveṣu <|> putro bhūtvā rājya(ṃ) kārayataḥ | ṣattriṃśam
+rājyaṃ kārayataḥ | (62v.4) saptakṛto nirmāṇaratiṣu | saptakṛtva(ḥ) suṣite○ṣu |
+saptakṛtvo yāmeṣu deveṣu <|> putro bhūtvā rājya(ṃ) kārayataḥ | ṣaṭtriṃśam
 indrarājyāni kārayataḥ | (62v.5) dvāsaptati mahārājikaiṣu deveṣu rājyaṃ kārayataś
 cakravarttirājyānā koṭikotīnā rājyāni kārayataḥ | yadi na {v}rājyaṁ tataḥ | idam
 ekacittapra(63r.1)sādasya phalaṃ |
@@ -49,7 +50,7 @@ pu(63v.1)ṇyam ākāṅkṣamāṇānāṃ saṃbuddho yatā mukhaṃ ||
 
 SL156.5 etad darśayati Bhagavān* |
 
-yathā sarveṣām yajñānāṃ jāyamāṇānām agnihotra mukhaṃ | devānāṃ gāvitrī
+yathā sarveṣāṃ yajñānāṃ jāyamāṇānām agnihotra mukhaṃ | devānāṃ gāvitrī
 mukhaṃ | sarveṣām puru;(63v.2)ṣāṇāṃ rājā muṣaṃ | nadīnāṁ sāgara śreṣṭha |
 
 <!-- ARIRIAB XIII p. 78 -->
