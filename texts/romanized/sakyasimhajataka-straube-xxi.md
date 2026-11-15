@@ -4,7 +4,7 @@ author: "Haribhaṭṭa"
 editor: "Martin Straube"
 edition: "ARIRIAB XXI (2018), pp. 245–258 (Sanskrit text on pp. 251–256)"
 manuscript: "Sanskrit remains of the closing section: Manuscript B (palm leaf, Tibetan provenance, incomplete) and A = Bodhisattvajātakāvadānamālā (Hahn 2011, p. 46); minor errors of the manuscripts silently corrected"
-conventions: "the printed italics (reworked Sanskrit passages from stanza 38) are not reproduced; \* conjecture; < > restored characters omitted in the manuscript; ⟨⟨ ⟩⟩ (parts of) characters added; { } superfluous; {{ }} deleted; [ ] damaged; stanza numbers as printed (36–53; numbers with + as printed)"
+conventions: "the printed italics (reworked Sanskrit passages from stanza 38) are not reproduced; * conjecture; < > restored characters omitted in the manuscript; ⟨⟨ ⟩⟩ (parts of) characters added; { } superfluous; {{ }} deleted; [ ] damaged; stanza numbers as printed (36–53; numbers with + as printed)"
 script: iast
 source_pdf: "Vol. XXI (2018).pdf"
 omitted: "Introduction, Tibetan translation, English translation, notes and apparatus are not reproduced."
