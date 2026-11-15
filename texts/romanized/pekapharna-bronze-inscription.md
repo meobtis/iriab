@@ -1,0 +1,23 @@
+---
+title: "Inscription on the bronze of Pekapharṇa"
+author: "Inscription"
+editor: "Oskar von Hinüber"
+edition: "ARIRIAB XXI (2018), pp. 3–5 (text on pp. 3–4)"
+manuscript: "Inscription in Proto-Śāradā script on the base of a bronze preaching Buddha in bhadrāsana, in six segments (private owner; Donald M. Stadtner)"
+conventions: "# = siddhaṃ sign; ( ) uncertain or not clearly written akṣara(s); the lines give the six segments of the inscription as read, followed by the corrected text"
+script: iast
+source_pdf: "Vol. XXI (2018).pdf"
+omitted: "Introduction, translation, notes and apparatus are not reproduced."
+plain: true
+---
+
+# deyadharm(o)
+ya(ṃ) śakya
+bhikṣu pekapharṇana
+sardha(ṃ) (s)u
+manaśiri
+ena
+
+Corrected text:
+
+deyadharmo yaṃ śākyabhikṣu-pekapharṇena sārdhaṃ sumanaśiriena

@@ -1,0 +1,35 @@
+---
+title: "Pedestal inscription of Śirika (Bodhisatva image from Mathurā) and the Saheth-Maheth Bodhisatva inscription (provisional new reading)"
+author: "unknown (dedicatory inscriptions)"
+editor: "Oskar von Hinüber"
+edition: "ARIRIAB XI (2008), pp. 31–35 (text on pp. 31 and 33)"
+manuscript: "Pedestal of a Bodhisatva (Cakravartin Buddha type) from Mathurā, two lines, Kuṣāṇa period (photographs from Isao Kurita); and the pedestal inscription of a Bodhisatva excavated at Saheth-Maheth (Śrāvastī), three lines, re-read from published photographs"
+conventions: "( ) as printed (resolved/uncertain akṣara); [ ] damaged; + lost akṣara; ] or [ at line edge = break; text is printed in italics"
+script: iast
+source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
+omitted: "Introduction, translation, discussion, notes, and D. R. Sahni's earlier reading are not reproduced."
+plain: true
+---
+
+Śirika pedestal inscription (Mathurā), plate 2:
+
+1. siddh(aṃ) dhamarakṣītaputrasya upāsakasya śirikasya sā(r)thavāhasya bohisatvaṃ pratisthāpit(o) deyadhamaṃ sah(ā) mātāpitihi sah(ā) sa(r)vasa[tve]hi (bha + na) budhā
+2. na āsane śaravanake sarvabudhapujāye mahās(ā)ghikāna bhikṣunaṃ jābuvaniyānaṃ prarigah(e)
+
+Saheth-Maheth Bodhisatva inscription, provisional new reading:
+
+1. + + +]sya śīvadharasya ca bhrāt(u)ṇā kṣatr[i]yǎnǎ veliṣṭǎna dhaṃmmānandaputrānaṃ dānaṃ (śrā)vāstajetāvane bohisatva mathurāvā + +
+2. to sa(r)vabudhāna pŭjătha mătăp[i]tau purask[ṛ]ca savastva[hitasu](kha)tha + + + + vicākṣaṇa asārakǎ ca bogānam
+3. + + + jīvitasa ca sarāma + yakuśalā ca ya kuśalamacīni māthurena śelarūpakārena śivamitrena bohisatva kṛtā
+
+Reconstructed verses:
+
+sarvabuddhānāṃ pūjārthaṃ
+sarvasatvānām [hitāya
+asārakā ca bhogānāṃ
+sarāma + yakuśala
+
+mātāpitrau purask[ṛ]ca
++ + +] tha vicakṣaṇaṃ
++ + +] jīvitasya ca
+cayakuśalamacīni
