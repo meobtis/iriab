@@ -2,150 +2,65 @@
 title: "Sanskrit fragments of the Suvarṇaprabhāsottamasūtra, Saddharmapuṇḍarīkasūtra, Āryaśrīmahādevīvyākaraṇa and Anantamukhanirhāradhāraṇī in the Otani Collection (with Lüshun Museum parallels)"
 author: ""
 editor: "Seishi Karashima"
-edition: "ARIRIAB VI (2003), pp. 183–195 (the transliterations on pp. 185–193)"
+source_edition: "ARIRIAB VI (2003), pp. 183–195 (the transliterations on pp. 185–193)"
 manuscript: "Otani Collection, Ryukoku University Library: No. 622a (P.4a3), No. 624a (P.18d7), No. 623 (P.15d1), all on paper, Early Turkestan Brāhmī; the opening fragments of the Āryaśrīmahādevīvyākaraṇa and the Anantamukhanirhāradhāraṇī (Saiiki Koko Zufu) presumably now in the Lüshun Museum; Lü = Lüshun Museum fragments 20.1554/22 (P.7b14a), 20.1554/27 (P.7b14c), 20.1554/25 (P.7b14c)"
-conventions: "+ lost akṣara; .. illegible akṣara; . illegible part of an akṣara; [ ] damaged akṣara; ( ) restored akṣara; < > omitted akṣara; { } superfluous akṣara; << >> interlinear insertion; /// lacuna at the edge of the fragment; ○ string hole; * virāma; line numbers as printed; 'Lü.' lines give the reading of the Lüshun fragments belonging to the same folio. The parallel lines (Nob., Izumi, Bagchi, KN., O., GM., Hoernle MR.) are not reproduced."
+conventions: "+ lost akṣara; .. illegible akṣara; . illegible part of an akṣara; [ ] damaged akṣara; ( ) restored akṣara; < > omitted akṣara; { } superfluous akṣara; << >> interlinear insertion; /// lacuna at the edge of the fragment; ○ string hole; * virāma; the footnotes marked 'Lü.' give the reading of the Lüshun fragments belonging to the same folio. The parallel lines (Nob., Izumi, Bagchi, KN., O., GM., Hoernle MR.) are not reproduced."
 script: iast
+language: sa
+buddhist: true
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes, apparatus and parallel passages are not reproduced. Transcribed from the page images (scanned PDF); the number of + marks in damaged lines is approximate."
-plain: true
 proofread: "second pass against page images, 2026-11-15"
 ---
 
+# Sanskrit fragments of the Suvarṇaprabhāsottamasūtra, Saddharmapuṇḍarīkasūtra, Āryaśrīmahādevīvyākaraṇa and Anantamukhanirhāradhāraṇī in the Otani Collection (with Lüshun Museum parallels)
+
 ## 1) Suvarṇaprabhāsottamasūtra: No. 622a (P.4a3) at Ryukoku University
 
-### Recto
+Nob. 24.17\~26.11 (III vs. 16\~24)
 
-Nob. 24.17~26.11 (III vs. 16~24)
+/// tāni ca bhave .. /// /// + ta sarvvaṃ deśa[y]i + /// /// + + tamanyena [y]. /// /// + + + .[ā] .. kṛtaṃ ma /// /// + + + + k. taṃ ma /// /// /// /// /// ///[^1]
 
-1 /// tāni ca bhave .. ///
-  Lü. Recto 1: + + + + + + + + + + + [ma]ntu duḥkhāḥ .. + + + + + + [ṇa] .. + + + + + + + + + + + + + + + + ///
-2 /// + ta sarvvaṃ deśa[y]i + ///
-  Lü. Recto 2: + + + + + + + + + + + + + + + yaṃ ca me pā + + + + .. .. .. .[ṛ] + + + + + + + + + + + + + + ///
-3 /// + + tamanyena [y]. ///
-  Lü. Recto 3: jānantā yas tu p(ā)[p](aṃ) (k)ṛ + + + + [ś](v)aryaṃmadamatte + + + + .. .. + + + + + + + + + + + + + + ///
-4 /// + + + .[ā] .. kṛtaṃ ma ///
-  Lü. Recto 4: vyākulac[e] .. sā [ · ] duści + + + + .. .. .. .. [t]ena + + + + .[ā] + + + + .. + + + + + .[tu] + + + + + + + ///
-5 /// + + + + k. taṃ ma ///
-  Lü. Recto 5: anāryajanasaṃsargai [ī] + + + + + + ○ + + .. .. [ṭh]ya[dā]ridra[do]ṣ. .. + .. s tu pāpa + + + + + + ///
-6 ///
-7 ///
-8 ///
-9 ///
-10 ///
+Nob. 28.8\~30.6 (III vss. 36\~42); 33.4 (III vs. 57/58 b)
 
-### Verso
-
-Nob. 28.8~30.6 (III vss. 36~42); 33.4 (III vs. 57/58 b)
-
-1 ///
-2 ///
-3 ///
-4 ///
-5 ///
-6 /// + + + + .. kame ///
-  Lü. Verso 6: da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + ///
-7 /// + + + + sreṣu [k]ṛ ///
-  Lü. Verso 7: d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + ///
-8 /// + [r]. tnākarai padai + ///
-  Lü. Verso 8: s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + ///
-9 /// [y]. balabodhya .. ///
-  Lü. Verso 9: d(dh). g[u] .. + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + + ///
-10 /// janmasakaṭai viv[i] ///
-  Lü. Verso 10: + + + + + + + + + + + + + [p]ratideśayā[m](i) + + + + + .. .. + + + + + + + + + + + + + + + + + + + ///
+/// /// /// /// /// /// + + + + .. kame /// /// + + + + sreṣu [k]ṛ /// /// + [r]. tnākarai padai + /// /// [y]. balabodhya .. /// /// janmasakaṭai viv[i] ///[^2]
 
 ## 2) Suvarṇaprabhāsottamasūtra: No. 624a (P.18d7) at Ryukoku University
 
 Cf. Lü. 20.1554/25 (P.7b14c)
 
-### Recto
+Nob. 87.7\~88.9
 
-Nob. 87.7~88.9
+/// .. hu imasya su(va)rṇabhās[au] /// /// .. [y]. .. [n]. [nānā]ga[ndh]. + /// /// kā .. + + .. di .[ā]li .. + + /// /// taśa .. sahasre .. + + + + /// /// mā .i + + + + + + + + ///[^3]
 
-1 /// .. hu imasya su(va)rṇabhās[au] ///
-  Lü. 20.1554/25(P.7b14c). Recto* 1: + + .. lanakṣatrāṇi [s]. .. + + + ///
-2 /// .. [y]. .. [n]. [nānā]ga[ndh]. + ///
-  Lü. Recto* 2: + + + + rṇabhāsauttama[s]. + + + ///
-3 /// kā .. + + .. di .[ā]li .. + + ///
-  Lü. Recto* 3: + + + .[uddha]kṣetrakoṭina + + + + ///
-4 /// taśa .. sahasre .. + + + + ///
-  Lü. Recto* 4: sthahiṣyanti ( · ) teṣu ca ane .. + + ///
-5 /// mā .i + + + + + + + + ///
-  Lü. Recto* 5: sena tāni anekāni gaṃg(ā) + + ///
+Nob. 92.4\~12
 
-### Verso
-
-Nob. 92.4~12
-6 /// + + .. .. + + + + + + + + ///
-7 /// + + jñ(apt)[o bh](a)[viṣ](ya) .. + + + ///
-  Lü. Verso* 7: ucyapragrahīto nānālaṃ .. + + + ///
-8 /// .. .[i] ..ā + .. sya manuṣya + ///
-  Lü. Verso* 8: + + + + sahasrebhi e .. + + + + ///
-9 /// .yarājñ. .. .. kṣ[a]ṃ kariṣy[ā] + ///
-  Lü. Verso* 9: + + + + + mṛtarasena .. + + + + ///
-10 /// .. ariṣyāma taṃ ca viṣayā sa .. ///
-  Lü. Verso* 10: + + + kariṣyāma pari[tra] .. + + + + ///
+/// + + .. .. + + + + + + + + /// /// + + jñ(apt)[o bh]\(a)[viṣ]\(ya) .. + + + /// /// .. .[i] ..ā + .. sya manuṣya + /// /// .yarājñ. .. .. kṣ[a]ṃ kariṣy[ā] + /// /// .. ariṣyāma taṃ ca viṣayā sa .. ///[^4]
 
 ## 3) Saddharmapuṇḍarīkasūtra: No. 623 (P.15d1) at Ryukoku University
 
-### Recto
+KN. 365.1\~366.1
 
-KN. 365.1~366.1
+/// + + + .. .. + + + + + + + + /// /// + + [m] upare ca d[e]vā [b]rahm[ā] + + /// /// + [ī]dṛśa tasyā bhoti yo bodhi[s]. /// /// + ye śrāvak[ā]h̲ .. [nt]i jinasya pu(t)[r]\(ā) /// /// + [sa]dā pa .. ṣa dharma[ṃ] ca prakāśaya /// /// .. ..[i] dharma + + + .. ye ..[ī] + + /// //////
 
-(1) /// + + + .. .. + + + + + + + + ///
-(2) /// + + [m] upare ca d[e]vā [b]rahm[ā] + + ///
-(3) /// + [ī]dṛśa tasyā bhoti yo bodhi[s]. ///
-(4) /// + ye śrāvak[ā]h̲ .. [nt]i jinasya pu(t)[r](ā) ///
-(5) /// + [sa]dā pa .. ṣa dharma[ṃ] ca prakāśaya ///
-(6) /// .. ..[i] dharma + + + .. ye ..[ī] + + ///
-(7) //////
+KN. 367.11\~368.3
 
-### Verso
-
-KN. 367.11~368.3
-
-(1) /// .. .. .. + + + + + + + + ///
-(2) /// .. ya[kṣ]. + + + + + + + + ///
-(3) /// mā bhaviṣyanti [r]ājā pi rājapu ///
-(4) /// .ā darśanakā .. [bh]aviṣyanti sa .. ///
-(5) /// .. hapa[ta] .. naigamajāna .. ///
-(6) /// (buddh)āpi bhagavantā ta[sya] darśa + + ///
-(7) /// + + .. .. + + + + + + + + ///
+/// .. .. .. + + + + + + + + /// /// .. ya[kṣ]. + + + + + + + + /// /// mā bhaviṣyanti [r]ājā pi rājapu /// /// .ā darśanakā .. [bh]aviṣyanti sa .. /// /// .. hapa[ta] .. naigamajāna .. /// /// (buddh)āpi bhagavantā ta[sya] darśa + + /// /// + + .. .. + + + + + + + + ///
 
 ## 4) Āryaśrīmahādevīvyākaraṇa: now in the Lüshun Museum?
 
-### Recto?
-
-1 + + + + + + + + + + + (eka)smiṃ <sa>maye bha<ga>vāṃ Su[kh](ā) + + viharati
-2 + + + + + + + + + + + + + tadyathā Avaloki + + + [ṇa] ca bo
-2' /// <<dhi[sa]tvena ma(hāsatv)ena >>
-3 + + + + + + + + + + + + + + ca bodhisatvena ma(hāsatve)na ·
-3' /// << .. na ca b[o]dhisatve(na mahā)satvena>>
-4 + + + + + + + + + + + + + + + + na · Vajrāpā(ṇinā ca) bodhisa
-5 + + + + + + + + + + + + + + + + + + tvena mahāsatvena · evaṃ Sa
-6 + + + + + + + + + + + + + + + + + satvena · Sarvapuṇyalakṣaṇa
-7 + + + + + + + + + + + + + + · Candrasūryatrailokyadhāriṇā ca
-8 + + + + + + + + + + + + tīrthamaṃgaladhāriṇā ca bodhisatve
-9 + + + + + + + + + + + + (m)ārabhūtena bo(dh)i(satvena) mahā
-10 + + + + + + + + + + + + [sa]tvair mahāsa(t)[vai](ḥ atha khalv āry)Âva
-11 + + + + + + + + + + + + (tv)[o] yena bha[g](avāṃs te)[na] (')pasaṃ
-12 + + + + + + + + + + + + + + + (ndy)[âi]kāṃte nyaṣīda Śrīr api ca
-13 + + + + + + + + + + + + + + + + + .. [pa]saṃkram[y]a [bha]
+\+ + + + + + + + + + + (eka)smiṃ \<sa>maye bha\<ga>vāṃ Su[kh]\(ā) + + viharati + + + + + + + + + + + + + tadyathā Avaloki + + + [ṇa] ca bo /// <\<dhi[sa]tvena ma(hāsatv)ena >> + + + + + + + + + + + + + + ca bodhisatvena ma(hāsatve)na · /// << .. na ca b[o]dhisatve(na mahā)satvena>> + + + + + + + + + + + + + + + + na · Vajrāpā(ṇinā ca) bodhisa + + + + + + + + + + + + + + + + + + tvena mahāsatvena · evaṃ Sa + + + + + + + + + + + + + + + + + satvena · Sarvapuṇyalakṣaṇa + + + + + + + + + + + + + + · Candrasūryatrailokyadhāriṇā ca + + + + + + + + + + + + tīrthamaṃgaladhāriṇā ca bodhisatve + + + + + + + + + + + + (m)ārabhūtena bo(dh)i(satvena) mahā + + + + + + + + + + + + [sa]tvair mahāsa(t)[vai]\(ḥ atha khalv āry)Âva + + + + + + + + + + + + (tv)[o] yena bha[g]\(avāṃs te)[na] (')pasaṃ + + + + + + + + + + + + + + + (ndy)[âi]kāṃte nyaṣīda Śrīr api ca + + + + + + + + + + + + + + + + + .. [pa]saṃkram[y]a [bha]
 
 ## 5) Anantamukhanirhāradhāraṇī: now in the Lüshun Museum?
 
-### Recto
+/// + + + (k)[ṣ]\(a)[v]\(o) janapadapradeśeṣu upa[n]i[śr]ā /// + + + deyaṃ · athâyuṣmā Śāripu[tr]ā [tath]ā /// [rddh]yabhi(saṃskā)reṇâbhisaṃskṛtena · yāvat eva /// [rv]\(āṃ) Ma(hāva)ne Kūṭākāraśālāyāṃ saṃnipā /// + + + .. kṣukoṭiśatasahasra sa ..i .. .i
 
-1 /// + + + (k)[ṣ](a)[v](o) janapadapradeśeṣu upa[n]i[śr]ā
-2 /// + + + deyaṃ · athâyuṣmā Śāripu[tr]ā [tath]ā
-3 /// [rddh]yabhi(saṃskā)reṇâbhisaṃskṛtena · yāvat eva
-4 /// [rv](āṃ) Ma(hāva)ne Kūṭākāraśālāyāṃ saṃnipā
-5 /// + + + .. kṣukoṭiśatasahasra sa ..i .. .i
+/// śriyaṃ ca kumārakabhūtaṃ · Apā .. /// nīvaraṇaviṣkaṃbhiṇaṃ ca bodhisattvaṃ · /// (b)[o]dhisatvaṃ · Gandhahastinaṃ ca bodhisatvaṃ · /// āmaṃtrayati · gacchatha yuṣme kulapu /// meṣu buddhakṣetreṣu ekajātipra
 
-### Verso
+[^1]: Lü. + + + + + + + + + + + [ma]ntu duḥkhāḥ .. + + + + + + [ṇa] .. + + + + + + + + + + + + + + + + /// + + + + + + + + + + + + + + + yaṃ ca me pā + + + + .. .. .. .[ṛ] + + + + + + + + + + + + + + /// jānantā yas tu p(ā)[p]\(aṃ) (k)ṛ + + + + [ś]\(v)aryaṃmadamatte + + + + .. .. + + + + + + + + + + + + + + /// vyākulac[e] .. sā [ · ] duści + + + + .. .. .. .. [t]ena + + + + .[ā] + + + + .. + + + + + .[tu] + + + + + + + /// anāryajanasaṃsargai [ī] + + + + + + ○ + + .. .. [ṭh]ya[dā]ridra[do]ṣ. .. + .. s tu pāpa + + + + + + ///
 
-1 /// śriyaṃ ca kumārakabhūtaṃ · Apā ..
-2 /// nīvaraṇaviṣkaṃbhiṇaṃ ca bodhisattvaṃ ·
-3 /// (b)[o]dhisatvaṃ · Gandhahastinaṃ ca bodhisatvaṃ ·
-4 /// āmaṃtrayati · gacchatha yuṣme kulapu
-5 /// meṣu buddhakṣetreṣu ekajātipra
+[^2]: Lü. da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + /// d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + /// s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + /// d(dh). g[u] .. + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + + /// + + + + + + + + + + + + + [p]ratideśayā[m]\(i) + + + + + .. .. + + + + + + + + + + + + + + + + + + + ///
+
+[^3]: Lü. 20.1554/25(P.7b14c). + + .. lanakṣatrāṇi [s]. .. + + + /// + + + + rṇabhāsauttama[s]. + + + /// + + + .[uddha]kṣetrakoṭina + + + + /// sthahiṣyanti ( · ) teṣu ca ane .. + + /// sena tāni anekāni gaṃg(ā) + + ///
+
+[^4]: Lü. ucyapragrahīto nānālaṃ .. + + + /// + + + + sahasrebhi e .. + + + + /// + + + + + mṛtarasena .. + + + + /// + + + kariṣyāma pari[tra] .. + + + + ///

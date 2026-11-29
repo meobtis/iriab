@@ -2,15 +2,18 @@
 title: "Gilgit bronze inscriptions and further Palola Ṣāhi inscriptions (More on Gilgit Bronzes)"
 author: "unknown (dedicatory inscriptions)"
 editor: "Oskar von Hinüber (no. on Nārāyaṇa bronze: reading by H. Falk)"
-edition: "ARIRIAB XII (2009), pp. 3–6"
+source_edition: "ARIRIAB XII (2009), pp. 3–6"
 manuscript: "Inscriptions on bronzes (Bordier collection, Geneva; private collection, Paris; bronze no. XV of 'Die Palola Ṣāhis') and unpublished inscriptions from Thalpan, Harban, Thor I, Chilās V and Kashmir Smast; text printed in italics"
 conventions: "# = siddhaṃ-sign; ( ) uncertain or editorial; [ ] damaged; + lost akṣara; /right side/ and /back side/ = side of the pedestal; | | = daṇḍas as printed"
 proofread: "second pass against page images, 2026-11-15"
 script: iast
+language: sa
+buddhist: true
 source_pdf: "Vol. XII (2009).pdf"
 omitted: "Introduction, translations, discussion, notes and comparison passages quoted from other inscriptions are not reproduced."
-plain: true
 ---
+
+# Gilgit bronze inscriptions and further Palola Ṣāhi inscriptions (More on Gilgit Bronzes)
 
 Bordier bronze (plates 2a–2c):
 

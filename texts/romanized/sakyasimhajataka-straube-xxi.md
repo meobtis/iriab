@@ -2,88 +2,83 @@
 title: "Śākyasiṃhajātaka / Sarvārthasiddhajātaka (Haribhaṭṭa, Jātakamālā 35), stanzas 36–53 with reworked prose"
 author: "Haribhaṭṭa"
 editor: "Martin Straube"
-edition: "ARIRIAB XXI (2018), pp. 245–258 (Sanskrit text on pp. 251–256)"
+source_edition: "ARIRIAB XXI (2018), pp. 245–258 (Sanskrit text on pp. 251–256)"
 manuscript: "Sanskrit remains of the closing section: Manuscript B (palm leaf, Tibetan provenance, incomplete) and A = Bodhisattvajātakāvadānamālā (Hahn 2011, p. 46); minor errors of the manuscripts silently corrected"
 conventions: "the printed italics (reworked Sanskrit passages from stanza 38) are not reproduced; * conjecture; < > restored characters omitted in the manuscript; ⟨⟨ ⟩⟩ (parts of) characters added; { } superfluous; {{ }} deleted; [ ] damaged; stanza numbers as printed (36–53; numbers with + as printed)"
 script: iast
+language: sa
+buddhist: true
 source_pdf: "Vol. XXI (2018).pdf"
 omitted: "Introduction, Tibetan translation, English translation, notes and apparatus are not reproduced."
-plain: true
 ---
 
-<!-- ARIRIAB XXI p. 251 -->
+# Śākyasiṃhajātaka / Sarvārthasiddhajātaka (Haribhaṭṭa, Jātakamālā 35), stanzas 36–53 with reworked prose
 
-tato duhitṛbhiḥ sārdhaṃ cāpam ādāya kausumam |
+tato duhitṛbhiḥ sārdhaṃ cāpam ādāya kausumam |  
 ājagāma manoyonis tasya kṣobhayituṃ manaḥ || 36 ||
 
-jighrantī pura⟨ta⟩s tasya mālatīkusumaṃ navam |
+jighrantī pura⟨ta⟩s tasya mālatīkusumaṃ navam |  
 kācin nyamīlayat \*kiṃcid dṛṣṭim ālolatārakām || 37 ||
 
-sakhīkarṇe ’bhidhāyānyā kimapi smitapūrvakam |
+sakhīkarṇe ’bhidhāyānyā kimapi smitapūrvakam |  
 tatra līlāvatī rāmā kāsayantī mukhaṃ yayau || 38 ||
 
-sakāmā darśayanty anyā jagādeti jinarṣabham |
+sakāmā darśayanty anyā jagādeti jinarṣabham |  
 rāmāyāḥ ślathakāñcīkaṃ nitamba srastam aṃśukam || 39 ||
-<!-- ARIRIAB XXI p. 252 -->
 
-kva ca yauvanam etad indukāntaṃ
-kva ca te tapase mano’bhilāṣam |
-bhaja kāmam ato nivarta⟨ya⟩sva
+kva ca yauvanam etad indukāntaṃ  
+kva ca te tapase mano’bhilāṣam |  
+bhaja kāmam ato nivarta⟨ya⟩sva  
 vada kiṃ tapasaḥ phalaṃ tvayāptum || 40 ||
 
-hitakāmyatayā bruve bhavantaṃ
-kim ataḥ param āptum icchasi tvam |
-gṛhidharmam abādhinaṃ mahāntaṃ
+hitakāmyatayā bruve bhavantaṃ  
+kim ataḥ param āptum icchasi tvam |  
+gṛhidharmam abādhinaṃ mahāntaṃ  
 nu vihāya kim anyad asti puṇyam || 41 ||
 
-tvad\*abhigama samutsukāsu dhīman
+tvad\*abhigama samutsukāsu dhīman  
 kim iyam adayitā manoharāsv apīti |
-<!-- ARIRIAB XXI p. 253 -->
 
-mukhalavadantī kāminī kāmukāṃ
+mukhalavadantī kāminī kāmukāṃ  
 vadanakamalāni nakhena khaṇḍayantī || 42 ||
 
-yadā ca tāsu bodhisattvaḥ sāvajñam api dṛṣṭi\*viśeṣāṇi vikṣipatsv api nānāceṣṭāni darśayatsu
+yadā ca tāsu bodhisattvaḥ sāvajñam api dṛṣṭi\*viśeṣāṇi vikṣipatsv api nānāceṣṭāni darśayatsu  
 dhyānastimitākṣa eva tasthau tadā māraḥ pravyājahāra | bhīṣayitvainam utthāpayateti |
 
-tataḥ siṃhamukhaḥ kaścit phutkāreṇa punaḥ punaḥ |
+tataḥ siṃhamukhaḥ kaścit phutkāreṇa punaḥ punaḥ |  
 bodhisattvasya trāsārthaṃ vahneḥ kaṇān vyasarjayat || 43 ||
 
-te kṛśānukaṇās tasya kiṃkarasya mukhojjhitāḥ |
+te kṛśānukaṇās tasya kiṃkarasya mukhojjhitāḥ |  
 nipatantaḥ kṣaṇāj jagmuḥ praphullapuṣpatāṃ muneḥ || 44 ||
-<!-- ARIRIAB XXI p. 254 -->
 
-śatavaktreṇa tīkṣṇāgrā kṣiptā śaktir yadākṣipat |
+śatavaktreṇa tīkṣṇāgrā kṣiptā śaktir yadākṣipat |  
 vikasatkesaravyūho babhūvotpalaśekharaḥ || 45 ||
 
-daṃṣṭrādhareṇa cānyena vidyudāpiṅgalatviṣā |
+daṃṣṭrādhareṇa cānyena vidyudāpiṅgalatviṣā |  
 kṣiptāny ayoguḍoṣṇāni puṣpāṇi babhūvuḥ kṣaṇāt || 46 ||
 
-anyenābhyudyato bāhuḥ sakhaḍgaḥ piṅgacakṣuṣā |
+anyenābhyudyato bāhuḥ sakhaḍgaḥ piṅgacakṣuṣā |  
 lohastambhasamucchrāyaḥ kṣaṇān niścalatāṃ yayau || 47 ||
 
-atha madanavijetuḥ siddhamantrānilena
-jaladhitaṭagavahniḥ kiṃkarāṇāṃ samūhaḥ |
-asitagatisakhena preryamāṇaḥ samantād
+atha madanavijetuḥ siddhamantrānilena  
+jaladhitaṭagavahniḥ kiṃkarāṇāṃ samūhaḥ |  
+asitagatisakhena preryamāṇaḥ samantād  
 iva virasavikīrṇaḥ kṣīṇarociḥśato ’bhūt || 48 ||
 
 de nas bcom ldan ’das ni byaṅ chub śiṅ gi ’og tu bźugs byas nas ||
-<!-- ARIRIAB XXI p. 255 -->
 
 tataḥ sainyabhagnād viṣādavati kusumaketau bhagavāṃś caturthadhyānād vyutthāyedam acintayat |
 
-ātmanaś cet sukhād duḥkhāt puṇyaṃ pāpaṃ prasūyate |
-kathaṃ na bhadratā nityaṃ \*karmā bhāve ca dehinām || 49 ||
-rūpasaubhāgyabhāgyādibhedaḥ katham iheṣyate |
+ātmanaś cet sukhād duḥkhāt puṇyaṃ pāpaṃ prasūyate |  
+kathaṃ na bhadratā nityaṃ \*karmā bhāve ca dehinām || 49 ||  
+rūpasaubhāgyabhāgyādibhedaḥ katham iheṣyate |  
 yadi pūrvakṛtaṃ nāsti katham atra śubhāśubhau || 50 ||
 
-karmaṇāṃ hetukaṃ karma cet sārādi na kalpayet |
+karmaṇāṃ hetukaṃ karma cet sārādi na kalpayet |  
 ahetukaṃ jagat syāc cet kaḥ karmasvakatāṃ vadet || 51 ||
-<!-- ARIRIAB XXI p. 256 -->
 
-sukhahetuṃ sukhaṃ syāc ced duḥkhaṃ duḥkhasya hetukam |
+sukhahetuṃ sukhaṃ syāc ced duḥkhaṃ duḥkhasya hetukam |  
 tapasā duṣkareṇaivaṃ kathaṃ muktir bhaviṣyati || 52 ||
 
-īśvaraḥ kāraṇaṃ kecid abudhāḥ saṃpracakṣate |
+īśvaraḥ kāraṇaṃ kecid abudhāḥ saṃpracakṣate |  
 kathaṃ na samatā loke samavartīśvaro hi saḥ || 53 ||
-<!-- ARIRIAB XXI p. 257 -->

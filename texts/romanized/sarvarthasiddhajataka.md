@@ -2,14 +2,17 @@
 title: "Sarvārthasiddhajātaka (Jātakamālā 35)"
 author: "Haribhaṭṭa"
 editor: "Martin Straube"
-edition: "ARIRIAB XXIX (2026), pp. 139–181 (Sanskrit text on pp. 156–180)"
+source_edition: "ARIRIAB XXIX (2026), pp. 139–181 (Sanskrit text on pp. 156–180)"
 manuscript: "Critical edition based on manuscript B of Haribhaṭṭa's Jātakamālā and manuscript A (Bodhisattvajātakāvadānamālā), with the Tibetan translation"
 conventions: "Critical edition; stanzas numbered (1)–(53) as in the edition; prose unnumbered. Tibetan translation, variant readings and footnotes are not reproduced. The concluding section after stanza 53 survives only in the Tibetan translation and is not reproduced."
 script: iast
+language: sa
+buddhist: true
 source_pdf: "Vol. XXIX (2026).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The Tibetan translation is omitted."
-plain: true
 ---
+
+# Sarvārthasiddhajātaka (Jātakamālā 35)
 
 **Sarvārthasiddhajātaka**
 
@@ -110,7 +113,7 @@ paryākulaṃ na hi mano viṣayā haranti (18)
 
 atha sa rājā nṛttagītakuśalāḥ prakāśāṅganā bodhisattvahṛdayāpakarṣaṇāya tad upavanaṃ prāhiṇot. tāś ca kumāram abhigamya madajanitaprāgalbhyās tāṃ tāṃ ceṣṭām āviścakruḥ. atha kācid enam uktavatī: paśya kumāra.
 
-**(?)**
+(?)
 
 vānty ete malayānilāḥ surabhayaḥ puṣpadrumākampinaś  
 cūtasya bhramaraḥ pradakṣiṇayati prodbhedinīṃ mañjarīm  

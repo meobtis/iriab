@@ -2,18 +2,21 @@
 title: "Āryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī (enlarged version transmitted in the Yüan period)"
 author: ""
 editor: "Akira Yuyama"
-edition: "ARIRIAB XV (2012), p. 195 (text of the Sanskrit dhāraṇī; pp. 195–200 of the article)"
+source_edition: "ARIRIAB XV (2012), p. 195 (text of the Sanskrit dhāraṇī; pp. 195–200 of the article)"
 manuscript: "Enlarged version of the Uṣṇīṣavijayā Dhāraṇī as transmitted in the Yüan period, here edited/restored by Yuyama (printed in Devanāgarī in the article; romanized here to IAST)"
 conventions: "None beyond the printed Devanāgarī text (daṇḍa | and double daṇḍa ||); printed ❀ ornament omitted; the printed form samāāsayantu is kept"
 script: iast
+language: sa
+buddhist: true
 source_pdf: "Vol. XV (2012).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The article is printed in Devanāgarī; this file is a transliteration into IAST of the printed Devanāgarī, by the converter."
-plain: true
 proofread: "second pass against page images, 2026-11-15"
 ---
 
-<!-- ARIRIAB XV p. 195 -->
+# Āryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī (enlarged version transmitted in the Yüan period)
+
 || oṃ || āryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī ||
+
 || oṃ bhrūṃ svāhā ||
 
 oṃ namo bhagavate | trailokyaprativiśiṣṭāya buddhāya te namaḥ || tadyathā |
