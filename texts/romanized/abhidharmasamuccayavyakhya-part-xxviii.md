@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā"
-author: "Sthiramati"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu (李 学竹)"
 source_edition: "ARIRIAB XXVIII (2025), pp. 163–173; folios 62r4–67v3"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (diplomatic transcription, continuing series)"
@@ -80,7 +80,7 @@ sarvvadharmmāgraṃ nirvvaṇaṃ tallakṣaṇā¦ñ ca viśuddhāṃ tathatā
 
 ‹‹trividhaṃ›› svabhāvam adhikṛtya pudgalanairātmyena yena veditavyaḥ |
 
-**parikalpitalakṣaṇaprabhedataḥ {|} vikalpitalakṣaṇaprabhedataḥ {|} dharmmatālakṣaṇaprabhedata¦ś ca ||parikalpitalakṣaṇaprabhedaḥ katamaḥ | skandhadhātvāyataneṣv ātmeti vā satva iti vā {|} jīva iti vā jantuḥ poṣaḥ pugdalo manujo mānava iti vā yat parikalpyate ||**
+**parikalpitalakṣaṇaprabhedataḥ {|} vikalpitalakṣaṇaprabhedataḥ {|} dharmmatālakṣaṇaprabhedata¦ś ca || parikalpitalakṣaṇaprabhedaḥ katamaḥ | skandhadhātvāyataneṣv ātmeti vā satva iti vā {|} jīva iti vā jantuḥ poṣaḥ pugdalo manujo mānava iti vā yat parikalpyate ||**
 
 skandhādīny adhiṣṭhāya vidyamāna ātmādisvabhāvo yaḥ parikalpitaḥ |
 
@@ -134,7 +134,7 @@ avasthāsaṃgraheṇa¦ skandhāḥ | ekajātīyā api sukhaduḥkhādyavasthā
 
 **sahāyasaṃgrahaḥ katamaḥ | rūpaskandhas tadanyai(ḥ) skandhaiḥ sahāyaiḥ saparivāraḥ {|} sahāyasaṃgraheṇa saṃgṛhītaḥ | evaṃ tadanye skandhāḥ {|} dhātava āyatanāni ca veditavyāni |**
 
-sahāyagrahaṇena rūpaskandhaḥ saha tadāśritair vedanādibhirgṛhyamāṇaḥ pañcabhiḥ skandhaiḥ saṃgṛhītaḥ | evaṃ vedanādayo (')pi pratyekaṃ saparivārāḥ pañcabhiḥ skandhaiḥ saṃgṛhītā bhavanti | tathā dhātava āyatanāni ca saparivārāṇi pratyekaṃ sarvair ddhātubhir āyatanaiś ca saṃgṛhī◯tāni veditavyāni ||
+sahāyagrahaṇena rūpaskandhaḥ saha tadāśritair vedanādibhir gṛhyamāṇaḥ pañcabhiḥ skandhaiḥ saṃgṛhītaḥ | evaṃ vedanādayo (')pi pratyekaṃ saparivārāḥ pañcabhiḥ skandhaiḥ saṃgṛhītā bhavanti | tathā dhātava āyatanāni ca saparivārāṇi pratyekaṃ sarvair ddhātubhir āyatanaiś ca saṃgṛhī◯tāni veditavyāni ||
 
 **deśasaṃgrahaḥ katamaḥ | yāni pūrvvasyān diśi skandhadhātvāyatanāni | tāni tair eva saṃgṛhītāni | evaṃ tadanyāsu dikṣu veditavyāni ||**
 
@@ -154,7 +154,7 @@ sakalasaṃgraheṇa duḥkhaskandhaḥ pañcabhir u(66r2pādānaskandhaiḥ sa�
 
 **skandhair ekasyevaikadeśe◯na {|} ekena cāyatanena saṃgṛhītaḥ | cakṣurāyatanaṃ katibhiḥ skandhaiḥ katibhir ddhātubhiḥ saṃgṛhītaḥ | ( rūpaskandhaikadeśena ekena ca dhātunā | yathā cakṣurāyatanaṃ {|} e◯vaṃ śrotraghrāṇajihvākāyāyatanāni {|} rūpaśabdarasagandhaspraṣṭavyāyatanāni | manaāyatanaṃ katibhiḥ skandhaiḥ katibhir ddhātubhiḥ saṃgṛhītaṃ | vijñānaskandhena saptabhi‹‹ś ca dhātubhi››ḥ || dharmmāyatanaṃ katibhiḥ skandhaiḥ katibhir ddhātubhiḥ saṃgṛhītaṃ | tribhiḥ skandhair ekasya caikadeśena eke(67r1na ca dhātunā saṃgṛhītaṃ || evaṃ ye tadanye dharmmāḥ skandhanirdiṣṭāḥ {|} āyatananirdiṣṭāḥ | ye ca na tathānirdiṣṭāḥ | tadyathā dravyasantaḥ {|} prajñaptisantaḥ {|} samvṛtisantaḥ {|} paramārthasantaḥ | jñeyā vijñeyā abhijñeyāḥ {|} rūpiṇaḥ {|} arūpiṇaḥ sanidarśanāḥ {|} anidarśanā ity e◯vamādayaḥ {|} teṣām api skandhadhātvāyatanaiḥ saṃgraho yathāyogaṃ draṣṭvyaḥ | sa ca pūrvvam eva nidarśato¦ yathāyogam iti ||**
 
-skandhāḥ pratyekaṃ dhātubhir āyatanaiś ca saṃgṛhītāḥ |evaṃ ◯ dhātavaḥ skandhāyatanaiḥ {|} āyatanāni skandhadhātubhiḥ {|} saṃgṛhītāni vistareṇāvagantavyaṃ ||
+skandhāḥ pratyekaṃ dhātubhir āyatanaiś ca saṃgṛhītāḥ | evaṃ ◯ dhātavaḥ skandhāyatanaiḥ {|} āyatanāni skandhadhātubhiḥ {|} saṃgṛhītāni vistareṇāvagantavyaṃ ||
 
 **paramārthasaṃgra¦haḥ katamaḥ | yā skandhadhātvāyatanānāṃ tathatā |**
 

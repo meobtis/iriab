@@ -1,6 +1,6 @@
 ---
 title: "Inscriptions on the five Dhyāni-Buddhas (Vairocana, Akṣobhya, Ratnasambhava, Amitābha, Amoghasiddhi) donated by Yaśodeva"
-author: ""
+author: "unknown (dedicatory inscriptions)"
 editor: "Oskar von Hinüber (reading of the inscriptions), in LUO Wenhua, Oskar von HINÜBER, RUAN Li"
 source_edition: "ARIRIAB 26 (2023), pp. 47–51 (article pp. 41–56)"
 manuscript: "Five inscribed bronze images in the Palace Museum, Peking; Sanskrit inscriptions in Rañjanā (Pāla) script on the lower rim of the pedestals, c. 12th century (?)"
@@ -36,8 +36,7 @@ acīkarad dhīnajanmā yaśodevaḥ sagaurava(ḥ) ||
 
 ## 4. Amitābha
 
-munīndrasyāmitābhasya viṃvaṃ saṃvodhivāñchayā ||
-
+munīndrasyāmitābhasya viṃvaṃ saṃvodhivāñchayā ||  
 yaśodevaḥ śrāmaṇero vyadhatta śuddhayānataḥ ||ウ||
 
 ## 5. Amoghasiddhi

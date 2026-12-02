@@ -1,6 +1,6 @@
 ---
 title: "Karmavibhaṅgasūtra, Manuscript E (part 2: ff. 4v.2–10v.10, sections 1–32 with the opening of § 32-a)"
-author: ""
+author: "unknown"
 editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB X (2007), pp. 93–115 (article 'One More Manuscript of the Karmavibhaṅga in the National Archives of Nepal, Kathmandu: Transliteration of Manuscript E (2)', pp. 93–116); continues ARIRIAB IX (2006), see karmavibhanga-ms-e-part-ix.md"
 manuscript: "MS[E], National Archives of Nepal, Kathmandu, No. 4-951 (ca 951; Bauddha No. 20 kha), NGMPP reel A 914/4; 10 leaves, incomplete, Newari script; the text breaks off in the story of Maitrāyajña (ends: 'Here ends Manuscript [E] (No. 4-951)')"

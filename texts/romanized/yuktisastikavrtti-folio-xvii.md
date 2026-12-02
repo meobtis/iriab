@@ -3,7 +3,7 @@ title: "Yuktiṣaṣṭikāvṛtti (Candrakīrti)"
 author: "Candrakīrti"
 editor: "Li Xuezhu, Kano Kazuo and Ye Shaoyong"
 source_edition: "ARIRIAB XVII (2014), pp. 189–194 (Sanskrit text pp. 190–193)"
-manuscript: "One palm-leaf folio of the Yuktiṣaṣṭikāvṛtti found among manuscript images in the China Tibetology Research Center (Sang De Cat. No. 91, [12]); from a bundle of miscellaneous leaves recorded in Luo Zhao's catalogue of the Potala Palace manuscripts (no. 49); folio number in the left margin unclear (18 or 19?); complete in shape. Contains Candrakīrti's Vṛtti on vv. 25–27 of the Yuktiṣaṣṭikā (and a quotation of 19ab). Recto lines r1–r6, verso lines v1–v6. Printed in parallel columns with the Tibetan; only the Sanskrit column is given here."
+manuscript: "One palm-leaf folio of the Yuktiṣaṣṭikāvṛtti found among manuscript images in the China Tibetology Research Center (Sang De Cat. No. 91, [12]); from a bundle of miscellaneous leaves recorded in Luo Zhao's catalogue of the Potala Palace manuscripts (no. 49); folio number in the left margin unclear (18 or 19?); complete in shape. Contains Candrakīrti's Vṛtti on vv. 25–27 of the Yuktiṣaṣṭikā (and a quotation of 19ab). Printed in parallel columns with the Tibetan; only the Sanskrit column is given here."
 conventions: "( ) restored akṣara(s); [ ] akṣara(s) whose reading is uncertain; < > omitted (part of) akṣara(s) without gap in the manuscript; « » interlinear insertion; { } superfluous akṣara(s); {{ }} as printed; * virāma; ' avagraha (not used in the original manuscript); ○ string hole; bold = verse text and words of the verse taken up in the commentary, as printed"
 script: iast
 language: sa

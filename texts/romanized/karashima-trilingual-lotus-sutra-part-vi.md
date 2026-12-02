@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra (Trilingual Edition, Sanskrit versions): chapter XIII Sukhavihāra-parivarta, §§ 1–12 (KN.275.1–282.8)"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
 source_edition: "ARIRIAB VI (2003), pp. 89–124 (article 'A Trilingual Edition of the Lotus Sutra — New editions of the Sanskrit, Tibetan and Chinese versions', pp. 85–182; continued in ARIRIAB VII (2004), VIII (2005), IX (2006))"
 manuscript: "G/N = Gilgit/Nepalese version (Gilgit MS. D2, with D3, and Nepalese MSS.); O = Khādaliq MS. ('Kashgar' MS., St. Petersburg); SIP = Petrovsky Collection fragment SIP/10, fols. 320–324; Khā = fragment from Khādaliq (cf. Wille 2000); F = Farhād-Bēg MS.; Lü = Lüshun Museum fragments A-9, A-10"
@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 proofread: "second pass against page images, 2026-11-15"
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
-omitted: "Introduction, Tibetan and Chinese versions, translation, notes, apparatus, indexes and tables are not reproduced. Transcribed from the page images (scanned PDF, no text layer); the printed signs are kept, but see the report for reading uncertainties (anusvāra/m, number of + marks in damaged lines)."
+omitted: "Introduction, Tibetan and Chinese versions, translation, notes, apparatus, indexes and tables are not reproduced. Transcribed from the page images (scanned PDF, no text layer); the printed signs are kept. Anusvāra against m, and the number of + marks in damaged lines, are uncertain in places."
 ---
 
 # Saddharmapuṇḍarīkasūtra (Trilingual Edition, Sanskrit versions): chapter XIII Sukhavihāra-parivarta, §§ 1–12 (KN.275.1–282.8)

@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra (fragment 1, Sackler Museum, Peking University)"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Guan Di"
 source_edition: "ARIRIAB XVII (2014), pp. 109–118, here pp. 109–111 (fragment 1 recto and verso)"
 manuscript: "Fragment 1 of three Sanskrit fragments found in Khotan, Xinjiang, kept in the Arthur M. Sackler Museum of Art and Archaeology, Peking University; Upright Gupta script"

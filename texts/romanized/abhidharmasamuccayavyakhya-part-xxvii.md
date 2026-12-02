@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā"
-author: "Sthiramati"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu (李 学竹)"
 source_edition: "ARIRIAB XXVII (2024), pp. 95–103 (of the series; text on pp. 96–102); folios 57v1–62r4"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (diplomatic transcription, continuing series)"
@@ -32,7 +32,7 @@ tulyavastumanobhedād arthāniṣpattir iṣyate || 1 || atītādau [tathā svap
 
 kathañ ca vijñānataḥ | lakṣaṇaprabhedasthitīnāṃ yathābhūtajñānataḥ | kathaṃ prahāṇa¦◯taḥ | śrāvakayānamahāyānābhyāṃ | āśrayaṃ parivṛttitaḥ | śrāvakayānāśrayaparivṛttyā skandhadhātvāyatanebhyo vimokṣo na tu teṣu vibhutvalābhaḥ || mahāyānāśrayaparivṛttyā tū◯bhayam iti || samāpta ālambanapratyaye | yathāgraṇa‹‹gra››nthaṃ viniścayaḥ || ||
 
-**katham adhipatitaḥ | pratiṣṭhāpatito (’)pi | āvedhādhipatito (’)pi | sahabhāvādhipatito (’)pi || ◯ viṣayādhipatito (’)pi |sthānādhipatito (’)pi | phalopabhogādhipatito (’)pi | laukikaviśuddhyadhipatito (’)pi | lokottaraviśuddhyadhipatito (’)pi | adhipatipratyayo draṣṭavyaḥ |**
+**katham adhipatitaḥ | pratiṣṭhāpatito (’)pi | āvedhādhipatito (’)pi | sahabhāvādhipatito (’)pi || ◯ viṣayādhipatito (’)pi | sthānādhipatito (’)pi | phalopabhogādhipatito (’)pi | laukikaviśuddhyadhipatito (’)pi | lokottaraviśuddhyadhipatito (’)pi | adhipatipratyayo draṣṭavyaḥ |**
 
 tatra pratiṣṭhādhipatito (’)pīti | vāyumaṇḍalādī[nām] (dhu)maṇḍalādīnāṃ | bhājanalokaḥ satvalokasya | bhūtāni bhautikānām indriyāṇi vijñānānām ity evamādi ||
 

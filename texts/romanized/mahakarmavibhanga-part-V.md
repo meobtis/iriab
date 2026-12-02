@@ -2,7 +2,7 @@
 title: "Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment V)"
 author: "Anonymous"
 editor: "Noriyuki Kudo"
-source_edition: "ARIRIAB V (2002), pp. 87–133 (transliteration pp. 88–134)"
+source_edition: "ARIRIAB V (2002), pp. 87–133 (transliteration pp. 88–133)"
 manuscript: "MS[A]: National Archives of Nepal No. 4–20; MS[B]: National Archives of Nepal No. 1–1697 (Mahākarmavibhaṅga / Karmavibhaṅgasūtra manuscripts, palm-leaf)"
 conventions: "< > omitted akṣara; { } superfluous akṣara; << >> interlinear insertion; ( ) restored akṣara; [ ] damaged akṣara; + lost akṣara; .. illegible akṣara; . single element missing; * virāma; ○ punch hole; ṁ unclear mark (combination of anusvāra and virāma); ' avagraha; | daṇḍa"
 script: iast

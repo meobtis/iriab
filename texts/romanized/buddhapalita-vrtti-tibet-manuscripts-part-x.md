@@ -3,7 +3,7 @@ title: "Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (f
 author: "Buddhapālita"
 editor: "Ye Shaoyong"
 source_edition: "ARIRIAB X (2007), pp. 131–147 (in 'The Mūlamadhyamakakārikā and Buddhapālita's Commentary (1): Romanized Texts Based on the Newly Identified Sanskrit Manuscripts from Tibet', pp. 117–147; to be continued)"
-manuscript: "Eleven surviving palm-leaf folios, c. 7th century (editor's estimate), same collection as the Mūlamadhyamakakārikā manuscript; edition based on microfilm; commentary on MMK II.5–13 and VII.1 ff. (de Jong numbering). Bold: MMK verse words as printed; italics: uncertain restoration or back-translation from Tibetan"
+manuscript: "Eleven surviving palm-leaf folios, c. 7th century (editor's estimate), same collection as the Mūlamadhyamakakārikā manuscript; edition based on microfilm; commentary on MMK II.5–16 and VII.1–2 (de Jong numbering). Bold: MMK verse words as printed; italics: uncertain restoration or back-translation from Tibetan"
 conventions: "restored akṣara(s) ( ); uncertain restoration or back-translation from Tibetan in italics; damaged akṣara(s) [ ]; omitted akṣara(s) ⟨ ⟩; insertion ⟨⟨ ⟩⟩; superfluous { }; deleted {{ }}; + one destroyed akṣara; . one illegible akṣara; .. illegible part of an akṣara; ...... indefinite number of lost akṣaras; * virāma; avagraha not used in the manuscript; ○ decorative circle / string hole; ‹·› and ‹||› gap for punctuation in the manuscript; · and || punctuation as in the manuscript. Verse numbers (e.g. IX.10) follow de Jong. Words transcribed as in the manuscript without correction."
 script: iast
 language: sa

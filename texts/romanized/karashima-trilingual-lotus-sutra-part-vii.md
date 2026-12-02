@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra (Trilingual Edition, Sanskrit versions), XIII §§ 13–18 (KN. 282.9–287.10)"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
 source_edition: "ARIRIAB VII (2004), pp. 33–55 (Sanskrit parts of 'A Trilingual Edition of the Lotus Sutra — New editions of the Sanskrit, Tibetan and Chinese versions (2)', pp. 33–104)"
 manuscript: "G/N (Gilgit/Nepalese version); O (Khādaliq MS., 'Kashgar' MS.); F (Farhād-Bēg); Khā (fragments from Khādaliq); Lü (Lüshun Museum fragments)"

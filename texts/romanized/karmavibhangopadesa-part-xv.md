@@ -1,9 +1,9 @@
 ---
 title: "Karmavibhaṅgopadeśa"
-author: ""
+author: "unknown"
 editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB XV (2012), pp. 105–116 [Transliteration of the Nepalese Manuscript A (4); text pp. 105–114, to be continued]"
-manuscript: "Nepalese Manuscript A of the Karmavibhaṅga (Notebook transcribing Manuscript A, No. 5-265, microfilm B94/3, National Archives of Nepal); folios 68v.1–71r.3 here (folio 69 missing); margin numbers SL = Sylvain Lévi 1932 page.line"
+manuscript: "Nepalese Manuscript A of the Karmavibhaṅga (Notebook transcribing Manuscript A, No. 5-265, microfilm B94/3, National Archives of Nepal); folios 68v.1–71r.3 here (folio 69 missing)"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed"
 script: iast
 language: sa

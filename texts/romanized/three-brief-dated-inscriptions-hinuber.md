@@ -1,5 +1,5 @@
 ---
-title: "Three brief dated inscriptions (Kashmir/Gilgit area stones)"
+title: "Three brief dated inscriptions"
 author: "unknown (inscriptions)"
 editor: "Oskar von Hinüber"
 source_edition: "ARIRIAB XIII (2010), pp. 9–12"
@@ -12,16 +12,16 @@ source_pdf: "Vol. XIII (2010).pdf"
 omitted: "Introduction, translations, discussion, notes and the quoted comparison texts are not reproduced."
 ---
 
-# Three brief dated inscriptions (Kashmir/Gilgit area stones)
+# Three brief dated inscriptions
 
 Inscription no. 1:
 
-\# sa(ṃ)va 907 śake kārttikamā se atra dine silimānagrāme srī prīyaṃva-satka-traṃmaṃkṛ to likhyate
+\# sa(ṃ)va 907 śake kārttikamāse atra dine silimānagrāme srī prīyaṃva-satka-traṃmaṃkṛto likhyate
 
 Inscription no. 2:
 
-svasti 17 sa(ṃ)vatsa la srī pro(ṃ)jhvarājyadeva rājye bhogasya putra rājikena sabhaḍikaṇā ghikadhāghike ṇa tātha h(ă)ryama(kha)kena vraṃhma
+svasti 17 sa(ṃ)vatsala srī pro(ṃ)jhvarājyadeva rājye bhogasya putra rājikena sabhaḍikaṇā ghikadhāghikeṇa tātha h(ă)ryama(kha)kena vraṃhma
 
 Inscription no. 3:
 
-\# svastiḥ saṃba (60) 1 1 7 srāvana va di ‖ vuddhāḥ śrī ḍanimesa ṅgaṭerayaṭṭapitā śrī i si kandajena | ghaṭṭibha-o ṭṭikena |
+\# svastiḥ saṃba (60) 1 1 7 srāvana va di ‖ vuddhāḥ śrī ḍanimesaṅgaṭerayaṭṭapitā śrī isi kandajena | ghaṭṭibha-oṭṭikena |

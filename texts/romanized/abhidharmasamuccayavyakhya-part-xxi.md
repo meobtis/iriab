@@ -1,8 +1,8 @@
 ---
 title: "Abhidharmasamuccayavyākhyā"
-author: "Sthiramati"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
-source_edition: "ARIRIAB XXI (2018), pp. 299–308 (fols. 23v4–29r6); one instalment of a serial diplomatic transcription"
+source_edition: "ARIRIAB XXI (2018), pp. 299–307 (fols. 23v4–29r6); one instalment of a serial diplomatic transcription"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (Tibet Autonomous Region), palm leaf"
 conventions: "◯ string hole; + one lost akṣara; .. one illegible akṣara; * virāma; ¦ gap-filling sign; | daṇḍa; || double daṇḍa; [ ] unclear/damaged akṣara(s); « » akṣara(s) inserted by the scribe; {{ }} akṣara(s) cancelled by the scribe; ( ) akṣara(s) restored by the editor; ( !) sic; < > omitted (part of) akṣara(s); { } superfluous akṣara(s) or daṇḍa; /// broken edge; bold = mūla text of the Abhidharmasamuccaya"
 script: iast
@@ -14,7 +14,7 @@ omitted: "Introduction, translation, notes and apparatus are not reproduced."
 
 # Abhidharmasamuccayavyākhyā
 
-**dhātuvyavasthānaṃ katamat\* | yo rūpaskandhaḥ sa da¦śa rūpiṇo dhātavaḥ | cakṣurddhātuḥ | rūpadhātuḥ | śrotradhātuḥ | śabdadhā◯tuḥ | ghrāṇādhātuḥ** | **gandhadhātuḥ | jihvādhātuḥ | rasadhātuḥ | kāyadhātuḥ | spraṣṭavyadhātuḥ | dharmadhātv ekadeśaś ca | yo vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ sa dharmmadhātvekadeśaḥ | yo vijñānaskandhaḥ sa sapta vijñānadhātavaḥ | cakṣurvijñānadhātuḥ śrotraghrāṇājihvākāyamanovijñānadhātavaḥ | manodhātuś ca ||** ||
+**dhātuvyavasthānaṃ katamat\* | yo rūpaskandhaḥ sa da¦śa rūpiṇo dhātavaḥ | cakṣurddhātuḥ | rūpadhātuḥ | śrotradhātuḥ | śabdadhā◯tuḥ | ghrāṇādhātuḥ** | **gandhadhātuḥ | jihvādhātuḥ | rasadhātuḥ | kāyadhātuḥ | spraṣṭavyadhātuḥ | dharmadhātvekadeśaś ca | yo vedanāskandhaḥ saṃjñāskandhaḥ saṃskāraskandhaḥ sa dharmmadhātvekadeśaḥ | yo vijñānaskandhaḥ sa sapta vijñānadhātavaḥ | cakṣurvijñānadhātuḥ śrotraghrāṇājihvākāyamanovijñānadhātavaḥ | manodhātuś ca ||** ||
 
 dhātvāyatanānāṃ nāsti pṛthaglakṣaṇavyavasthānaṃ skandhanirdeśa eva cakṣurādīnām uktalakṣaṇatvāt\* | tasmāt\* skandhebhya eva niṣkṛṣya dhātavo vyavasthāpyante dhātubhya āyatanāni ||
 
@@ -74,7 +74,7 @@ cakṣuḥśrotraghrāṇānāṃ pratyekaṃ dvitve sati kathaṃ dhātūnān n
 
 kim ekaikam eva cakṣur nniśritya cakṣurvijñānam utpadyate nityam āho◯svid dve api | dve apīty ucyate | spaṣṭagrahaṇāt\* | yathā dvayoś cakṣuṣor unmiṣitayo rūpagrahaṇaṃ¦ spaṣṭaṃ bhavati | na tathaikasminn eveti | tadyathaikasminn eveti | tadyathai◯kasminn apavarake dvayoḥ pradīpayor ekaḥ prabhāpratānaḥ spaṣṭataraḥ pradīpadvayaṃ niśritya varttate | tadvad atrānayor draṣṭavyaḥ ||
 
-ekaikenendriyadvāreṇa vicitratadviṣeṣa pra◯tyupasthāne{{ha}}‹‹ṣu›› prakāreṣu kiṃkrameṇa vijñānāny utpadyante | āhosvid yugapat\* | yugapan na tv ekam eva vicitrākāraṃ vijñānaṃ veditavyaṃ | jihvāsaṃprāpte kavale | jihvākāyavijñānayor nnityaṃ yugapad utpattir veditavyā |
+ekaikenendriyadvāreṇa vicitratadviṣeṣapra◯tyupasthāne{{ha}}‹‹ṣu›› prakāreṣu kiṃkrameṇa vijñānāny utpadyante | āhosvid yugapat\* | yugapan na tv ekam eva vicitrākāraṃ vijñānaṃ veditavyaṃ | jihvāsaṃprāpte kavale | jihvākāyavijñānayor nnityaṃ yugapad utpattir veditavyā |
 
 śabdasyoccheditvān na deśāntarotpattisantānena deśāntaragamanam asti kin tarhi sakṛt yathā svan deśam avaṣṭabhya pradīpapratānavac chabdapratānasyotpādo draṣṭavyaḥ | yac cāsannaṃ tiraskṛtasya śabdasyāspaṣṭaṃ śravaṇam bhavati tac chabdasya pratipātitvāt\*
 

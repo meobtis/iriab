@@ -3,7 +3,7 @@ title: "Gilgit bronze inscriptions and further Palola Ṣāhi inscriptions (More
 author: "unknown (dedicatory inscriptions)"
 editor: "Oskar von Hinüber (no. on Nārāyaṇa bronze: reading by H. Falk)"
 source_edition: "ARIRIAB XII (2009), pp. 3–6"
-manuscript: "Inscriptions on bronzes (Bordier collection, Geneva; private collection, Paris; bronze no. XV of 'Die Palola Ṣāhis') and unpublished inscriptions from Thalpan, Harban, Thor I, Chilās V and Kashmir Smast; text printed in italics"
+manuscript: "Inscriptions on bronzes (Bordier collection, Geneva; a bronze in a private collection; bronze no. XV of 'Die Palola Ṣāhis'); unpublished inscriptions from Thalpan, Harban, Thor I and Chilās V; and the inscription on the Nārāyaṇa bronze from Kashmir Smast, communicated in 'Die Palola Ṣāhis', p. 183, and corrected here; text printed in italics"
 conventions: "# = siddhaṃ-sign; ( ) uncertain or editorial; [ ] damaged; + lost akṣara; /right side/ and /back side/ = side of the pedestal; | | = daṇḍas as printed"
 proofread: "second pass against page images, 2026-11-15"
 script: iast
@@ -19,7 +19,7 @@ Bordier bronze (plates 2a–2c):
 
 \# deyadharmo ya(ṃ) śākyabhikṣu ratnaprabhaḥ | | (tadhā) /right side/ sār(dha)ṃ /back side/ .inasiṃghena | tadhā gi(khīr)arciṇāyāṃ
 
-Paris bronze (plates 4a–4f):
+Bronze in a private collection (plates 4a–4f):
 
 \# deyadharmo yaṃ śākyabhikṣu vima(lī)bh(ā)nusya
 

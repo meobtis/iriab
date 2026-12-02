@@ -1,9 +1,9 @@
 ---
 title: "Maitreyavyākaraṇa"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Li Xuezhu and Jundo Nagashima"
 source_edition: "ARIRIAB XVI (2013), pp. 217–231 (text pp. 218–231)"
-manuscript: "Palm-leaf manuscript of the Maitreyavyākaraṇa in Bengali script, six folios (30.3 × 5.5 cm), in the Potala Palace; reproduction in facsimile in the China Tibetology Research Center, Beijing (box 111). Folio references (1b1) etc. are line references of this manuscript. Margin references [K.…; C.…; G.…] are the editors' verse (half-verse) references to the other versions they cite, reproduced as printed."
+manuscript: "Palm-leaf manuscript of the Maitreyavyākaraṇa in Bengali script, six folios (30.3 × 5.5 cm), in the Potala Palace; reproduction in facsimile in the China Tibetology Research Center, Beijing (box 111)."
 conventions: "[ ] damaged/restored akṣara(s); < > omitted akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; * virāma; ' avagraha; ○ string hole as printed; (1), (2) … = verse numbers of this edition"
 script: iast
 language: sa

@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra, ch. XIV (Utsāhaparivarta) § 1 (KN 297.1–11): Sanskrit versions G/N, O, Khā, F"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
 source_edition: "ARIRIAB IX (2006), pp. 79–88 (A Trilingual Edition of the Lotus Sutra (4); Sanskrit parts only, pp. 79–80). Parts (1)–(3) are in ARIRIAB VI, VII and VIII."
 manuscript: "G/N = Gilgit/Nepalese version (basic text, with Tibetan Kanjur D3. and Bj. page/line references); O = Khādaliq MS. (the 'Kashgar' MS.); Khā = fragment from Khādaliq (cf. Wille 2000: 91); F = Farhād-Bēg MS."

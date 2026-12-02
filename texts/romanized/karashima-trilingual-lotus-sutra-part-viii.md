@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra, ch. XIII (Sukhavihāraparivarta) §§ 19–25 (KN 287.11–296.3): Sanskrit versions G/N, O, Khā, F"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
 source_edition: "ARIRIAB VIII (2005), pp. 105–142 (A Trilingual Edition of the Lotus Sutra (3); Sanskrit parts only). Parts (1), (2) and (4) are in ARIRIAB VI, VII and IX."
 manuscript: "G/N = Gilgit/Nepalese version (basic text, with Tibetan Kanjur page/line references D3.); O = Khādaliq MS. (the 'Kashgar' MS.); Khā = fragments from Khādaliq (cf. Wille 2000); F = Farhād-Bēg MS."

@@ -1,5 +1,5 @@
 ---
-title: "Catuḥstotravivaraṇa"
+title: "Catuḥstotravivaraṇa (folios 13r5–23r1): commentary on the Niraupamyastava"
 author: "unknown (commentary on Nāgārjuna's Catuḥstava)"
 editor: "Lumucao"
 source_edition: "ARIRIAB XXVII (2024), pp. 105–115; folios 13r5–23r1, commentary on the Niraupamyastava"
@@ -12,7 +12,7 @@ source_pdf: "Vol. XXVII (2024).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 ---
 
-# Catuḥstotravivaraṇa
+# Catuḥstotravivaraṇa (folios 13r5–23r1): commentary on the Niraupamyastava
 
 tathāha | anutpādadharmmā | satataṃ tathāgataḥ | sarvve ca dharmāḥ sugate sādṛśāḥ | nimittagrāheṇa tu bālabuddhayo ’satve dharmmaṣu caranti loke || tathāgato hi pratibimbabhūtaḥ kuśalasya dharmmasya hy anāśravasya | na cātra tathā na tathāgate (’)sti bimbañ ca saṃdṛśyata sarvva⊙loka itīdaṃpratyayatāmātratvāt\*| tathāgataprati{{mbi}}mbasyeti bhāvaḥ || ||
 
@@ -92,7 +92,7 @@ nātra tuṣitād āgamanaṃ nāpi parinirvvāṇadarśanakalpayāpi lokasya kv
 
 **(sarvvatrānugataś cāsi na ca jāto ’si kutracit |** 12ab)
 
-**sarvvatrānugataś cāsi** | anutpādasādharmmyāt\* | **na cajāto ’si kutracit**\* | na punaḥ **kutracid** deśe kāle hetupratyayeṣu vā paramārthataḥ samutpanno (’)si | yasmāj
+**sarvvatrānugataś cāsi** | anutpādasādharmmyāt\* | **na ca jāto ’si kutracit**\* | na punaḥ **kutracid** deśe kāle hetupratyayeṣu vā paramārthataḥ samutpanno (’)si | yasmāj
 
 **janmadharmmaśarīrābhayām acintyas tvam mahānune** (12cd)| |
 

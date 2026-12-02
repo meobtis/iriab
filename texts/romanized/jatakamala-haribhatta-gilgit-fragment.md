@@ -18,9 +18,9 @@ omitted: "Introduction, translation, notes and apparatus are not reproduced. The
 
 \+ + + + + + + ṭapikulāyānīlacaṃcadvihaṃgaṃ calitamṛdusaṭāntas svan nivā ..ṃ + + + + .[ṭv]. [c]. [t]. [k]ṣu .. .. .. .. .. + + + + + + + [n]au kapiśiśū duḥkhāyamānahṛdayo bhavatu • salilābhiṣekiṇo nayo mūrcchāpanodaṃ kariṣyāmī[t]i + + + + + + + + + + + + + + + + + + + pallavavidrumair drumaiḥ śanair upetāli kuleśayāśayā nyathāhātāpiṃjarakesaras saraḥ avagāhya ca ta .[s]. + + + .[ru] .. .[u] .. .[y]. + + + + + + + + hāntikam āga{{māga}}ma◯n muhuś caraṇanyāsavibhugnaśādvalaḥ śiragṛddhranakhakṣatāṅgayor atha śākhāmṛgaśāvayos tayaḥ + + + + + + + + + .. ṃ [s]alilasrāva dudhā◯«va»{{ra}} kesarī «||» • harikesaravārisicyamānau gurumūrcchāpagamād upetasaṃjño • udamīlayatāṃ + + + + + + + + + + .. [kh]au pravaṃgaśāvau • ||
 
-gṛddhrātibhītiparivepitakātarāṃgau tau tasthatur mṛgapateś caraṇāṃtam etya : ālolamallavama + + + + + + + + + + + + [na]yā muhur ālileha • || vṛntacyutaṃ pariṇataṃ phalam ādayitvā premṇā muhu{{rmuhu}} svatanayāv iva sāṃtva + + + + + + + + + + + + + + + .. .. [ṣ].[āpa] .au [sa] p[ar]ir[a]bhy[a] sukhaṃ niśāyāṃ • || kra[m]eṇa ca parimlānamālatīkundakusumaśe[kh]. + + + + + + + + + + + + + + .. .[v]. .. .. .. .. .. .. .. mātrahariṇadaśan[ā] + .y. .. [n]. tṛṇāṃkurāyāṃ pūrvasaṃdhyāsaṃra[ṃ]jyamānasā + + + + + + + + + + + + + + + + + yā(ṃ) kamalavanaprabodharamaṇīyatarasalilāśayāyāṃ • taruviṭapāvataraṇacalitaśikhikalāpa + + + + + + + + + + + + .. .. tāyāṃ rātrau guhāsamīpa[ṃ]tarulatāku[suma]paryaṃtasaṃcāriṇībhir alikulāvalībhiḥsādaram upagīyamāna + + + + + + + + + + + [||] tapane tapanī◯yakumbhavad diśam ākrāmati śātamanyavīm\* śanakaiẖ kapiśāvakānvitaḥ sphuritālaṃbisaṭo vini + + + + + + + + + + + lubdhakau svatana◯yā{{vā}}v avalokayituṃ mudā : mṛgapater vasatiṃ drutam utsukaṃ pravagayor mithunaṃtad [u]pāgamat\* «||» u + + + + + + + + .[o]dayo mṛdupadaṃ mṛduvākkaraṇānvitaḥ ||
+gṛddhrātibhītiparivepitakātarāṃgau tau tasthatur mṛgapateś caraṇāṃtam etya : ālolamallavama + + + + + + + + + + + + [na]yā muhur ālileha • || vṛntacyutaṃ pariṇataṃ phalam ādayitvā premṇā muhu{{rmuhu}} svatanayāv iva sāṃtva + + + + + + + + + + + + + + + .. .. [ṣ].[āpa] .au [sa] p[ar]ir[a]bhy[a] sukhaṃ niśāyāṃ • || kra[m]eṇa ca parimlānamālatīkundakusumaśe[kh]. + + + + + + + + + + + + + + .. .[v]. .. .. .. .. .. .. .. mātrahariṇadaśan[ā] + .y. .. [n]. tṛṇāṃkurāyāṃ pūrvasaṃdhyāsaṃra[ṃ]jyamānasā + + + + + + + + + + + + + + + + + yā(ṃ) kamalavanaprabodharamaṇīyatarasalilāśayāyāṃ • taruviṭapāvataraṇacalitaśikhikalāpa + + + + + + + + + + + + .. .. tāyāṃ rātrau guhāsamīpa[ṃ]tarulatāku[suma]paryaṃtasaṃcāriṇībhir alikulāvalībhiḥ sādaram upagīyamāna + + + + + + + + + + + [||] tapane tapanī◯yakumbhavad diśam ākrāmati śātamanyavīm\* śanakaiẖ kapiśāvakānvitaḥ sphuritālaṃbisaṭo vini + + + + + + + + + + + lubdhakau svatana◯yā{{vā}}v avalokayituṃ mudā : mṛgapater vasatiṃ drutam utsukaṃ pravagayor mithunaṃ tad [u]pāgamat\* «||» u + + + + + + + + .[o]dayo mṛdupadaṃ mṛduvākkaraṇānvitaḥ ||
 
-kṛtanamaskṛti tan mithunaṃ hariẖ kuśalapūrvam abhāṣata lokavit\* .. .i + + + + + + + + + + + + + kramāt\* tataś caramam ācakhyau gṛddhrāpaharaṇaṃ tayoḥ «||» atikrāṃtām atha śrutvā vyāpadaṃ putrayoḥ śucā • + + + + + + + + + + + + + + + + ūcatuś cedam ārdrādraṃstutiyuktaṃ mṛgādhipaṃ • bhavatā rakṣa .. + + + + .. pi [r]. «?» [kṣ]i[t]au • + + + + + + + + + + + + + +
+kṛtanamaskṛti tan mithunaṃ hariẖ kuśalapūrvam abhāṣata lokavit\* .. .i + + + + + + + + + + + + + kramāt\* tataś caramam ācakhyau gṛddhrāpaharaṇaṃ tayoḥ «||» atikrāṃtām atha śrutvā vyāpadaṃ putrayoḥ śucā • + + + + + + + + + + + + + + + + ūcatuś cedam ārdrādraṃ stutiyuktaṃ mṛgādhipaṃ • bhavatā rakṣa .. + + + + .. pi [r]. «?» [kṣ]i[t]au • + + + + + + + + + + + + + +
 
 ## Haribhaṭṭa, Jātakamālā 32.79–91 as printed alongside (Straube 2019)
 
@@ -61,7 +61,7 @@ premṇā muhuḥ svatanayāv iva sāntvayitvā |
 khadyotadīpataralāṃ svaguhāṃ praviśya  
 suṣvāpa tau sa parirabhya sukhaṃ niśāyām || 85 ||
 
-krameṇa ca parimlānamālatīkusumaśekharaparidhūsaraniśākaraparimucyamānapaścimadigbhāgāyāṃ svavasatisthānotthitamātrahariṇadaśanādaśyamānatṛṇāṅkurāyāṃ pūrvasaṃdhyāsaṃrajyamānasāgarasalilāyāṃ praviralībhavannakṣatragaṇāyāṃkamalavanaprabodharamaṇīyatarasalilāśayāyāṃ taruviṭapāvataraṇacalitaśikhikalāpamanoharataravanāntarāyām apagatāyāṃ rātrau guhāsamīpatarulatākusumaparyantasaṃcāriṇībhir alikulāvalībhiḥsādaram upagīyamāna ivāninditakarmāninditāṅgaḥ
+krameṇa ca parimlānamālatīkusumaśekharaparidhūsaraniśākaraparimucyamānapaścimadigbhāgāyāṃ svavasatisthānotthitamātrahariṇadaśanādaśyamānatṛṇāṅkurāyāṃ pūrvasaṃdhyāsaṃrajyamānasāgarasalilāyāṃ praviralībhavannakṣatragaṇāyāṃ kamalavanaprabodharamaṇīyatarasalilāśayāyāṃ taruviṭapāvataraṇacalitaśikhikalāpamanoharataravanāntarāyām apagatāyāṃ rātrau guhāsamīpatarulatākusumaparyantasaṃcāriṇībhir alikulāvalībhiḥ sādaram upagīyamāna ivāninditakarmāninditāṅgaḥ
 
 tapane tapanīyakumbhavad  
 diśam ākrāmati śātamanyavīm |  
@@ -79,10 +79,10 @@ kṛtanamaskṛti tan mithunaṃ hariḥ
 kuśalapūrvam abhāṣata lokavit || 88 ||
 
 kapiśāvakayoḥ sarvaṃ yathāvṛttam anukramāt |  
-tataś caramam ācakhyau gṛdhrāpaharaṇaṃtayoḥ || 89 ||
+tataś caramam ācakhyau gṛdhrāpaharaṇaṃ tayoḥ || 89 ||
 
 atikrāntām atha śrutvā vyāpadaṃ putrayoḥ śucā |  
-gṛdhrakṣatāni gātrāṇi tayoḥpaspṛśatuḥkapī || 90 ||
+gṛdhrakṣatāni gātrāṇi tayoḥ paspṛśatuḥ kapī || 90 ||
 
 ūcatuś cedam ārdrārdraṃ stutiyuktaṃ  
 mṛgādhipam |  

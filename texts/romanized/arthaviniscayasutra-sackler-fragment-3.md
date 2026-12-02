@@ -1,6 +1,6 @@
 ---
 title: "Arthaviniścayasūtra (fragment 3, Sackler Museum, Peking University)"
-author: ""
+author: "unknown (sūtra)"
 editor: "Guan Di"
 source_edition: "ARIRIAB XVII (2014), pp. 109–118, here pp. 115–116 (fragment 3, folio 3 recto and verso)"
 manuscript: "Fragment 3 of three Sanskrit fragments found in Khotan, Xinjiang, kept in the Arthur M. Sackler Museum of Art and Archaeology, Peking University; Upright Gupta script; folio number 3"

@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā (folios 46v5–51r4)"
-author: "Sthiramati (commentary on Asaṅga's Abhidharmasamuccaya)"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
 source_edition: "ARIRIAB 25 (2022), pp. 73–83 (part of a serial diplomatic transcription: ARIRIAB 18–26; this part = fols. 46v5–51r4)"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (Tibet Autonomous Region); diplomatic transcription, fols. 46v5–51r4; topics śaikṣya, aśaikṣa, naivaśaikṣānāśaikṣa, darśanaprahātavya, bhāvanāprahātavya, aprahātavya, pratītyasamutpanna)"
@@ -112,7 +112,7 @@ aṅgapratyayatvavyavasthānañ ca(tu)raḥ pratyayān adhikṛtya |
 
 **tac ca yathāyogaṃ ||**
 
-tatra tāvad avidyā saṃskārāṇāṃ pūrvvotpannāvāsanato hetupratyayaḥ | tat\*paribhāvitasantānotpannānāṃpunarbhavābhisaṃskaraṇasāmarthyāt tatkālasamudācāriṇī | āvedhataḥ samanantarapratyayaḥ | tadākṣepaviśeṣeṇa saṃskārasroto’nuvṛtteḥ | manaskārataḥ | ālambanapratyayaḥ | mūḍhāvasthāyām agratādibhir ayoniśomanasikārālambanī◯bhāvāt\* | sahabhāvato ’dhipatipratyayas tadādhipatyena tatsaṃprayuktāyāś cetanāyā viparītālambanābhisaṃskaraṇāt\* |
+tatra tāvad avidyā saṃskārāṇāṃ pūrvvotpannāvāsanato hetupratyayaḥ | tat\*paribhāvitasantānotpannānāṃ punarbhavābhisaṃskaraṇasāmarthyāt tatkālasamudācāriṇī | āvedhataḥ samanantarapratyayaḥ | tadākṣepaviśeṣeṇa saṃskārasroto’nuvṛtteḥ | manaskārataḥ | ālambanapratyayaḥ | mūḍhāvasthāyām agratādibhir ayoniśomanasikārālambanī◯bhāvāt\* | sahabhāvato ’dhipatipratyayas tadādhipatyena tatsaṃprayuktāyāś cetanāyā viparītālambanābhisaṃskaraṇāt\* |
 
 **katham aṅgakarmmavyavasthānataḥ | avidyā kiṃkarmmikā bha**◯**ve ca satvān sammohayati pratyayaś ca bhavati saṃskārāṇāṃ ||**
 

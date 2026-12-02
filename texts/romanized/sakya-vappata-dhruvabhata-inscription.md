@@ -1,8 +1,8 @@
 ---
 title: "Dedicatory inscription of the Buddha image donated by Vappaṭa and Dhruvabhaṭā (Sakya Monastery)"
-author: ""
+author: "unknown (dedicatory inscriptions)"
 editor: "Oskar von Hinüber (reading); Luo Wenhua (introduction)"
-source_edition: "ARIRIAB 25 (2022), pp. 4–5 (article pp. 3–10)"
+source_edition: "ARIRIAB 25 (2022), pp. 4–5 (article pp. 3–9)"
 manuscript: "Sanskrit inscription running around the square pedestal of a bronze Śākyamuni from north-west India kept in the Sakya Monastery, Tibet; dated Laukika 46 (AD 670/1)"
 conventions: "( ) restored akṣara; [ ] damaged akṣara; * virāma; the text runs continuously around the pedestal, beginning at the right side of the Buddha"
 script: iast

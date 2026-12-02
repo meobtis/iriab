@@ -1,6 +1,6 @@
 ---
 title: "*Saṃbādhāvakāśasūtra (six anusmṛtis; Mahākātyāyana), fragment MS 2380/1/1 + 2"
-author: ""
+author: "unknown (sūtra)"
 editor: "Paul Harrison (preliminary transliteration by Klaus Wille, revised by Jens Braarvig and Paul Harrison)"
 source_edition: "ARIRIAB X (2007), pp. 201–211 (Transliteration and Reconstruction pp. 202–204)"
 manuscript: "Schøyen Collection, MS 2380/1/1 + 2, one palm-leaf folio of an Ekottarikāgama manuscript; script 'Gilgit/Bamiyan Type I', about 6th century"

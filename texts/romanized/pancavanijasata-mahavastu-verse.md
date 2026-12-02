@@ -74,7 +74,7 @@ asmehi dāni puruṣā abhiramatha .. Nandane va marusaṃghāḥ ǀ
 madhu āsavaṃ pibantā dvīpavarasukhāni anubhotha ǀǀ
 
 te aśrupūrṇanayanā tāṃ pramadām avoca sāgaroghe ǀ  
-“īṣikṣaṇaṃ pratīkṣatha yāva śokaṃ vinodema ” ǀǀ
+“īṣikṣaṇaṃ pratīkṣatha yāva śokaṃ vinodema” ǀǀ
 
 te gatvā nâtidūraṃ samāgatā vāṇijā samāśvastā ǀ  
 rodati ca krandanti ca duḥkhitā viya viprayogeṇa ǀǀ
@@ -109,8 +109,8 @@ raktehi pītakehi ca saṃprajvalitaṃ aśokehi ǀǀ
 āmrakarṇikārakuravakatilakavakulaśobhita suramaṇīyaṃ ǀ  
 abhyadhikaṃ svaśarīraiḥ vanaṃ varaṃ śobhenti suyāmā ǀǀ
 
-puṣpā ca nāgavṛkṣa bhavya - pālevatapiyālakapitthâ ǀ  
-âmrātaka saptaparṇamucilindavanāni ..  
+puṣpā ca nāgavṛkṣabhavya - pālevatapiyālakapitthâ ǀ  
+âmrātakasaptaparṇamucilindavanāni ..  
 śubhāni ǀǀ
 
 campakadrumāntaphullā sahakāravanāni saṃkusumitāni ǀ  
@@ -152,7 +152,7 @@ snāna upanāmenti kalpikanakhakeśaśmaśrūṇāṃ ǀǀ
 snānātasamānānāṃ alaṃkṛtānāṃ varadāmadhāriṇāṃ ǀ  
 bhojanam upanāmenti anekarasavyañjanam upetaṃ ǀǀ
 
-varāhamatsya māhiṣa -ajapaśava sakukkuṭamayūra ǀ  
+varāhamatsya māhiṣa-ajapaśava sakukkuṭamayūra ǀ  
 tittiravartakalābaka kapiṃjalasārasā ca prabhūtā ǀǀ
 
 yā tatra prajānanti mṛdaṅgam āliṅgasaindhavāṃ paṇavāṃ ǀ  
@@ -171,7 +171,7 @@ yo teṣāṃ sārthavāho sapraṇṇo sakuśalo sabuddhiko ǀ
 eko raho viṣaṇṇo “kiṃ nu khu panthāto vārenti? ǀǀ
 
 yaṃ nūnâhaṃ suptāye sahaśāyinīye asiṃ grahetvā ǀ  
-nagarasya dakṣiṇena taṃ panthalikam upanaye ” ǀǀ
+nagarasya dakṣiṇena taṃ panthalikam upanaye” ǀǀ
 
 so tāya prasuptāya sahaśāyinīye asiṃ grahetvā ǀ  
 nagarasya dakṣiṇena taṃ panthalikaṃ upagamāsi ǀǀ
@@ -215,7 +215,7 @@ tasya ca śirīṣasya patrāṇi javena ca valitāṃ viditvāna ǀ
 paśyitva drumavaraṃ prañjalīkarentā ...  
 sarve ǀǀ
 
-“ko tvâryaputro devo vā nāgo garuḍo guhyako suvarṇo ? ǀ  
+“ko tvâryaputro devo vā nāgo garuḍo guhyako suvarṇo? ǀ  
 atha vā sahasranayano virūḍhako anyo vā yakṣo? ǀǀ
 
 mocehi mo suduḥkhitāṃ bhavatu te karuṇāṃ narṣabha ǀ  
@@ -245,7 +245,7 @@ ye pi maṃ putrakā āsi bālakā mañjubhāṇino ǀ
 te pi khāyitā etāhi rasagṛddhāhi māriṣa ǀǀ
 
 na ete māriṣa mānuṣīyo rākṣasīyo bhayānikā ǀ  
-asipaṭṭadharâhṛdayā rākṣasīyo mānuṣīrūpā ” ǀǀ
+asipaṭṭadharâhṛdayā rākṣasīyo mānuṣīrūpā” ǀǀ
 
 tato bhūyasyā mātrāya saṃvigno āsi vāṇijo ǀ  
 so tāṃ pṛcchiya medhāvī rākṣasīdvīpāto niḥsāraṃ ǀǀ
@@ -272,7 +272,7 @@ sthito sāgarasya tīre rākṣasīnagarasya uttare bhāge ǀ
 unnāmita-uttamāṃgo bhāṣati vācāṃ turagarājā ǀǀ
 
 "ko .. gansati pāraṃ samudrasya lavaṇatoyasya? ǀ  
-kaṃ svastinā nayāmi kasya mama ridhyatu vacanaṃ ?" ǀ  
+kaṃ svastinā nayāmi kasya mama ridhyatu vacanaṃ?" ǀ  
 taṃ ve upetha śaraṇaṃ so neṣyati svastinā pāraṃ” ǀǀ
 
 “etha māriṣa yuṣme pi upetha hayasāhvayaṃ ǀ  
@@ -334,7 +334,7 @@ so ca teṣāṃ samākhyāsi hitaiṣī anukampako ǀ
 yathā dṛṣṭaṃ śrutañ câiva rākṣasīdvīpāto niḥsāraṃ ǀǀ
 
 atha vāṇijā bhaṇanti .. tāṃ sarvāṃ rākṣasīgaṇaṃ etaṃ ǀ  
-asipaṭṭa….hṛdayā ………………… ǀǀ
+asipaṭṭa….hṛdayā………………… ǀǀ
 
 …….. rākṣasīnagarasya uttare bhāge ǀ  
 sthito sāgarasya tīre bhāṣati vācāṃ turagarājā ǀǀ
@@ -375,7 +375,7 @@ yadi yuṣmākam evam asyā "mamêṣa bhāryā mam(’) eṣa putro vo ǀ
 mama .. .. dhītaro vo" avaśāvaśam eṣyatha .. bhūyo ǀǀ
 
 atha yuṣmākam evam asyā "na m(’) eṣa bhāryā na m(’) eṣa putra vo ǀ  
-na mam(’) eṣa dhītaro vo " tato taṃ gaṃsyatha svastinā pāraṃ” ǀǀ
+na mam(’) eṣa dhītaro vo" tato taṃ gaṃsyatha svastinā pāraṃ” ǀǀ
 
 evaṃ samanuśāsitvā vāṇijānāṃ hayottamo ǀ  
 anukampayā kāruṇiko idaṃ vacanam abravīt ǀǀ

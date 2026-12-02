@@ -3,13 +3,13 @@ title: "Abhidharmasamuccaya"
 author: "Asaṅga"
 editor: "Li Xuezhu"
 source_edition: "ARIRIAB XVII (2014), pp. 195–205 (diplomatic transcription of folios 29, 33, 39, 43, 44); continues ARIRIAB XVI (2013), pp. 241–253 (folios 1, 15, 18, 20, 23, 24)"
-manuscript: "Newly available leaves (11 in all) of the Sanskrit manuscript of Asaṅga's Abhidharmasamuccaya preserved at the Potala Palace (facsimile copies at the China Tibetology Research Centre, Beijing); palm-leaf, eastern Indian script of c. 10th–11th century; same manuscript as the 17 folios photographed by Sāṅkṛtyāyana at Zhwa lu Ri phug; folio 33 has a large black spot; folio 44 lacks about 5 akṣaras at the right edge; the right half of folio 43 recto is missing; colophon on folio 44: samāpto ('yam abhidharmmasamuccayaḥ). Folio references (29a1) etc. = folio, side (a/b) and line as printed"
+manuscript: "Newly available leaves (11 in all) of the Sanskrit manuscript of Asaṅga's Abhidharmasamuccaya preserved at the Potala Palace (facsimile copies at the China Tibetology Research Centre, Beijing); palm-leaf, eastern Indian script of c. 10th–11th century; same manuscript as the 17 folios photographed by Sāṅkṛtyāyana at Zhwa lu Ri phug; folio 33 has a large black spot; folio 44 lacks about 5 akṣaras at the right edge; the right half of folio 43 recto is missing; colophon on folio 44: samāpto ('yam abhidharmmasamuccayaḥ)"
 conventions: "○ string hole; + one lost akṣara; .. one illegible akṣara; * virāma; ¦ gap-filling sign before a string hole or end of a line; | daṇḍa; || double daṇḍa; < > omitted (part of) akṣara(s) without gap in the manuscript; { } superfluous akṣara(s) or a daṇḍa; /// a broken point at the right/left end of the palm leaf; [ ] unclear/damaged akṣara(s); ( ) restored akṣara(s) ; « » inserted by the scribe; {{ }} cancelled by the scribe; The reading of the manuscript is kept and the standard orthography with regard to gemination/degemination before or after semi-vowels and sandhi is not modified"
 script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. XVII (2014).pdf"
-omitted: "Introduction, notes, Tibetan/Chinese references and bibliography are not reproduced; the references to Hayashima, Derge and Taisho in the folio headings are kept as printed in the headings. The daṇḍa and the gap-filling sign are both written | where the scan does not distinguish them; the printed raised mark ¦ is kept where distinguishable."
+omitted: "Introduction, notes, Tibetan and Chinese references, bibliography and the folio headings with their Hayashima, Derge and Taishō references are not reproduced. The daṇḍa and the gap-filling sign are both written | where the scan does not distinguish them; the printed raised mark ¦ is kept where distinguishable."
 proofread: "second pass against page images, 2026-11-15"
 ---
 

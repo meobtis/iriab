@@ -1,6 +1,6 @@
 ---
 title: "Uṣṇīṣavijayādhāraṇī (dhāraṇī section; Sanskrit text underlying the Uyghur woodblock prints with interlinear Brāhmī)"
-author: ""
+author: "unknown (dhāraṇī)"
 editor: "Jens Wilkens"
 source_edition: "ARIRIAB 25 (2022), pp. 191–209 (compiled edition, Sanskrit line only, pp. 198–207)"
 manuscript: "Compiled from woodblock-print fragments (Yuan period) in the Berlin Turfan Collection (U 4763, U 4636, U 4638 + U 4003, U 4456, U 4635, U 4639, U 4467 and others, listed in the article), Sanskrit in Uyghur script with interlinear Brāhmī; the edition's fourth line is a tentative reconstruction of the underlying Sanskrit (slightly modified), numbered by line of the edition"

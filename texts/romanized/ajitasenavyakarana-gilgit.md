@@ -3,7 +3,7 @@ title: "Ajitasenavyākaraṇa (Gilgit manuscript)"
 author: "unknown"
 editor: "Jiro Hirabayashi, William B. Rasmussen and Safarali Shomakhmadov"
 source_edition: "StPSF I (2015), pp. 89–133 (new transliteration of the Gilgit manuscript, printed in parallel with the St Petersburg manuscript)"
-manuscript: "Gilgit manuscript of the Ajitasenavyākaraṇa (Vira and Chandra 1974, ff. 233b–241b; folio references (1r1) etc. are given inline); National Archives of India"
+manuscript: "Gilgit manuscript of the Ajitasenavyākaraṇa (Vira and Chandra 1974, ff. 233b–241b); National Archives of India"
 conventions: "( ) restored akṣara(s); [ ] uncertain reading; < > omitted akṣara(s); { } superfluous; {{ }} erased; . = illegible akṣara element; + = lost akṣara; /// = break; ◯ = string hole; * = virāma; « » = added; italic/bold marks as printed"
 script: iast
 language: sa

@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā (diplomatic transcription, fols. 29r6–35v1)"
-author: ""
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
 source_edition: "ARIRIAB XXII (2019), pp. 217–226"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā; this edition is one instalment of a series of diplomatic transcriptions (earlier and later folios appear in other volumes)"

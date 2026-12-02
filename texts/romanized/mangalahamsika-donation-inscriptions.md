@@ -29,4 +29,4 @@ Bronze, pedestal (Rubin Museum of Art):
 
 Bronze, third image (figure 3):
 
-\# devadharmo yaṃ śrī paramadevi yā maṃgalahaṃsikayā a yaṃ devadhaṃmaṃ kārāpitaṃ
+\# devadharmo yaṃ śrī paramadeviyā maṃgalahaṃsikayā ayaṃ devadhaṃmaṃ kārāpitaṃ

@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra, chapter II (Upāyakauśalyaparivarta), verses 35–43, fragment SI P/68"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Noriyuki Kudo and Margarita I. Vorobyova-Desyatovskaya"
 source_edition: "ARIRIAB X (2007), pp. 57–66 (transliteration p. 58; restoration pp. 59–64)"
 manuscript: "Call-number SI P/68, N. F. Petrovsky Collection, St. Petersburg Branch of the Institute of Oriental Studies. Right half of a folio, pagination lost, 35 x 13.5 cm, seven lines on each side, right margin 1.5 cm; many lacunae, edges damaged. Script: so-called 'Southern Turkestan Brāhmī' (as described in the introduction). Identified by M. I. Vorobyova-Desyatovskaya."

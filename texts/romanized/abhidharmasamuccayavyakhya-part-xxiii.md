@@ -1,8 +1,8 @@
 ---
 title: "Abhidharmasamuccayavyākhyā (diplomatic transcription, fols. 35v1–40r6)"
-author: ""
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
-source_edition: "ARIRIAB XXIII (2020), pp. 117–128"
+source_edition: "ARIRIAB XXIII (2020), pp. 117–127"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā; this edition is one instalment of a series of diplomatic transcriptions (earlier and later folios appear in other volumes)"
 conventions: "Bold = mūla text of the Abhidharmasamuccaya; ◯ string hole; + one lost akṣara; .. one illegible akṣara; 0 absence of virāma; * virāma; ¦ gap filling sign before a string hole or end of a line; | daṇḍa; || double daṇḍa; [ ] unclear/damaged akṣara(s); ‹‹ ›› akṣara(s) inserted by the scribe; {{ }} akṣara(s) cancelled by the scribe; ( ) akṣara(s) restored by the editor; (!) sic; < > omitted (part of) akṣara(s) without gap in the manuscript; { } superfluous akṣara(s) or a daṇḍa."
 script: iast
@@ -88,7 +88,7 @@ traidhātukapratipakṣa āryamārggaḥ | sa punaḥ srāva◯kapratyekabuddhā
 
 **katham utpannaṃ katy utpannāni kimartham utpannaparīkṣā | atītapratyutpannam utpannaṃ sarvveṣām eka**◯**deśaḥ | aśāśvata ātmābhiniveśatyājanārthaṃ || api khalu caturviśatividham utpannam ādyutpannaṃ prabandhotpannam upacayotpannam āśrayotpannaṃ vikārotpannaṃ paripākotpannaṃ hānyutpannaṃ viśeṣotpannaṃ prabhāsvarotpannaṃ | saṃkrāntyutpannaṃ vā | savījotpannam avījotpannaṃ pratibimbavibhutvanidarśanotpannaṃ parasparotpannaṃ kṣaṇabhaṅgotpannaṃ | saṃyogaviyogotpannam avasthāntarotpannaṃ cyutopapādotpannaṃ saṃvarttavivarttotpannaṃ pūrvakālotpannaṃ maraṇakālotpannam antarotpannaṃ pratisandhikālotpannañ ca ||**
 
-**tatr**ādy utpannaṃ pratisandhikāle | prabandhotpannaṃ tata ūrddhaṃ | upacayotpannaṃ | caturvi◯dhenopacayena svapnāhārabrahmacaryasamāpattihetukena | āśrayatvotpannam adhyātmikam indriyaṃ vikārotpannaṃ sukhādivedanotpattau tadanukūla indriyapariṇāmaḥ | paripā◯kotpannaṃ jīrṇṇāvasthaṃ hānyutpannaṃ sugateś cyutvā durggatāv upapattiḥ | viśeṣotpannam viparyayāt\* | prabhāsvarotpannaṃ krīḍāpramoṣakāṇānnirmāṇaratīnāṃ parinirmmitavaśavartti◯nāṃ rūpyārūpyāvacarāṇāñ ca dvedhānāṃ pramodabāhulyāt bhogeṣu vihāre ca skavaśavarttanād yathā¦yogaṃ | aprabhāsvarotpannan tadanyat\* | saṃkrānty utpannaṅ gamanāvasthāyāṃ |
+**tatr**ādy utpannaṃ pratisandhikāle | prabandhotpannaṃ tata ūrddhaṃ | upacayotpannaṃ | caturvi◯dhenopacayena svapnāhārabrahmacaryasamāpattihetukena | āśrayatvotpannam adhyātmikam indriyaṃ vikārotpannaṃ sukhādivedanotpattau tadanukūla indriyapariṇāmaḥ | paripā◯kotpannaṃ jīrṇṇāvasthaṃ hānyutpannaṃ sugateś cyutvā durggatāv upapattiḥ | viśeṣotpannam viparyayāt\* | prabhāsvarotpannaṃ krīḍāpramoṣakāṇān nirmāṇaratīnāṃ parinirmmitavaśavartti◯nāṃ rūpyārūpyāvacarāṇāñ ca dvedhānāṃ pramodabāhulyāt bhogeṣu vihāre ca skavaśavarttanād yathā¦yogaṃ | aprabhāsvarotpannan tadanyat\* | saṃkrānty utpannaṅ gamanāvasthāyāṃ |
 
 ◯ sabījotpannam arhataś caramān\* skandhān varjayitvā | abījotpannañ caramāḥ skandhāḥ | pratibimbavibhutvanidarśanotpannaṃ jñeyavastu sabhāgaṃ vaimokṣikaṃ tathāgatañ ca rūpaṃ yathākramaṃ | parasparotpannaṃ janmaprabandhena | kṣaṇabhaṅgotpannaṃ pratikṣaṇaṃ saṃskārāṇāṃ lakṣaṇaṃ | saṃyogaviyogotpannaṃ priyāpriyasaṃyogaviyogāvasthāyāṃ cittasya ca sarāgavītarāgādyavasthāyāṃ | avasthāntarotpannaṃ kalalādyāvasthāsu bālādyavasthāsu ca | cyutopapādotpannaṃ satvalokaḥ | samvarttavivarttotpannaṃ bhājanalokaḥ | pūrvvakālotpannaṃ pūrvvakālabhavaḥ | maraṇakālotpannaṃ maraṇakālabhavaḥ | ◯ antarotpannaṃ | antarābhavaḥ | pratisandhikālotpanna(m) upattibhavaḥ ||
 

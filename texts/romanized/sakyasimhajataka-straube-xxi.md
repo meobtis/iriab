@@ -3,7 +3,7 @@ title: "Śākyasiṃhajātaka / Sarvārthasiddhajātaka (Haribhaṭṭa, Jātaka
 author: "Haribhaṭṭa"
 editor: "Martin Straube"
 source_edition: "ARIRIAB XXI (2018), pp. 245–258 (Sanskrit text on pp. 251–256)"
-manuscript: "Sanskrit remains of the closing section: Manuscript B (palm leaf, Tibetan provenance, incomplete) and A = Bodhisattvajātakāvadānamālā (Hahn 2011, p. 46); minor errors of the manuscripts silently corrected"
+manuscript: "Sanskrit remains of the closing section: A = manuscript of the Bodhisattvajātakāvadānamālā (Hahn 2011, p. 46), on which these stanzas rest; manuscript B of the Jātakamālā (palm leaf, Tibetan provenance, incomplete) is not available after stanza 29; minor errors of the manuscripts silently corrected"
 conventions: "the printed italics (reworked Sanskrit passages from stanza 38) are not reproduced; * conjecture; < > restored characters omitted in the manuscript; ⟨⟨ ⟩⟩ (parts of) characters added; { } superfluous; {{ }} deleted; [ ] damaged; stanza numbers as printed (36–53; numbers with + as printed)"
 script: iast
 language: sa
@@ -24,7 +24,7 @@ sakhīkarṇe ’bhidhāyānyā kimapi smitapūrvakam |
 tatra līlāvatī rāmā kāsayantī mukhaṃ yayau || 38 ||
 
 sakāmā darśayanty anyā jagādeti jinarṣabham |  
-rāmāyāḥ ślathakāñcīkaṃ nitamba srastam aṃśukam || 39 ||
+rāmāyāḥ ślathakāñcīkaṃ nitambasrastam aṃśukam || 39 ||
 
 kva ca yauvanam etad indukāntaṃ  
 kva ca te tapase mano’bhilāṣam |  
@@ -36,7 +36,7 @@ kim ataḥ param āptum icchasi tvam |
 gṛhidharmam abādhinaṃ mahāntaṃ  
 nu vihāya kim anyad asti puṇyam || 41 ||
 
-tvad\*abhigama samutsukāsu dhīman  
+tvad\*abhigamasamutsukāsu dhīman  
 kim iyam adayitā manoharāsv apīti |
 
 mukhalavadantī kāminī kāmukāṃ  
@@ -65,12 +65,11 @@ jaladhitaṭagavahniḥ kiṃkarāṇāṃ samūhaḥ |
 asitagatisakhena preryamāṇaḥ samantād  
 iva virasavikīrṇaḥ kṣīṇarociḥśato ’bhūt || 48 ||
 
-de nas bcom ldan ’das ni byaṅ chub śiṅ gi ’og tu bźugs byas nas ||
-
 tataḥ sainyabhagnād viṣādavati kusumaketau bhagavāṃś caturthadhyānād vyutthāyedam acintayat |
 
 ātmanaś cet sukhād duḥkhāt puṇyaṃ pāpaṃ prasūyate |  
-kathaṃ na bhadratā nityaṃ \*karmā bhāve ca dehinām || 49 ||  
+kathaṃ na bhadratā nityaṃ \*karmābhāve ca dehinām || 49 ||
+
 rūpasaubhāgyabhāgyādibhedaḥ katham iheṣyate |  
 yadi pūrvakṛtaṃ nāsti katham atra śubhāśubhau || 50 ||
 

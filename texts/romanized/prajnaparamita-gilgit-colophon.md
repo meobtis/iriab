@@ -4,7 +4,7 @@ author: "Anonymous (scribal colophon)"
 editor: "Oskar von Hinüber"
 source_edition: "ARIRIAB XX (2017), pp. 129–138 (colophon text on pp. 129–130)"
 manuscript: "Gilgit manuscript of the Prajñāpāramitā (Larger Prajñāpāramitā), last folio 308, read from the Soka University colour facsimile (2016)"
-conventions: "( ) uncertain or restored akṣara(s); + lost akṣara; { } superfluous; (n) = numbering of the names of donors by the editor; improved readings against earlier editions are printed in bold in the original (bold not reproduced)"
+conventions: "( ) uncertain or restored akṣara(s); + lost akṣara; { } akṣara(s) supplied by the editor where the scribe omitted a word; (n) = numbering of the names of donors by the editor; improved readings against earlier editions are printed in bold in the original (bold not reproduced)"
 script: iast
 language: sa
 buddhist: true

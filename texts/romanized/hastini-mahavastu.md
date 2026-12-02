@@ -1,6 +1,6 @@
 ---
 title: "Hastinī-jātaka and Hastinī-parikalpa (Mahāvastu)"
-author: ""
+author: "Anonymous (Mahāvastu of the Mahāsāṃghika-Lokottaravādins)"
 editor: "Seishi Karashima and Katarzyna Marciniak (readings of the new edition of the Mahāvastu, Mv[KM])"
 source_edition: "ARIRIAB XXII (2019), pp. 103–124 (Mv[KM] text on pp. 104–116)"
 manuscript: "Mahāvastu, manuscript Sa (sole extant palm-leaf manuscript): Hastinikā-jātaka-parikalpa (prose) Sa 309v2–310v6 (Senart III 129.18–133.5); Hastinī-jātaka (verse) Sa 310v6–312r2 (Senart III 133.6–137.16)"

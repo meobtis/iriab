@@ -1,6 +1,6 @@
 ---
 title: "Karmavibhaṅga (Cambridge manuscript, two excerpts)"
-author: ""
+author: "unknown"
 editor: "Noriyuki Kudō (quoted excerpts; based on Péter-Dániel Szántó's preliminary transcription)"
 source_edition: "ARIRIAB XXIII (2020), pp. 229–230"
 manuscript: "Cambridge University Library, MS Or. 157.3 (Cam.Ms.): Nepal, palm leaf, 11 folios (nos. 10, 30–39), Nepālākṣarā; corresponds to Karmavibhaṅga §§ 63–80 in a different order. Only two short passages are quoted, in the article's left column; the parallel MS(C) column is not reproduced."

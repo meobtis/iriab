@@ -26,7 +26,7 @@ omitted: "Introduction, parallel passages (Avadānaśataka, Bhaiṣajyavastu, Di
 
 \+ .. .. /// kim iti /// gadhaviṣa ///
 
-#### FE 3322left.
+#### FE 3322left
 
 ko babhūva .. /// .. .[ena] rājñ. ///
 
@@ -40,8 +40,8 @@ ko babhūva .. /// .. .[ena] rājñ. ///
 
 #### Combined text. FE 3322R + 1109R (here in bold)
 
-\+ + + thā tathā samṛdhyate • putrārthī labhate putraṃ ga .. + + + [ṇ]ī praramā śubhāṃ • sukhena vardhate garbhaṃ sukhena + .. .. yate • kālena vardhate garbhaṃ kālena parimucyate • kim iti mahābrāhmaṇa pūrvavat tac chrūyatāṃ • ihaiva [m]. gadhaviṣa ye rājā prasāritapāṇi nāmnā • sa cāp. +
+**+ + + thā tathā samṛdhyate • putrārthī labhate putraṃ ga .. + + + [ṇ]ī praramā śubhāṃ • sukhena vardhate garbhaṃ sukhena** + .. .. **yate • kālena vardhate garbhaṃ kālena parimucyate •** kim iti **mahābrāhmaṇa pūrvavat tac chrūyatāṃ • ihaiva [m].** gadhaviṣa **ye rājā prasāritapāṇi nāmnā • sa cāp. +**
 
 #### Combined text. FE 3322L + 1109L (here in bold)
 
-ko babhūva .. kim iti prasāritapāṇir iti khyāpitav. .. .[ena] rājñā jātamātreṇa pāṇiprasārya mātusthana g. + + + vad āptaṃ kṣīraṃ pītaṃ • te ca stanau saha sparśa + + + .. suvarṇavarṇau saṃvṛttau • nityakālaṃ ca ma + + + [ṇ]a pravatā • tena kāreṇena sa rājā prasāri[t].
+ko babhūva **.. kim iti prasāritapāṇir iti khyāpitav.** .. .[ena] rājñ**ā jātamātreṇa pāṇiprasārya mātusthana g. + + + vad āptaṃ kṣīraṃ pītaṃ • te ca stanau saha sparśa + + + .. suvarṇavarṇau saṃvṛttau • nityakālaṃ ca ma + + + [ṇ]a pravatā • tena kāreṇena sa rājā prasāri[t].**

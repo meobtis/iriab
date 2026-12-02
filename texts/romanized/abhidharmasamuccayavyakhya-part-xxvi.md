@@ -1,8 +1,8 @@
 ---
 title: "Abhidharmasamuccayavyākhyā (folios 51r4–57v1)"
-author: "Sthiramati (commentary on Asaṅga's Abhidharmasamuccaya)"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
-source_edition: "ARIRIAB 26 (2023), pp. 97–107 (part of a serial diplomatic transcription: ARIRIAB 18–26; this part = fols. 51r4–57v1)"
+source_edition: "ARIRIAB 26 (2023), pp. 97–108 (part of a serial diplomatic transcription: ARIRIAB 18–26; this part = fols. 51r4–57v1)"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (Tibet Autonomous Region); diplomatic transcription, fols. 51r4–57v1 (gāmbhīrya, prabheda, anuloma, pratiloma of pratītyasamutpāda; pratyaya, hetupratyaya, samanantarapratyaya)"
 conventions: "◯ string hole; + one lost akṣara; × blank space in the manuscript; .. one illegible akṣara; * virāma; 0 absence of virāma; ¦ gap-filling sign; | || daṇḍa; [ ] unclear/damaged akṣara(s); « » akṣara(s) inserted by the scribe; {{ }} cancelled by the scribe; ( ) restored by the editor; (!) sic; < > omitted (part of) akṣara(s) without gap; { } superfluous akṣara(s) or daṇḍa. Bold = passages of the Abhidharmasamuccaya (mūla) as printed."
 script: iast

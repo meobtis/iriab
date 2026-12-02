@@ -3,13 +3,13 @@ title: "Abhidharmasamuccaya"
 author: "Asaṅga"
 editor: "Li Xuezhu"
 source_edition: "ARIRIAB XVI (2013), pp. 241–253 (diplomatic transcription of folios 1, 15, 18, 20, 23, 24); continued in ARIRIAB XVII (2014), pp. 195–205 (folios 29, 33, 39, 43, 44)"
-manuscript: "Newly available leaves of the Sanskrit manuscript of Asaṅga's Abhidharmasamuccaya, preserved at the Potala Palace (facsimile copies at the China Tibetology Research Centre, Beijing); palm-leaf, eastern Indian script of c. 10th–11th century; folio references (1v1), (15r2) etc. = folio, side and line"
+manuscript: "Newly available leaves of the Sanskrit manuscript of Asaṅga's Abhidharmasamuccaya, preserved at the Potala Palace (facsimile copies at the China Tibetology Research Centre, Beijing); palm-leaf, eastern Indian script of c. 10th–11th century"
 conventions: "○ string hole; + one lost akṣara; .. one illegible akṣara; * virāma; ¦ gap-filling sign before a string hole or end of a line; | daṇḍa; || double daṇḍa; [ ] unclear/damaged akṣara(s); « » akṣara(s) inserted by the scribe; {{ }} akṣara(s) cancelled by the scribe; ( ) akṣara(s) restored by the editor; < > omitted (part of) akṣara(s) without gap; { } superfluous akṣara(s) or a daṇḍa; /// broken point at the right/left end of the palm leaf; ac/pc = readings before/after scribal correction; s.e. = scribal error. The reading of the manuscript is kept; gemination/degemination before or after semivowels and sandhi are not normalised"
 script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
-omitted: "Introduction, table of folios, notes, parallels (Hayashima/Derge/Taisho references in the folio headings are kept only as printed in the headings), and the Tibetan cover-folio inscription are not reproduced. The daṇḍa and the gap-filling sign are both written | where the scan does not distinguish them."
+omitted: "Introduction, table of folios, notes, parallels, the folio headings with their Hayashima, Derge and Taishō references, and the Tibetan cover-folio inscription are not reproduced. The daṇḍa and the gap-filling sign are both written | where the scan does not distinguish them."
 proofread: "second pass against page images, 2026-11-15"
 ---
 
@@ -169,9 +169,7 @@ kati saṃyojanāni {|} kathaṃ kutra saṃyojayanti | nava saṃyojanāni | an
 
 anunayasaṃyojanaṃ {|} traidhātuko rāgaḥ | anunayasaṃyojanena saṃyuktam {|} traidhātukān nodvijate | anudvignaś cākuśalam ācarati kuśalaṃ nācarati | yenāyatyāṃ duḥkham abhinivartta«ya»n duḥkhena ○ saṃyujyate ||
 
-pratighasaṃyojanaṃ satveṣu duḥkhe duḥkhasthānīyeṣu ca dharmeṣu cetasa āghātaḥ (|) pratighasaṃyojanena saṃyuktaḥ {|} pratighanimittāc cittaṃ nādhyupekṣate | yenākuśalam ācarati kuśalañ ca nācarati | yenāyatyāṃ duḥkham abhinivarttaya[n] duḥkhe[na]
-
-saṃyujyate ||
+pratighasaṃyojanaṃ satveṣu duḥkhe duḥkhasthānīyeṣu ca dharmeṣu cetasa āghātaḥ (|) pratighasaṃyojanena saṃyuktaḥ {|} pratighanimittāc cittaṃ nādhyupekṣate | yenākuśalam ācarati kuśalañ ca nācarati | yenāyatyāṃ duḥkham abhinivarttaya[n] duḥkhe[na] saṃyujyate ||
 
 mānasaṃyojanaṃ sapta mānāḥ | māno (')timāno ○ mānātimāno (')smimāno 'bhimāna un\*māno mithyāmānaś ca |
 

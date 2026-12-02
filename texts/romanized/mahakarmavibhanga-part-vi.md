@@ -1,6 +1,6 @@
 ---
 title: "Mahākarmavibhaṅga / Karmavibhaṅgasūtra, MS[B] and MS[A] transliterations"
-author: ""
+author: "unknown"
 editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB VI (2003), pp. 19–84 (The Mahākarmavibhaṅga and the Karmavibhaṅgasūtra (5): Transliterations of the Original Manuscripts Preserved in the National Archives of Nepal; the edition continues in later volumes); Brief Communication pp. 361–362"
 manuscript: "Mahākarmavibhaṅga MS[A] (National Archives of Nepal, No. 4–20, folios 26v.4–42r.1, printed on the odd pages) and MS[B] (No. 1–1697, folios 15v.2–23v.3, printed on the even pages), §§ 32–36; plus one extra folio in the MS[A] bundle (ten evil acts, verses from the Vajrasūci)"
@@ -9,7 +9,7 @@ script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced. Footnote reference numbers are omitted. The text is given in the order of the printed pages; each block is headed by an HTML comment naming the printed page and the manuscript (MS[A] on odd, MS[B] on even printed pages, pp. 20–83). Photographic plates are omitted."
+omitted: "Introduction, translation, notes and apparatus are not reproduced. Footnote reference numbers are omitted. The text is given in the order of the printed pages; the text of each printed page stands under a heading naming the manuscript (MS[A] on odd, MS[B] on even printed pages, pp. 20–83). Photographic plates are omitted."
 proofread: "second pass against page images, 2026-11-15"
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Catuḥstotravivaraṇa"
+title: "Catuḥstotravivaraṇa (folios 23r1–33r5): commentary on the Acintyastava"
 author: "unknown (commentary on Nāgārjuna's Catuḥstava)"
 editor: "Lumucao"
 source_edition: "ARIRIAB XXVIII (2025), pp. 175–186; folios 23r1–33r5, commentary on the Acintyastava"
@@ -12,7 +12,7 @@ source_pdf: "Vol. XXVIII (2025).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
 ---
 
-# Catuḥstotravivaraṇa
+# Catuḥstotravivaraṇa (folios 23r1–33r5): commentary on the Acintyastava
 
 adhunā paramagambhīrapratīty asamutpāt acintyasvādhigama dharmmadeśanayā sāṃbhogikasya bhagavataḥ stutiṅ karoti ||
 
@@ -42,7 +42,7 @@ satyadvyāvikopāt | tad eva dṛṣṭāntena svabhāvotpādābhiniveśaṇaṃ
 
 **māyāmarīci vac cāpi tathā bhavasamudbhavaḥ** iti | (4cd)
 
-caśabdaḥ samuccaye | **māyāmarīci vac ca**iva | **api** ravadhāraṇe | tathā **bhavasamudbhavaḥ** iti | sarvvadharmmasambhavaḥ | sarvvaśabdavācyapañcaskandha**samudbhavaḥ** | bhavaḥ katamaḥ pañcopādānaskandhāḥ itivacanāt | nanu **māyā**dayo
+caśabdaḥ samuccaye | **māyāmarīci vac ca**iva | **api** ravadhāraṇe | tathā **bhavasamudbhavaḥ** iti | sarvvadharmmasambhavaḥ | sarvvaśabdavācyapañcaskandha**samudbhavaḥ** | bhavaḥ katamaḥ pañcopādānaskandhāḥ iti vacanāt | nanu **māyā**dayo
 
 ’vastutvān na jātā eva | tat kathaṃ te pratītyasamutpannaṃ svalakṣaṇasiddhabhāva niḥsvabhāvaprasādhane dṛṣṭāntā bhavitum arhanti |
 

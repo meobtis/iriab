@@ -1,6 +1,6 @@
 ---
 title: "Sabhika-vastu (Mahāvastu)"
-author: ""
+author: "Anonymous (Mahāvastu of the Mahāsāṃghika-Lokottaravādins)"
 editor: "Seishi Karashima and Katarzyna Marciniak (readings of the new edition of the Mahāvastu, Mv[KM])"
 source_edition: "ARIRIAB XXII (2019), pp. 71–102 (Mv[KM] text on pp. 74–101)"
 manuscript: "Mahāvastu, manuscript Sa (sole extant palm-leaf manuscript), fols. 406r–407r; corresponds to Senart III 394.13–401.18; parallels Suttanipāta 510–537"

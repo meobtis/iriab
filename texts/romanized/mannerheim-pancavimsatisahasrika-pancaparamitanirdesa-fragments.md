@@ -1,6 +1,6 @@
 ---
 title: "Pañcaviṃśatisāhasrikā Prajñāpāramitā, Mannerheim Fragments Nos. 7 and 8 (Helsinki University Library, Finno-Ugrian Society deposit)"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
 source_edition: "ARIRIAB VIII (2005), pp. 81–102 (transliteration of Fragment No. 7, recto and verso, pp. 82–93; Fragment No. 8, folio 147 recto and verso, pp. 94–102; article 'Two Sanskrit Fragments of the Pañcaviṃśatisāhasrikā Prajñāpāramitā in the Mannerheim Collection', pp. 81–104)"
 manuscript: "Mannerheim Fragment No. 7 (Early South Turkestan Brāhmī, plates 1 and 2) and Fragment No. 8 (folio 147; Early Turkestan Brāhmī, type b, plates 3 and 4); Khotan, 1906–1908"

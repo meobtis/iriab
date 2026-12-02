@@ -1,6 +1,6 @@
 ---
 title: "Inscriptions on three new bronzes from Gilgit (Prajñāpāramitā; Buddha Viśvabhū; Rubin Museum pedestal)"
-author: ""
+author: "unknown (dedicatory inscriptions)"
 editor: "Oskar von Hinüber"
 source_edition: "ARIRIAB X (2007), pp. 39–43"
 manuscript: "Inscriptions on Gilgit bronzes of the Palola Ṣāhi period: (I–II) standing Prajñāpāramitā, pedestal and book (Sotheby's, New York, 1 April 2005, no. 50); (III) seated Buddha Viśvabhū on a lion seat, private collection, dated 'year 99'; (IV) pedestal of a bronze in the Rubin Museum of Art, New York (statue lost)"
@@ -21,7 +21,7 @@ proofread: "second pass against page images, 2026-11-15"
 
 ## II. Inscription on the book of the Prajñāpāramitā bronze
 
-\# nama prajñāpārami tāyā : : : :
+\# nama prajñāpāramitāyā : : : :
 
 ## III. Inscription on the pedestal of the Buddha Viśvabhū bronze
 
@@ -29,4 +29,4 @@ proofread: "second pass against page images, 2026-11-15"
 
 ## IV. Inscription on the pedestal of the bronze in the Rubin Museum of Art
 
-\# svasti deyadharmo yaṃ śrī paramde vī maṅgalahaṃsikayā tathā sā rdhaṃ śrī paṭoladeva ṣāha vajrādi tyanandinā tathā sārdhaṃ śrī torabhaṭārikāyā: | ta thā sārdhaṃ mahāgaṃjapa ti rāṇāvīrasya:
+\# svasti deyadharmo yaṃ śrī paramdevī maṅgalahaṃsikayā tathā sārdhaṃ śrī paṭoladeva ṣāha vajrādityanandinā tathā sārdhaṃ śrī torabhaṭārikāyā: | tathā sārdhaṃ mahāgaṃjapati rāṇāvīrasya:

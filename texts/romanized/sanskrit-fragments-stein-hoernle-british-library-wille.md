@@ -1,6 +1,6 @@
 ---
 title: "Sanskrit fragments from the Stein and Hoernle collections, British Library, London (1): northern and southern Silk Road"
-author: ""
+author: "various"
 editor: "Klaus Wille"
 source_edition: "ARIRIAB VIII (2005), pp. 47–74 (article 'Some recently identified Sanskrit fragments from the Stein and Hoernle collections in the British Library, London (1)', pp. 47–79)"
 manuscript: "Fragments in the Stein collection (Jigdaliq, Toyuq, Khādaliq) and Hoernle collection (IOL Toch and H. 149/150 numbers) of the British Library, Or. 8212, Or. 15000, Or. 15002, IOL San, microfilm IOL 17A/17B"

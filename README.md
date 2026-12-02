@@ -38,5 +38,14 @@ leaves the others as they are, so a second run changes nothing. Each edition has
 has its own entry in the script's `SPECS`: how its lines are joined and which line, folio and page references it
 carries. A new transcription needs an entry. Manuscript lines are joined into paragraphs: a word divided by a hyphen
 is made whole (the hyphen is kept where the edition uses it for compounds or sandhi), other lines are joined with a
-space. Parallel readings printed line by line (Lü., Rec., SK) are given as footnotes. To run it again after changing
-a rule, restore the as-printed files first (`git checkout e5557a8 -- texts`).
+space. Parallel readings printed line by line (Lü., Rec., SK) are given as footnotes. The script also rewrites the rows
+of `CATALOG.md` from the files' front matter.
+
+Corrections found by checking the converted files against the printed pages are kept in `data/` and applied during
+the conversion: `spaces.tsv` (word spaces that the PDF text layer lost, or that a footnote number had left),
+`joins.tsv` (words divided at a line end without a hyphen), `corrections.tsv` (other changes to the text) and
+`front.tsv` (front matter). A row that no longer finds its place stops the script. Correct a converted text by
+adding a row, then run the conversion again.
+
+To run it again after changing a rule or a table, restore the as-printed files first
+(`git checkout e5557a8 -- texts`).

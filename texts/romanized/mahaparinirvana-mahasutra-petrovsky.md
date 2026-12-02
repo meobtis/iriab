@@ -2,7 +2,7 @@
 title: "Mahāparinirvāṇa-mahāsūtra (Petrovsky Collection fragments, 1)"
 author: "unknown (Mahāyāna Mahāparinirvāṇa-mahāsūtra)"
 editor: "Hiromi Habata"
-source_edition: "StPSF I (2015), pp. 525–541 (transliteration of five fragments)"
+source_edition: "StPSF I (2015), pp. 525–542 (transliteration of five fragments)"
 manuscript: "Petrovsky Collection fragments SI 3038 (SI P/85b), SI 3042/15 (SI P/88a), SI 3042/2 (SI P/88b), SI 3042/1 (SI P/88c), SI 3042/148 (SI P/88d), with the joined London fragments (IOL San 1453, 1451, 1455; Or. 15009/246) shown in italic; Khādalik, manuscript A"
 conventions: "( ) restored akṣara(s); [ ] uncertain reading; < > omitted; { } superfluous; . = illegible akṣara element; + = lost akṣara; /// = break; italic = akṣaras of the London fragment; as printed"
 script: iast
@@ -16,7 +16,7 @@ omitted: "Introduction, translation, the parallel Tibetan version, notes and app
 
 #### SI 3038 (SI P/85b) and IOL San 1453 (Stein Kha. i. 206) (in *italic*): Habata 2007, SF 1; SI 3038 = Bongard-Levin 1986, Nr.1; IOL San 1453 = Matsuda 1988, A-20 Ms. A
 
-/// .. .. *[nya]tākārasandhāvacana{·}vividhadharmamukhanetrīpra[k*]āśanārtham\* vainayikavaśahaitoḥ yena bhagavāṃs tenopa[ja]gmuḥ upasaṃkramya [ca] /// .. *[śa]tasahasrakṛtvaḥ pradakṣiṇī[k]ṛ*tya yena bhagavāṃs tenāñjalim praṇāmya · ekānte nyaṣīdam\* tena khalu puna /// *[ṇ]īm ādau [k]ṛ*(t)[vā] (·) [ṣa]ṭkoṭyo bhikṣuṇīśatasahasrāṇāṃ sarvvās tā bhikṣuṇyo (’)rhantyaḥ kṣīṇā .. /// [y]āḥ apa[hṛta]bhārā · niṣkleśā · mahānāgāḥ mahāśūnyatādhigatasvārthā · tadyathā [·] /// .. .. [ṇī] · sāgaramati bhikṣuṇī · ity eva<ṃ>pramukhā ṣaḍbhikṣuṇīśatasahasrakoṭya s[ū] /// puṣparāga[s]adṛśasarvvāṅgaromakūpā · śoṇitāśruparipūrṇanayanāḥ paramaduḥ /// .. .. yānaparamaguhyak. .. {[·]} .. n[dh]āvacana{·}vividhadharmamukhanetrīprakāśanārttham\* vainayi
+/// .. .. *[nya]tākāra sandhāvacana{·}vividhadharmamukhanetrīpra[k*]āśanārtham\* vainayikavaśahaitoḥ yena bhagavāṃs tenopa[ja]gmuḥ upasaṃkramya [ca] /// .. *[śa]tasahasrakṛtvaḥ pradakṣiṇī[k]ṛ*tya yena bhagavāṃs tenāñjalim praṇāmya · ekānte nyaṣīdam\* tena khalu puna /// *[ṇ]īm ādau [k]ṛ*(t)[vā] (·) [ṣa]ṭkoṭyo bhikṣuṇīśatasahasrāṇāṃ sarvvās tā bhikṣuṇyo (’)rhantyaḥ kṣīṇā .. /// [y]āḥ apa[hṛta]bhārā · niṣkleśā · mahānāgāḥ mahāśūnyatādhigatasvārthā · tadyathā [·] /// .. .. [ṇī] · sāgaramati bhikṣuṇī · ity eva<ṃ>pramukhā ṣaḍbhikṣuṇīśatasahasrakoṭya s[ū] /// puṣparāga[s]adṛśasarvvāṅgaromakūpā · śoṇitāśruparipūrṇanayanāḥ paramaduḥ /// .. .. yānaparamaguhyak. .. {[·]} .. n[dh]āvacana{·}vividhadharmamukhanetrīprakāśanārttham\* vainayi
 
 /// ca bhagavata pādau śirobhir abhivandya bhagavanta śatasahasrakṛtvaḥ pradakṣ. .. kṛtya · [y]. .. /// .ī [dya par]i[ṣa]di saṃnipataṃnti sma : bhikṣuṇyaḥ bodhisatvanarakuñjarāḥ daśabhū[m]iprāptā[ḥ] /// .. sāghātāsthikāyadha[rāḥ] sadā caturapramāṇyabhāvanāyuktāḥ svayam evātmanā /// [ma]yena · gaṃgāsigatasamā bodhisatvanarakuṃjarāḥ daśabhūmiprāptāḥ ubhayakā /// *ma bo[dh]*[i]satvo mahāsatvaḥ akṣayamati nāma bodhisatvaḥ eva<ṃ>pramukhā bodhisatvā ma /// .. .. .. *nasaṃprāsthitāḥ ma*hāyānabubhukṣavaḥ mahāyānalolāḥ mahāyānamatsariṇaḥ [sarvva]lokā /// .. .. .. .. .. .. *[s]t. rayiṣyāma iti : sarvvak[a*]lpakoṭyo sugṛhītaśīlavyūhapratiṣkāraparigṛhītacāryā[c]. .i ṇa (e)vam u
 

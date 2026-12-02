@@ -1,6 +1,6 @@
 ---
 title: "Saddharmapuṇḍarīkasūtra, recently identified fragments in the British Library (London)"
-author: ""
+author: "unknown (Mahāyāna sūtra)"
 editor: "Klaus Wille"
 source_edition: "ARIRIAB VII (2004), pp. 139–146"
 manuscript: "1) IOL Khot 25/5; 2) IOL Khot 219/3; 3) IOL Khot 219/5; 4) Bal.0125 [Or.8212.1599(E)]; 5) Balew.0153 (Or.8212.1602); 6) Domoko 0120 [Or.8212.1627(A)+(B)]; 7) Khad.044 [Or.8212.1697(A)]; 8) Sampula 029 [Or.8212.1788]; 9) Stein without site no. (3rd exp.; Or.8212.1783); 10) Hoernle 149add. without no. (microfilm IOL 17A, photo 163). Nos. 1–3 transliterated after Skjærvø's catalogue, nos. 4–10 from IDP images; early/South Turkestan Brāhmī"

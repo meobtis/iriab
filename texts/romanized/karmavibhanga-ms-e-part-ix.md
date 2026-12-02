@@ -1,6 +1,6 @@
 ---
 title: "Karmavibhaṅgasūtra, Manuscript E (part 1: ff. 1r–4v.1, opening story and list of karmas)"
-author: ""
+author: "unknown"
 editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB IX (2006), pp. 49–59 (article 'One More Manuscript of the Karmavibhaṅga in the National Archives of Nepal, Kathmandu: Transliteration of Manuscript E (1)', pp. 43–60); continued in ARIRIAB X (2007), see karmavibhanga-ms-e-part-x.md"
 manuscript: "MS[E], National Archives of Nepal, Kathmandu, No. 4-951 (ca 951; Bauddha No. 20 kha), NGMPP reel A 914/4; 10 leaves, incomplete, 35 x 9 cm, Newari script, Nepalese paper; title on 1r: Karmavibhaṅgasūtra; evaṃ kukkurasūtra"

@@ -3,7 +3,7 @@ title: "Karmavibhaṅgopadeśa"
 author: "unknown"
 editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB XII (2009), pp. 21–27"
-manuscript: "Nepalese manuscript A (MS[A], accession no. 4-20, dated saṃvat 531 = 1410/11 C.E., as described by the editor); folios 61r.3–62v.2 here; margin numbers SL = Sylvain Lévi 1932 page"
+manuscript: "Nepalese manuscript A (MS[A], accession no. 4-20, dated saṃvat 531 = 1410/11 C.E., as described by the editor); folios 61r.3–62v.2 here"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed"
 proofread: "second pass against page images, 2026-11-15"
 script: iast

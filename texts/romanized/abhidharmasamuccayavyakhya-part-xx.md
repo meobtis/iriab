@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā"
-author: "Sthiramati"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu"
 source_edition: "ARIRIAB XX (2017), pp. 231–240 (fols. 18r1–23v4); one instalment of a serial diplomatic transcription (earlier: XVIII, XIX; later: XXI, XXVII–XXIX)"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (Tibet Autonomous Region), palm leaf"
@@ -60,7 +60,7 @@ tadubhayāśrayeṣv iti svabhāvaviśeṣādhivacanāśrayeṣv akṣareṣu a 
 
 **vyañjanasya vyañjanatvan tadubhayābhivyañjanatām upādāya | varṇṇo** ’**pi saḥ** | **arthasaṃvarṇṇanatām upādāyākṣaratvaṃ punaḥ paryāyākṣaraṇatām upādāya ||**
 
-yathā cakṣuś cakṣur ity etasmāt pa¦ryāyād anyeṣv ipi netrākṣinayanalocanādiṣu paryāyāntareṣu kṣarati tair āpi tat saṃjñānāt | naivaṃ | a ity etad akṣaraṃ | a ity etaṃ paryāyaṃ muktvā paryāyāntareṇa śakyate jñāpayituṃ | ataḥ paryāyā¦kṣaraṇād akṣaratvaṃ | akṣaraṇaṃ punar agamanam veditavyaṃ || ||
+yathā cakṣuś cakṣur ity etasmāt pa¦ryāyād anyeṣv ipi netrākṣinayanalocanādiṣu paryāyāntareṣu kṣarati tair āpi tatsaṃjñānāt | naivaṃ | a ity etad akṣaraṃ | a ity etaṃ paryāyaṃ muktvā paryāyāntareṇa śakyate jñāpayituṃ | ataḥ paryāyā¦kṣaraṇād akṣaratvaṃ | akṣaraṇaṃ punar agamanam veditavyaṃ || ||
 
 **pṛthagjanatvaṃ katama◯t\* | āryadharmāṇām apratilambhe pṛthagjanatvam iti prajñaptiḥ || || pravṛttiḥ katamā | hetuphalaprabandhānupacchede pravṛttir iti prajñaptiḥ || ||**
 
@@ -76,7 +76,7 @@ hetuphalasārūpyam anya◯tve (’)pi yad yasya phalaṃ yujyate (|) tadyathā 
 
 **javaḥ katamaḥ | hetuphalāśupravṛttau java iti prajñaptiḥ || anukramaḥ katamaḥ | hetuphalaikadhyapravṛttau {|} anukrama iti prajñaptiḥ || ||**
 
-ekadhyena pravṛttir ayugapat pravṛttir veditavyā ||
+ekadhyena pravṛttir ayugapatpravṛttir veditavyā ||
 
 **kālaḥ katamaḥ | hetuphalaprabandhena pravṛttau kāla iti prajñaptiḥ || ||**
 

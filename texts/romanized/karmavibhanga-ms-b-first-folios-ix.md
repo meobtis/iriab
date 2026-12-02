@@ -1,6 +1,6 @@
 ---
 title: "Karmavibhaṅga(sūtra), first three folios of Manuscript B"
-author: ""
+author: "unknown"
 editor: "Diwakar Acharya and Noriyuki Kudo"
 source_edition: "ARIRIAB IX (2006), pp. 35–42 (article 'The First Three Folios of Manuscript B of the Karmavibhaṅga', pp. 33–42)"
 manuscript: "Three palm-leaf folios (1–3, to 4r.1) of the second manuscript (MS[B]) of Lévi's edition, National Archives of Nepal, accession no. 5-141, NGMPP reel B 22/26; slightly damaged at right, left and bottom margins"

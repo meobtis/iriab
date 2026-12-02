@@ -44,7 +44,7 @@ bhagavān āha
 
 verse 3
 
-“mauneyañ ca *pṛcchasi Nāla”,* ti bhagavān , “duṣkaraṃ durabhisaṃbhuṇaṃ ǀ  
+“mauneyañ ca *pṛcchasi Nāla”,* ti bhagavān, “duṣkaraṃ durabhisaṃbhuṇaṃ ǀ  
 hanta te taṃ ca vakṣyāmi saṃsta*ṃbh*as*v*a dṛḍho bhava ǀǀ
 
 verse 4
@@ -94,7 +94,7 @@ tan .. dāna *na* nindiyā dātār*aṃ nâ*vaj*ān*y*e*yaṃ ǀǀ
 
 verse 13
 
-adāsi iti "te sādh*u "* na da*tt*o "bhadram astu te" ǀ  
+adāsi iti "te sādh*u"* na da*tt*o "bhadram astu te" ǀ  
 ubhayen(ʼ) eva *s*adṛśo rukṣatvaṃ vinivartaye ǀǀ
 
 verse 14
@@ -138,7 +138,7 @@ uccāvacā pratipadā śrāmaṇyena prakāśitā ǀǀ
 verse 22
 
 taṃ nadīṣu vijānāti \<r>andheṣu pra*d*areṣu ca ǀ  
-sannādaya*ṃ*ti kunadyo ś*āṃ*ta-m -eva mahodadhi ǀǀ
+sannādaya*ṃ*ti kunadyo ś*āṃ*ta-m-eva mahodadhi ǀǀ
 
 verse 23
 

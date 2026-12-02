@@ -117,7 +117,7 @@ amātyā pāriṣadyā āha
 na hi mo śrutaṃ na dṛṣṭaṃ idṛśī riddhī yathā imāye ǀǀ
 
 devasya (’)yaṃ anurūpā saṃprāpti amānuṣī ārya tuhyaṃ ǀ  
-sarvajana paśyeyā pādehi praveśiya Padumāvatiṃ ” ǀǀ
+sarvajana paśyeyā pādehi praveśiya Padumāvatiṃ” ǀǀ
 
 yāva ca agrodyānaṃ yāva ca antaḥpuraṃ suramaṇīyaṃ ǀ  
 padavītihāro tasya śobhati ubhayo padumāvīthi ǀǀ
@@ -174,7 +174,7 @@ devatā āha
 
 “duśrute aparijñāte ǀ  
 duṣkṛte durvijānite ǀ  
-anavekṣitakarmānto nicchubhet Padumāvatiṃ ” ǀ
+anavekṣitakarmānto nicchubhet Padumāvatiṃ” ǀ
 
 rājā āha
 
@@ -237,7 +237,7 @@ devī sahitā hi pārśvakā udaraṃ chātaṃ gambhīranābhikā ǀ
 śroṇi aṣṭāpade yathā āyativitthaṭikā susaṃṇṭhitā ūru gajābāhusannibhā ǀǀ
 
 sahitā āyatagāḍhagulphakā ǀ  
-mṛdukā caraṇā pratisthitā kin tava pravrajitena śobhane ? ǀǀ
+mṛdukā caraṇā pratisthitā kin tava pravrajitena śobhane? ǀǀ
 
 puṣpitaphalitā ca pādapāḥ anuvelliṃti ca mālutālatā ǀ  
 cāruṇi sahakāramattakā-r-ehi rāmematha puṣpite vane” ǀǀ
@@ -267,12 +267,12 @@ manorasāṃ ta yacchanti kena kopen(’) ihâgatā?” ǀ
 
 Padumāvatī āha
 
-“andho yathā parapraṇeyo evaṃ rājā mahīpati ātmakarmāparādhena sā te brāhmaṇa (’)tāṃ gatāṃ ” ǀ
+“andho yathā parapraṇeyo evaṃ rājā mahīpati ātmakarmāparādhena sā te brāhmaṇa (’)tāṃ gatāṃ” ǀ
 
 rājā Brahmadatto āha
 
 “gataṃ pi anugacchaṃti śārī śāreṇa śobhane ǀ  
-evaṃ caṇḍi vijānanti nâpi eṣo (’)smi (’)nugato ” ǀ  
+evaṃ caṇḍi vijānanti nâpi eṣo (’)smi (’)nugato” ǀ  
 na ca
 
 Kāśi rājā āha

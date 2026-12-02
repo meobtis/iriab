@@ -5,12 +5,21 @@ Files still in the as-printed layout (front matter "plain: true") are converted 
 files are left as they are. Every edition has its own conventions, so every file has its own entry in
 SPECS: how its lines are joined, and which references (line labels, folio and page numbers) it
 carries. Nothing is removed by a rule that is not listed for that file, apart from page comments.
+
+Corrections found by checking the conversions against the printed pages are kept in data/, and are
+applied here, so that converting the as-printed files again gives the corrected texts:
+  spaces.tsv       a word space to insert (+) or to take out (-) between "left" and "right"
+  corrections.tsv  other changes to the as-printed text: "old" replaced by "new" ("count" times)
+  joins.tsv        words divided at a line end without a hyphen: last word of one line, first of the next
+  front.tsv        front matter: "old" replaced by "new" in "key" (an empty "old" sets the whole value)
+Every row must find its place, or the script stops.
 """
 
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import layout
 import readable
@@ -33,6 +42,7 @@ class Spec:
     conventions: tuple = ()      # (old, new) rewordings of the front matter's conventions
     breaks: str = ""             # headings that go but must still end the paragraph
     midhyphen: bool = False      # printed line ends survive inside lines as "xx- yy"
+    signs: tuple = ()            # (pattern, sign): signs the PDF's text layer gives wrongly
 
 
 def spec(base: Spec | None = None, **changes) -> Spec:
@@ -111,7 +121,8 @@ for _n in ("xxvii", "xxviii", "xxix"):
 
 # --- Catuḥstotravivaraṇa and other prose editions
 add("catuhstotravivarana-fols-1v-5v", ABHI, refs=(FOLIO, FOLIO_AB, r"(?<=Colophon): \d+r\d–v\d", r"\s*\(end of fol\. \d+[rv]\)"), conventions=conv(" Folio/line markers e.g. (1v1)."))
-add("catuhstotravivarana-part-xxvi", ABHI, mode="blocks", keep=r"^\[Commentary on[^\]]*\]$", conventions=conv("(6r1) folio/line; "))
+add("catuhstotravivarana-part-xxvi", ABHI, mode="blocks", keep=r"^\[Commentary on[^\]]*\]$", conventions=conv("(6r1) folio/line; "),
+    signs=((r"(?<!<)!", "⊙"),))  # the string hole
 for _n in ("xxvii", "xxviii"):
     add("catuhstotravivarana-part-" + _n, ABHI, conventions=conv("; (13v1) etc. folio and line"))
 add("sutrasamuccaya", ABHI, conventions=conv("; (77r1) etc. folio and line"))
@@ -140,10 +151,10 @@ add("sakyasimhajataka-straube-xxi", mode="stanza-blocks")
 add("phanigiri-rudrapurusadatta-inscription", mode="stanza-blocks", refs=(r"/\d{1,2}/",),
     conventions=conv("/n/ = beginning of line n of the inscription; "))
 add("samghatasutra-group-c", mode="lines",
-    refs=(r"/\(?\[?\d{1,3}[rv]\]?\)?/",),
+    refs=(r"/\(?\[?\d{1,3}[rv]\d?\]?\)?/",),
     conventions=conv("/n/ folio number of the manuscript; "))
 add("samghatasutra-group-f", SPECS["samghatasutra-group-c"],
-    refs=(r"(?<=satkā)/4r/ ", r"(?<=navā)/17v/ ", r"/\(?\[?\d{1,3}[rv]\]?\)?/"))
+    refs=(r"(?<=satkā)/4r/ ", r"(?<=navā)/17v/ ", r"/\(?\[?\d{1,3}[rv]\d?\]?\)?/"))
 add("ajitasenavyakarana-gilgit", mode="lines", refs=(r"\(\d{1,2}[rv]\d\)",),
     conventions=conv("; (nrn) = folio and line of the Gilgit manuscript"))
 
@@ -211,8 +222,9 @@ add("bhadrakalpikasutra-or8212-1695", MS, markup={"_": ITALIC}, labels=(NUM_DOT,
     conventions=conv(("italic (_ _) = BH4-11", "italic = BH4-11")))
 add("sudhanakumara-avadana-gilgit-fe3300", MS, heads=(r", (?:recto|verso), \d+ lines\.",))
 add("mahapratisara-vidyarajni-gilgit-fe3119", MS, heads=(r", (?:recto|verso)",))
-add("mahapratisara-pancaraksa-gilgit-fe3320", MS, labels=(NUM, LETTER),
-    heads=(r" of (?:recto|verso)(?=\.)", r"\s*\(= (?:recto|verso)\)", r"\s*\[= (?:recto|verso)\]:?", r":$"))
+add("mahapratisara-pancaraksa-gilgit-fe3320", MS, markup={"**": BOLD}, labels=(NUM, LETTER),
+    heads=(r" of (?:recto|verso)(?=\.)", r"\s*\(= (?:recto|verso)\)", r"\s*\[= (?:recto|verso)\]:?", r":$",
+           r"(?<=left)\.$"))
 add("mahaparinirvana-mahasutra-petrovsky", MS, markup={"_": ITALIC}, heads=(r"^(?:recto|verso)$", r":? Folio No\. (?:not preserved|\d+)"),
     conventions=conv(("italic ( ) = akṣaras of the London fragment", "italic = akṣaras of the London fragment")))
 add("dunhuang-abhidharma-fragments-d0201-d0871", MS, drop=(r"^folio \d+$",), heads=(r"^(?:recto|verso|A|B)$",))
@@ -222,7 +234,7 @@ add("gilgit-saddharmapundarika-or11878bg", MS, drop=(SIDES,),
 add("sumagadha-avadana-gilgit-ms-a", MS, heads=(r"^Folio \d+ (?:recto|verso), ",))
 add("sumagadhavadana-gilgit-xx", MS, markup={"**": BOLD, "*!": ITALIC}, labels=(NUM, LETTER),
     refs=(r"^(?:\(\d{1,3}\??\)|Z|\d{3}) (?:recto|verso),? ",),
-    keep=r"Ser\. ?no|^\[2 or 3|End of|Manuscript [BC]|^#:|Verso side|^The Sumāgadhā|folios? ")
+    keep=r"Ser\. ?no|Srinagar Collection|^\[2 or 3|End of|Manuscript [BC]|^#:|Verso side|^The Sumāgadhā|folios? ")
 add("hirayama-collection-sanskrit-fragments", MS, drop=(SIDES_AB, r"^Folio \d+$"), labels=(NUM, LETTER),
     keep=r"^Hir\. Skt\.")
 add("karmavibhanga-schoyen-fragments", mode="schoyen-fragments", labels=(NUM, r"^[a-z]:?\s+(?=[/+.])"),
@@ -309,7 +321,7 @@ add("hemis-avalokitesvara-ye-dharma-inscription", MS, labels=(r"^/\d/\s*",),
     conventions=conv("/n/ = beginning of line n of the inscription; "))
 add("mangalahamsika-donation-inscriptions", MS, labels=(NUM_DOT,), refs=(r"/2/",), keep=r":$",
     conventions=conv("; /2/ = beginning of line 2"))
-add("subandhu-second-copperplate-grant", MS, labels=(NUM_DOT,), compound=True)
+add("subandhu-second-copperplate-grant", MS, markup={"**": BOLD}, labels=(NUM_DOT,), compound=True)
 add("three-brief-dated-inscriptions-hinuber", MS, labels=(NUM_DOT,), keep=r"^Inscription no\.",
     conventions=conv("; each numbered line is a line of the inscription"))
 add("sirika-pedestal-inscription-mathura", mode="sirika", labels=(NUM_DOT,))
@@ -381,6 +393,8 @@ for _n in MIDHYPHEN_FILES:
     SPECS[_n].midhyphen = True
 
 TERMINAL_FREE = re.compile(r"(?:[^\W\d_]|[ऀ-ॣ̀-ͯ]|-|\{|\(|<)$")
+# a line that breaks off in mid-sentence: a comma, or a restored syllable closing a word ("duḥkhe[na]")
+OPEN_END = re.compile(r"(?:,|[^\W\d_]\[[^\[\]\s.]{1,6}\])$")
 VIRAMA = "kṭtpmnṅṇ"
 
 
@@ -450,11 +464,17 @@ def items_of(name: str, body: str, s: Spec, log) -> list:
     def comment(match):
         log.remove("page comments", match[1])
         before = plain(body[:match.start()].rstrip())
-        return "\x00" if before and TERMINAL_FREE.search(before) else ""
+        if before and TERMINAL_FREE.search(before):
+            return "\x00"
+        last = before.rsplit("\n", 1)[-1]
+        if last and not last.startswith("#") and OPEN_END.search(last):
+            return "\x01"
+        return ""
 
     body = COMMENT.sub(comment, body)
     body = re.sub(r"\n\s*\x00\s*\n", "\n", body)
-    body = body.replace("\x00", "")
+    body = re.sub(r"[ \t]*\n\s*\x01[ \t]*\n(?:[ \t]*\n)*", layout.CONT + "\n", body)
+    body = body.replace("\x00", "").replace("\x01", "")
     raw = body.split("\n")
     raw = layout.balance(raw)
     items: list = []
@@ -544,8 +564,13 @@ def lay_ms(items, s: Spec, log, notes: list) -> list:
             joined = layout.join(text, log, s.compound)
             pieces = layout.paragraphs(joined) if joined else []
             if parallel:
+                # "Rec." goes from the later lines before they are joined, so that a word divided between
+                # them is made whole; the other labels go afterwards, where the hyphen joins them
+                if re.match(r"Rec\.", plain(parallel[0]).lstrip()):
+                    parallel = parallel[:1] + [t for t in (layout.delete(
+                        line, r"^Rec\. ?", log, "repeated reading labels") for line in parallel[1:]) if t]
                 note = layout.join(parallel, log, s.compound, count=False)
-                first = re.match(r"\((?:SK)\)|Lü\.|Rec\.", plain(note))
+                first = re.match(r"\((?:SK)\)|Lü\.", plain(note))
                 if first:
                     label = first[0]
                     head, tail = note[:note.find(label) + len(label)], note[note.find(label) + len(label):]
@@ -637,7 +662,8 @@ def lay_lines(items, s: Spec, log, notes) -> list:
                     continue
                 j = i
                 run = [texts[i]]
-                while j + 1 < len(texts) and not hard[j + 1] and TERMINAL_FREE.search(plain(texts[j]).rstrip()) \
+                while j + 1 < len(texts) and not hard[j + 1] \
+                        and (TERMINAL_FREE.search(plain(texts[j]).rstrip()) or layout.CONT in texts[j]) \
                         and not re.match(r"(?:\d{1,3}[A-Za-z]?\.|[a-z]\)|‹|\[Commentary)", plain(texts[j + 1])):
                     j += 1
                     run.append(texts[j])
@@ -1062,8 +1088,10 @@ def lay_sambadha(items, s, log, notes) -> list:
 
 def lay_sirika(items, s, log, notes) -> list:
     cut = next(i for i, item in enumerate(items) if item[0] == "l" and "Reconstructed verses" in item[1])
+    more = next(i for i, item in enumerate(items) if item[0] == "l" and item[1].startswith("Kauśāmbī"))
     return (lay_ms(items[:cut], spec(s, keep=r":$"), log, notes) + [layout.para(items[cut][1])]
-            + lay_stanza_blocks(items[cut + 1:], s, log, notes))
+            + lay_stanza_blocks(items[cut + 1:more], s, log, notes)
+            + lay_ms(items[more:], spec(s, keep=r":$"), log, notes))
 
 
 def lay_omens(items, s, log, notes) -> list:
@@ -1133,18 +1161,62 @@ def manuscript_headings(body: str, log) -> str:
     return COMMENT.sub(comment, body)
 
 
+# ------------------------------------------------------------------ corrections
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+
+
+def table(name: str) -> dict:
+    """The rows of data/<name>.tsv under their file names."""
+    rows: dict = {}
+    for line in (DATA / f"{name}.tsv").read_text(encoding="utf-8").split("\n")[1:]:
+        if line:
+            first, *rest = line.split("\t")
+            rows.setdefault(first, []).append(rest)
+    return rows
+
+
+SPACES, CORRECTIONS, JOINS, FRONT = (table(n) for n in ("spaces", "corrections", "joins", "front"))
+
+
+def unescape(text: str) -> str:
+    return re.sub(r"\\([\\n])", lambda m: "\n" if m[1] == "n" else "\\", text)
+
+
+def correct(name: str, body: str) -> str:
+    """The as-printed text with the spaces and corrections of data/."""
+    places = []
+    for op, left, right, occurrence in SPACES.get(name, ()):
+        found = [m.start() for m in re.finditer(f"(?={re.escape(left + (' ' if op == '-' else '') + right)})", body)]
+        if not found or (len(found) > 1 and not occurrence):
+            raise SystemExit(f"{name}: data/spaces.tsv: {left!r} {right!r} found {len(found)} times")
+        places.append((found[int(occurrence or 1) - 1] + len(left), op))
+    for at, op in sorted(places, reverse=True):
+        body = body[:at] + (" " + body[at:] if op == "+" else body[at + 1:])
+    for old, new, count in CORRECTIONS.get(name, ()):
+        old, new = unescape(old), unescape(new)
+        if body.count(old) != int(count):
+            raise SystemExit(f"{name}: data/corrections.tsv: {old!r} found {body.count(old)} times, not {count}")
+        body = body.replace(old, new)
+    return body
+
+
 def convert(path, front, body, log) -> str:
     name = path.stem
     if name not in SPECS:
         raise SystemExit(f"{name}: add an entry to SPECS for this file")
     s = SPECS[name]
-    title = readable.escape(front.get("title"))
+    body = correct(name, body)
+    for pattern, sign in s.signs:
+        body = re.sub(pattern, sign, body)
+    layout.GLUED = {tuple(row) for row in JOINS.get(name, ())}
     if name == "mahakarmavibhanga-part-vi":
         body = manuscript_headings(body, log)
     body = body.strip("\n")
+    own_title = None
     if name == "hastini-mahavastu":
         own, body = body.split("\n", 1)
-        title = readable.escape(own[2:])
+        own_title = own[2:]
     body = read_markup(name, body, s, log)
     items = items_of(name, body, s, log)
     notes: list = []
@@ -1157,7 +1229,11 @@ def convert(path, front, body, log) -> str:
               (b[0], [l.replace(STAR, "*") for l in b[1]]) if b[0] == "v" else
               (b[0], b[1].replace(STAR, "*")) for b in blocks]
     notes = [n.replace(STAR, "*") for n in notes]
+    unused = layout.GLUED - {tuple(t.split(" | ")) for rule, t in log.added if rule == "words joined across a line end"}
+    if unused:
+        raise SystemExit(f"{name}: data/joins.tsv: not found: {sorted(unused)}")
     front_matter(front, s, name)
+    title = readable.escape(own_title or front.get("title"))
     return layout.document(front, title, blocks, notes)
 
 
@@ -1178,7 +1254,26 @@ def front_matter(front, s: Spec, name: str):
         value = re.sub(r"(?:;\s*){2,}", "; ", value)
         value = re.sub(r"\.\s*;\s*", ". ", value)
         front.set("conventions", re.sub(r" {2,}", " ", value).strip(" ;"))
+    for key, old, new in FRONT.get(name, ()):
+        if old:
+            front.replace(key, old, new)
+        else:
+            front.set(key, new)
+
+
+def catalogue():
+    """CATALOG.md from the files' front matter, in the order it lists them."""
+    path = DATA.parent / "CATALOG.md"
+    lines = path.read_text(encoding="utf-8").split("\n")
+    for i, line in enumerate(lines):
+        found = re.search(r"\| \[[^\]]+\]\((texts/[^)]+)\) \|$", line)
+        if found:
+            front, _ = layout.split_file((DATA.parent / found[1]).read_text(encoding="utf-8"))
+            cells = [front.get(k).replace("|", "\\|") for k in ("title", "editor", "source_edition")]
+            lines[i] = "| " + " | ".join(cells) + f" | [{Path(found[1]).name}]({found[1]}) |"
+    path.write_text("\n".join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":
     layout.run(convert, lambda front, body: front.get("plain") == "true")
+    catalogue()

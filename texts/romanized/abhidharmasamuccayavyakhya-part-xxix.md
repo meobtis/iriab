@@ -1,6 +1,6 @@
 ---
 title: "Abhidharmasamuccayavyākhyā"
-author: "Sthiramati"
+author: "Sthiramati (attributed in the Chinese tradition; Jinaputra in the Tibetan), commentary on Asaṅga's Abhidharmasamuccaya"
 editor: "Li Xuezhu (李 学竹)"
 source_edition: "ARIRIAB XXIX (2026), pp. 131–137; folios 67v3–70v4"
 manuscript: "Sanskrit manuscript of the Abhidharmasamuccayavyākhyā (diplomatic transcription, continuing series)"
@@ -56,7 +56,7 @@ eṣāṃ vedanādīnāṃ ṣaṇṇāṃ sarvvāsv avasthāsu vinā ’nyonyam
 
 **saṃprayogaḥ ◯ | tadyathā citte śraddhādīnāṃ kuśalānāṃ rāgādīnāñ ca kleśopakleśānāṃ | āvasthikaḥ saṃprayogaḥ sukhāyā vedanāyāḥ sasaṃprayogāyāḥ | evaṃ duḥkhāyā aduḥkhāsukhāyā◯ś ca ||**
 
-**avicchinnaḥ saṃprayogaḥ | sacittikāyām avasthāyām {acittikāyām avasthāyāḥ} | vicchinnasaṃprayogaḥ | acittakāsamāpattyantaritasya | bahirmukhasaṃprayogaḥ | ya¦dbhūyasā kāmasaṃprayuktānāṃ cittacaitānāṃ | antarmmukhaḥ saṃprayogaḥ |samāhitabhūmikānāṃ cittacaitasikānāṃ | (apacitaḥ) saṃprayogaḥ | pārthagjanikānāṃ cittacaitasikānān tadekatyānāñ ca śaikṣāśaikṣāṇām iti ||**
+**avicchinnaḥ saṃprayogaḥ | sacittikāyām avasthāyām {acittikāyām avasthāyāḥ} | vicchinnasaṃprayogaḥ | acittakāsamāpattyantaritasya | bahirmukhasaṃprayogaḥ | ya¦dbhūyasā kāmasaṃprayuktānāṃ cittacaitānāṃ | antarmmukhaḥ saṃprayogaḥ | samāhitabhūmikānāṃ cittacaitasikānāṃ | (apacitaḥ) saṃprayogaḥ | pārthagjanikānāṃ cittacaitasikānān tadekatyānāñ ca śaikṣāśaikṣāṇām iti ||**
 
 ekāntalaukikānāṃ kuśalānām akuśalānām avyākṛtānāñ ca yathāsaṃbhavam
 

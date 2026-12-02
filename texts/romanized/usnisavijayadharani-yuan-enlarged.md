@@ -1,6 +1,6 @@
 ---
 title: "Āryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī (enlarged version transmitted in the Yüan period)"
-author: ""
+author: "unknown (dhāraṇī)"
 editor: "Akira Yuyama"
 source_edition: "ARIRIAB XV (2012), p. 195 (text of the Sanskrit dhāraṇī; pp. 195–200 of the article)"
 manuscript: "Enlarged version of the Uṣṇīṣavijayā Dhāraṇī as transmitted in the Yüan period, here edited/restored by Yuyama (printed in Devanāgarī in the article; romanized here to IAST)"

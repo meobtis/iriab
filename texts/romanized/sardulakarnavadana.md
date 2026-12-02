@@ -1,6 +1,6 @@
 ---
 title: "Śārdūlakarṇāvadāna"
-author: "unknown (Divyāvadāna-type avadāna)"
+author: "unknown (Śārdūlakarṇāvadāna)"
 editor: "Tensho Miyazaki, Jundo Nagashima, Tatsushi Tamai and Zhou Liqun"
 source_edition: "StPSF I (2015), pp. 6–84 (transliteration of the St Petersburg fragments)"
 manuscript: "St Petersburg Sanskrit fragments of the Śārdūlakarṇāvadāna (SI 1942/1–22, SI 5145, SI 3431 (SI P/109)), Institute of Oriental Manuscripts, Russian Academy of Sciences"

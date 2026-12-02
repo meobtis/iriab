@@ -1,8 +1,8 @@
 ---
 title: "Prātimokṣasūtra of the Mahāsāṃghika(-Lokottaravādin)s (manuscript fragments, part 2)"
-author: ""
+author: "unknown (Vinaya text of the Mahāsāṃghika-Lokottaravādins)"
 editor: "Seishi Karashima"
-source_edition: "ARIRIAB XVI (2013), pp. 47–89 (transliteration pp. 48–86; part 1 = ARIRIAB XI (2008), pp. 71–90)"
+source_edition: "ARIRIAB XVI (2013), pp. 47–90 (transliteration pp. 48–86; part 1 = ARIRIAB XI (2008), pp. 71–90)"
 manuscript: "Manuscript of the Prātimokṣasūtra of the Mahāsāṃghika(-Lokottaravādin)s, allegedly from Bamiyan, in the possession of Isao Kurita; the remaining folios (after the 25 folios of part 1), numbered in parentheses with the plate number"
 conventions: "( ) restored akṣara(s); [ ] akṣara(s) whose reading is uncertain; < > omitted (part of) akṣara(s) without gap in the manuscript; { } superfluous akṣara(s) or a daṇḍa; {{ }} erased akṣara(s); struck through = erased akṣara(s) in the manuscript; « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; /// beginning or end of a fragment when broken; | daṇḍa; || double daṇḍa; * virāma; • punctuation mark; : visarga used as punctuation; ' avagraha (added in brackets if not written in the manuscript); ○ string hole; ẖ upadhmānīya"
 script: iast
@@ -47,7 +47,7 @@ anyatra samaye pāyattikā • 27 || tatrāyaṃ samayo mārgo bhavati sabhaya�
 
 jānaṃ bhikṣuṇīya paripācitaṃ piṇḍapātaṃ paribhuṃjīyā anyatra pūrva gṛhasamāraṃbhe pāyattikā 31 || ekāhapara○maṃ agilānena bhikṣuṇā āvasatha{ṃ}piṇḍapātaṃ paribhuṃjitavyaṃ \<tad>uttari(ṃ) paribhuṃjeyā pāyattikā 32 || paraṃpar[abh]ojanaṃ anyatra samay[e] pāyattikā : 33 || tatrāyaṃ samayo glānasamayo cīvarakālasamayo ayam atra samayo • yo ○ punar bhikṣu{{ḥ}}«[r j]āna»<ṃ> {bhikṣur} bhuktvā«vī» pravārito utthito āsanāto anātiriktaṃ kṛtaṃ khādanīyaṃ bhojanīyaṃ khāded vā bhuṃjed vā bhukte pāyattikā • 34
 
-y[o] punar bhikṣuḥ jānaṃ bhikṣur bhuktāvi pravārito utth(i)t(o) āsanāto anādiriktaṃ kṛtaṃ khādanīyabhojanīyaṃ āsvādanāpre○kṣyo (')panimaṃtraye • ehy āvusa {:} khādehi bhuṃjehi [bhu]kt[e] pāyattikā : 3(5) || yo punar bhikṣuḥ adinnam aparigṛhītaṃ m(u) .. .. r[a]m āhāram āhar(e)[d] (a)nyatra udakadaṃtakāṣṭhe pāyattikā 36 || vikālabhojane pāyattikā : 37 || sannidhīkāraka bhojane pāya○ttikā • 38 || bhikṣuḥ kho punaḥ kuleṣūpasaṃkkramitvā pravārenti pūpair vā manthair vā tataḥ pravāritena bhikṣuṇā tripātrapūraparamaṃ pratigṛhṇi\<tavyaṃ pratigṛhṇi>tvā
+y[o] punar bhikṣuḥ jānaṃ bhikṣur bhuktāvi pravārito utth(i)t(o) āsanāto anādiriktaṃ kṛtaṃ khādanīyabhojanīyaṃ āsvādanāpre○kṣyo (')panimaṃtraye • ehy āvusa {:} khādehi bhuṃjehi [bhu]kt[e] pāyattikā : 3(5) || yo punar bhikṣuḥ adinnam aparigṛhītaṃ m(u) .. .. r[a]m āhāram āhar(e)[d] (a)nyatra udakadaṃtakāṣṭhe pāyattikā 36 || vikālabhojane pāyattikā : 37 || sannidhīkārakabhojane pāya○ttikā • 38 || bhikṣuḥ kho punaḥ kuleṣūpasaṃkkramitvā pravārenti pūpair vā manthair vā tataḥ pravāritena bhikṣuṇā tripātrapūraparamaṃ pratigṛhṇi\<tavyaṃ pratigṛhṇi>tvā
 
 bahirdhaṃ vābhinirh\<ar>itvā agilān(e)na bh[i]kṣuṇā sārdha(ṃ) sa(ṃ)vibhajitvā khāditavyaṃ bhuṃjitavyaṃ taduttaraṃ pratigṛhṇeyā bahirdhaṃ vā nirha○ritvā agilānena bhikṣuṇā asaṃvibhajitvā khād[e]d vā bhuṃjed vā bhukte pāyattikā • 39 |(|) yāni kho p[u]nar imāṇi praṇītasaṃmatāni bhoja- + saṃyyathīda[ṃ] sarpis tailaṃ madhu phāṇ(i)ta(ṃ) dugdhaṃ dadhi matsaṃ māṃsaṃ tāni ca bhikṣu ātmanārthe agilāno kuleṣūpasaṃ○kkramitvā vijñapitvā vijñāpayitvā vā khāde vā bhuṃje vā bhukte pāyattikā : 40 || gaṇabhojanaṃ anyatra samayena pāyattikā : 41 ||
 
@@ -69,7 +69,7 @@ anyatarānya○taraṃ vā punaḥ «śrāmaṇakaṃ [jī]\(v)[i]ta» pariṣk�
 
 Supplementary folio, made of leather
 
-(pāya)ttikā || yo punar bhikṣur bhi (k)[ṣu] + + + sya pātraṃ vā c[ī]varaṃ vā niṣīdanaṃ vā sūcīgharakaṃ vā kāyabandhanaṃ vā ||
+(pāya)ttikā || yo punar bhikṣur bhi(k)[ṣu] + + + sya pātraṃ vā c[ī]varaṃ vā niṣīdanaṃ vā sūcīgharakaṃ vā kāyabandhanaṃ vā ||
 
 Blank
 

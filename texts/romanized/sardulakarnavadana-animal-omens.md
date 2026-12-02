@@ -1,9 +1,9 @@
 ---
 title: "Śārdūlakarṇāvadāna: vāyasaruta, śivāruta and khañjarīṭakajñāna (animal omens)"
-author: ""
+author: "unknown (Śārdūlakarṇāvadāna)"
 editor: "Kenneth G. Zysk"
 source_edition: "ARIRIAB 26 (2023), pp. 133–137 (vāyasaruta, 54 verses), 145–150 (śivāruta, 101 numbered sections), 158–160 (khañjarīṭakajñāna, 18 verses) within the article pp. 125–166"
-manuscript: "New critical edition (Buddhist Sanskrit, not normalised to Pāṇinian Sanskrit) of three omen chapters of the Śārdūlakarṇāvadāna (Divyāvadāna 32), collated with Mukhopadhyaya 1954 (mss B, P), Kyoto E 294 (K), BnF mss (A, C) and Cowell–Neil ms D"
+manuscript: "New critical edition (Buddhist Sanskrit, not normalised to Pāṇinian Sanskrit) of three omen chapters of the Śārdūlakarṇāvadāna (Divyāvadāna 33), collated with Mukhopadhyaya 1954 (mss B and P, the latter corresponding to Cowell–Neil ms D), Kyoto E 294 (K) and BnF mss (A, C)"
 conventions: "/ // = daṇḍa and double daṇḍa as printed; numbers = verse or section numbers of the edition; (?) editor's doubt; … lacuna; [ ] editor's supplement"
 script: iast
 language: sa

@@ -15,4 +15,4 @@ omitted: "Introduction, translation, discussion and notes are not reproduced."
 
 # Inscription on the incense burner from the MacLean Collection, Chicago (Śīlādityanandin, AD 532)
 
-\# saṃ 7 (ha) 2 āṣāḍha(s)asy(ā) 3 deva(dharmmo) ya[ṃ] śrī śīlāditya[naṃ]d[i]\(na) (pu)ṇya (maṅga{la}) vra(ddha)ye vora karita iti || ||
+\# saṃ 7 (ha) 2 āṣāḍha(s)asy(ā) 3 deva(dharmmo) ya[ṃ] śrī śīlāditya[naṃ]d[i]\(na) (pu)ṇya (maṅga{la})vra(ddha)ye vora karita iti || ||
