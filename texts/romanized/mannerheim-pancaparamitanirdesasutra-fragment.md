@@ -1,31 +1,19 @@
 ---
-title: "Kāśyapaparivarta (Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39) and Pañcapāramitānirdeśasūtra (Mannerheim Fragment No. 9)"
-author: ""
+title: "Pañcapāramitānirdeśasūtra (Mannerheim Fragment No. 9)"
+author: "unknown (Mahāyāna sūtra)"
 editor: "Seishi Karashima"
-source_edition: "ARIRIAB VII (2004), pp. 105–118 (transliterations on pp. 106–116)"
-manuscript: "I. Folio 169 of a Kāśyapaparivarta manuscript, divided into three pieces: two in the Hoernle Collection (London), one in the Mannerheim Collection (Helsinki); II. Fragment No. 9 of the Mannerheim Collection (Helsinki), South Turkestan Brāhmī, perhaps from a Pañcapāramitānirdeśa (Pañcaviṃśatisāhasrikā), folio number lost; transliteration by Reuter (Reu.) given together with Karashima's (SK)"
+source_edition: "ARIRIAB VII (2004), pp. 105–118 (transliteration on pp. 112–116)"
+manuscript: "Fragment No. 9 of the Mannerheim Collection (Helsinki), South Turkestan Brāhmī, perhaps from a Pañcapāramitānirdeśa, folio number lost; transliteration by Reuter (Reu.) given together with Karashima's (SK)"
 conventions: "+ lost akṣara; .. illegible akṣara; [ ] damaged; ( ) restored; < > omitted; { } superfluous; ◯ string hole; * virāma; (!) as in the MS; (Reu.) Reuter's transliteration, (SK) Karashima's transliteration, given in the footnotes"
 script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. VII (2004) [rev.4Aug2010].pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced. The Kāśyapaparivarta parallels (KP(V-D)), Tibetan and Chinese parallels are omitted."
+omitted: "Introduction, translation, notes and apparatus are not reproduced."
 proofread: "second pass against page images, 2026-11-15"
 ---
 
-# Kāśyapaparivarta (Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39) and Pañcapāramitānirdeśasūtra (Mannerheim Fragment No. 9)
-
-## I. A Folio of the Kāśyapaparivarta: Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39
-
-[m e]va kāśyapaikatyā śramaṇabrāhmaṇā bahūṃn dharmāṃ paryāpya na rāg. .[r] + + + + + + + + + + + + + + m[o]hatṛṣṇā vinodayaṃti • tte dharmārṇavānohyamānne : klaiśatṛṣṇayā k[āl]. + + tigāmino bhavaṃti 2 // tadyathā kāśyapa vaidya auṣa[da]bhrast[r]ā gṛhi[tv]. .. .. .. [c]. + + + + + + + + + + + [u]tpady[e]ta • na ca taṃ vyādhi • śa[k]nuyā cikitsittu • evam eva kāśyapa bahuśruttasya [vy]. + + draṣṭavyaḥ ya{ḥ}s tena śrutenna na <śa>knoty ātmānaṃ klaiśavyādhiṃ ci\<ki>tsi .. .irarthaka[ṃ tasya] taṃ śruttaṃ bhavatt[i] // tadyath[ā] [kāś]y[apa : ] glāna pu .. ṣ[o] rājārhaṃ bhaiṣajyaṃm upayujyattāsaṃva{tsa}reṇa kāl.ṃ + + evam eva kāśyapa bahuśrutasya klaiśavyādhi dra◯ṣṭa .. .. ya{ḥ}s tenāsaṃva{tsa}reṇa kālaṃ karotti • ||
-
-tadyathā kāśyapa maṇiratnaṃm ucāre patita akāryopagaṃ bhavaty evam e[v]. + + pa bah[u]śrutasya lābhasatkāro[cc]āra[pa] + ◯ .[o] + ṣṭavyaḥ niṣkiṃcana devaman(u)ṣyeṣu • // tadyathā kāśyapa mṛtasya māl[ā] • evam eva kāśyapa duśīlasya kāṣ[ā]ya .[r]. .. vyaḥ // tadyathā kāśyapa susnāta[s]ya suvil[i] + [sy]. .. .. nnakeśanakhasyāvadā[ta]vastraprāvṛtasya pravaracandanānuliptasya śreṣṭiputrasya śirṣe caṇ[p]akamālā evam eva kāśya + + lavato .. huśrutasya kāṣāya[dh]ā[ra] .. + + + + // catvāraḥ ime kāśyapa duśīlā śīlavapratirūpakāḥ katam[e] catvāra iha kāśya + [ihai]ka[ty]o [bh]ikṣu .. + + mok.. saṃ .. .. ..ṃ .. to bhavati • ācā .[y]. + + + + + + .. aṇ. .. treṣv api (')vadyeṣu bhaya«da»rśī • samādāya śikṣati śikṣāpa[d]e .. .. .. .[i] .. [ddh]. .. .. .. .. .. .. + + +
-
-.. .. .. + + + + + ga[tt]o .iharati pa[riśu] + + + + + + + + .. .. .. yaṃ kāśyapa prathamo duśīla śīlavapratirūpakāḥ // punar apa[raṃ] kāś[y]. .. [ih]ai[ka]tyo [bh]ikṣu[r] vv[i]na[y]. + + .. vati pravṛta .. nayo v[i]naya[gu]p[t]o + + + + [y]. dṛṣṭiṃ c[ā]sy[ā]nucalitaṃ bhavati: ayaṃ kāśyapa dvitīyo duśīla śīlavaprattirūpakaḥ // puna\<r a>paraṃ k[ā]śyapa [ih]ai[k]. + + kṣu maitrāvihārī bhavati • satvāraṃbaṇa[y]. + + + + .. manvāgatto bhavati • ajātiṃ ca sarvvasaṃskārāṇaṃ śrutvā : utrasati saṃtrasati • saṃtrāsam āpadyate • ayaṃ kāśyapa tṛtī[y]. + śilaḥ śilavapratirūpakaḥ // pu[na]r apara[ṃ] ◯ kā[ś]yapa ihaikatyo bhikṣuḥ dvādaśa dhuttaguṇān samā .. ya varttatte • upalaṃbhadṛṣṭikaś ca bhavati • ahaṃkāramamaṃkāra + ayaṃ kāśyapa caturtho duśīlaḥ śīlavapra◯[ti]rūpakāḥ //
-
-ime kāśyapa catvāro duśīla śīlavapratirūpakāḥ śīlaṃ śīlam itti kāśyapa ucyate • yatra nātmā [n]. + + yaṃ : na kkriyā [n]ākriyā • na karaṇaṃ nākaraṇaṃ : na cāro nācāro na p[r]acāro na pracāraḥ na nāmarūpam\* na nimittaṃ : na śamo na praśamaḥ na graho notsargaḥ na grāhyaṃ : na satvo na .. + + + ptiḥ na vā<ṃ> na vāprajñaptiḥ na citaṃ na citaprajñapti • na lo[ko] nālokaḥ na niś[ra]yo [n]ān[i]śrayaḥ nātmaśī[l]o[t]kar[ṣa]ṇā • [na] parākarmaśīlyapaṃnsanā : na śīlamannyanā • na śī .. + + nā : na saṃkalpanā : idam ucyate kāśyapa aryāṇāṃ śīlaṃm\* [a] + + + + + + + + + + + + .āpagatam\* // sarvvaniśrayavigatamm\* // atha khalu bhagavāṃ tasyā [v]elā[y].
-
-## II. A Fragment of the Pañcapāramitānirdeśasūtra: Mannerheim Fragment No. 9
+# Pañcapāramitānirdeśasūtra (Mannerheim Fragment No. 9)
 
 (Reu.) (About 17 akṣaras missing) xi*m*āyāt tat kiṃ manyase śāradvatīputra bahavas te akṣobhiṇyo bhaveyur mārasainya + + + bahavas te [14 or 15 akṣaras]\(.... tat kiṃ ma)nyase śāradvatīputra te vārhantas te va mārasainya: pratibalās te avaivartikasya bodhisatvacittaṃ vivartanāya [15 akṣaras] (.... tat kiṃ) manyase śāradkatīputra katamas ta bho balavatara cittam yaś ca teṣāṃ satvānāṃ kṣīṇāsravacittam arhacittaṃ yo [12 akṣaras] (vā avaivartikasya bodhisatvasya) ba[la]vaṃttataraṃ cittaṃ āha bodhisattvacittaṃ bhagavā balavantatara: avaivarttikasya bhagavān āha paśya śāradvatīputra a[11 akṣaras] rmiṇaṃ xz aprameyā akṣobhiṇya mārasainya sarāgasadoṣasamohacittaṃ na śakyate paryādayituṃ vigatarāgai viga[8 akṣaras] (todoṣair vigatamohai)ś c[i]ttai: tat kiṃ manyase cchāradvatīputra kataraṃ cittaṃ eṣāṃ cittānāṃ agram ākhyāyati yāvatir uttaram ākhyāyati āha a[8 or 9 akṣaras] (vaivartikasyaiva bhagavan[?]) bodhisatvasya cittam agram ākhyāyati yāvatir uttaram ākhyāyati tat kasmād dhetos tathā hy anāsravacittair na śakyate paryādīya pu[7 akṣaras] (nar evāha śāradva)tīputra tvā *cai*va pariprakṣyāmi yathā te kṣamati tathā kuruṣva tat kiṃ manyase śāradvatīputra yadi kācamaṇikānāṃ madyai vaiḍūryara*tna*ṃ [7 or 8 akṣaras] (sthāpitaṃ bhavet sarva-)kāṃcamaṇikā paryādīyeta ta:d vaiḍūryaratnaṃ pariśodyā vā aggheta vā varṇena vā āha no iti bhagavāṃ sumahatīr i[10 akṣaras] (yam api kācamaṇikarāśir [?] v)ai(ḍūrya)ratnaṃ na śaknoti paryādīyanāya āha kim atra kāraṇaṃ śāraṇaṃ śāradvatīputra āha kācamaṇikā bhagavā[^1]
 
