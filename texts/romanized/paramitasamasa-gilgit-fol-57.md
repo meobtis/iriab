@@ -61,7 +61,7 @@ bauddhasya caivarddhiviceṣṭitasya nirvāṇasaukhyasya ca sarvalokaḥ (/)
 lābhī kathaṃ syād iti lokanātho yānaṃ mahāyānamatir ddadāti (// 20 //)
 
 saṃbuddhavarṇasya ca hemabhāso lajjāmayasyaiva ca bhūṣaṇasya (/)  
-niṣpattaye vastravidhīn udāraṃ • satkṛtya kālānuguṇāṃ dadāti (// 21 //)
+niṣpattaye vastravidhīn udārāṃ • satkṛtya kālānuguṇāṃ dadāti (// 21 //)
 
 saṃbodhimaṇḍāsanam āsanāni • śayyāś ca śayyāttrayam īkṣamāṇas (/)  
 sarvajñacakṣuẖpratilabdhaye ca caityeṣu rathyāsu ca dīpadānaṃ (// 22 //)

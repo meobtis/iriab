@@ -29,7 +29,10 @@ ihāyām ācāryo yathāvasthita-pratītyasamutp[ā]dadarśanāsāditaprīti-vi�
 
 The newly found folio of the Yuktiṣaṣṭikāvṛtti:
 
-**(sarvam astīti vaktavyam ādau tattvagaveṣiṇaḥ | paścād avagatārthasya niḥsaṅgasya viviktatā|| 30)**
+**(sarvam astīti vaktavyam**  
+**ādau tattvagaveṣiṇaḥ |**  
+**paścād avagatārthasya**  
+**niḥsaṅgasya viviktatā|| 30)**
 
 pasvabhāvad bhaven nānyathety evam upādāya vā pratītya vā <|>
 

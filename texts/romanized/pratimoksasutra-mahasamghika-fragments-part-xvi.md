@@ -55,7 +55,7 @@ tatrāyaṃ samayo gilānasamay[o] cīvarakālasamayo «adhvānagamanasamayo» n
 
 (t)u[ṣaṃ] vā [s]\(aṃ)k[a]ra[ṃ] vā uddahed vā uddahāpayed vā pāyattikā : 43 || yo punar bhikṣuḥ anupasaṃpannena pudgalena sārdhaṃ uttaraṃ ○ dvirātraṃ trirātraparamaṃ sahagāraśayyāṃ kalpeyā pāyattikā • 44 || yo punar bhikṣuḥ pūrvakarmāṇāṃ cchandaṃ datvā paścā doṣā kupito
 
-[a]\(nā)tt(a)m(a)nā evaṃ va[de] a[d]inno me eṣ[o] c]cha[nd]. .. .. .. me eṣo cchando akṛtāny etāni karmāṇi du .. .. .. .. .. karmāṇi • nā[h]a○m eteṣā karmāṇāṃ ccha + + + + + .. .i pāyattikā • 45 || yo punar bhi + + + + + + + e ehi āvusa sahitakā [gr]. + + + + +
+[a]\(nā)tt(a)m(a)nā evaṃ va[de] a[d]inno me eṣ[o c]cha[nd]. .. .. .. me eṣo cchando akṛtāny etāni karmāṇi du .. .. .. .. .. karmāṇi • nā[h]a○m eteṣā karmāṇāṃ ccha + + + + + .. .i pāyattikā • 45 || yo punar bhi + + + + + + + e ehi āvusa sahitakā [gr]. + + + + +
 
 Folios 72\~81 are published in Karashima 2008: 72\~77.
 

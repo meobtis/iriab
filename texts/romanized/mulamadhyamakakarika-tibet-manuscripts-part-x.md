@@ -180,7 +180,7 @@ anekārtham anānārtham etat tatvasya lakṣaṇaṃ · ○
 pratītya yad yad bhavati buddhānāṃ śāsanāmṛtaṃ · ‹||› (XVIII.11)
 
 sambuddhānām anutpāde śrāvakānāṃ punaḥ kṣaye ·  
-jñānaṃ pratyeo○kabuddhānām asaṃsarggāt pravarttate · || ◎|| (XVIII.12)
+jñānaṃ pratye○kabuddhānām asaṃsarggāt pravarttate · || ◎|| (XVIII.12)
 
 saddharmmaparīkṣāṣṭādaśamaṃ pra(karaṇam\* ||◎||)
 

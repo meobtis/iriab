@@ -154,7 +154,7 @@ Ajitabodhisatvasya samantajanaṃ kṛtaṃ <|> mahate khalu te Ajita autsukyāy
 
 Maitreyas tu = dhivāsī prāptavyā divi bhuvi ceha yena pūjā <|>
 
-sa śrīmān daśabalatām avāpya śīghraṃ lokānāṃ bhavatu saśiva nityapūjyāya |
+sa śrīmān daśabalatām avāpya śīghraṃ lokānāṃ bhavatu saśīva nityapūjyāya |
 
 idaṃ karma maheśākhyasaṃvarttanīyaṃ || ||
 
@@ -293,7 +293,7 @@ kruddhasya pratihatacittasya kāyavāṅmanoduścaritaṃ | lobho viṣamalobho 
 
 a) yathā coktaṃ Bhagavatā Śatavarge Āgame Karmavibhaṅgasūtre <|>
 
-" tasya khalu punar Ānanda pudgalasya anyajātikṛtaṃ vā karma pratyupasthitaṃ bhavati | maraṇakāle vā mithyādṛṣṭiḥ |"
+"tasya khalu punar Ānanda pudgalasya anyajātikṛtaṃ vā karma pratyupasthitaṃ bhavati | maraṇakāle vā mithyādṛṣṭiḥ |"
 
 idaṃ karma yamalokopapattisaṃvarttanīyaṃ || ||
 

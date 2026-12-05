@@ -49,9 +49,9 @@ paryaṅkād avatīryādhaṣṭā paryaṅkasya dārusyandanikāyā niṣa{ṣa
 
 tena khalu punaḥ samayena Śuko mānavaṣ Ṭaudevaputro bahir gato 'bhūt\*| kenacid eva karāṇīyena.
 
-athā[ga]ccha <Śu>ko māṇavaṣ Ṭaudeyaputraḥ| adrākṣīt\* Su○ko māṇavaṣ Ṭaudeyaputraḥ saṃkhakukuram adhaṣṭā dārusya\<n>danikāyāṃ prapatitaṃ dṛṣṭv[ā] [tv]. punāntarjanam āmantrayate|
+athā[ga]ccha <Śu>ko māṇavaṣ Ṭaudeyaputraḥ| adrākṣīt\* Su○ko māṇavaṣ Ṭaudeyaputraḥ saṃkhakukuram adhaṣṭā dārusya\<n>danikāyāṃ prapatitaṃ dṛṣṭv[ā] [tv]. punāntarjaṇam āmantrayate|
 
-"keneva{ṃ} yu○smākaṃ saṃkhakukuraḥ ki<ṃ>ci{ta}d vaktaḥ, ko 'smākaṃ madh(y)e madīyaputraṁ sa(ṃ)khakukuraṃ kiñcid vukta" ti|
+"keneva{ṃ} yu○ṣmākaṃ saṃkhakukuraḥ ki<ṃ>ci{ta}d vaktaḥ, ko 'smākaṃ madh(y)e madīyaputraṁ sa(ṃ)khakukuraṃ kiñcid vukta" ti|
 
 "api tv āgato 'bhūt\* ○śramaṇo Go\<tta>mau, dvāramūle 'vaṣṭhitaṃ tam ekha buk(k)ati| tam ena śramaṇo Gauttama evaṃm āha| 'etad api te saṃkha na damayati jad asi bhokā<\<rā>>d bukkāram āgataḥ|' evaṃm ukte śaṃkha<<ḥ kukku>>ro 'tisayit(a)ḥ kupitaś caṇḍībhūto 'nāttamanā gonikāstṛtā paryaṅkā{vata}d avatīryādha(s)tāt\* paryaṅkasya dārusyandanīkā{ṣā}yā ni(ṣa)rṇṇaḥ|"
 

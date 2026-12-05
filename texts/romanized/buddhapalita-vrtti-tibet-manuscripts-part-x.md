@@ -73,16 +73,16 @@ katham iti ·
 **gamanena vinā ○ gaṃtā**  
 **yadā naivopapadyate ‹||› (II.9)**
 
-iha gantā gacchatīty attraikā gamikkriyā sā ca gacchat(ī)ty [attropa]\(_yuktā · tena gatirahito gantā yathā Guptaś Caitraś ca saṃjñāmātraṃ prasajya_)te · na caitad iṣṭaṃ · tad **yadā gamanena ○ vinā gaṃtā naivopapadyate · tadā kathaṃ nāme{⟨⟨ga⟩⟩}dam upapatsyate gaṃtā gacchatīti ‹||› (II.9)**
+iha gantā gacchatīty attraikā gamikkriyā sā ca gacchat(ī)ty [attropa]\(_yuktā · tena gatirahito gantā yathā Guptaś Caitraś ca saṃjñāmātraṃ prasajya_)te · na caitad iṣṭaṃ · tad **yadā gamanena ○ vinā gantā naivopapadyate · tadā kathaṃ nāme{⟨⟨ga⟩⟩}dam upapatsyate gantā gacchatīti ‹||› (II.9)**
 
 kiṃ ca bhūyaḥ ‹·›
 
-**pakṣo gaṃtā gacchatī○ti**  
+**pakṣo gantā gacchatī○ti**  
 **yasya tasya na yujyate ·**  
-**gamanena vinā gaṃtā**  
+**gamanena vinā gantā**  
 **gantur ggamanam icchataḥ ‹||› (II.10)**
 
-**yasya tu mataṃ mā bhū(d** _eṣa doṣa iti gaṃtā gamanena yogād_ gacchatī**ti tas)yāpi gantur ggamanam icchataḥ** ○ gaṃtety atropayuktā gamikkriyeti kṛtvā · **gamanena vinā gaṃtā prasajyate · gamanena vinā gacchatīty eta○t prasajyata ity arthaḥ ‹·› na caitad upapadyate ‹·› kathaṃ hi nāma gacchatīty etad agatikaṃ syād iti || (II.10)** _(atha mā bhūd eṣa doṣa iti ganteti gacchatīty eta)c cobhayam api gatiyuktam i○ti ·_ attrāpy ayaṃ doṣaḥ ||
+**yasya tu mataṃ mā bhū(d** _eṣa doṣa iti gantā gamanena yogād_ gacchatī**ti tas)yāpi gantur ggamanam icchataḥ** ○ gaṃtety atropayuktā gamikkriyeti kṛtvā · **gamanena vinā gantā prasajyate · gamanena vinā gacchatīty eta○t prasajyata ity arthaḥ ‹·› na caitad upapadyate ‹·› kathaṃ hi nāma gacchatīty etad agatikaṃ syād iti || (II.10)** _(atha mā bhūd eṣa doṣa iti ganteti gacchatīty eta)c cobhayam api gatiyuktam i○ti ·_ attrāpy ayaṃ doṣaḥ ||
 
 **gamane dve prasajyete**  
 **gantā yady uta gacchati ‹·›**  
@@ -98,7 +98,7 @@ ucyate ·
 **anyo gantur agantuś ca**  
 **ka○s tṛ⟨tī⟩yo 'tha gacchati · (II.8cd)**
 
-ko 'sau gantur agantuś cānyas tṛtīyo gaṃtā cāgantā ca yo gacchatīty upapad[ya]\(t)[e] ‹·› [ta]smād abhāvād eva gaṃtā cāgantā ca na gacchati · tad yasmān na gaṃtā agaṃtā gantā agantā ca gacchatīty upapadya[te ·] ○ [tas]māt gacchatīti na prasiddhyati · gacchatīty attra cāsati kuto gamanaṃ prasiddhyati ·||
+ko 'sau gantur agantuś cānyas tṛtīyo gaṃtā cāgantā ca yo gacchatīty upapad[ya]\(t)[e] ‹·› [ta]smād abhāvād eva gaṃtā cāgantā ca na gacchati · tad yasmān na gaṃtā agaṃtā gantā agantā ca gacchatīty upapadya[te ·] ○ [tas]mād gacchatīti na prasiddhyati · gacchatīty attra cāsati kuto gamanaṃ prasiddhyati ·||
 
 āha yady api na gantā ○ [nāgantā na gantā c]\(*āgantā ca gacchatīty)* [upapadya]\(t)[e ·] (ta)[thāpi] (Gu)[pto gacchati] Caitro gacchatīty attra gaccha(tī)ty upapadyate ·
 
@@ -129,10 +129,10 @@ attrāha · [vidyata eva] gamanaṃ ‹·› kutaḥ ‹·› ga[myamāna]gatāg
 
 **prā[g a]sti [gamanā]rambhād**  
 **gamyamā○naṃ na no gataṃ ·**  
-**yatrā[rabheta gama]naṃ**  
+**yatrā[rabhyeta gama]naṃ**  
 **(II.13abc)**
 
-_(iha prāg gamanārambhāt)_ sthitasya [tasya] naiva gamyamānam a[sti] ⟨⟨no gatam (ap)i⟩⟩ [ya]ttra gamanam **ārabheta** · gamanāraṃbhe cāsati kuto gamyamānaṃ gatiyuktaṃ · gatiyoge cāsati {·} ○ kuto gatyavasānaṃ ·
+_(iha prāg gamanārambhāt)_ sthitasya [tasya] naiva gamyamānam a[sti] ⟨⟨no gatam (ap)i⟩⟩ [ya]ttra gamanam **ārabhyeta** · gamanāraṃbhe cāsati kuto gamyamānaṃ gatiyuktaṃ · gatiyoge cāsati {·} ○ kuto gatyavasānaṃ ·
 
 āha · agatam asti tattra gamanam ārapsyata iti || ucyate ·  
 **agate gamanaṃ kutaḥ ‹||› (II.13d)**
@@ -142,7 +142,7 @@ ihāvasthitasyā○vispandamānasya yad agataṃ tattra nāsty āraṃbhaḥ ‹
 evaṃ parīkṣite
 
 **gataṃ kiṃ gamyamānaṃ**  
-**kim agataṃ {} kiṃ vikalpyate ·**  
+**kim agataṃ {|} kiṃ vikalpyate ·**  
 **adṛśyamāna ○ āraṃbhe**  
 **gamanasyaiva sarvvathā · (II.14)**
 
@@ -176,16 +176,16 @@ Around 10 folios are lost.
 
 *(tasmād idānīṃ saṃskṛtalakṣaṇaṃ parīkṣaṇi)*[yam iti] · tathety ucyate ·||
 
-a[ttrā]ha · ihotpādasthitibhaṃgāḥ [sāmā]nyaṃ saṃskṛtalakṣaṇam ity apadiṣṭaṃ · ○ [na câsato] [lakṣaṇā]\(pade)[śo yuktaḥ tasmāl lakṣaṇasadbhā]\(vād asti) [saṃskṛtam iti ·] ucyate · na saṃskṛ[tala]kṣaṇa○m upapadyate · [kutas tadbhāvāt saṃskṛtam bhavi]ṣyati · (katha)m iti [cet\* ·] (prā)[k pratiṣiddhatvā]\(*d uktena)*
+a[ttrā]ha · ihotpādasthitibhaṃgāḥ [sāmā]nyaṃ saṃskṛtalakṣaṇam ity apadiṣṭaṃ · ○ [na cāsato] [lakṣaṇā]\(pade)[śo yuktaḥ tasmāl lakṣaṇasadbhā]\(vād asti) [saṃskṛtam iti ·] ucyate · na saṃskṛ[tala]kṣaṇa○m upapadyate · [kutas tadbhāvāt saṃskṛtam bhavi]ṣyati · (katha)m iti [cet\* ·] (prā)[k pratiṣiddhatvā]\(*d uktena)*
 
-[*nālakṣaṇe lakṣaṇa]sya pravṛttir na sahalakṣaṇa(V.3ab) iti ‹·› kiṃ ca bhūyaḥ ||*
+[nālakṣaṇe lakṣaṇa]sya pravṛttir na sahalakṣaṇa(V.3ab) iti ‹·› kiṃ ca bhūyaḥ ||
 
-***yadi saṃskṛta utpādas***  
-***tattra ○ yuktā ttrilakṣaṇī ·***  
-***a[thā]saṃskṛta utpādaḥ***  
-***kathaṃ saṃskṛtala[kṣa]ṇaṃ · (VII.1)***
+**yadi saṃskṛta utpādas**  
+**tattra ○ yuktā ttrilakṣaṇī ·**  
+**a[thā]saṃskṛta utpādaḥ**  
+**kathaṃ saṃskṛtala[kṣa]ṇaṃ · (VII.1)**
 
-_trayāṇāṃ lakṣaṇānāṃ samāhāras **trilakṣa○ṇī ·** kathaṃ saṃskṛtalakṣaṇam ity e[tat_] ‹·› pūrvvapakṣeṇābhisaṃbaddhyate ·
+trayāṇāṃ lakṣaṇānāṃ samāhāras **trilakṣa○ṇī ·** kathaṃ saṃskṛtalakṣaṇam ity e[tat\*] ‹·› pūrvvapakṣeṇābhisaṃbaddhyate ·
 
 [**yadi saṃskṛta utpādaḥ**] (VII.1a)
 
@@ -201,33 +201,33 @@ yady utpādotpādasthitibhaṃgalakṣaṇaḥ ‹·› sthitir apy utpādasthit
 
 āha · naiva doṣaḥ ‹·›(yath)[aiva saty api sā]mānye saṃ[skṛtala]kṣaṇe viśeṣalakṣa-ṇāpekṣam idaṃ bhavati · ayaṃ ghaṭaḥ ‹·› ○ ayaṃ paṭa iti · evam ihāpi viśeṣalakṣaṇāpekṣā utpādasthitibhaṃga-prasiddhir bhaviṣyati ·
 
-kaḥ punar○ asau viśeṣa iti ‹·› utpādakasthā[pa]*(kabhaṅgakāḥ bhavanti ·* u)[cyate · naita]d upapadyate · *(kutaḥ · evaṃ na hi yo [ghaṭa]\(syo)[tpā]\(do 'bh)[inirvvṛtti]\(ś ca so 'nyat)* [kiṃcid utpādayati · nā]pi ghaṭa○ sthitir anyat sthāpayati · [na ghaṭabhaṃgo 'nyat kiṃcid bhinat]ī̆ti ·||
+kaḥ puna○r asau viśeṣa iti ‹·› utpādakasthā[pa]*(kabhaṅgakāḥ bhavanti ·* u)[cyate · naita]d upapadyate · *(kutaḥ · evaṃ na hi yo [ghaṭa]\(syo)[tpā]\(do 'bh)[inirvvṛtti]\(ś ca so 'nyat)* [kiṃcid utpādayati · nā]pi ghaṭa○ sthitir anyat sthāpayati · [na ghaṭabhaṃgo 'nyat kiṃcid bhinat]tīti ·||
 
 āha · ghaṭasyaiva te utpādakasthāpaka-bhaṃga○ kā ity adoṣa[ḥ ||
 
-ucyate] (_· na tarhi te ghaṭasya lakṣaṇaṃ bhavanti · karkṛtvāt **·) [na hi puttra]syotpādakaḥ pitā {·} puttrasya lakṣaṇaṃ bhavati · ⟨⟨ [nāpy] ādhāro ghaṭa[lakṣa]ṇaṃ bhavati · na muggaraḥ ⟩⟩ · tasmān notpādādayaḥ saṃskṛtāḥ saṃskṛtalakṣaṇa○ upapadyaṃte ·** athāsaṃskṛta utpādaḥ **parikalpyate · tattrāpi brūmaḥ** kathaṃ saṃskṛtalakṣaṇaṃ ||_
+ucyate] (_· na tarhi te ghaṭasya lakṣaṇaṃ bhavanti · karkṛtvāt\* ·_) [na hi puttra]syotpādakaḥ pitā {·} puttrasya lakṣaṇaṃ bhavati · ⟨⟨ [nāpy] ādhāro ghaṭa[lakṣa]ṇaṃ bhavati · na muggaraḥ ⟩⟩ · tasmān notpādādayaḥ saṃskṛtāḥ saṃskṛtalakṣaṇa○ upapadyaṃte · **athāsaṃskṛta utpādaḥ** parikalpyate · tattrāpi brūmaḥ **kathaṃ saṃskṛtalakṣaṇaṃ ||**
 
-***(VII.1d)***
+(VII.1d)
 
-**(kathaṃ) _[saṃ]skṛtalakṣaṇa(ṃ) ○ .. .. .. .. .. [saṃ]skṛt(e) ‹·› [lakṣya]\(te 'neneti lakṣaṇaṃ · ... yad utpāda)sth(itibhaṅgarahitaṃ) [ta]t svayam eva na lakṣyate · yac ca svayaṃ na lakṣyate · kathaṃ tenānyal lakṣyeta ·_**
+**(_kathaṃ_) [saṃ]skṛtalakṣaṇa(ṃ)** ○ .. .. .. .. .. [saṃ]skṛt(e) ‹·› [lakṣya]\(_te 'neneti lakṣaṇaṃ · ... yad_ utpāda)sth(itibhaṅgarahitaṃ) [ta]t svayam eva na lakṣyate · yac ca svayaṃ na lakṣyate · kathaṃ tenānyal lakṣyeta ·
 
-**_nirvvāṇaṃ cāsaṃskṛtaṃ saṃskṛta○ lakṣa-ṇaṃ prasajyate · na caitad iṣṭaṃ ‹·› tasmāt_ notpādasthitibhaṃgāḥ saṃskṛtalakṣaṇam upapadyaṃte · (VII.1)**
+nirvvāṇaṃ cāsaṃskṛtaṃ saṃskṛta○ lakṣa-ṇaṃ prasajyate · na caitad iṣṭaṃ ‹·› tasmāt\* notpādasthitibhaṃgāḥ saṃskṛtalakṣaṇam upapadyaṃte · (VII.1)
 
-**satyāṃ api ca ○ lakṣaṇapraklptau vya{{..}}stā vā utpā(_dasthitibhaṅgā samastā vā saṃskṛtalakṣaṇaṃ syuḥ // tatra)_**
+satyām api ca ○ lakṣaṇapraklptau vya{{..}}stā vā utpā(*dasthitibhaṅgā samastā vā saṃskṛtalakṣaṇaṃ syuḥ // tatra)*
 
-utpādādyās trayo vyastā  
-nālaṃ lakṣaṇakarmmaṇi ·  
-saṃskṛtasya samastā⟨ḥ⟩ syur  
-ekattra katham eka○dā ‹||› (VII.2)
+**utpādādyās trayo vyastā**  
+**nālaṃ lakṣaṇakarmmaṇi ·**  
+**saṃskṛtasya samastā⟨ḥ⟩ syur**  
+**ekattra katham eka○dā ‹||› (VII.2)**
 
-nālaṃ **⟨⟨na⟩⟩ paryyāptāḥ na samarthā ity arthaḥ ‹·› utpādasthitibhaṃgā ekaikaśaḥ na samarthāḥ saṃskṛtalakṣaṇavidhau · ○**
+**nālaṃ** ⟨⟨na⟩⟩ paryyāptāḥ na samarthā ity arthaḥ ‹·› utpādasthitibhaṃgā ekaikaśaḥ na samarthāḥ saṃskṛtalakṣaṇavidhau · ○
 
-**katham iti · ihānabhinirvṛttasya [tā]\(va)[d asato] (_bhāvasya naivo)_[tpā]\(do _na_ [sthiti]⟨r⟩ {·} [na bhaṃga] upapa[dyate] · bhāvāśrayā hy utpādasthitibhaṃgāḥ syuḥ ‹·› ghaṭasyotpādaḥ ghaṭasya sthiti⟨r⟩ ghaṭasya bhaṃga iti · sa ○ eva ca ghaṭo 'nabhinirvṛtta iti · kasyāsāv utpādaḥ sthitiḥ bhaṃgo vā lakṣaṇaṃ syāt\* ‹·›**
+katham iti · ihānabhinirvṛttasya [tā]\(va)[d asato] (*bhāvasya naivo)*[tpā]\(do *na* [sthiti]⟨r⟩ {·} [na bhaṃga] upapa[dyate] · bhāvāśrayā hy utpādasthitibhaṃgāḥ syuḥ ‹·› ghaṭasyotpādaḥ ghaṭasya sthiti⟨r⟩ ghaṭasya bhaṃga iti · sa ○ eva ca ghaṭo 'nabhinirvṛtta iti · kasyāsāv utpādaḥ sthitiḥ bhaṃgo vā lakṣaṇaṃ syāt\* ‹·›
 
-**idānīṃ bhaṃgo nāma ○ vināśaḥ abhāvaḥ sa yasya bhavati (sa nai)[va] bhava[ti] · tasmi[n ap]y a[sati] kasyotpādaḥ sthiti⟨r⟩ bhaṃgo vā lakṣaṇaṃ syāt\* ‹·› evaṃ tāvad utpādasthitibhaṃgā naivānabhinirvṛttasya na bhagnasya bhāvasya ○** vyastāḥ samastā **vā lakṣaṇaṃ bhavanti ·**
+idānīṃ bhaṃgo nāma ○ vināśaḥ abhāvaḥ sa yasya bhavati (sa nai)[va] bhava[ti] · tasmi[n ap]y a[sati] kasyotpādaḥ sthiti⟨r⟩ bhaṃgo vā lakṣaṇaṃ syāt\* ‹·› evaṃ tāvad utpādasthitibhaṃgā naivānabhinirvṛttasya na bhagnasya bhāvasya ○ **vyastāḥ samastā** vā lakṣaṇaṃ bhavanti ·
 
-**tatraitat syāt\* ‹·› abhinirvṛttasyābhagna-sya bhaviṣyantīti · tac ca nopa○padyate katham iti · iha ghaṭākhyasya sato [bhāva]syotpādo nāsti ‹·› na hi sataḥ punar utpāda[kṛtya]\(ḥ) [a]stīti · atha sato 'pi punar utpādaḥ syān na [kadācin na] syāt\* ‹·› na caitad iṣṭaṃ · tasmān na sata utpādo ○ 'sti yac ca nāsti sa kathaṃ lakṣaṇaṃ syāt\* ·||**
+tatraitat syāt\* ‹·› abhinirvṛttasyābhagna-sya bhaviṣyantīti · tac ca nopa○padyate katham iti · iha ghaṭākhyasya sato [bhāva]syotpādo nāsti ‹·› na hi sataḥ punar utpāda[kṛtya]\(ḥ) [a]stīti · atha sato 'pi punar utpādaḥ syān na [kadācin na] syāt\* ‹·› na caitad iṣṭaṃ · tasmān na sata utpādo ○ 'sti yac ca nāsti sa kathaṃ lakṣaṇaṃ syāt\* ·||
 
-**ā(ha) sthitis tāvad astīti || ucyate · sthitir api nopapadyate · ○ kutaḥ ‹·› bhaṃgānuṣaṃgāt\* ‹·› nityānu[ṣa]\(ktaṃ) hi [sa]\(ṃskṛ)(tam an]i(tya)[ta]y(ā) anitya .. .i .y. .. .. [sati kutaḥ] (sth)i(t)i(ḥ)**
+ā(ha) sthitis tāvad astīti || ucyate · sthitir api nopapadyate · ○ kutaḥ ‹·› bhaṃgānuṣaṃgāt\* ‹·› nityānu[ṣa]\(ktaṃ) hi [sa]\(ṃskṛ)[tam an]i(tya)[ta]y(ā) anitya .. .i .y. .. .. [sati kutaḥ] (sth)i(t)i(ḥ)
 
-**(to be continued)**
+(to be continued)

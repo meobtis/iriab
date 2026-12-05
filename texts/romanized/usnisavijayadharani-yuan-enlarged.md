@@ -33,6 +33,6 @@ he he || jaya jaya || vijaya vijaya || smara smara || sphara sphara || sphāraya
 
 me sadā sarvagatipariśuddhiśca | sarvatathāgatāśca māṃ samāāsayantu ||
 
-buddha buddha || siddha siddha || bodhaya bodhaya || vibodhaya vibodhaya || mocaya mocaya || vimocaya vimocaya || śodhaya śodhaya || viśodhaya viśodhaya || samantānmocaya mocaya || samantaraśmipariśuddhe || sarvatathāgatahṛdayādhiṣṭhānādhiṣṭhite || mudre mudre mahāmudre || mahāmudrāmantrapade || svāhā ||
+buddhya buddhya || siddhya siddhya || bodhaya bodhaya || vibodhaya vibodhaya || mocaya mocaya || vimocaya vimocaya || śodhaya śodhaya || viśodhaya viśodhaya || samantānmocaya mocaya || samantaraśmipariśuddhe || sarvatathāgatahṛdayādhiṣṭhānādhiṣṭhite || mudre mudre mahāmudre || mahāmudrāmantrapade || svāhā ||
 
 || ityāryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī samāptā ||

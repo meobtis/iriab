@@ -47,5 +47,17 @@ the conversion: `spaces.tsv` (word spaces that the PDF text layer lost, or that 
 `front.tsv` (front matter). A row that no longer finds its place stops the script. Correct a converted text by
 adding a row, then run the conversion again.
 
-To run it again after changing a rule or a table, restore the as-printed files first
-(`git checkout e5557a8 -- texts`).
+To run it again after changing a rule or a table, restore the as-printed files first, leaving out the four combined
+files that were later split into one file per text:
+
+    git checkout e5557a8 -- texts \
+      ':(exclude)texts/romanized/dunhuang-abhidharma-fragments-d0201-d0871.md' \
+      ':(exclude)texts/romanized/mannerheim-kasyapaparivarta-pancaparamitanirdesa-fragments.md' \
+      ':(exclude)texts/romanized/otani-sanskrit-fragments-karashima.md' \
+      ':(exclude)texts/romanized/st-petersburg-sanskrit-fragments-karashima-vorobyova.md'
+    python3 scripts/format_texts.py
+
+The files made by that split (`dunhuang-abhidharma-fragments-d0865-d0871`, `dunhuang-nyayanusara-fragment-d0201`, the two
+`mannerheim-…-fragment` files for the Kāśyapaparivarta and the Pañcapāramitānirdeśasūtra, the four `otani-…` and the three
+`st-petersburg-…` files) have no as-printed version, so the script leaves them as they are: correct them directly and
+log the change in `errata/<file>.tsv`.

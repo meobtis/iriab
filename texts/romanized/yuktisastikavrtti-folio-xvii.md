@@ -15,7 +15,10 @@ proofread: "second pass against page images, 2026-11-15"
 
 # Yuktiṣaṣṭikāvṛtti (Candrakīrti)
 
-**(anityaṃ moṣadharmāṇaṃ muktaṃ)śūnyam anātmakaṃ | viviktam iti paśyaṃti bhāvaṃ bhāvavicakṣaṇoḥ || (25)**
+**(anityaṃ moṣadharmāṇaṃ**  
+**muktaṃ) śūnyam anātmakaṃ |**  
+**viviktam iti paśyaṃti**  
+**bhāvaṃ bhāvavicakṣaṇoḥ || (25)**
 
 bhavatīti **bhāva** iti saṃskṛtaṃ bhāva-śabdenocya[te] | ○ sa cāyaṃ bhāvaḥ pratikṣaṇavinaśvaratvād **anityaḥ** | niḥsvabhāvam eva ca bhāvajātaṃ yasmāt sasvabhāvatvena khyāti bālā○nāṃ [t]as[m]ān māyādivad visamvādakatvāt\* sa eva bhāvo **moṣadharmā** | cirāvasthānasāma[rthya]viraha[ḥ] prakṛtidurbalatvena **suktaḥ** | svabhāva-rahitatvāc **chū○nyaḥ** | ātmaśūnyatvād **anātmakaḥ** | bhāvo hi dṛśyamānaḥ karma bhavatīti | tadviśeṣaṇāny api karma bhavantīti karma○tvena nirdiśati | **anityam** ityādi | anena ca bhāvasya svarūpam v{a}yākhyātaṃ | tad amum bhāvam evaṃ vipaśyanto **vicakṣaṇās** te **viviktam iti paśyanti** | viviktaṃ śūnyam ucyate | ta○thā hi janarahitāny araṇyāni viviktāny ucyante | vivekahitatvāt\* | evam ihāpi yogino bhāva<ṃ> viviktam i○ti paśyantīti śūnyam iti paśyantīti yāvat\* | na ca te sadbhūtapadā[rthā]pavādād vivikta[ṃ]paśyanti | kiṃ tu śūnyam eva santaṃ bhāvaṃ śūnyaṃ paśyanti <|> śūnyam eva ca dyotayitum anitvādiviśeṣaṇopādānaṃ ○ |
 
@@ -23,7 +26,12 @@ atha vā nirmalaṃ viviktaṃ <|> tathā hi pṛthagjanāḥ prakṛtipariśudd
 
 atha vā vyutthitā api tatvajñānād āryā bhāvaṃ paśyant[i] viviktam iti paśyantīty arthaḥ |
 
-na ca kevalam āryā eva pariniṣṭhi○takāryā evaṃ paśyanti | api khalv ācāryo 'pi svajñānāpekṣayā sayuktiḥ kāryā[ḥ] dharmatāyāḥ pratyā\<tmā>dhigamane○na svasamvedyatāyāveda[y]an samupajātadharmatābahumāna āha | **apratiṣṭham ānālamba<ṃ> nirmūlam anavasthitaṃ | avidyābījasā[mbh]ūtam ādimadhyāntavarjitam\* || (26)**
+na ca kevalam āryā eva pariniṣṭhi○takāryā evaṃ paśyanti | api khalv ācāryo 'pi svajñānāpekṣayā sayuktiḥ kāryā[ḥ] dharmatāyāḥ pratyā\<tmā>dhigamane○na svasamvedyatāyāveda[y]an samupajātadharmatābahumāna āha |
+
+**apratiṣṭham ānālamba<ṃ>**  
+**nirmūlam anavasthitaṃ |**  
+**avidyābījasā[mbh]ūtam**  
+**ādimadhyāntavarjitam\* || (26)**
 
 **kadalīgarbhaniḥsā{{rārandha}}raṃ**  
 **gandharvanagaro○pamaṃ |**  
