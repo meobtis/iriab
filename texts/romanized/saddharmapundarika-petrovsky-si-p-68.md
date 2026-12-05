@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes, variant readings and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Saddharmapuṇḍarīkasūtra, chapter II (Upāyakauśalyaparivarta), verses 35–43, fragment SI P/68

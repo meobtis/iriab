@@ -5,7 +5,7 @@ editor: "Saerji"
 source_edition: "ARIRIAB XIV (2011), pp. 35–57"
 manuscript: "Continuation of the edition of further Ratnaketuparivarta fragments in Upright Gupta script (see ARIRIAB XIII); this instalment edits fragments 3, 4, 5 (folio 40), 6+7, 8, 9, 10 and 11, each recto and verso (fragment 4 recto and fragment 11 verso with lines labelled w–z and v–z), together with the Tibetan and Chinese versions and the Kurumiya parallels; only the Sanskrit transliteration of the fragments is given here"
 conventions: "() restorations in a gap; [] damaged akṣara(s); <> omission of (part of) an akṣara without gap in the ms; <<>> interlinear insertion; {} superfluous (part of) akṣara; + one destroyed akṣara; ... indefinite number of lost akṣaras; .. one illegible akṣara; . illegible part of an akṣara; /// beginning or end of a fragment when broken; * virāma; ○ string hole. Punctuation (ms., ed., rec. alike): - ; • ; : ; ‖. In fragments 6+7 two fragments are printed side by side in each line, the second after a second ///"
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 script: iast
 language: sa
 buddhist: true
@@ -17,7 +17,7 @@ omitted: "The Sanskrit parallels (Kurumiya's edition), the Tibetan and Chinese v
 
 ## Fragment 3
 
-/// + + + + + + + .. tvā [te paṃc]āśa[ṃ māraku]mārakāḥ parama[hṛ] .. suprasa[nna]mā /// + + + + + + [t]\(ṛ)[bhāva]ska[ndhā ma]hāvayakarāṃ yathā deśena {s}tvaṃ śa[ra]ṇaṃ vrajāma /// + + + + + [bhava]ma sarvve ‖ sar[vve] (t)[e māraku]mārakā śāradvatīputrasya vācā /// + + + + .. śravaṇāya : ‖ mahāmaudgalyāya{<\<na>>}nau purastimena rājagṛhe nagaradvāre /// + + + (pañc)āśa mārakumārakā yā{ṃ}va gītasvareṇa evam āha ‖ alam eh[i] ca me dhātuma /// + + + + bhiḥ āgato hi ca me dhātumatebhiḥ anta karomy aha dhātumatīnāṃ • ala /// + + + hi ca me cetayitebhiḥ yāva alam ehi ca me saṃjñakṛtebhiḥ yāva alam ehi ca /// + .. ritebhiḥ āgato hi ca me saṃsaritebhiḥ anta karomy aha saṃsari[tā]nāṃm\* 5 ‖ tadyathā : /// raja jaha • śamyathā • śamyathā • śamyatha • gaganavama svāha ‖ dhā[v]amāna gītasvareṇa /// māraputrāṇāṃ ime gātha ime mantrapadā bhāṣiṃsuḥ te paṃcāśa mārakumārakāḥ pa
+/// + + + + + + + .. tvā [te paṃc]āśa[ṃ māraku]mārakāḥ parama[hṛ] .. suprasa[nna]mā /// + + + + + + [t]\(ṛ)[bhāva]ska[ndhā ma]hāvayakarāṃ yathā deśena {s}tvaṃ śa[ra]ṇaṃ vrajāma /// + + + + + [bhava]ma sarvve ‖ sar[vve] (t)[e māraku]mārakumārakā śāradvatīputrasya vācā /// + + + + .. śravaṇāya : ‖ mahāmaudgalyāya{<\<na>>}nau purastimena rājagṛhe nagaradvāre /// + + + (pañc)āśa mārakumārakā yā{ṃ}va gītasvareṇa evam āha ‖ alam eh[i] ca me dhātuma /// + + + + bhiḥ āgato hi ca me dhātumatebhiḥ anta karomy aha dhātumatīnāṃ • ala /// + + + hi ca me cetayitebhiḥ yāva alam ehi ca me saṃjñakṛtebhiḥ yāva alam ehi ca /// + .. ritebhiḥ āgato hi ca me saṃsaritebhiḥ anta karomy aha saṃsari[tā]nāṃm\* 5 ‖ tadyathā : /// raja jaha • śamyathā • śamyathā • śamyatha • gaganavama svāha ‖ dhā[v]amāna gītasvareṇa /// māraputrāṇāṃ ime gātha ime mantrapadā bhāṣiṃsuḥ te paṃcāśa mārakumārakāḥ pa
 
 /// [m] āhuḥ ‖ ṛddhyāta-pāramigā[tha] sugatasya putrāḥ saṃsāri saṃsaranadoṣa ime ca /// .. dharmaṃ śaraṇaṃ vrajāma sugatasya ca dharmi saṃghe ‖ sarvve ca te paṃcāśa mārakumā /// + (m)[au]dgalyāyanasya pādau śirasā vanditvā purato niṣaṇṇā dharmaśravaṇāya : ‖ /// + + + nagaradvāreṇa prāvekṣī 3 yā[va] vīthyā dhāvamāna gītasvareṇa evam āha ‖ /// + + + (bh)[i]ḥ va<ṃ>citam me hi ca me sparśakṛtebhiḥ agato hi ca me sparśakṛtebhiḥ anta /// + + + (t)[o] (m)[e] hi ca me adhimuktipadebhiḥ yāva ala<ṃ> me hi ca saṃsari[t]ebhiḥ yāva a /// + + + + ca me sarvvabhavebhiḥ vaṃcitaṃ me hi ca sarvvabhavebhiḥ āgato hi ca me sarvva /// + + + + gacchati āyu māriṣāṃ salilaṃ śīghrajavena veginī na ca jānati /// + + + + .. abudhāṃ śabdhamadena mattakā yāva abudhā gandhamadena mattā /// + + + + + + .. dhā sparśarmade(na) mattakā laghu gacchati āyu māriṣāṃ salilaṃ
 
@@ -31,7 +31,7 @@ omitted: "The Sanskrit parallels (Kurumiya's edition), the Tibetan and Chinese v
 
 bhūṣīt\* ‖ mahāsannipā[d]. .. .. .. + + /// ṇa bhagavāṃ nagare praviśyati • taṃ ca dvā /// (a)tha khalu bhagavāṃ mārakoṭīnāṃ ce + /// jagṛhe nagare dvāradvādaśi buddhā + + /// asaṃkhyeya-ṛddhyānubalai para.. + + /// pari(ṣ)ā(ś) c[a] : keci mahābrah(m)ā + + + + /// nānāgandhai nānādh[ūp]ai + + + + + + /// vājitai nānā .. + + + + + + + + /// rājagṛhe mahā + + + + + + + + + ///
 
-tā pṛthivicāla[m]. + + + + + + + + /// dhātau śakrā vā [b]ra + + + + + + + + /// [v]ā kṣiti-udakas. + + + + + + + /// yā .. .e tena pṛthivicāla[m] .. + + + + + /// atha bhagavāṃs te puṣpa {:} yāva cū + + + + /// buddhakṣetreṣu preṣayat[i] smāṃte .. + + + /// + [b]odhiya cāryacīrṇaḥ paṃcagate [c]. .[r]. /// laṃ paripakva yuṣme kṣipraṃ labhitavyākara .. /// r[ma]cakkra 3 satvāś ca saṃha[r]\(ṣat)[i] .o .i + + + ///
+tā pṛthivicāla[m]. + + + + + + + + /// dhātau śakrā vā [b]ra + + + + + + + + /// [v]ā kṣiti-udakas. + + + + + + + /// yā .. .e tena pṛthivicāla[ṃ] .. + + + + + /// atha bhagavāṃs te puṣpa {:} yāva cū + + + + /// buddhakṣetreṣu preṣayat[i] smāṃte .. + + + /// + [b]odhiya cāryacīrṇaḥ paṃcagate [c]. .[r]. /// laṃ paripakva yuṣme kṣipraṃ labhitavyākara .. /// r[ma]cakkra 3 satvāś ca saṃha[r]\(ṣat)[i] .o .i + + + ///
 
 ## Fragments 6+7
 
@@ -43,7 +43,7 @@ tā pṛthivicāla[m]. + + + + + + + + /// dhātau śakrā vā [b]ra + + + + + +
 
 /// + .. g[i]ni atra (pra)[m]āṃ jāhi + + + /// /// + sarvvarudagho[ṣā]kṣara .. + + + /// /// + .. asamāropaḥ tṛsaṃ + + + + /// /// .. cayati ○ na kalpa[y]. + + /// /// [ca]yati ○ nābhiniviśa /// /// .. mā (t)e (s)yān ka○ṭukaphalaṃ ma[h]ā /// /// .. strīrūpaṃ nirmitaḥ mā {s} tvaṃ s[t]\(r)ī + /// /// + .. yadi bhadanta bhagav. + + /// /// + + + + [ś]īti janma .. + + ///
 
-/// + + + + + + + .. ṣṭh[i]ta[ḥ] {s} ta + + /// /// + + + [g]\(a)v[an]t[ā] bodhisatvā .. + /// /// + .. netrī cirasthitīyo syu(r d)dh. /// /// .. mā[ro] + yāva manuṣyāmanuṣya .. /// /// [c/v]a punaḥ sa○mayena sa[r]\(vv)e /// /// ..ḥ prakāśa○yiṣyā[m]a + + + /// /// (bo)[dh]isatvāna mahāsa .. + + + /// /// (t)vā mahāsatvā śrāvakā .. + + + + /// /// + .. trakhave • mū(la)paricche(de) + + + + ///
+/// + + + + + + .. ṣṭh[i]ta[ḥ] {s} ta + + /// /// + + + [g]\(a)v[an]t[ā] bodhisatvā .. + /// /// + .. netrī cirasthitīyo syu(r d)dh. /// /// .. mā[ro] + yāva manuṣyāmanuṣya .. /// /// [c/v]a punaḥ sa○mayena sa[r]\(vv)e /// /// ..ḥ prakāśa○yiṣyā[m]a + + + /// /// (bo)[dh]isatvāna mahāsa .. + + + /// /// (t)vā mahāsatvā śrāvakā .. + + + + /// /// + .. trakhave • mū(la)paricche(de) + + + + ///
 
 ## Fragment 9
 

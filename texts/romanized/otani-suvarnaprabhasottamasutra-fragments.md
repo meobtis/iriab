@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes, apparatus and parallel passages are not reproduced. Transcribed from the page images (scanned PDF); the number of + marks in damaged lines is approximate."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Suvarṇaprabhāsottamasūtra (Otani Collection Nos. 622a & 624a, with Lüshun Museum parallels)
@@ -39,8 +39,8 @@ Nob. 92.4\~12
 
 [^1]: Lü. + + + + + + + + + + + [ma]ntu duḥkhāḥ .. + + + + + + [ṇa] .. + + + + + + + + + + + + + + + + /// + + + + + + + + + + + + + + + yaṃ ca me pā + + + + .. .. .. .[ṛ] + + + + + + + + + + + + + + /// jānantā yas tu p(ā)[p]\(aṃ) (k)ṛ + + + + [ś]\(v)aryaṃmadamatte + + + + .. .. + + + + + + + + + + + + + + /// vyākulac[e] .. sā [ · ] duści + + + + .. .. .. .. [t]ena + + + + .[ā] + + + + .. + + + + + .[tu] + + + + + + + /// anāryajanasaṃsargai [ī] + + + + + + ○ + + .. .. [ṭh]ya[dā]ridra[do]ṣ. .. + .. s tu pāpa + + + + + + ///
 
-[^2]: Lü. da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + /// d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + /// s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + /// d(dh). g[u] .. + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + + /// + + + + + + + + + + + + + [p]ratideśayā[m]\(i) + + + + + .. + + + + + + + + + + + + + + + + + + + ///
+[^2]: Lü. da[śa]bhūmyāṃ ca sarvbasatva + + + + + + ○ .. .. .. hitvā [ca] sar[vb]e bho[ntu] .. .[ā]gatā .. + + + + + /// d(e)ś(e)[ya]ṃ gaṃ[bh]īra ima [d]e + + + + + + + + [t]t(a)[m]. [n]ā .. + + + + + [ya]ṃ .. [r]ī + + + [l]. [sah]. + + + + + /// s[au]ttamaṃ śubhaṃ [y]ena [c]. + + + + karmāvaraṇa[sa]ṃ + + + + [s].[ā] + + + + + + + + + + + + + + + + + + + /// d(dh). g[u] .. + + + + + + + + + + + śatasaha[s]r[ai] + + + + + .. + + + + + + + + + + + + + + + + + + + /// + + + + + + + + + + + + + [p]ratideśayā[m]\(i) + + + + + .. .. + + + + + + + + + + + + + + + + + + + ///
 
 [^3]: Lü. 20.1554/25(P.7b14c). + + .. lanakṣatrāṇi [s]. .. + + + /// + + + + rṇabhāsauttama[s]. + + + /// + + + .[uddha]kṣetrakoṭina + + + + /// sthahiṣyanti ( · ) teṣu ca ane .. + + /// sena tāni anekāni gaṃg(ā) + + ///
 
-[^4]: Lü. ucyapragrahīto nānālaṃ .. + + + /// + + + + sahasrebhi e .. + + + + /// + + + + + mṛtarasena .. + + + /// + + + kariṣyāma pari[tra] .. + + + + ///
+[^4]: Lü. ucyapragrahīto nānālaṃ .. + + + /// + + + + sahasrebhi e .. + + + + /// + + + + + mṛtarasena .. + + + + /// + + + kariṣyāma pari[tra] .. + + + + ///

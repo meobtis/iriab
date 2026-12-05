@@ -198,8 +198,7 @@ na ca kṣīyeta tat puṇyaṃ yāvad vyākaraṇaṃ bhavet\*
 (12) buddhānāṃ koṭayo śītis tiṣṭheyuḥ kalpatāttakān\*  
 mahāyānaguṇāḥ sarve varṇayeyur daśo diśaḥ
 
-(13) saṃghāṭa{sūtra}sya ca yat puṇyaṃ tat kṣayaṃ naiva ca brajet\*
-
+(13) saṃghāṭa{sūtra}sya ca yat puṇyaṃ tat kṣayaṃ naiva ca brajet\*  
 buddhānāṃn durlabhā evam anantā dharmadeśanā:
 
 [48] tena khalu punaḥ kālena tena samayena caturaśītir devaputrakoṭīśatasahasrāṇi yena tathāgato yena ca saṃghāṭasūtraṃ dharmaparyāyanirdeśaṃ tenāṃñjalayaḥ praṇāmya bhagavantam etad avocan\* sādhu sādhu bhagavan yena bhagavatā īdṛśaṃ dharmanidhānaṃ jaṃbūdvīpe sthāpitaṃ.
@@ -458,8 +457,7 @@ na śrāvakaṃ labhyati mokṣayānam
 anyasya vīryasya kuruṣva yatnam\*
 
 (29) gacchasva taṃ parvata yena so ṛṣi  
-gatvā ca taṃ dṛṣṭva ṛṣir mahātmā.
-
+gatvā ca taṃ dṛṣṭva ṛṣir mahātmā.  
 vanditva pādau śirasā ca tasya  
 trāṇaṃ bhavāhī mama agrasatva:
 
@@ -502,8 +500,7 @@ asādhus tava bho puruṣa yat kṛtaṃ pāpakaṃ tvayā.
 
 atha khalu tasmin kāle sa puruṣaḥ śokaśalyasamarpita bhītas trasta udvigna ko me trātā bhaviṣyatīty āha ca: ||
 
-(41) kṛtaṃ me pāpakaṃ karma duḥkhāṃ vetsyāmi vedanāṃ.
-
+(41) kṛtaṃ me pāpakaṃ karma duḥkhāṃ vetsyāmi vedanāṃ.  
 narake raurave ghore tathaiva ca pratāpane. ||
 
 atha khalu sa puruṣas tasya ṛṣer jānudvayaṃ bhūmau nipātyāha ca.
@@ -910,8 +907,7 @@ dhṛtiṃ kuruṣva he putra tataḥ siddhir bhaviṣyati.
 
 putra āha.
 
-(56) niruddhyate me vijñānaṃ kāyo me pīḍyate bhṛśam\*
-
+(56) niruddhyate me vijñānaṃ kāyo me pīḍyate bhṛśam\*  
 sarve aṅgāni duḥkhaṃti mṛtyuṃ paśyāmi ātmanaḥ
 
 (57) na paśyataś cakṣuṣī me karṇau me na śṛṇonti ca.  
@@ -1675,8 +1671,7 @@ dveṣagrastā ime bālās teṣāṃ śāntiḥ kathaṃ bhavet\* ||)
 
 ta āhuḥ
 
-(192) mucyema sarvaduḥ(khātaḥ śrutvā dharmam imaṃ śubhaṃ.
-
+(192) mucyema sarvaduḥ(khātaḥ śrutvā dharmam imaṃ śubhaṃ.  
 muktāś ca sarvaduḥkhebhyo bāla)buddhir ajānakāḥ
 
 (193) śroṣyāmahe (dharmadānaṃ pāpakarmavivarjitāḥ  
@@ -1766,8 +1761,7 @@ bodhau cittaṃ nāmayitvā labhyate dharmasaṃgrahaḥ
 (221) śunyatāḥ sarvasaṃskārāḥ śunyā bhogā dhanaṃ tathā.  
 paśyāma śunyam ātmānaṃ dṛṣṭvā jātā nirāśatā:
 
-(222) sthavira bhaiṣajyasena-m-asmākaṃ vacanaṃ śṛṇu:
-
+(222) sthavira bhaiṣajyasena-m-asmākaṃ vacanaṃ śṛṇu:  
 dūraṃ ca te visarjemo bodhisatvāna kāraṇāt\*
 
 (223) bodhisatvā na khidyante vīryavanto mahātapāḥ  

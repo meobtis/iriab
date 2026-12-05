@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translations, discussion and notes are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Inscriptions on three new bronzes from Gilgit (Prajñāpāramitā; Buddha Viśvabhū; Rubin Museum pedestal)

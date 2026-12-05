@@ -136,8 +136,7 @@ bhagavān āha. anantā gatiḥ saddharmapratikṣepakānāṃ satvānāṃ. ana
 
 [43] atha khalu sarvaśūro bodhisatvo mahāsatvo bhagavantam etad avocat\* duḥkhaṃ bhagavaṃ duḥkhaṃ sugata notsahāmi śrotum\* || atha kha[lu bhagavā]ṃs tasyāṃ velāyām i\<mā> gāthā abhāṣata. ||
 
-(1) ya(s tvaṃ notsahase śrotum idaṃ v)ākyaṃ mahābhayaṃ.
-
+(1) ya(s tvaṃ notsahase śrotum idaṃ v)ākyaṃ mahābhayaṃ.  
 narakekāntaduḥkhe vai yathā vindasi vedanām\* ||
 
 (2) ya(t karoti) śubha(ṃ) karmaṃ sukhaṃ tasya bhaviṣyati  
@@ -158,8 +157,7 @@ tatha sarvavidaḥ kṣetre uptā bījā mahatphalam\* ||
 (7) paṇḍitānāṃ sukhaṃ bhavati ramatāṃ jinaśāsane.  
 vivarjayantaḥ pāpāni kurvanti kuśalaṃ bahu ||
 
-(8) aṇumātraṃ pradāsyanti ye dānaṃ mama śāsane.
-
+(8) aṇumātraṃ pradāsyanti ye dānaṃ mama śāsane.  
 sahasrāṇy aśītiḥ kalpā mahābhogā bhavanti te. ||
 
 (9) atra yatropapadyante nityaṃ dānaṃ smaraṃ\<ti> te  
@@ -198,8 +196,7 @@ caturaśīti gaṃgāyāṃ bālikā syuḥ samā jinā ||
 
 (11) te vācitasya yat puṇyaṃ yāvad vyākaraṇaṃ bhavet\* ||
 
-(12) buddhānāṃ koṭayo śītis tiṣṭheyuḥ ka(lpatāt)takān\*
-
+(12) buddhānāṃ koṭayo śītis tiṣṭheyuḥ ka(lpatāt)takān\*  
 mahāyānaguṇā sarve varṇayeyur daśo diśa ||
 
 (13) saṃghāṭasya ca yat puṇyaṃ tat kṣayaṃ naiva hi vrajet\*  
@@ -228,7 +225,8 @@ te[na] khalu punaḥ kālena tena samayena śakro devānām indras tasyāṃ par
 (16) nāsti kaścid iha trāṇāṃ na mātā na pitā tathā.  
 aṭavīm iha paśyāmaḥ śunyāgāram anālayam\*
 
-(17) udakaṃ ce[va] naivāsti. na vṛkṣā na ca pakṣiṇaḥ jayaṃ cātra na paśyāmo hy anāthā duḥkhavedanām\* ||
+(17) udakaṃ ce[va] naivāsti. na vṛkṣā na ca pakṣiṇaḥ  
+jayaṃ cātra na paśyāmo hy anāthā duḥkhavedanām\* ||
 
 (18) vedayāmo mahāghorām apaśyantas tathāgataṃ  
 ko nu syāc charaṇaṃ nātho yena trāyen mahābhayāt\* ||
@@ -452,8 +450,7 @@ tataḥ patanti bhūmīṣu krandanti acetasa. ||
 
 (28) naitena vīryeṇa bhavanti buddhā  
 bhavanti naivāpi ca bodhisatvāḥ  
-na śrāvakaṃ labhyati mokṣayānam
-
+na śrāvakaṃ labhyati mokṣayānam  
 anyasya vīryasya kuruṣva yatnaṃ. ||
 
 (29) gacchasva taṃ parvatu yena so riṣir  
@@ -477,8 +474,7 @@ niṣadya cittasya kṣaṇaṃ kuruṣva.
 śrutvā hy upāyaṃ paricintayasva. |
 
 (33) bhīto smi tra{so}sta hy ati {rivā} duḥkhapīḍitas  
-tato niṣaṇṇaḥ kṣaṇa {vara} taṃ muhūrtaṃ.
-
+tato niṣaṇṇaḥ kṣaṇa {vara} taṃ muhūrtaṃ.  
 deśemi pāpaṃ kṛtu ya tvayā bahū  
 riṣir hi vācaṃ imam avravīti ||
 
@@ -502,8 +498,7 @@ paryaṃkena niṣīditvā vadat yat pāpakaṃ kṛtam\* ||
 (38) mātṛghātaṃ pitṛghātaṃ stūpabhedaṃ tathā kṛtaṃ. ||  
 bodhisatvasya buddhatve antarāyaṃ kṛtaṃ mayā.
 
-(39) tasya tad vacanaṃ śru\<tvā ṛṣir vākyam athābravīt\*>
-
+(39) tasya tad vacanaṃ śru\<tvā ṛṣir vākyam athābravīt\*>  
 asādhus tava bhoḥ puruṣa yat kṛtaṃ pāpakaṃ tvayā.
 
 (40) deśehi pāpakaṃ karma kṛtaṃ kārāpitaṃ ca yat\* ||
@@ -559,14 +554,14 @@ ye śroṣyaṃti imaṃ dharmaṃ te prāpsyanty uttamaṃ pa(daṃ
 (45) sarvapāpakṣayaṃ bhavati. + + + +)ni gacchati.  
 śṛṇu dharmaṃ pravakṣyāmi yena [kṣipraṃ] vi(mokṣase.
 
-(46) catuṣpadāyāṃ gāthāyāṃ bhā)ṣyamāṇāyāṃ nirantaraṃ.
-
+(46) catuṣpadāyāṃ gāthāyāṃ bhā)ṣyamāṇāyāṃ nirantaraṃ.  
 sarvapāpakṣayaṃ kṛtvā srotāpanno bhaviṣyasi.||
 
 (47) tatodānaṃ udānemi sarvaduḥkhapramocanaṃ.  
 mocitā duḥkhitāḥ satvā nārakā bhayabandhanāt\* |
 
-(48) tataḥ sa puruṣotthāyāsanād aṃjalīkṛtaḥ praṇamya śirasā tasya sādhukāraṃ prayacchati. ||
+(48) tataḥ sa puruṣotthāyāsanād aṃjalīkṛtaḥ  
+praṇamya śirasā tasya sādhukāraṃ prayacchati. ||
 
 (49) sādhu kalyāṇamitrāṇāṃ sādhu pāpavināśakāḥ  
 sādhu saṃghāṭanirdeśaṃ ye śroṣyaṃti imaṃ nayam\* ||
@@ -1033,8 +1028,7 @@ rājāha
 (64) (na śrutaṃ naiva paṣyāmi du<ḥ>śrāddheyaṃ vacas tava.  
 vṛkṣo yatra dine vu)[ptas tatrai]\(vāṅkurito dine.
 
-(65) patr)āḥ [puṣpaṃ phalan dattaṃ dine tatrai]va (bhāṣa)se.
-
+(65) patr)āḥ [puṣpaṃ phalan dattaṃ dine tatrai]va (bhāṣa)se.  
 kṛtāṃjāliḥ sa puruṣas taṃ rājānam athāvravīt\*
 
 (66ab) gaccha svaya vāpaya taru<ṃ> paśya ruhyati aṃkuram\* ||
@@ -1195,8 +1189,7 @@ atha sa puruṣaḥ cārakāvaruddhas tam agniṃ paśye dṛṣṭvā cāśvast
 (76) aho kṣetraṃ jinakṣetraṃ sukṣetram abhisaṃskṛtaṃ.  
 vuptāni yatra vījāni na vināśaṃ vrajanti hi ||
 
-(77) śuddhakṣetraṃ \<jinakṣetraṃ> praśastaṃ buddhaśāsanaṃ.
-
+(77) śuddhakṣetraṃ \<jinakṣetraṃ> praśastaṃ buddhaśāsanaṃ.  
 śāstā karoty upāyaṃ hi sarvasatvaparigrahe ||
 
 (78) sthitau nirvāṇadhātau saṃ dṛśyate dharaṇ(ī)tale.  
@@ -1283,8 +1276,7 @@ dṛṣṭvā dharmaṃ deśayamānaṃ śāntaṃ nirvāṇagāminaṃ. ||
 (85) bālab[u]ddhir ahaṃ āsīt\* pāpamitravaśānuga.  
 kṛtaṃ me pāpakaṃ karma kāmamattena {ca} ce(tasā
 
-(86) k)[āma]ś (ca) me (c)i(tas ta)sya āgataṃ dāruṇaṃ phalaṃ.
-
+(86) k)[āma]ś (ca) me (c)i(tas ta)sya āgataṃ dāruṇaṃ phalaṃ.  
 kṛtā me prāṇināṃ hi[ṃ]sā sāṃghikaṃ ca vināśitam\* ||
 
 (87) kṛtaṃ me stūpabhedaṃ ca praduṣṭenāntarātmanā.  

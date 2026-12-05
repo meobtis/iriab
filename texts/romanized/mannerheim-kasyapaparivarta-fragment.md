@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VII (2004) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The Kāśyapaparivarta parallels (KP(V-D)), Tibetan and Chinese parallels are omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Kāśyapaparivarta (Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39)

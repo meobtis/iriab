@@ -8,7 +8,7 @@ conventions: "() restored; [] damaged; ⟨ ⟩ editorial additions; ⟨⟨ ⟩�
 script: iast
 language: sa
 buddhist: true
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Tibetan parallel texts (right column), footnotes, introduction, additional bibliography and corrigenda are not reproduced; bold/italic typography of the printed edition is not marked."
 ---
@@ -46,7 +46,7 @@ maulaṃ ja[na]yate yadi •
 maulaḥ sa te⟨⟨nā⟩⟩janita(s  
 tam utpādayate katham\* || VII.6
 
-yadi sa te utpādotpādo m)[ūlotpā]\(dena janitas taṃ) [mūlotpādam utpā]\(da)[yati] ( • sa mūlotpādas tenotpādotpādenāja)-○nitaḥ [kathaṃ] (tam utpādotpādaṃ janayiṣyati • evaṃ sati tau parasparāśritau bhavataḥ • na parasparāśritau prakalpyeyātām\* • VII.6
+yadi sa te utpādotpādo m)[ūlotpā]\(dena janitas taṃ) [mūlotpādam utpā]\(da)[yati] ( • sa mūlotpādas tenotpādotpādenāja)○nitaḥ [kathaṃ] (tam utpādotpādaṃ janayiṣyati • evaṃ sati tau parasparāśritau bhavataḥ • na parasparāśritau prakalpyeyātām\* • VII.6
 
 āha • utpadyamāna evotpāda utpā)[do]tpādam u[tpāda]ya(t)[i] (• nājā)[ta iti • ucy]ate •
 
@@ -63,7 +63,7 @@ pradīpaḥ svaparātmānau
 saṃ)[prakāśa]yate yathā •  
 utpādaḥ svaparātmā[nāv ubhāv] utpādayet tathā • (VII.8)
 
-yathā pra[dīpa]\(ḥ svaṃ cā)[tmā]○[naṃ] pra[kāśa]yati ghaṭapaṭā[dīṃś ca bhāvān pra]kāśayati • eva[m u]tpādaḥ svaṃ cātmānam utpādayati (gha)[ṭa]-paṭā○d[īṃ]ś ca bhāvān utpā(da)yatīti •[||] (VII.8)
+yathā pra[dīpa]\(ḥ svaṃ cā)[tmā]○[naṃ] pra[kāśa]yati ghaṭapaṭā[dīṃś ca bhāvān pra]kāśayati • eva[m u]tpādaḥ svaṃ cātmānam utpādayati (gha)[ṭa]paṭā○d[īṃ]ś ca bhāvān utpā(da)yatīti •[||] (VII.8)
 
 [ucya]\(te • yadi pradīpaḥ svaparātmānau prakāśayet kāmam utpādao 'pi svaparātmanau pra)dī(pavad utpādayet\* •) [pra]dī(paḥ svaparātmānau na prakāśa)yati ⟨•⟩
 
@@ -81,7 +81,7 @@ pra[kāśo] (hi tamo)[vadhaḥ •] ⟨||⟩ (VII.9d)
 pradīpe nāndhakāro 'sti  
 yattra [cāsau vyava]sthita iti • (VII.9ab)
 
-tad [utpadyamān]\(e)[na prad]\(ī)p(e)nā-ndhakāraṃ ni[rvvṛ]ta(ṃ) tataḥ pradīpa[sya] svaparā○tma[nor] andhakārā[bhā]vaḥ ⟨•⟩ [andha]kārābhā[vāt prakāśa] (eva bhavati • evaṃ tamovadhāt pradīpaḥ s)[vaparātmā]\(nau) [pra]\(kāśayati • yathā) pradīpas ta[tho]tpādaḥ svaparātmanor utpādaka iti yuktam etat\* || (VII.9)
+tad [utpadyamān]\(e)[na prad]\(ī)p(e)nāndhakāraṃ ni[rvvṛ]ta(ṃ) tataḥ pradīpa[sya] svaparā○tma[nor] andhakārā[bhā]vaḥ ⟨•⟩ [andha]kārābhā[vāt prakāśa] (eva bhavati • evaṃ tamovadhāt pradīpaḥ s)[vaparātmā]\(nau) [pra]\(kāśayati • yathā) pradīpas ta[tho]tpādaḥ svaparātmanor utpādaka iti yuktam etat\* || (VII.9)
 
 ucyate • yad e○tad āttha • pradīpenotpadyamānena [ta]movadhaḥ kṛta iti • tad āca[k]ṣva tāvat\* •
 
@@ -197,7 +197,7 @@ na san nāsan na sadasan
 
 dharmmo ni(r)va[rtta]te ya[dety]  
 (I.7ab) [attra]  
-.. .. .. .. y. .. ○ .. + + + + + + + + + + + + +  
+.. .. .. .. y. .. ○ .. + + + + + + + + + + + +  
 (VII.20)
 
 (kiṃ cānyat\* •  
@@ -293,7 +293,7 @@ tat katham iti ⟨•⟩
 vyutsarggā○d iti karmmaṇaḥ  
 kartuś ca (VIII.13bc)
 
-[i]tikaraṇ[o] hetvarthaḥ ⟨•⟩ vyutsarg[o] vyudāsa[ḥ] ⟨•⟩ [y]\(as tayoḥ kārakakarmayoḥ) purastād bahuprakāro vyudāsaḥ kṛtaḥ asmād eva vyudāsād upādātur upādānasya cānyasya si○ddhilakṣaṇavyudāso 'vagantavya iti • tattra yathā na sadbhūtaḥ kārakaḥ sadbhūtaṃ karmma karoti • nāsadbhūto 'sadbhūtaṃ ○ na sadasadbhūtaḥ sadasadbhūtaṃ karoty anekadoṣaprasaṃgād evam upādātāpi na sadbhūt(a upādātā) sadbhūtam upādānam upādatte • nāsadbhūto 'sadbhūtaṃ na ⟨sadasadbhūtaḥ⟩ sadasadbhūtam upādānam upādatte • a○nekadoṣaprasaṃgāt\* evaṃ viṣamapakṣo 'pi yojyaḥ ⟨•⟩
+[i]tikaraṇ[o] hetvarthaḥ ⟨•⟩ vyutsargg[o] vyudāsa[ḥ] ⟨•⟩ [y]\(as tayoḥ kārakakarmayoḥ) purastād bahuprakāro vyudāsaḥ kṛtaḥ asmād eva vyudāsād upādātur upādānasya cānyasya si○ddhilakṣaṇavyudāso 'vagantavya iti • tattra yathā na sadbhūtaḥ kārakaḥ sadbhūtaṃ karmma karoti • nāsadbhūto 'sadbhūtaṃ ○ na sadasadbhūtaḥ sadasadbhūtaṃ karoty anekadoṣaprasaṃgād evam upādātāpi na sadbhūt(a upādātā) sadbhūtam upādānam upādatte • nāsadbhūto 'sadbhūtaṃ na ⟨sadasadbhūtaḥ⟩ sadasadbhūtam upādānam upādatte • a○nekadoṣaprasaṃgāt\* evaṃ viṣamapakṣo 'pi yojyaḥ ⟨•⟩
 
 karmmakartṛbhyāṃ ca  
 śeṣān bhāvān vibhāvayet\* ⟨||⟩  
@@ -417,9 +417,9 @@ yad apekṣyāgnir indhanaṃ • X.8)
 
 Around 5 folios are lost. …
 
-.. .. .. .. .. .. .. .. .. .. .. .. .. .. y. .. .. .. .. .. y. .. .. .. .. .y .. y. .. .i + .. .. y. .. .. y. ḥ .. .. .. .. .. .. .. .. .. .. .. .. [n]\(o)papa .. .. .. .. .. .. .. .. + .. + + + + + + + + + + + + + + + + + ○ + + + + + + + + + + + .. .. + + + + .. .. .. .. + + + + + + + + + + + + + + + + + + + + + + +
+.. .. .. .. .. .. .. .. .. .. .. .. .. .. .. y. .. .. .. .. .. .. y. .. .. .. .. .y .. y. .. .i + .. .. y. .. .. y. ḥ .. .. .. .. .. .. .. .. .. .. .. .. .. [n]\(o)papa .. .. .. .. .. .. .. + .. + + + + + + + + + + + + + + + + ○ + + + + + + + + + + .. .. + + + + .. .. .. .. + + + + + + + + + + + + + + + + + + + + +
 
-.. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .i .. .. .. .. .. .. .. .. .. .i .. .. .. .. + ○ .. [śū]\(n)[y]\(ābhāvā)[t\*]
+.. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .i .. .. .. .. .. .. .. .i .. .. .. .. + ○ .. [śū]\(n)[y]\(ābhāvā)[t\*]
 
 (ya)dy aśūnyaṃ bhav(e)t ki(ṃ)cit\*
 
@@ -452,15 +452,15 @@ tān a]sāddhyān babhāṣire • (XIII.8)
 
 tadyathā kenacid mūḍhacittena) ○ (ga)[ndh]arvva(nagaraṃ naga)[ra]m i[t]i (kṛta)mateḥ saṃm[o]h[ā]pagamād yathābhūta[darśino] (nagarabuddhir nivartate ) • na ca [na]○gara[buddh]\(i)[n]i[vṛt]\(t)ir nāma [ka]\(śc)i(d bhāvo vidyate • abh)[ūtav]i(kal)[pāpa]gama(mā)[tram e]va ya[thābhūta] .. ..
 
-\+ + + + + + + + + .. .. .i .. .. .. .. .. .. + .. .. .. + + + + + + + + + + + ○ .. .. .. + + + + + + + + .. .. .. .. .. .. nti .. .. .. .. .. .. .. .. .. .. .. + .. .. .. .. .. .. .. ○ .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .i .. .. .. .. .. + +
+\+ + + + + + + + .. .. .i .. .. .. .. .. .. .. + .. .. + + + + + + + + + + ○ .. .. .. + + + + + + + .. .. .. .. .. nti .. .. .. .. .. .. .. .. .. .. .. .. + .. .. .. .. .. .. ○ .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .i .. .. .. .. .. + +
 
-(kiṃ kā)[r]\(a)[ṇ]\(aṃ) • y(e)[ṣ]ām (a)yam abhiniveśaḥ sv(e)na bhāve[na] bhā[vā] [v]id[ya]\(m)[ta] iti [•] (teṣā)[m a]n(e)na śūnyatābhidhā○nena p(r)a[t]ī[tyasamutpādena] (h)[e]\(tupratya)[yavaśād bh(ā)vaprajñapti[r] bhavati • na [bhā]\(vāḥ svabhāvena vidyanta iti) bhāvānā(ṃ) ○ svabhāvaśūnya[tve] pradarśyamāne śakyate s[o a]bhini(veśo) niva[rtta]yitu(ṃ) • yeṣāṃ tu śūnyatāyā[m] (eva bhāvā)[bhi]niveśas teṣāṃ kenānyena so 'bhiniveśaḥ .. .. .. .. .. .. .. .. .. .. .. .. (na śakyate ni)[va]rttayi○[tum] (• tadyathā na) kiñci(d asty ity ukte yas tad eva) nakiñcid dehīty āha • [sa kathaṃ śakye]\(tābhāvaṃ grāha)[yitu]\(ṃ) [•] [ta]smāt tān da○śabalā api bhūtvā ma[hāka]ruṇā⟨ṃ⟩ ⟨⟨[pra]\(tilabdhvā)⟩⟩ jinā asāddhyā eta iti [ba]bhāṣire • ye [tu] śūnyatā (a)[p]i śūnyeti paśyanti • teṣāṃ {..} tatvadṛ⟨⟨(ṣṭīnāṃ)⟩⟩
+(kiṃ kā)[r]\(a)[ṇ]\(aṃ) • y(e)[ṣ]ām (a)yam abhiniveśaḥ sv(e)na bhāve[na] bhā[vā] [v]id[ya]\(m)[ta] iti [•] (teṣā)[m a]n(e)na śūnyatābhidhā○nena p(r)a[t]ī[tyasamutpādena] (h)[e]\(tupratya)[yavaśād bh(ā)vaprajñapti[r] bhavati • na [bhā]\(vāḥ svabhāvena vidyanta iti) bhāvānā(ṃ) ○ svabhāvaśūnya[tve] pradarśyamāne śakyate s[o a]bhini(veśo) niva[rtta]yitu(ṃ) • yeṣāṃ tu śūnyatāyā[m] (eva bhāvā)[bhi]niveśas teṣāṃ kenānyena so 'bhiniveśaḥ .. .. .. .. .. .. .. .. .. .. (na śakyate ni)[va]rttayi○[tum] (• tadyathā na) kiñci(d asty ity ukte yas tad eva) nakiñcid dehīty āha • [sa kathaṃ śakye]\(tābhāvaṃ grāha)[yitu]\(ṃ) [•] [ta]smāt tān da○śabalā api bhūtvā ma[hāka]ruṇā⟨ṃ⟩ ⟨⟨[pra]\(tilabdhvā)⟩⟩ jinā asāddhyā eta iti [ba]bhāṣire • ye [tu] śūnyatā (a)[p]i śūnyeti paśyanti • teṣāṃ {..} tatvadṛ⟨⟨(ṣṭīnāṃ)⟩⟩
 
 (ś)ū(n)y(a)[tāsi]\(d)[dhi]\(ḥ ||) ◎ || (XIII.8)
 
 (śū)nya[tāparī]\(k)[ṣā] (tt)[r]\(a)[yo]\(daśamaṃ) [pra]kara○[ṇam] || ◎ ||
 
-(āha na svabhāva)śūny[ā] bhāvā vidyanta eva bhāv(e)[ṣu] [s]va[bhāvāḥ] ⟨•⟩ [kutaḥ] ⟨•⟩ [sa]\(ṃ)sar[ggā]⟨⟨pa⟩⟩deśāt\* ⟨•⟩ iha tattra ○ tattra bhagavatābhihitaṃ • ttrayāṇāṃ rūpavi[jñāna]\(ca)[kṣ]\(uṣāṃ saṃgat)iḥ sparśa iti • (tathā) śabdaśrotra{{śabda}}vijñānādīnām api • tathokta[m a]nunayapratighāvidyāsaṃyojanena saṃyu○kta iti • na [cāsati bhāva]svabhāve saṃsargga upapadyate • kathaṃ hi nāma [n]iḥs(v)abhāvānāṃ bhāvānāṃ saṃsarggaḥ ○ syāt\* ⟨•⟩ tasmād vidyate bhāvasvabhāva iti ||
+(āha na svabhāva)śūny[ā] bhāvā vidyanta eva bhāv(e)[ṣu] [s]va[bhāvāḥ] ⟨•⟩ [kutaḥ] ⟨•⟩ [sa]\(ṃ)sar[ggā]⟨⟨pa⟩⟩deśāt\* ⟨•⟩ iha tattra ○ tattra bhagavatābhihitaṃ • ttrayāṇāṃ rūpavi[jñāna]\(ca)[kṣ]\(uṣāṃ saṃgat)iḥ sparśa iti • (tathā) śabdaśrottra{{śabda}}vijñānādīnām api • tathokta[m a]nunayapratighāvidyāsaṃyojanena saṃyu○kta iti • na [cāsati bhāva]svabhāve saṃsargga upapadyate • kathaṃ hi nāma [n]iḥs(v)abhāvānāṃ bhāvānāṃ saṃsarggaḥ ○ syāt\* ⟨•⟩ tasmād vidyate bhāvasvabhāva iti ||
 
 ucya(te • syād bhāvasvabhāvo yadi) [bhāvānā]\(ṃ) saṃsargga evopapadyeta • naiva sa bhāvānāṃ [sa]\(ṃ)sargga upapadyate • kuta eṣāṃ svabhāvo ○ bhaviṣyati • tat katham iti • ||
 
@@ -530,7 +530,7 @@ katha]ṃ [janaya]te pha[la]ṃ •
 
 \+ + .. .. .. .. .. .. .. ○ + + + + + + + + + + + + + + + + + + + + + + + + + .. .. .. .. .. .. .. .. .. .. .. .. + + ○ .. .. .. .. .. .. .. .. .. .. .. .. .. + + .. .. .. .. .. .. + + .. .. .. + + + + + + + +
 
-\+ + + + + + + + + + + + + + +.. .. .i .. .. .. .. + + .. .. .. .. .. .. .. .. .. .. ○ + + + .. .. .. .. .. .. .. .. + dadhny eva na[va]nītaṃ [bha]rati no[da]\(kā)[t\*] ⟨•⟩ tasmān naita(d u)pa[padya]t(e) • śū[nya]ḥ pha[lā]\(tmanā) ○ he[t]u[ḥ] pha(lañ) [ja]\(na)[ya]tī(t)i (•)
+\+ + + + + + + + + + + + + + +.. .. .i .. .. .. .. + + .. .. .. .. .. .. .. .. .. .. ○ + + + .. .. .. .. .. .. + dadhny eva na[va]nītaṃ [bha]rati no[da]\(kā)[t\*] ⟨•⟩ tasmān naita(d u)pa[padya]t(e) • śū[nya]ḥ pha[lā]\(tmanā) ○ he[t]u[ḥ] pha(lañ) [ja]\(na)[ya]tī(t)i (•)
 
 (ta)[trait]a(t) [s]yā[d a]\(ś)[ūnyaḥ pha]\(lātmanā hetuḥ phalaṃ janayat)ī[ty a]\(tra brūmaḥ •
 

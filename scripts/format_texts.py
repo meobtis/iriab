@@ -43,6 +43,7 @@ class Spec:
     breaks: str = ""             # headings that go but must still end the paragraph
     midhyphen: bool = False      # printed line ends survive inside lines as "xx- yy"
     signs: tuple = ()            # (pattern, sign): signs the PDF's text layer gives wrongly
+    marked: bool = False         # a verse mark (two trailing spaces) holds on a line that carries a reference
 
 
 def spec(base: Spec | None = None, **changes) -> Spec:
@@ -183,6 +184,15 @@ add("mahakarmavibhanga-part-vi", MAHAKARMA, mode="mahakarma6",
     conventions=conv("; (26v.4) = folio and line of the manuscript",
                      ("visarga-like filler sign at line end or before a punch hole", "visarga-like filler sign")))
 
+# files whose verse lines, as marked in the source or by a correction, carry references
+for _n in ("karmavibhanga-ms-b-first-folios-ix", "karmavibhanga-ms-e-part-ix", "karmavibhanga-ms-e-part-x",
+           "karmavibhangopadesa-part-xiii", "karmavibhangopadesa-part-xiv", "karmavibhangopadesa-part-xvii",
+           "mahakarmavibhanga-part-II", "mahakarmavibhanga-part-IV", "mahakarmavibhanga-part-V",
+           "abhidharmasamuccaya-leaves-part-xvii",
+           "abhidharmasamuccaya-leaves-part-xvi", "mahakarmavibhanga-part-vi",
+           "karmavibhanga-cambridge-excerpts", "samghatasutra-group-c", "samghatasutra-group-f"):
+    SPECS[_n].marked = True
+
 # --- verse set in printed half-lines
 add("padumavatiye-jataka", mode="mahavastu")
 add("pancavanijasata-mahavastu-verse", mode="mahavastu", refs=(r"^\(Se [^)]*\)$",))
@@ -193,6 +203,7 @@ add("maitreyavyakarana", mode="verse", refs=(r"\((?:\d)[ab]\d\)", r"\s*\[[KCG]\.
     end=r"(?:\|\||\|<\|>)\s*\(?\d*\)?(?:\s*\|\|)?$|\(\d+\)$")
 add("maitreyavyakarana-gilgit", mode="two-editions", heads=(r"^\d{3} (?:recto|verso) \(GBM \d+\)$",), refs=(r"\(30\d[rv]\d\)",),
     conventions=conv("; (306r1) etc. = folio and line of the manuscript"))
+SPECS["maitreyavyakarana-gilgit"].marked = True
 add("paramitasamasa-gilgit-fol-57", mode="stanza-blocks", refs=(r"\[2[rv]\d{1,2}\]", r"\[2[rv]\d{1,2} ends\]"),
     conventions=conv("; [2r1] etc. = folio 2, recto/verso, line"))
 add("jatakamala-haribhatta-gilgit-fragment", mode="jatakamala", refs=(r"\[158[67]\.\d\]",),
@@ -346,7 +357,7 @@ COMMENT = re.compile(r"<!--(.*?)-->", re.S)
 HEADING = re.compile(r"^(#{2,6})\s+(.*)$")
 HAS_H1 = {"hastini-mahavastu", "karashima-trilingual-lotus-sutra-part-vi"}
 
-for _n, _m in (("vi", {"**": BOLD, "~": ITALIC}), ("vii", {"<sub>": ITALIC}),
+for _n, _m in (("vi", {"**": BOLD, "~": ITALIC, "<s>": STRIKE}), ("vii", {"<sub>": ITALIC}),
                ("viii", {"<sub>": None, "<small>": ITALIC, "<u>": BOLD, "<s>": STRIKE}),
                ("ix", {"<sub>": None, "<small>": ITALIC, "<u>": BOLD})):
     add("karashima-trilingual-lotus-sutra-part-" + _n, mode="karashima", markup=_m, heads=KARASHIMA_HEADS,
@@ -494,6 +505,7 @@ def items_of(name: str, body: str, s: Spec, log) -> list:
                 text += ")"
             items.append(("h", level, text) if text else ("soft",))
             continue
+        marked = s.marked and line.endswith("  ")
         line = line.strip()
         if any(re.search(p, plain(line).strip()) for p in s.drop):
             log.remove("folio, side and location lines", line)
@@ -507,10 +519,10 @@ def items_of(name: str, body: str, s: Spec, log) -> list:
             for pattern in MIDHYPHEN:
                 line = layout.delete(line, pattern, log, "line-end hyphen inside a line")
         if line:
-            items.append(("l", line))
+            items.append(("l", line, marked))
     # Keep the source's own mark of a verse line (two trailing spaces).
     hard = {layout.tidy(l.strip()) for l in raw if l.endswith("  ")}
-    items = [("l", i[1], i[1] in hard) if i[0] == "l" else i for i in items]
+    items = [("l", i[1], i[2] or i[1] in hard) if i[0] == "l" else i for i in items]
     # A heading repeated only because a folio or side was named in it is printed once.
     result, last = [], {}
     for item in items:
@@ -694,7 +706,7 @@ def lay_blocks(items, s: Spec, log, notes) -> list:
             out.append(heading)
         for block in blocks_of(lines):
             texts = [i[1] for i in block]
-            if is_verse(texts):
+            if is_verse(texts) or (len(block) > 1 and all(i[2] for i in block[:-1])):  # verse as marked
                 out.append(layout.verse(texts))
                 continue
             group = []
@@ -932,7 +944,7 @@ def lay_yukti(items, s: Spec, log, notes) -> list:
 
 def lay_karashima(items, s: Spec, log, notes, name="") -> list:
     """Parallel witnesses under their headings: prose as paragraphs, verse a half-line to a line."""
-    number = re.compile(r"(?:\(=\s*\d+\)|(?<![\d.])\d{1,2}|\(\d{1,2}\))\s*(?://|/|•|·|:)?\s*(?://)?$")
+    number = re.compile(r"(?:\(=\s*\d+\)|(?<![\d.])\d{1,2}(?:<\d>)?|\(\d{1,2}\))\s*(?://|/|•|·|:)?\s*(?://)?$")
     out = []
     for heading, lines in units(items):
         if heading:
@@ -1013,11 +1025,18 @@ def lay_jatakamala(items, s: Spec, log, notes) -> list:
 
 
 def lay_mahakarma6(items, s: Spec, log, notes) -> list:
-    """As the other instalments; the closing extra folio is given line by line in the manuscript."""
+    """As the other instalments; of the closing extra folio the columns keep their lines, the other side
+    is given line by line in the manuscript."""
     cut = next(i for i, item in enumerate(items) if item[0] == "h" and "Brief Communication" in item[2])
     tail = [("l", layout.delete(i[1], r"^\d\s+", log, "line labels"), i[2]) if i[0] == "l" else i
             for i in items[cut:]]
-    return lay_lines(items[:cut], s, log, notes) + lay_ms(tail, s, log, notes)
+    out = lay_lines(items[:cut], s, log, notes)
+    for heading, lines in units(tail):
+        if heading and heading[2].startswith("Column"):
+            out.extend([heading, layout.verse([i[1] for i in lines if i[0] == "l"])])
+        else:
+            out.extend(lay_ms(([heading] if heading else []) + lines, s, log, notes))
+    return out
 
 
 def split_at(items, title):

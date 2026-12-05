@@ -8,7 +8,7 @@ conventions: "() restored akṣara(s); [] damaged akṣara(s); <> omitted (part 
 script: iast
 language: sa
 buddhist: true
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Introduction, Cf. parallel passages (SP(O)), footnotes, symbols list and abbreviations are not reproduced."
 ---
@@ -21,6 +21,6 @@ SI P/67(2) : Saddharmapuṇḍarīkasūtra
 
 /// + .[i]tvā ima buddhagh[o]ṣa[ṃ] sandhā /// + + na bodhimaṇḍāḥ 11 dṛṣṭīvilagno hy a /// .. nāyako dṛṣṭīvimokṣāya bravī /// + [h]a sparśayitvā · tat[o] vijānā /// + dā tu buddho bhavate (')grasatvaḥ pura /// + + [ṣ]. to nirvṛti tatra [bh]oti 14 vya /// + + [y]adā pi vyākurvasi agrabo /// + .. tatvaṃ prathamā girā śrutva [v]ināya
 
-/// + + + + + + + .. .. .[ṭ]. + + + /// + + + + + + .. [r]\(i)tuś ca mā[sā] : saṃ .. /// + + [t]nā[m]. [y]. yānam idaṃ pravucya /// .. ḥ śruṇonti [y]e ca sugata[s]ya śrāva /// + kahiṃcit\* daśaḥ diśaṃ sarva gate /// + .. .[ā] tuhasme · mayā ca niṣkāsi
+/// + + + + + + + .. .. .[ṭ]. + + + /// + + + + + .. [r]\(i)tuś ca mā[sā] : saṃ .. /// + + [t]nā[m]. [y]. yānam idaṃ pravucya /// .. ḥ śruṇonti [y]e ca sugata[s]ya śrāva /// + kahiṃcit\* daśaḥ diśaṃ sarva gate /// + .. .[ā] tuhasme · mayā ca niṣkāsi
 
 /// .. .. bh[ai]ravātu 59 evaṃ a /// .. duḥkhāni kṣapitva muktā · bodhā /// ṇ[va]nti sarve iha dharmanetrī · u /// + [y]\(a)ṃ [61 h]īneṣu kāmeṣu jugu /// + + + + + .. .o · [āśca]rya[m] i ..

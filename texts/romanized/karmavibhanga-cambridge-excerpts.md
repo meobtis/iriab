@@ -16,28 +16,21 @@ omitted: "Introduction, parallel MS(C) column, translation, notes and apparatus 
 
 ## Passage 1 (parallel to the beginning of MS(C))
 
-bhogo bhavati |
-
+bhogo bhavati |  
 abhigamanīyo bhavaty āśrayaṇīyaḥ |  
-daśasu dikṣūdāro ’sya yaśaḥkīrttiśabdaḥ śloko  
-’bhyudgacchati |  
-pūjyo (bha)[va]ti devamanuṣyāṇām |
-
+daśasu dikṣūdāro ’sya yaśaḥkīrttiśabdaḥ śloko ’bhyudgacchati |  
+pūjyo (bha)[va]ti devamanuṣyāṇām |  
 yadbhūyasā mahādhano bhavati |  
 cakravarttirājyaṃ pratilabhate |  
 āyuṣmān\* vajrakāyaśarīro bhavat[i] |  
-lakṣaṇānuvyañjanopacitagātraḥ (|)
-
+lakṣaṇānuvyañjanopacitagātraḥ (|)  
 svargeṣūpapadyate | ◯  
 kṣiprañ ca parinirvvāti |  
-ime ’ṣṭādaśānuśaṃsās tathāgata-  
-cai[t]yapra;tiṣṭhāpane || 18 ||
+ime ’ṣṭādaśānuśaṃsās tathāgatacai[t]yapra;tiṣṭhāpane || 18 ||
 
 ## Passage 2 (saddharmapradāna section, partly quoted)
 
 saced ākāṅkṣati  
-kṣatriyamahāśālakuleṣūpapadyeya
-
+kṣatriyamahāśālakuleṣūpapadyeya  
 brāhmaṇamahāśālakuleṣūpapadyeya  
-gṛhapa;◯timahāśālakuleṣūpapadyeya so (’)sya  
-praṇidhiḥ samṛdhyati | ... ...
+gṛhapa;◯timahāśālakuleṣūpapadyeya so (’)sya praṇidhiḥ samṛdhyati | ... ...

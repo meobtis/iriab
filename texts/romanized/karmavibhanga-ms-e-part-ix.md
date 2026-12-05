@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010]A______Vol. IX (2006) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Karmavibhaṅgasūtra, Manuscript E (part 1: ff. 1r–4v.1, opening story and list of karmas)
@@ -23,7 +23,7 @@ evaṃ kukkurasūtra || ||
 
 .. namaḥ śṛī mahāboddhāya |
 
-evaṃ mayā śrutam ekasmiṃ samaye Bhagavāṃ Śrāvastyāṃ viharati sma <|> Jetavane mahāvihāre 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārddhaṃ |
+evaṃ mayā śrutam ekasmiṃ samaye Bhagavāṃ Śrāvastyām viharati sma <|> Jetavane mahāvihāre 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārddhaṃ |
 
 atha sa Bhagavān pūrvāhne nivāsya pā + + + [ram ā]dāya Śrāvastīm piṇḍāya prāvikṣat sāvadānaṃ Śrāvastīm piṇḍāya caran\* <|> yena ŚukamāṇavaTaudeyaputrasya niveśanaṃ tenopasaṃkrāṃtas <|>
 
@@ -43,7 +43,7 @@ athāta āgataḥ Śuko māṇavas Taudeyaputraḥ <|> adrākṣīt\* Śuko mā�
 
 antarjana āha |
 
-"ko 'smākaṃ āryaputra śaṅkhakukuraṃ kiṃcid vak[s]. + <|>
+"ko 'smākaṃ āryaputra śaṅkhakukuraṃ kiñcid vak[s]. + <|>
 
 api tv āgato (')bhūc chramaṇo Gauttamaḥ | taṃ dvāramūle dṛṣṭvā cāyaṃ punar bukkati | tam enaṃ śramaṇo Gauttama evam āha |
 
@@ -66,8 +66,7 @@ athānyatamo bhikṣus tasyāṃ velāyāṃ gāthā bhāṣate |
 praduṣṭacittaṃ dṛṣṭvaiva ekatyam iha pudgalaṃ |  
 etam artham vyākārṣīṃ {|} śāstā bhikṣugaṇāntike ||
 
-idānīṃ bata doṣo (')yaṃ kālaṃ kurvīta māṇavaḥ |
-
+idānīṃ bata doṣo (')yaṃ kālaṃ kurvīta māṇavaḥ |  
 narakeṣūpapadyate cittaṃ hy etena dūṣitaṃ |
 
 yathā hy ucitaṃ nikṣiptaṃ evam eva tathāgate |  
@@ -129,7 +128,7 @@ paribhuktavān\* | bhuktavantaṃ cainam evam āha |
 
 atha śaṅkhakukkuro goṇikāstṛtāt paryaṅkād avatīrya yenānyattamapurāṇavāsagṛhaṃ tenopasaṃkrānta upasaṃkramya catura paryaṅkapādakān pādena pari«taḥ samullikhati» {{karṣayati}} madhyaṃ ca mukhatuṇḍakenopajighrati <|> {yataḥ}
 
-yataḥ Śuko māṇavas Taudeyaputro kṛtākṛtasya hiraṇyasuvarṇṇasya caturo lohīsaṃghāṭān adhigatavān madhyāc ca sauvarṇakamaṇḍalum |
+yataḥ Śuko māṇavas Taudeyaputro kṛtākṛtasya hiraṇyasuvarṇṇasya caturo lohīsaṃghāṭān adhigatavān madhyāc ca sauvarṇakamaṇḍaluṃ |
 
 atha Śuko māṇavas Taudeyaputras tatsuvarṇaṃ gopayitvā hṛṣṭatuṣṭodagraprītisaumanasyajātaḥ <|> Śrāvastyā niṣkramya yena Bhagavāṃs tenopasaṃkrāntas <|>
 
@@ -143,8 +142,7 @@ tena khalu samayena Bhagavān anekaśatāyāṃ bhikṣuparṣadi purastān ni�
 
 athānyatamo bhikṣus tasyāṃ velāyāṃ gāthāṃ bhāṣate |
 
-prasannacittaṃ dṛṣṭvaiva ekatyam iha pudgalaṃ |
-
+prasannacittaṃ dṛṣṭvaiva ekatyam iha pudgalaṃ |  
 etam arthaṃ vyākārṣīc chāstā bhikṣugaṇāntike |
 
 idānīṃ kālaṃ kurvīta śuko (')yaṃ māṇavo yadi |  
@@ -203,11 +201,11 @@ tadyathā |
 
 14\. asti karma mahāprajñasaṃvarttanīyaṃ |
 
-15\. asti karma narakopapattisaṃvarttanīyaṃ |
+15\. asti karma narakopapattisamvarttanīyaṃ |
 
 16\. asti karma tiryagyonyupapattisaṃvarttanīyaṃ |
 
-17\. asti karma pretalokopapattisaṃvarttanīyaṃ |
+17\. asti karma pretalokopapattisaṃmvarttanīyaṃ |
 
 18\. asti karma asuralokopapattisaṃvarttanīyaṃ |
 
@@ -223,7 +221,7 @@ tadyathā |
 
 23\. asti karma kṛtaṃ nopacitaṃ |
 
-25\. asti karma kṛtaṃ upacitaṃ ca |
+25\. asti karma kṛtam upacitaṃ ca |
 
 26\. asti karma naiva kṛtaṃ naivopacitaṃ |
 

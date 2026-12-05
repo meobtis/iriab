@@ -5,7 +5,7 @@ editor: "Noriyuki Kudo"
 source_edition: "ARIRIAB XIII (2010), pp. 75–85 [Transliteration of the Nepalese Manuscript A (2); text pp. 75–83, to be continued]"
 manuscript: "Nepalese manuscript A (MS[A], dated saṃvat 531; with the Notebook transcribing it, No. 5-265, microfilm B94/3, National Archives of Nepal, as described by the editor); folios 62v.2–66r.1 here"
 conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); < > omitted (part of) akṣara(s); { } superfluous akṣara(s); {{ }} erased akṣara(s); « » interlinear insertion; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; ' avagraha; a sign for fulfilling a blank; ○ (printed as a small circle) the string-hole mark as printed"
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 script: iast
 language: sa
 buddhist: true
@@ -21,7 +21,7 @@ yathā uktaṃ Bhagavatā Abhidharme Bālakāṇḍasūtre |
 
 ekacittaprasādasya vipāko varṇṇitaḥ | yadi Ānaṃda saṃsāre saṃsarataḥ {|} ekacitta○prasādasya vipākena saptakṛtvaḥ pariṇirmitavaśavarttiṣu devaputro rājyaṃ kārayataḥ | saptakṛto nirmāṇaratiṣu | saptakṛtva(ḥ) suṣite○ṣu | saptakṛtvo yāmeṣu deveṣu <|> putro bhūtvā rājya(ṃ) kārayataḥ | ṣaṭtriṃśam indrarājyāni kārayataḥ | dvāsaptati mahārājikaiṣu deveṣu rājyaṃ kārayataś cakravarttirājyānā koṭikotīnā rājyāni kārayataḥ | yadi na {v}rājyaṁ tataḥ | idam ekacittaprasādasya phalaṃ |
 
-api ca | sarvaśrāva\<ka>buddhena api bhūyante | yathā Dīpaṃṅkareṇa buddhena dīpamālāyāḥ pradānena buddhatvaṃ prāpta(ṃ) | idam apy aśraddhānām aśra{ddha}dhānīyaṃ | evaṃrūpāṇi kramāṇi <|> yāni {|} loko «na» praśraddadhati | ○ teṣā śra{ma}ddhānāṃ hīṇādhimuktikānāṃ Bhagavān āha |
+api ca | sarvaśrāva\<ka>buddhena api bhūyante | yathā Dīpaṃṅkareṇa buddhena dīpamālāyāḥ pradānena buddhatvaṃ prāpta(ṃ) | idam apy aśraddhānām aśra{ddha}dhānīyaṃ | evaṃrūpāni kramāṇi <|> yāni {|} loko «na» praśraddadhati | ○ teṣā śra{ma}ddhānāṃ hīṇādhimuktikānāṃ Bhagavān āha |
 
 daśame guṇā caitye vandanāyā ca vistaraḥ | gunapūrṇyānān tu buddhamāhātmyaṃ na kevalaṃ Agratā;○sūtre |
 
@@ -29,7 +29,10 @@ uktaṃñ ca yathā Brāhmaṇasūtre | "agrahaṃ hi brāhmaṇa śreṣṭhe l
 
 yathā ca Bhagavān\* | Koṭusya maharṣeḥ Śelasya ca tāpasasya vi;○nayārtham āśramaṃ gataḥ <|> tābhyāñ ca bhaktena nimantritaḥ | tābhyāñ ca Bhaga«vā»n\* jñātvā idam udānam udānitavān\* |
 
-agnihotramukhā vedāḥ gāvitrī cchandamā mukhaṃ | rājā mukham manuṣyāṇā nadīnā sāgaro mukhaṃ | nakṣatrāṇāṃ mukhaṃ candra ādityas taptatāṃ mukhaṃ | puṇyam ākāṅkṣamāṇānāṃ saṃbuddho yatā mukhaṃ ||
+agnihotramukhā vedāḥ gāvitrī cchandamā mukhaṃ |  
+rājā mukham manuṣyāṇā nadīnā sāgaro mukhaṃ |  
+nakṣatrāṇāṃ mukhaṃ candra ādityas taptatāṃ mukhaṃ |  
+puṇyam ākāṅkṣamāṇānāṃ saṃbuddho yatā mukhaṃ ||
 
 etad darśayati Bhagavān\* |
 
@@ -49,7 +52,7 @@ kiṃ kāranaṃ pūrvam api bodhisatvabhūto devā upaśaṃkrāntāḥ <|> yat
 
 keced āhuḥ <|> buddhaḥ pariṇirvṛto mokṣaḥ prāptaḥ | tasya ya stū○pe dattaṃ pratimāyām vā dhūpaṃ puṣpādikaṃ kaḥ pratigṛhṇāti | yadā buddhaparinirvṛta eva ; ucyate | aśraddhā etadvākyā purato vā pāpataraṃ ye○ṣāṃ buddhasāsanasiddhānto na viditaḥ | ya eṣa dha(r)mo Bhagavatā deśitaḥ | etad Bhagavataḥ śarīra(ṃ) | sa cādyā tiṣṭhati | tasmin antarahite buddhaḥ pariṇirvṛto bhaviṣyati | yāvata dharmmas tiṣṭhati tāvata buddho na pariṇirvāpayati |
 
-ki(ṃ) kāraṇaṃ hi <|> dharmaśarīraṃ Bhagavataḥ śarīraṃ pāramārthikaṃ <|> tena dharmena yadā deśitena śro{{pa}}tāpattiphalaṃ prāpate | sakṛtāgāmīphalaṃ | anāgāmiphalaṃ ararhatvaṃ | etadarthañ cāsmākaṃ pravrajyā pha«la»prā○pti{|}nimittaṃ <|> buddhas tiṣṭhati | phalāni prāpsyanti na parinirvṛtaḥ | tatrāyaṃ doṣaḥ syād <|> a;smākaṃ tv adyāpi phalāni prāpyanti ārartha;○vīryāṇā(ṃ) na kiñcid duskarayaṃ <|> buddhe tiṣṭhamāne karttavyaṃ etat sarvaṁ kriyate | anenāpi kāraṇena jñeya(ṃ) dharmaśarīras tathāgata iti |
+ki(ṃ) kāraṇaṃ hi <|> dharmaśarīraṃ Bhagavataḥ śarīraṃ pāramārthikaṃ <|> tena dharmena yadā deśitena śro{{pa}}tāpattiphalaṃ prāpate | sakṛtāgāmīphalaṃ | anāgāmiphalaṃ ararhatvaṃ | etadarthañ cāsmākaṃ pravrajyā pha«la»prā○pti{|}nimittaṃ <|> buddhas tiṣṭhati | phalāni prāpsyanti na parinirvṛtaḥ | tatrāyaṃ doṣaḥ syād <|> a;smākaṃ tv adyāpi phalāni prāpyanti | ārartha;○vīryāṇā(ṃ) na kiñcid duskarayaṃ <|> buddhe tiṣṭhamāne karttavyaṃ | etat sarvaṁ kriyate | anenāpi kāraṇena jñeya(ṃ) dharmaśarīras tathāgata iti |
 
 ya○thā Mahāpariṇirvāṇasūtre uktaṁ |
 
@@ -57,6 +60,6 @@ syād evam Ānanda yusmākaṃ pariṇirvṛto Bhagavān\* | adyādagre nāsti �
 
 yathā Romaharṣaṇayadāpisūtre uktā tathā pratyavagantavyāḥ |
 
-ṣaḍvarṣāṇi duskaraṃ kṛtaṃ na ca tena kaści dha;○rmo 'dhigataḥ <|> paścāt mayā bhojanaṃ bhuktaṃ śarīre balaṃñ ca prāpya {vai}vaiśākhamāsapūrṇṇapañcadaśyām Bodhimūle niṣarṇṇenānuttarā samyak\*saṃbuddho prāptā | Vārāṇāsyāñ ca gatvā dharmacakram pravarttitaṃ | tena dharmeṇa phalādhigamaḥ kriyate | sa ca /// + + (ṣ)[ṭha]ti | anenāpi kāraṇena | dharmakāyā tathāgataḥ |
+ṣaḍvarṣāṇi duskaraṃ kṛtaṃ na ca tena kaści dha;○rmo 'dhigataḥ <|> paścāt mayā bhojanaṃ bhuktaṃ śarīre balaṃñ ca prāpya {vai}vaiśākhamāsapūrṇṇapañcadaśyām Bodhimūle niṣarṇṇenānuttarā samyak\*saṃbuddho prāptā | Vārānāsyāñ ca gatvā dharmacakram pravarttitaṃ | tena dharmeṇa phalādhigamaḥ kriyate | sa ca /// + + (ṣ)[ṭha]ti | anenāpi kāraṇena | dharmakāyā tathāgatāḥ |
 
 (to be continued)

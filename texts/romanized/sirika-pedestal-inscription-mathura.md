@@ -8,7 +8,7 @@ conventions: "( ) as printed (resolved/uncertain akṣara); [ ] damaged; + lost 
 script: iast
 language: sa
 buddhist: true
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 source_pdf: "Vol. XI (2008) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, discussion, notes, and D. R. Sahni's earlier reading are not reproduced."
 ---

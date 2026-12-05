@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, footnotes, and the parallel Sanskrit (Mś(I)), Tibetan and Chinese texts quoted for comparison are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Āryamahādaṇḍanāmadhāraṇī (fragment 2, Sackler Museum, Peking University)

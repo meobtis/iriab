@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VII (2004) [rev.4Aug2010].pdf"
 omitted: "Introduction, parallels, notes and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Saddharmapuṇḍarīkasūtra, recently identified fragments in the British Library (London)
@@ -49,7 +49,7 @@ proofread: "second pass against page images, 2026-11-15"
 
 ## 6) Domoko 0120 [Or.8212.1627(A)+(B)]
 
-*vā a[haṃ yu]* + .. .. [t]. sthā[n]. p[ratibhūr ahaṃ vo] .. .. .. .. .. .. .. .. [yā]nā[ni yadi] bhiy[u]jya .. + + + + *[n n]i .āpa[n]\(ah)[e]* + [r evaṃ ce] .āṃ .. .. .. [yāmi e] .. .. .. ..ḥ [s]atvā [trī]ṇi yā[nā]ni āryāṇi [c]\(ā) + + + + + *mahā[r]ā* .. .y. + [sama] .ā[g]. ◯ tāni cā(k)[ṛpa] .. (n)[i] .. [tebhir bhavaṃtaḥ] satvā tṛbhir yānaiḥ .ī .. + + + + + *tha pa .. .. [r].* y[iṣya] + + ndr[i] .. [ba] .. [bodhya]ṃga[dhyāna]v[i]m[o]kṣasa[mā]dhi-samāpa[ttibh]\(i)ś ca .. + + + + + + *nubha .. .y. ..* [mahā] .. .. yu[ṣm]e .. .. [sau]ma\<na>syena [sa]manvāgatā bhavi[ṣya]tha tatra śāradva[tī] + + + + *[tv]āḥ .. .i* + + + .. .. .. .i .. .. (th)[ā]gatasya loka[pitus]ya bhāṣitam abhiśraddadhāsyaṃti śra .. + + + +
+*vā a[haṃ yu]* + .. .. [t]. sthā[n]. p[ratibhūr ahaṃ vo] .. .. .. .. .. .. .. .. [yā]nā[ni yadi] bhiy[u]jya .. + + + + *[n n]i .āpa[n]\(ah)[e]* + [r evaṃ ce] .āṃ .. .. .. [yāmi e] .. .. .. ..ḥ [s]atvā [trī]ṇi yā[nā]ni āryāṇi [c]\(ā) + + + + + *mahā[r]ā* .. .y. + [sama] .ā[g]. ◯ tāni cā(k)[ṛpa] .. (n)[i] .. [tebhir bhavaṃtaḥ] satvā tṛbhir yānaiḥ .ī .. + + + + + *tha pa .. .. [r].* y[iṣya] + + ndr[i] .. [ba] .. [bodhya]ṃga[dhyāna]v[i]m[o]kṣasa[mā]dhisamāpa[ttibh]\(i)ś ca .. + + + + + + *nubha .. .y. ..* [mahā] .. .. yu[ṣm]e .. .. [sau]ma\<na>syena [sa]manvāgatā bhavi[ṣya]tha tatra śāradva[tī] + + + + *[tv]āḥ .. .i* + + + .. .. .. .i .. .. (th)[ā]gatasya loka[pitus]ya bhāṣitam abhiśraddadhāsyaṃti śra .. + + + +
 
 \+ + + + + + + + + + + + + + .. tatra kecit satvā paraghoṣa[śr]avādhimuktā ātmaparani[rv]\(ā) + + + + + + + + + + + + + + + + + .. .. .. prati[ve]dhārthaṃ pratyātmi[k]aṃ parin[i]rvāṇam iti kṛtvā .. + + + + + + + + + + + + ◯ [te u]cyaṃt[i śr]āvakayānam ākāṃkṣamāṇāḥ śrāvakayānī[y]. + + + + + + + + + + + + + + + ◯ .. [ma tata ā]dīptād agārād anyatare bāladārakā pa[ś]. + + + + + + + + + + + + + + + + + + .. rāṇi ca sa[tvān]y a[n]āc[ā]rya[k]a<ṃ> jñānam ākāṃkṣamāṇāḥ + + + + + + + + + + + + + + + + + (r)i .. .. .. + + [he] .. .. [t]yayāvabodhārtha<ṃ> tathāgata[sya] + + + + +
 

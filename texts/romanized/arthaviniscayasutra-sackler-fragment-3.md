@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, footnotes, and the parallel Sanskrit (Av(V)), Tibetan and Chinese texts quoted for comparison are not reproduced. Verso line 6 is printed at the top of the next page (p. 116)."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Arthaviniścayasūtra (fragment 3, Sackler Museum, Peking University)

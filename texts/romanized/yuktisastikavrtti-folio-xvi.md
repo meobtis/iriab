@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, Tibetan text and Tibetan apparatus, footnotes and notes are not reproduced. The editor's Tibetan column is left out."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Yuktiṣaṣṭikāvṛtti (Candrakīrti)
@@ -25,7 +25,7 @@ cakāra{ḥ|} tasya praṇipatya sā mayā
 vibhajyate madhyamakānusārataḥ |  
 (Vaṃśastha)
 
-ihāyām ācāryo yathāvasthita-pratītyasamutp[ā]dadarśanāsāditaprīti-viśeṣaḥ paraprasādāyatanaṃ tadadhigama«(m a)»vetya pratītya-samutpādadarśa[na]prabhā ..
+ihāyām ācāryo yathāvasthitapratītyasamutp[ā]dadarśanāsāditaprītiviśeṣaḥ paraprasādāyatanaṃ tadadhigama«(m a)»vetya pratītyasamutpādadarśa[na]prabhā .. ..
 
 The newly found folio of the Yuktiṣaṣṭikāvṛtti:
 
@@ -38,9 +38,9 @@ pasvabhāvad bhaven nānyathety evam upādāya vā pratītya vā <|>
 
 katham **avagatārthasya** <|>
 
-kāryāṇām aparyavamānatvāt\* ekaikasya ca ○ kāryasyānekapratyayatvād ekaikasya ca pratyayasya nirūpyamāṇasya vādi saṃsāravat kāraṇasāmagriparasparāyāḥ ○ paryantādarśanāt kāryārambhabhayadarśinaḥ kāraṇasāmagriparasparasyopārjitānekapratyaya(jātakāryasyā)tma-lābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya<ṃ> prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam \<an>abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgaṃ tityoktoḥ saṃsāraṃ prahātukāmasya śithilīkṛtātma-snehasya | evam **ava(gatārthasya** tata) uttarakālaṃ **viviktatā** yujyate | na prāk\* |
+kāryāṇām aparyavamānatvāt\* ekaikasya ca ○ kāryasyānekapratyayatvād ekaikasya ca pratyayasya nirūpyamāṇasya vādi saṃsāravat kāraṇasāmagriparasparāyāḥ ○ paryantādarśanāt kāryārambhabhayadarśinaḥ kāraṇasāmagriparasparasyopārjitānekapratyaya(jātakāryasyā)tmalābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya<ṃ> prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam \<an>abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgaṃ tityoktoḥ saṃsāraṃ prahātukāmasya śithilīkṛtātmasnehasya | evam **ava(gatārthasya** tata) uttarakālaṃ **viviktatā** yujyate | na prāk\* |
 
-evaṃ hi nācāryasya viphalaḥ śūnyatopadeśo bhavati | na cā○pi śiṣyāṇāṃ pratikṣema-viparītāvagamābhyāṃ vinipātaḥ {{pā}} syāt\* | evaṃ nv akriyamāṇe saṃvṛti-paramārtha○satyadvayavyavasthā-vaicakṣaṇyābhāvād vinipātāyaiva śūnyatopadeśaḥ syāt | tathā hy a(śaktā akuśa)laṃ prahātuṃ śūnyam idaṃ jagad iti | avidagdhabuddhayaḥ samadhītyāvaśyopārjanīye kuśale ka○rmaṇi nirutsāhā e[v]a syuḥ | śūnyaṃ ced etat kim anena karttavyam iti | ta[dva]d a[j]ātapakṣasyeva śakuneḥ sva○nīḍaparityāgenotpatanaṃ vināśāyaiva syāt\*
+evaṃ hi nācāryasya viphalaḥ śūnyatopadeśo bhavati | na cā○pi śiṣyāṇāṃ pratikṣemaviparītāvagamābhyāṃ vinipātaḥ {{pā}} syāt\* | evaṃ nv akriyamāṇe saṃvṛtiparamārtha○satyadvayavyavasthāvaicakṣaṇyābhāvād vinipātāyaiva śūnyatopadeśaḥ syāt | tathā hy a(śaktā akuśa)laṃ prahātuṃ śūnyam idaṃ jagad iti | avidagdhabuddhayaḥ samadhītyāvaśyopārjanīye kuśale ka○rmaṇi nirutsāhā e[v]a syuḥ | śūnyaṃ ced etat kim anena karttavyam iti | ta[dva]d a[j]ātapakṣasyeva śakuneḥ sva○nīḍaparityāgenotpatanaṃ vināśāyaiva syāt\*
 
 tathā hi pratyātmādhigamavihārāt\*
 
@@ -60,12 +60,12 @@ na hy udakaśruti[m]\(ātraṃ pipāsām a)pahanti | na cāpy annaśrutimātra�
 **gatayaś ca samākhyātāḥ {|}**  
 **saphalatvaṃ ○ ca karmaṇām | (32ab)**
 
-pañcagatayo bhagavatā yatra sthitvā satvāḥ karmāṇi kurvanti [ta]\(tta)t-phalaṃ copabhuṃjate | tata utta○rakālam eṣām idaṃsatyābhiniveśa-parāmarśakāyagranthaparipakṣeṇa
+pañcagatayo bhagavatā yatra sthitvā satvāḥ karmāṇi kurvanti [ta]\(tta)tphalaṃ copabhuṃjate | tata utta○rakālam eṣām idaṃsatyābhiniveśaparāmarśakāyagranthaparipakṣeṇa
 
 **tatsvabhāvaparijñān(am**  
 **anutpādaś ca deśitaḥ ||) (32cd)**
 
-gatyādayo hi pratītyasamutpannatvāt svabhāvānutpannās **tatsvabhāva-parijñānaṃ** mārgaḥ | mārga○jñāna-labhyo gatyādīnām **anutpādaś ca deśitaḥ** |
+gatyādayo hi pratītyasamutpannatvāt svabhāvānutpannās **tatsvabhāvaparijñānaṃ** mārgaḥ | mārga○jñānalabhyo gatyādīnām **anutpādaś ca deśitaḥ** |
 
 tad evam ubhayātmikāyā[n de]śa{ṃ}nāyāṃ vyavasthitāyāṃ | kā khalv atra ○ deśanā kāryānurodhapravṛttā kā nu khalv ārthānurodhapravṛtteti | atra vicāre niścīya(t)[e] |
 
@@ -76,7 +76,7 @@ tad evam ubhayātmikāyā[n de]śa{ṃ}nāyāṃ vyavasthitāyāṃ | kā khalv 
 
 prahīṇāhaṃkāramama○kārā api buddhā bhagavanto yathā lokānurodhenāham iti mameti co[ktava]nto viva[kṣ]itasyārthasya tena dvāre○ṇa pratipādanāt\* evaṃ **kāryāvaśāt proktāḥ skandhāyatanadhātavaḥ** | tadvibhāgopade[ś]\(ena vinā lokasya) tatvāvatāropāyāsambhavāt\*
 
-kathaṃ punar etad evaṃ niścituṃ śakyate | yathā kāryavaśāt skandhā-yatanadhātavo ○ deśitāḥ na tatvārthā-nurodhād iti | upapattyā hy etad āgamāc ca niścīyate | tatropapattin tāvad adhikṛtyā○ha |
+kathaṃ punar etad evaṃ niścituṃ śakyate | yathā kāryavaśāt skandhāyatanadhātavo ○ deśitāḥ na tatvārthānurodhād iti | upapattyā hy etad āgamāc ca niścīyate | tatropapattin tāvad adhikṛtyā○ha |
 
 **mahābhūtādi vijñāna proktaṃ samavarudhyate |**  
 **tajjñāneti gamaṃ yāti**  

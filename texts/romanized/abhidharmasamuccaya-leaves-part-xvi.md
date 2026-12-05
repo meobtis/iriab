@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, table of folios, notes, parallels, the folio headings with their Hayashima, Derge and Taishō references, and the Tibetan cover-folio inscription are not reproduced. The daṇḍa and the gap-filling sign are both written | where the scan does not distinguish them."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Abhidharmasamuccaya
@@ -19,11 +19,11 @@ nama[ḥ] sarvabuddhebhyaḥ saśrāvakasaṃghebhyo namo namaḥ ||
 
 «uddānaṃ»
 
-kati kasmād upādānaṃ lakṣaṇaṃ ○ tadvyavasthitiḥ karmārthaupamyabhedāś ca saṃgrahādi catuṣṭayaṃ ||
+kati kasmād upādānaṃ lakṣaṇaṃ ○ tadvyavasthitiḥ  
+karmārthaupamyabhedāś ca saṃgrahādi catuṣṭayaṃ ||
 
 saṃgrahaḥ samprayogaś ca samanvāgama eva ca |  
-viniścayaś caturbhedaḥ piṇḍoddānaṃ samuccaye ||
-
+viniścayaś caturbhedaḥ piṇḍoddānaṃ samuccaye ||  
 satyadharmmāptisāṃkathyaviniśca(ya)vibhedataḥ
 
 kati skandhāḥ [kati dhātavaḥ katy āya]tanāni ||
@@ -34,9 +34,9 @@ a○ṣṭādaśa dhātavaḥ | cakṣurdhātuḥ | rūpadhātuḥ | cakṣurvij
 
 dvādaśāyatanāni | cakṣurāyatanaṃ | rū○pāyatanaṃ | śrotrāyatanaṃ | śabdāyatanaṃ | ghrāṇāyatanaṃ | gandhāya«ta»naṃ | jihvāyatanaṃ | rasāyatanaṃ | kāyāyatanaṃ | spraṣṭavyāyatanaṃ | ma○naāyatanaṃ | dharmmāyatanaṃ ||
 
-kasmāt paṃcaiva skandhāḥ (|) pañcākārātmavastūdbhāvanatām upādāya | saparigrahadehātmavastūdbhāvanatām upādāya | upabhogātmavastūdbhāvanatām upādāya | vyavahārātmavastūdbhāvanatām upādāya | dharmmādharmmābhisaṃskārātma-vastūdbhāvanatām upādāya | tadāśrayātmavastūdbhāvanatām upādāya ||
+kasmāt paṃcaiva skandhāḥ (|) pañcākārātmavastūdbhāvanatām upādāya | saparigrahadehātmavastūdbhāvanatām upādāya | upabhogātmavastūdbhāvanatām upādāya | vyavahārātmavastūdbhāvanatām upādāya | dharmmādharmmābhisaṃskārātmavastūdbhāvanatām upādāya | tadāśrayātmavastūdbhāvanatām upādāya ||
 
-kasmād aṣṭādaśaiva dhāta○vaḥ | dehaparigrahābhyāṃ {|} ṣaḍākārātītavarttamānopabhoga-dhāraṇatām upādāya |
+kasmād aṣṭādaśaiva dhāta○vaḥ | dehaparigrahābhyāṃ {|} ṣaḍākārātītavarttamānopabhogadhāraṇatām upādāya |
 
 kasmād dvādaśaivāyatanāni | dehaparigrahābhyām eva ṣaḍākārānāgatopabhogāya dvāratām upādāya ||
 
@@ -46,9 +46,7 @@ kena kāraṇena dhātava āyatanāni ca {|} sopādānā dharmmā ity ucyante | 
 
 kiṃlakṣaṇo rūpaskandhaḥ | rūpaṇālakṣaṇaḥ | dvividhayā rūpaṇayā | sparśarūpaṇayā | deśani{rūpaṇa}rūpaṇayā ca | sparśarūpaṇā katamā | pāṇisaṃsparśena spṛṣṭo rūpyate | loṣṭasaṃsparśena | daṇḍasaṃsparśena | śastrasaṃsparśena | śītenoṣṇena | jighatsayā pipāsayā daṃśamaśakavātātapasarīsṛpasaṃsparśaiḥ spṛṣṭo rūpyate | deśanirūpaṇa{rūpaṇā} katamā | yā deśe idaṃ cedañ ca rūpam iti «evañ caivañ ca rūpam» {||} samāhitena manasā asamāhitena vā tarkasaṃprayuktena citrīkāratā ||
 
-kiṃlakṣaṇā vedanā | yā rūpeṇānubhavena śubhāśubhānāṃ karmmaṇāṃ phalavipākaṃ + +
-
-\+
+kiṃlakṣaṇā vedanā | yā rūpeṇānubhavena śubhāśubhānāṃ karmmaṇāṃ phalavipākaṃ + + +
 
 (bahirmu)khaprabhedaḥ katamaḥ (|) yadbhūyasā kāmāvacara{ḥ kāmācaraḥ}prabhedaḥ |
 
@@ -110,7 +108,7 @@ kṛtyānuṣṭhānasaṃprayogaḥ katamaḥ | tadyathā dvau bhikṣū anyata
 
 saṃprataipa[tti]saṃprayo○gaḥ katamaḥ | cittacaitasikānāṃ dharmāṇām ekālambanā saṃpratipattiḥ sa punaḥ saṃpratipattisaṃprayogaḥ | parabhāvena na sva[bhā]vena aviruddhayor na viruddhayoḥ samānāśrayayo(ḥ) sadṛśakālayoḥ {|} na visadṛśa[dhātukālayoḥ]
 
-(asallakṣaṇaṃ vināśalakṣaṇaṃ vipariṇatilakṣaṇaṃ viyogalakṣaṇaṃ sannihitalakṣaṇaṃ) dharma«tā»lakṣaṇaṃ {|} kṣaṇalakṣaṇaṃ {|} prabandhalakṣaṇaṃ {|} vyādhyādilakṣaṇaṃ {|} cittacitrākāravṛttilakṣaṇa[ṃ] {|} ○ [bhoga]saṃpattivipattilakṣaṇaṃ {|} bhājanasaṃpatti-vipattilakṣaṇaṃ [ca] (||)
+(asallakṣaṇaṃ vināśalakṣaṇaṃ vipariṇatilakṣaṇaṃ viyogalakṣaṇaṃ sannihitalakṣaṇaṃ) dharma«tā»lakṣaṇaṃ {|} kṣaṇalakṣaṇaṃ {|} prabandhalakṣaṇaṃ {|} vyādhyādilakṣaṇaṃ {|} cittacitrākāravṛttilakṣaṇa[ṃ] {|} ○ [bhoga]saṃpattivipattilakṣaṇaṃ {|} bhājanasaṃpattivipattilakṣaṇaṃ [ca] (||)
 
 asallakṣaṇaṃ katamat | yan nityakālaṃ skandhadhātvāyatanānām ātmātmīyatayā asatvaṃ ||
 
@@ -125,7 +123,7 @@ sannihitalakṣaṇaṃ katamat\* | samārūḍhā anityatā ||
 dharmatālakṣaṇaṃ katamat | bhāvi[nī] anityatā hetuto (')nubaddhā |  
 kṣaṇalakṣaṇaṃ katamat | saṃskārāṇāṃ kṣaṇād ūrdhvam anavasthānaṃ ||
 
-prabandhalakṣaṇaṃ katamat | anādikālikānāṃ saṃskārāṇāṃ janmaprabandhān-upacchittiḥ ||
+prabandhalakṣaṇaṃ katamat | anādikālikānāṃ saṃskārāṇāṃ janmaprabandhānupacchittiḥ ||
 
 vyādhyādilakṣaṇaṃ ka○tamat\* | dhātuvayojīvitānāṃ vipariṇāmaḥ ||
 
@@ -133,9 +131,9 @@ cittacitrākāravṛttilakṣaṇaṃ katamat | ekadā sarāgaṃ cittaṃ {|} e
 
 bhogasaṃpattivipattilakṣaṇaṃ katamat | sarvvā saṃpattivipattiparyavasānatā ||
 
-bhājanasaṃvarttavivarttalakṣa○ṇaṃ katamat | t{r}iśraḥ saṃvarttanyaḥ | agnināpbhir vāyunā ca | trīṇi saṃvarttanīśīrṣāṇi (|) dvitīyaṃ [dhyā]naṃ tṛtīyaṃ caturthaṃ | sahavimānair utpādanirodhena caturthe dhyāne saṃvarttavivarttaḥ | trayo ○ (')ntarakalpāḥ | durbhikṣāntarakalpaḥ {|} rogāntarakalpaḥ {|} śastrāntarakalpaś ca | yaiḥ kalpasya niryāṇaṃ bhavati | ekottarakalpaḥ | apakarṣakalpaḥ | aṣṭādaśotkarṣāpakarṣāḥ | eka-utkarṣaviṃśatim antarakalpāl loko vivarttate || viṃśatim antarakalpāt saṃvarttas tiṣṭhati | viṃśatim antarakalpāl loko vivarttate | viṃśatim anta○rakalpā[d v]ivṛttas tiṣṭhati | te bhavanti aśītir antarakalpāḥ sa ca māhākalpaḥ |
+bhājanasaṃvarttavivarttalakṣa○ṇaṃ katamat | t{r}israḥ samvarttanyaḥ | agnināpbhir vāyunā ca | trīṇi saṃvarttanīśīrṣāṇi (|) dvitīyaṃ [dhyā]naṃ tṛtīyaṃ caturthaṃ | sahavimānair utpādanirodhena caturthe dhyāne samvarttavivarttaḥ | trayo ○ (')ntarakalpāḥ | durbhikṣāntarakalpaḥ {|} rogāntarakalpaḥ {|} śastrāntarakalpaś ca | yaiḥ kalpasya niryāṇaṃ bhavati | ekottarakalpaḥ | apakarṣakalpaḥ | aṣṭādaśotkarṣāpakarṣāḥ | eka-utkarṣaviṃśatim antarakalpāl loko vivarttate || viṃśatim antarakalpāt saṃvarttas tiṣṭhati | viṃśatim antarakalpāl loko vivarttate | viṃśatim anta○rakalpā[d v]ivṛttas tiṣṭhati | te bhavanti aśītir antarakalpāḥ sa ca māhākalpaḥ |
 
-tayā kalpagaṇanayā rūpāvacarāṇā{ṃ}m ārūpyāvacarāṇāñ ca devānāṃ āyuṣpramāṇaṃ | āyuḥkṣayāt puṇyakṣayāt karmakṣayāt teṣāṃ satvānān tasmāt tasmāt sthānāc cyu(ti)r bhavati || katham āyuḥkṣayāt (|) kālamaraṇena || kathaṃ puṇyakṣayād (|) akālamara○ṇena | tathā hi teṣāṃ satvānāṃ samāpattim āsvādayatāṃ puṇyakṣayo bhavati | yenākāle mriyante || kathaṃ karmakṣayāt | tatropapadya-vedanīyasyāparaparyāyavedanīyasya ca karmaṇaḥ paryādānāt\* |
+tayā kalpagaṇanayā rūpāvacarāṇā{ṃ}m ārūpyāvacarāṇāñ ca devānāṃ āyuṣpramāṇaṃ | āyuḥkṣayāt puṇyakṣyāt karmakṣayāt teṣāṃ satvānān tasmāt tasmāt sthānāc cyu(ti)r bhavati || katham āyuḥkṣayāt (|) kālamaraṇena || kathaṃ puṇyakṣayād (|) akālamara○ṇena | tathā hi teṣāṃ satvānāṃ samāpattim āsvādayatāṃ puṇyakṣayo bhavati | yenākāle mriyante || kathaṃ karmakṣayāt | tatropapadyavedanīyasyāparaparyāyavedanīyasya ca karmaṇaḥ paryādānāt\* |
 
 duḥkhalakṣaṇaṃ katamat\* (|) tisro duḥkhatā aṣṭākāram vā duḥkhaṃ duḥkhatety ucyate ||
 
@@ -161,7 +159,7 @@ utthānaṃ katamat\* | kle○śānuśayaś cāprahīṇo bhavati kleśasthānī
 
 ālambanaṃ katamat | sarvvakleśaḥ sarvvakleśālambano draṣṭav[ya]\(ḥ | kle)śavastvālambanaś ca kāmāvacarakleśaḥ sthāpayitvā avidyāṃ dṛṣṭiṃ vicikitsāṃ corddhvāṃ bhūmiṃ nā○lambate | ūrddhvabhūmikasya kleśasyādharabhūmir a«nā»lambanaṃ | yaḥ punar nirodhamārgālambanaḥ kleśaḥ so (')tadālambanād draṣṭavyaḥ | tatparikalpa«va»stv asyālambanaṃ | avastukālambanaḥ kleśo dṛṣṭir dṛṣṭisaṃprayuktaś ca | tadanyaḥ savastukālambanaḥ ||
 
-saṃprayogaḥ katamaḥ | rāgaḥ pratighena na sa(ṃ)prayujyate | yathā pratighe○naivaṃ vicikitsayā (|) śiṣṭais tv asya saṃprayogaḥ | yathā rāgaḥ pratighenaivaṃ pratigho rāgeṇa mānena dṛṣṭyā ca na saṃprayujyate | mānaḥ pratighena vicikitsayā ca | avidyā sarvakleśasaṃprayoginī āveṇikī ca | āveṇikī punaḥ satyeṣv ajñānaṃ | dṛṣṭiḥ pratighena vicikitsayā ca na saṃprayujyate | vici○kitsā rāgeṇa mānena dṛṣṭyā ca na saṃprayujyate | krodhādaya upakleśā anyonyaṃ (na) saṃprayujyate | āhrīkyam anapatrā○pyañ ca sarvvatrākuśale saṃprayujyate | styānam auddhatyaṃ sarvatra kliṣṭe | āśraddhyaṃ kausīdyaṃ pramādaś ca ||
+saṃprayogaḥ katamaḥ | rāgaḥ pratighena na sa(ṃ)prayujyate | yathā pratighe○naivaṃ vicikitsayā (|) śiṣṭais tv asya saṃprayogaḥ | yathā rāgaḥ pratighenaivaṃ pratigho rāgeṇa mānena dṛṣṭyā ca na saṃprayujyate | mānaḥ pratighena vicikitsayā ca | avidyā sarvakleśasaṃprayoginī āveṇikī ca | āveṇikī punaḥ satyeṣv ajñānaṃ | dṛṣṭiḥ pratighena vicikitsayā ca na saṃprayujyate | vici○kitsā rāgena mānena dṛṣṭyā ca na saṃprayujyate | krodhādaya upakleśā anyonyaṃ (na) saṃprayujyate | āhrīkyam anapatrā○pyañ ca sarvvatrākuśale saṃprayujyate | styānam auddhatyaṃ sarvatra kliṣṭe | āśraddhyaṃ kauśidyaṃ pramādaś ca ||
 
 paryāyaḥ katamaḥ (|) sa(ṃ)yojanāni bandhanāny anuśayā upakleśāḥ paryavasthānāni {|} o○ghā yogā {|} upādānāni granthā nivaraṇāni khilā malā nighāḥ śalyāḥ kiñcanāni duścaritāni {|} āsravā vighātāḥ paridāhā upāyāsā raṇā jvarā vanasāḥ {|} vinibandhā iti ||
 
@@ -193,7 +191,7 @@ avidyāsaṃyojanena saṃyukto duḥkhadharmāṃ samudayadharmān (na) adhyava
 
 dṛṣṭisaṃ○yojanaṃ tisro dṛṣṭayaḥ | satkāyadṛṣṭir antagrāhadṛṣṭir mithyādṛṣṭiś ca | dṛṣṭisaṃyojanena saṃyukto mithyāniḥsaraṇaṃ paryeṣate {|} abhiniviśate | mithyāniḥsaraṇābhiniviṣṭaḥ {||} ○ akuśalam ācarati {|} kuśalaṃ nācarati | yenāyatyāṃ duḥkham abhinivarttayan\* duḥkhena saṃyujyate ||
 
-parāmarśasaṃyo○janaṃ {|} dṛṣṭiparāmarśaḥ śīlavrataparāmarśaś ca | parāmarśa-saṃyojanena saṃyuktaḥ {||} mithyāniḥsaraṇopāyaṃ kalpayaty abhiniviśate | mithyāniḥsaraṇopāyābhiniviṣṭaḥ {|} akuśa○lam ācarati {|} kuśalaṃ nācarati | yenāyatyāṃ duḥkam abhinivarttayan\* duḥkhena saṃyujyate |
+parāmarśasaṃyo○janaṃ {|} dṛṣṭiparāmarśaḥ śīlavrataparāmarśaś ca | parāmarśasaṃyojanena saṃyuktaḥ {||} mithyāniḥsaraṇopāyaṃ kalpayaty abhiniviśate | mithyāniḥsaraṇopāyābhiniviṣṭaḥ {|} akuśa○lam ācarati {|} kuśalaṃ nācarati | yenāyatyāṃ duḥkam abhinivarttayan\* duḥkhena saṃyujyate |
 
 vicikitsāsaṃyojanaṃ satyeṣu vimatiḥ | vicikitsāsaṃyojanena saṃyuktaḥ {|} buddharatne kāṃkṣati {|} dharmaratne kāṃkṣati {|} saṃ[gha]ratne kāṃkṣati | kāṃkṣānti ratneṣu na samyak pratipadyate | ratneṣu asaṃyakpratipadyamānaḥ {|} ○ akuśalam ācarati {|} kuśalaṃ nācarati | yenāyatyāṃ duḥkham abhinivarttayan\* duḥkhena saṃyujyate ||
 
@@ -201,7 +199,7 @@ vicikitsāsaṃyojanaṃ satyeṣu vimatiḥ | vicikitsāsaṃyojanena saṃyukt
 
 satvā anyonyādhipateyā ity ucyante || tathā hi [n]āsau satvaḥ sulabharūpo yad anyeṣāṃ {|} satvā○[nā]m anyonyaṃ darśanādibhir [n]opabhogaḥ ||
 
-balavatkarma katamat | pratipakṣyabalikasya pudgalasya yat sa[ṃ]cetanīyam akuśalakaṃ karma tat pratipakṣabalādhānatayā {|} yan narakavedanīyan [t]ad dṛṣṭadharmavedanīya(m bhava)ti | yad vā dṛṣṭa«dharma»vedanīyaṃ tad avedanīyaṃ bhavati | iti prātipakṣ[i]kaṃ karma balava○t | sarvvañ ca kuśalaṃ karma sāṃcetanīyaṃ | idaṃ ca sandhāyok(t)aṃ bhagavatā apramāṇavipulasvabhā[vini] khalv āryaśrāvakasya citte yat pramāṇakṛtaṃ karma na ma tena nīyate {|} na sa tatrāvatiṣṭhate na tena ta[sya] (saṃkhyā) bhavatīti | pratipakṣadurbbalasya punaḥ pudgalasya yad akuśalaṃ sāṃcetanīyaṃ karma ta○d balan bhavati | yac ca sāṃcetanīyaṃ karma niyatavipākaṃ tad aprahīṇam aparijñātam ity ayam [atrā]bhisandhiḥ |
+balavatkarma katamat | pratipakṣyabalikasya pudgalasya yat sa[ṃ]cetanīyam akuśalakaṃ karma tat pratipakṣabalādhānatayā {|} yan narakavedanīyan [t]ad dṛṣṭadharmavedanīya(m bhava)ti | yad vā dṛṣta«dharma»vedanīyaṃ tad avedanīyaṃ bhavati | iti prātipakṣ[i]kaṃ karma balava○t | sarvvañ ca kuśalaṃ karma sāṃcetanīyaṃ | idaṃ ca sandhāyok(t)aṃ bhagavatā apramāṇavipulasvabhā[vini] khalv āryaśrāvakasya citte yat pramāṇakṛtaṃ karma na ma tena nīyate {|} na sa tatrāvatiṣṭhate na tena ta[sya] (saṃkhyā) bhavatīti | pratipakṣadurbbalasya punaḥ pudgalasya yad akuśalaṃ sāṃcetanīyaṃ karma ta○d balan bhavati | yac ca sāṃcetanīyaṃ karma niyatavipākaṃ tad aprahīṇam aparijñātam ity ayam [atrā]bhisandhiḥ |
 
 a○pi khalu yat kāmapratisaṃyuktam akuśalaṃ karma tat prakṛtyā balavat | yad api pū[rvvābhyastaṃ] yad api padasthaṃ {|} yad apy asādhyam aparinirvvāṇadharmakāṇāṃ {|} kṣetrato (')pi {|} cittābhisaṃskā○rato (')pi balavat karma veditavyaṃ || api khalu navabhir ākārair balavat karma veditavyaṃ | kṣetrato (')pi vastuto (')pi svabhāvato (')pi āśrayato (')pi manasikārato (')py āśayato (')pi [sahā]yato (')pi bahulī[kṛto (')pi bahuja]nyato (')pi | etadviparyayeṇ[ābalavat karma] veditavyaṃ |
 
@@ -209,7 +207,7 @@ yad uktaṃ bhagavatā yad idaṃ vaded ya○thā yathāyaṃ puruṣapudgalaḥ
 
 evaṃ duḥkhasahagatasya duḥkhasahagataḥ | aduḥ○khāsukhasahagatasyāduḥkhāsukhasahagataḥ || api khalu sukhasahagatasya karmaṇaḥ sukhavedanīyasya sukho vipāko (')nujñātaḥ | duḥkhavedanīyasya duḥkhaḥ | aduḥkhāsukhavedanīyasyādu[ḥkhā]sukhaḥ | duḥkhasahagatasya sukhavedanīyasya sukho vipāko (')nujñātaḥ | duḥkhavedanīya○sya duḥkhaḥ | aduḥkhāsukhavedanīyasyāduḥkhāsukhaḥ | aduḥkhāsukhasahagatasya sukhavedanīyasya sukho vipāko (')nujñātaḥ || duḥkhavedanīyasya duḥkhaḥ | aduḥkhasukhavedanīyasyāduḥkhāsukha ity ayam atrābhisandhiḥ ||
 
-karmaprabhedaḥ punaḥ samvarakarma {|} asamvarakarma {|} naivasa¦○mvaranāsamvara-karma ca |
+karmaprabhedaḥ punaḥ samvarakarma {|} asamvarakarma {|} naivasa¦○mvaranāsamvarakarma ca |
 
 samvarakarma katamat\* (|) prātimokṣasamvarasaṃgṛhītaṃ {|} dhyānasamvarasaṃgṛhītaṃ {|} anāsravasamvarasaṃgṛhītaṃ ca |
 
@@ -221,7 +219,7 @@ upāsakopāsikāsamvaraḥ {|} kīdṛśaṃ pudgalam adhikṛtya vyavasthāpita
 
 upavāsasamvaraḥ kīdṛśaṃ pudgalam adhikṛtya vyavasthāpitaḥ | naiva duścaritavivekacaritaṃ | na kāmavikekacaritaṃ | upāsakaḥ śikṣāpadaikadeśaśikṣamāṇ[aḥ] upāsakasamvareṇa samanvāgato vaktavyaḥ {|} asamanvāgato vaktavyaḥ (|) samanvāgato (|) ○ duḥśīlas tu vaktavyaḥ | kiṃ ṣaṇḍhapaṇḍakānām upāsakasamvaraḥ pratiṣiddhaḥ | nopāsakasamvaraḥ pratiṣiddhaḥ | upāsakatvan tu pratiṣiddhaṃ bhikṣubhikṣuṇīpakṣayor upāsanāyogyatām upādāya (|) paṇḍakāḥ pañca | jātipaṇḍakaḥ {|} īrṣyāpaṇḍakaḥ {|} pakṣapaṇḍakaḥ {|} āsiktapaṇḍakaḥ {|} lūnapaṇḍakaś ca ||
 
-dhyānasamvaraḥ katamaḥ | dauḥsīlyasamutthāpakānāṃ kleśānāṃ {|} bījopaghātakāle kāmavītarāgāsy(a) {āpāyavītarāgena} prathamadhyānavītarāgasya dvitīyadhyāna-vītarāgasya tṛtīyadhyānavītarāgasya ca yā viratiḥ || ◎ ||
+dhyānasamvaraḥ katamaḥ | dauḥsīlyasamutthāpākānāṃ kleśānāṃ {|} bījopaghātakāle kāmavītarāgāsy(a) {āpāyavītarāgena} prathamadhyānavītarāgasya dvitīyadhyānavītarāgasya tṛtīyadhyānavītarāgasya ca yā viratiḥ || ◎ ||
 
 anāsravasamvaraḥ katamaḥ | dṛṣṭasatyasyānāsraveṇa manasikāre○ṇa yā viratiḥ || ◎ ||
 
@@ -237,7 +235,7 @@ aduḥkhāsukha○vedanīyaṃ karma katamat | tṛtīyād dhyānād ūrdhvaṃ 
 
 dṛṣṭadharmavedanīyaṃ karma katamat | yasya dṛṣṭe dharme vipā○ko vipacyate | tad yathā maitrīsamādher vyutthite yad upakārāpakāramayaṃ (|) yathā maitrīsamādher evam araṇāsamādher nirodhasamāpatteḥ {|} śrotaāpattiphalād arhattvaphalāc ca vyutthi○te buddhapramukhe ca (bhi)kṣusaṃghe iti | yad vā punar atyantatīvrāśayaprayogeṇa kuśalam akuśalaṃ vā ācaritaṃ ||
 
-upapadyavedanīyaṃ karma katamat | yasyānantare janmani vipāko vipacyate | tad yathā paṃcānantaryāṇi karmāṇīti | yad vā punar anyakuśalākuśalaṃ ||
+upapadyavedanīyaṃ karma katamat | yasyānantare janmani vipāko vipacyate | tad yathā paṃcānantaryāṇi karmānīti | yad vā punar anyakuśalākuśalaṃ ||
 
 aparaparyāyavedanīyaṃ ○ karma katamat | yasya tata ūrddhaṃ vipāko vipacyate ||
 
@@ -245,7 +243,7 @@ kṛṣṇaṃ kṛṣṇavipākaṃ karma katamat | yad akuśalaṃ ||
 
 śuklaṃ śuklavipākaṃ karma katamat\* | traidhātukaṃ kuśalaṃ ||
 
-kṛṣṇaśuklaṃ kṛṣṇaśuklavipākaṃ karma katamat (|) ya(t) kāmapratisaṃyuktaṃ vyāmiśraṃ | āśayataḥ kṛṣṇaṃ prayogataḥ śuklaṃ | prayogato vā kṛ○ṣṇaṃ āśayataḥ śuklaṃ ||
+kṛṣṇaśuklaṃ kṛṣṇaśuklavipākaṃ karma katamat (|) ya(t) kāmapratisaṃyuktaṃ vyāmiśraṃ | āśayataḥ kṛṣṇaṃ prayogataḥ śuklaṃ | prayogato vā kṛ○ṣṇam āśayataḥ śuklaṃ ||
 
 akṛṣṇaśuklāvipākaṃ karma karmakṣayāya saṃvarttate katamat | prayogānantaryamārgeṣv anāsravaṃ karma ||
 
@@ -259,7 +257,7 @@ kathaṃ śīlavān\* bhavati (|) samāttaśīlānurakṣaṇatām upādāya ||
 
 kathaṃ prātimokṣasamvarasamvṛto bhavati | nairyāṇikaśīlatām upādāya ||
 
-katham ācāragocarasaṃpanno bhavati | anupā[kru]ṣṭaśīlatām upādāya ||
+katham ācārāgocarasaṃpanno bhavati | anupā[kru]ṣṭaśīlatām upādāya ||
 
 katham aṇumātreṣv avadyeṣu ○ bhayadarśī bhavati | tīvragauraśikṣaṇaśīlatām upādāya ||
 
@@ -273,12 +271,12 @@ kathaṃ pariśuddhakāyavāksamudācāro bhavati | avipratisāradyānupūrvvyā
 
 kathaṃ kuśalakāyavāksamudācāro bhavati | kliṣṭavitarkavyavakīrṇṇatām upādāya ||
 
-katham anavadyakāyavāksamu{pā}dācāro bhavati | praṇidhā○yabrahmacaryavāsa-vivarjitatām upādāya ||
+katham anavadyakāyavāksamu{pā}dācāro bhavati | praṇidhā○yabrahmacaryavāsavivarjitatām upādāya ||
 
 katham anyāvadhyakāyavāksamudācāro bhavati | parānamanya(mā)nasukhasaṃvāsatām upādāya ||
 
 katham ānulomikakāyavāksamudācāro bhavati | nirvāṇaprāptyanukūlatām upādāya ||
 
-katham ānucchavikakāyavāksamudācāro bhavati | ○ praticchannakalyāṇatāṃ vivṛta-pāpakāṃ copādāya ||
+katham ānucchavikakāyavāksamudācāro bhavati | ○ praticchannakalyāṇatāṃ vivṛtapāpakāṃ copādāya ||
 
 katham aupayikakāyavāksamudācāro bhavati | sabrahmacāryupagrahaśīlatām upādāya ||

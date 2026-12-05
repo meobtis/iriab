@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The parallel passages printed under each line (Śikṣāsamuccaya, Tibetan and Chinese Ratnarāśi) are omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Ratnarāśisūtra (St. Petersburg fragment SI P/20/1)

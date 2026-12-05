@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and commentary are not reproduced. Footnote numbers removed."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Fragment 464:18 from the Northern Grottoes of Dunhuang (Buddhist calendar; quotations of Vasubandhu and Guṇaprabha)

@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. 3 (2000) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, footnotes (textual notes, parallels) and appendix are not reproduced. Facsimile placeholders are omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment III)

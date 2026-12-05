@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
@@ -50,9 +50,9 @@ anya evendhanād agniḥ prāpnuyāt kāmam indha○naṃ ·
 agnīndhane yadi syātām anyonyena tiraskṛte · (X.7)
 
 yadīndhanam apekṣyāgnir apekṣyāgniṃ yadīndhanaṃ ·  
-katarat pūrvva○niṣpannaṃ yad apekṣ(y)āgnir indhanaṃ · (X.8)
+katarat pūrvva○niṣpannaṃ yad apekṣ⟨y⟩āgnir indhanaṃ · (X.8)
 
-yadīndhanam apekṣ(y)āgnir agneḥ siddhasya sādha(nam\* ·)  
+yadīndhanam apekṣ⟨y⟩āgnir agneḥ siddhasya sādha(nam\* ·)  
 [bha]viṣyatīndhanaṃ cāpi bhaviṣyati niragnikam\* || (X.9)
 
 yo 'pekṣya siddhyate bhāvas tam e⟨⟨vā⟩⟩pekṣya siddhyati · ○  
@@ -61,8 +61,8 @@ yadi yo 'pekṣitavyaḥ sa siddhyatām\* kam apekṣya kaḥ || (X.10)
 yo 'pekṣya siddhyate bhāvas so 'siddho 'pekṣate kathaṃ · ○  
 athāpy apekṣate siddhas tv apekṣāsya na yujyate · || (X.11)
 
-apekṣ⟨y⟩endhanam agnir na nānapekṣyāgnir indhanam\* · )  
-[a]pekṣyendhanam agnin na nānapekṣyāgniṃ indhanaṃ · (X.12)
+apekṣ⟨y⟩endhanam agnir na nānapekṣyā(gnir indhanam\* · )  
+[a]pekṣyendhanam agnin na nānapekṣyāgnim indhanaṃ · (X.12)
 
 āgacchaty anyato nāgnir indhane 'g[n]ir na vidyate · ○  
 athendhanaṃ śeṣam uktaṃ gamyamānagatāgataiḥ || (X.13)
@@ -76,10 +76,10 @@ sarvo nirava)[śeṣeṇa sārdhaṃ ghaṭapaṭādibhiḥ] (|| X.15
 ātma)[naś ca satatva]\(ṃ) [ye] (bhāvānāṃ ca) [p]ṛ(thak) [p]ṛ(thak ·  
 nirdiśanti na tān manye śāsanasyārthakovidān\* ||◎|| X.16
 
-a)[gn]\(ī)[ndha]\(naparīkṣā nāma daśamaṃ\*) [||◎||]
+a)[gn]\(ī)[ndha]\(naparīkṣā nāma daśamam\*) [||◎||]
 
 (p)ū(r)[v]\(ā) [pra]\(jñāyate) ○ [ko]\(ṭir) ne[ty] u[vāca] mahāmuniḥ ‹·›  
-saṃsār[o] 'na[va]ragro hi [nāsyād]ir (n)ā[pi] (paścimam\* ||XI.1
+saṃsār[o] 'na[va]rāgro hi [nāsyād]ir (n)ā[pi] (paścimam\* ||XI.1
 
 naivāgraṃ n)ā[vara]\(ṃ) [yasya tasya ma]\(dhyaṃ kuto bhave)t\* [·  
 ta]smān nātropapadyaṃt(e) pūrvvāpa[rasahakkramāḥ ||] (XI.2)
@@ -100,7 +100,7 @@ kāryyaṃ ca kāraṃṇa caiva la○kṣyaṃ lakṣaṇam eva ca · {||}
 vedanā vedakaś caiva santy arthā (ye ca ke) [cana] · ‹||› (XI.7)
 
 (pūrvā na vidyate koṭi)[ḥ sa]ṃ[sārasya] (na keva)[laṃ] ·  
-sarvve]ṣām eva dharmmānāṃ pūrvā koṭī na vidyate ||◎|| (XI.8)
+sarvve]ṣām eva dharmmāṇāṃ pūrvā koṭī na vidyate ||◎|| (XI.8)
 
 pū○rvvāpa[ra]koṭiparī[kṣā] nām(ai)[kādaśama]\(ṃ) ||◎||
 
@@ -139,7 +139,7 @@ yathā ni(r)mmi(takaṃ) [śāstā] ○ ni(r)mm(i)[m]\(ī)[ta]\(rddhisampadā ·
 nirmito nirmimītā)nya(ṃ) sa ca ni(rm)i(takaḥ) punaḥ ||XVII.31)
 
 tathā nirmmitakākāraḥ karttā yat karmma tat kṛtaṃ ·  
-tadyathā nirmmitenāśco ‹nirmito› nirmmitas tathā || (XVII.32)
+tadyathā nirmmitenāśco ⟨nirmito⟩ nirmmitas tathā || (XVII.32)
 
 kleśāḥ karmmā○ṇi dehāś ca karttāraś ca phalāni ca ·  
 gandharvvanagarākārā marīcisvapnasannibhā⟨ḥ⟩ · ||◎|| (XVII.33)
@@ -255,7 +255,7 @@ hetuḥ phalena śunyaś cet kathañ janayate phalaṃ ‹·›
 hetuḥ phalenāśūnyaś cet kathañ janayate phalaṃ ‹||› (XX.16)
 
 phalaṃ notpadyate 'śū○nyam aśūnyan na nirotsyate ·  
-ani(ru)[ddha]ṃ anutpannam aśūnyaṃ tad bhaviṣyati · ‹||› (XX.17)
+ani(ru)[ddha]m anutpannam aśūnyaṃ tad bhaviṣyati · ‹||› (XX.17)
 
 katham utpatsyate śūnyam (kathaṃ śūnyaṃ niro)tsyate ·  
 śūnyam apy aniruddhan tad anutpannaṃ prasajyate · ‹||› (XX.18)
@@ -333,3 +333,27 @@ carame] nāniruddh(e) ca prathamo(yujyate bha)[v]aḥ ‹||› (XXI.18)
 
 niruddhyamāne carame prathamo yadi jāyate · {||}  
 niruddhyamāna eke sya jāyamāno ○ aparo bhavet\*‹||› (XXI.19)
+
+na cen niruddhyamānaś ca jāyamānaś ca vidyate ·  
+sārdhdhaṃ ca yeṣu mriyate teṣu skandheṣu jāyate · || (XXI.20) ○
+
+e[va]ṃ tri[ṣ]v ap(i) [kāleṣu] na yuktā [bhava]santatiḥ ‹·›  
+y(ā) nāsti tri[ṣu kāle]ṣu kutaḥ s(ā) [bhavasaṃtatiḥ] · ||◎|| (XXI.21)
+
+(saṃbhavavibhava)parīkṣā ekaviṃśat prakaraṇaṃ ||◎||
+
+skandhā na nyānanyaḥ skandhebhyo nāsmin skandhā na teṣu ○ saḥ ‹·›  
+tathāgataḥ skandhavān na katamo nu tathāgataḥ || (XXII.1)
+
+buddha skandhān upādāya yadi nāsti svabhāvataḥ ‹·›  
+svabhāvata○ś ca yo nāsti kutaḥ sa parabhāvataḥ || (XXII.2)
+
+pratītya parabhāvaṃ yaḥ sa nātmety upapadyate ·  
+(yaś cānātmā) sa ca kathaṃ bhaviṣyati tathāgataḥ || (XXII.3)
+
+yadi nāsti svabhā[vaś ca para]bhāvaḥ kathaṃ bhavāt\* ‹·› ○  
+svabhāvaparabhāvābhyām ṛte kaḥ sa tathāgataḥ || (XXII.4)
+
+skandhān yady anupādāya bhavet kaścit tathāgataḥ ‹·› {||}  
+{skandhān ya○dy anupādāya bhavet kaścit tathāgataḥ}  
+sa idānīm upādadyād upādāya tato bhavet\* || (XXII.5)

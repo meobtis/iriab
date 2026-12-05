@@ -31,8 +31,7 @@ jāyamānaṃ grahītā sa Maitreyaṃ dvipadottamam || (34)
 padāni jātamātraś ca saptāsau prakramiṣyati |  
 pade pade nidhānaṃ ca padmaṃ padmaṃ bhaviṣyati || (35)
 
-diśaś catasraś codvīkṣya vācaṃ pravyāhariṣyati |
-
+diśaś catasraś codvīkṣya vācaṃ pravyāhariṣyati |  
 iyaṃ me paścimā jātir nāhaṃ bhūyaḥ punarbhavaḥ |  
 na punar abhyāgamiṣyāmi nirvāsyāmi nirāsravaḥ || (36)
 
@@ -120,8 +119,7 @@ Maitreyasya pitā tatra pravrajyāṃ niṣkramiṣyati || (63)
 tato gṛhapatis tatra Sudhano nāma viśrutaḥ |  
 pravrajiṣyati śuddhātmā Maitreyasyānuśasane || (64)
 
-strīratnam atha Śaṅkhasya Viśākhā nāma viśrutā |
-
+strīratnam atha Śaṅkhasya Viśākhā nāma viśrutā |  
 aśītibhiś caturbhiś ca sahasraiḥ saṃpuraskṛtā |  
 nārīṇām abhiniṣkramya pravrajyām rocayiṣyati || (65)
 
@@ -149,13 +147,11 @@ dattvā Śākyamuneḥ stūpeṣv āgatā hi mamāntikam || (72)
 śikṣāpadāni cādāya Śākyasiṃhasya śāsane |  
 paripālya yathābhūtam āgatā hi mamāntikam || (73)
 
-upoṣadham upoṣyeha āryam aṣṭāṅgikaṃ śubham |
-
+upoṣadham upoṣyeha āryam aṣṭāṅgikaṃ śubham |  
 caturdaśīṃ pañcadaśīṃ pakṣasyehāṣṭamīṃ tathā |  
 prātihārikapakṣaṃ cāpy aṣṭāṅgaṃ susamāhitam || (74)
 
-śīlāni ca samādāya saṃprāptā mama śāsanaṃ |
-
+śīlāni ca samādāya saṃprāptā mama śāsanaṃ |  
 buddhaṃ dharmaṃ ca saṅghaṃ ca gatvaite śaraṇaṃ gatāḥ |  
 kṛtvā ca kuśalaṃ karma macchāsanam upāgatāḥ || (75)
 
@@ -180,10 +176,8 @@ pūrṇā dvāviṃśatiḥ koṭyaḥ śāntānāṃ śāntacetasām || (81)
 dharmacakraṃ pravartyātha vinīya suramānuṣān |  
 sārdhaṃ śrāvakasaṃghena pure piṇḍaṃ cariṣyati || (82)
 
-tataḥ praviśatas tasyāṃ ramyāṃ ketumatīṃ purīm |
-
-riddhiś cāpy anubhāvaś ca mahārthaḥ prabhaviṣyati |
-
+tataḥ praviśatas tasyāṃ ramyāṃ ketumatīṃ purīm |  
+riddhiś cāpy anubhāvaś ca mahārthaḥ prabhaviṣyati |  
 māndārakāṇi puṣpāṇi patiṣyanti purottame |  
 devatāḥ prakiriṣyanti tasmiṃ puragate munau || (83)
 
@@ -229,19 +223,15 @@ kṣīṇāsravair vāntadoṣaiḥ prahīṇabhavabandhanaiḥ || (96)
 hṛṣṭā devamanuṣyāś ca gandharvā yakṣarākṣasāḥ |  
 śāstuḥ pūjāṃ kariṣyanti nāgāś cāpi mahardhikāḥ || (97)
 
-te vai nūnaṃ bhaviṣyanti hy anighāś chinnasaṃcayāḥ |
-
+te vai nūnaṃ bhaviṣyanti hy anighāś chinnasaṃcayāḥ |  
 utkṣiptaparikhā dhīrā anādānā nirutsukāḥ |  
 brahmacaryaṃ cariṣyanti ye Maitreyasyānuśasane || (98)
 
-te 'pi nūnaṃ bhaviṣyanti amamā aparigrahāḥ |
-
-ajātarūparajatā aniketā asaṃstavāḥ |
-
+te 'pi nūnaṃ bhaviṣyanti amamā aparigrahāḥ |  
+ajātarūparajatā aniketā asaṃstavāḥ |  
 brahmacaryaṃ cariṣyanti ye Maitreyānuśasane || (99)
 
-te vai pāraṃ gamiṣyanti chitvā jālam ivāmbujāḥ |
-
+te vai pāraṃ gamiṣyanti chitvā jālam ivāmbujāḥ |  
 dhyānāni copasaṃpadya prītisaukhyasamanvitāḥ |  
 brahmacaryaṃ cariṣyanti ye Maitreyasyānuśasane || (100)
 

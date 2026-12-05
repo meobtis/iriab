@@ -10,11 +10,11 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, footnotes, and the parallel Sanskrit (Nanjio, Kashgar), Tibetan and Chinese texts quoted for comparison are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Saddharmapuṇḍarīkasūtra (fragment 1, Sackler Museum, Peking University)
 
 /// + cchaṃti maitreya jinasya putra spṛhanti te naramaruyakṣarākṣasāḥ catvāri ca pariṣa /// + [tr]eyaṃ bodhisatva\<m> mahāsatvaṃ sarvvāvantaṃ ca taṃ bodhisatvagaṇam āmaṃtrayati sma mahā /// .. rmaśaṃkhāpūraṇaṃ ca mahādharmadundubhisaṃpravādanañ ca mahādharmanirdeśañ ca /// + daṃ evarupaṃ pūrvvanimittaṃ dṛṣṭam abhūṣīt teṣām api tathāgatanāṃ pūrvvakānāṃm iminā /// + + + [h]ā[dha]rmaśravaṇasaṃkatthyaṃ śrāvayitukāmās tathāgatārha saṃmyaksaṃbuddhāḥ /// + + + + + + + + [t]o (')rha saṃmyaksaṃbuddha idam evarūpaṃ mahāprātihāryya raśmipramuṃ /// + + + + + + + + + p[p]ramāṇe tato pareṇa parataraṃ yadā candrasūryyapradīpo nā /// + + + + + + + + + + [nu]ṣyāṇāṃ buddho bhagavāṃ sa dharmaṃ deśesi ādau kalyāṇaṃ maddhye /// + + + + + + + + + + + + + [da]ṃ śrāvakānāṃ caivaṃ caturāryyasatyasaṃprayuktaṃ
 
-/// + + + + + + + + .. rvvāṇaparyavasānam\* bodhisatvānāṃ c[ai]va mahāsatvānāṃ /// + + + + + + + + + +[la]putrāś candrasūryyapradīpasya tathāgatasyārhataḥ saṃ /// + + + + + + thāgatasya pareṇa parataraṃ candrasūryyapradīpa eva ca nā /// + + + + .. m ekakulagotrāṇāṃ yad itaṃ bharaddhvājagotraṇāṃ vīṃśa\<ti>tathāgata /// + [t]. abhūṣīt sarvvapaścimakaś ca so pi candrasūryyapradīpa eva ca nāma tathāga /// th[i]ḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān\* so pi dharmaṃ deśayati ādau ka /// .. dātaṃ brahmacāryaṃ saṃprakāśayati sma yad idaṃ śrāvakāṇāṃ caivaṃ caturāryyasa /// + ḥkhadaurmaṇasyopāyāsa samatikkramāya nirvvāṇaparyyavasānaṃ bodhisatvānāṃ /// .[ya]vasānaṃ dharmaṃ deśayati sma • tasya ca punar ajita tathāgatasya candrasūrya
+/// + + + + + + + + .. rvvāṇaparyavasānam\* bodhisatvānāṃ c[ai]va mahāsatvānāṃ /// + + + + + + + + +[la]putrāś candrasūryyapradīpasya tathāgatasyārhataḥ saṃ /// + + + + + + thāgatasya pareṇa parataraṃ candrasūryyapradīpa eva ca nā /// + + + + .. m ekakulagotrāṇāṃ yad itaṃ bharaddhvājagotraṇāṃ vīṃśa\<ti>tathāgata /// + [t]. abhūṣīt sarvvapaścimakaś ca so pi candrasūryyapradīpa eva ca nāma tathāga /// th[i]ḥ śāstā devānāṃ ca manuṣyāṇāṃ ca buddho bhagavān\* so pi dharmaṃ deśayati ādau ka /// .. dātaṃ brahmacāryaṃ saṃprakāśayati sma yad idaṃ śrāvakāṇāṃ caivaṃ caturāryyasa /// + ḥkhadaurmaṇasyopāyāsasamatikkramāya nirvvāṇaparyyavasānaṃ bodhisatvānāṃ /// .[ya]vasānaṃ dharmaṃ deśayati sma • tasya ca punar ajita tathāgatasya candrasūrya

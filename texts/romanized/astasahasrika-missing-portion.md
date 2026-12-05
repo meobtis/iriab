@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, discussion and notes are not reproduced; only the passage quoted from the manuscript."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Aṣṭasāhasrikā Prajñāpāramitā, the “missing” portion (Mitra 1887–88, p. 464/465 = Vaidya 1960, p. 229)

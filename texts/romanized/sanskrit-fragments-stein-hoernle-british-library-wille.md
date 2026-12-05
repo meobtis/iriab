@@ -4,13 +4,13 @@ author: "various"
 editor: "Klaus Wille"
 source_edition: "ARIRIAB VIII (2005), pp. 47–74 (article 'Some recently identified Sanskrit fragments from the Stein and Hoernle collections in the British Library, London (1)', pp. 47–79)"
 manuscript: "Fragments in the Stein collection (Jigdaliq, Toyuq, Khādaliq) and Hoernle collection (IOL Toch and H. 149/150 numbers) of the British Library, Or. 8212, Or. 15000, Or. 15002, IOL San, microfilm IOL 17A/17B"
-conventions: "/// break of the fragment; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; [ ] damaged akṣara; ( ) restored akṣara; < > omitted; ○ string hole; * virāma; ⟨⟨ ⟩⟩ as printed; bold (underlined in print) = parts folded down in the photograph (no. 79) or an akṣara overlaid by another fragment (no. 68); italics in no. 25 = the fragment Hoernle 149add belonging to the same folio. Verse/aksara numerals are those printed."
+conventions: "/// break of the fragment; + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; [ ] damaged akṣara; ( ) restored akṣara; < > omitted; ○ string hole; * virāma; ⟨⟨ ⟩⟩ as printed; bold (underlined in print) = parts folded down in the photograph (no. 79) or an akṣara overlaid by another fragment (no. 68); underlining of illegible signs alone (..) is not shown; italics in no. 25 = the fragment Hoernle 149add belonging to the same folio. Verse/aksara numerals are those printed."
 script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010].pdf"
 omitted: "Introduction, identifications (the 'Cf.' notes giving parallels), footnotes, bibliography and the index are not reproduced. Entries for which Wille gives no transliteration (nos. 1, 3, 15, 21, 35–67, 73–75, 78) are only noted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Sanskrit fragments from the Stein and Hoernle collections, British Library, London (1): northern and southern Silk Road
@@ -113,7 +113,7 @@ proofread: "second pass against page images, 2026-11-15"
 
 17\) IOL Toch 341 (H. 152 unnumbered): Udānavarga, cf. Uv 5.21b-26a
 
-/// [1 lo]kāt pa[r]. /// /// + [h]\(i) sā 20 ///
+/// [l lo]kāt pa[r]. /// /// + [h]\(i) sā 20 ///
 
 /// + [ḥ] k. r. k. /// /// nuśāsī[t]. /// /// .ā .. + + ///
 
@@ -157,9 +157,9 @@ proofread: "second pass against page images, 2026-11-15"
 
 25\) IOL Toch 399 (H. 149 unnumbered): Udānavarga, cf. Uv 28.13c-27d (to the same folio belongs Hoernle 149add without no. (microfilm IOL 17A folio 170; 2nd row, left), here in italics)
 
-/// + .. *paṇḍit[o]* + + + + + + + + + + + + + + + [13] vaṇ[i]g vā /// /// + .. *ni pariva* .. + + + + + + + + + + + .. d dhārayet pā[ṇ]. /// /// ○ *15 su[k].* + + + + + + + + + + + [t]. .. ca • yad v[ai] .i /// /// ○ *nā sādhu sā[dhu]* + + + + + + + + + + + + [s]u[ka]raṃ pāpam ā /// /// + *pacyate* • yadā .. + + + + + + + + + .. [c]ch(a)ti [1]8 pāpo /// /// *.[āp]\(a)m atha pāpāni* .. + + + + + + + + + + + + + .. .. + + ///
+/// + .. *paṇḍit[o]* + + + + + + + + + + + + + + + [13] vaṇ[i]g vā /// /// + .. *ni pariva* .. + + + + + + + + + + + .. d dhārayet pā[ṇ]. /// /// ○ *15 su[k].* + + + + + + + + + + + [t]. .. ca • yad v[ai] .i /// /// ○ *nā sādhu sā[dhu]* + + + + + + + + + + + + [s]u[ka]raṃ pāpam ā /// /// + *pacyate* • yadā .. + + + + + + + + + .. [c]ch(a)ti [1]8 pāpo /// /// *.[āp]\(a)m atha pāpāni* .. + + + + + + + + + + + + + .. + + ///
 
-/// *.āc cet puruṣaḥ pā[p].* + + + + + + + + + + + + [nd]. .. + .. .u /// /// *[n]aṃ punaḥ punaḥ* .. + + + + + + + + + + + .[y]. saṃcayaḥ 22 .. /// /// ○ *kurvataḥ p[u]* + + + + + + + + + + + + [lpa]m api kṛta[ṃ] pā .. /// /// ○ *viṣaṃ koṣṭha* + + + + + + + + + + + + + .. [ṇyaṃ] paralo[k]e .. /// /// + + [5] *adaṇḍe* + + + + + + + + + + + + + .. .. .. m anya /// /// + + *[nā] vā pa .[i]* + + + + + + + + + + + + + .. .. sudā[r]. .. ///
+/// *.āc cet puruṣaḥ pā[p].* + + + + + + + + + + + + [nd]. .. + .. .u /// /// *[n]aṃ punaḥ punaḥ* .. + + + + + + + + + + + .[y]. saṃcayaḥ 22 .. /// /// ○ *kurvataḥ p[u]* + + + + + + + + + + + + [lpa]m api kṛta[ṃ] pā .. /// /// ○ *viṣaṃ koṣṭha* + + + + + + + + + + + + .. [ṇyaṃ] paralo[k]e .. /// /// + + [5] *adaṇḍe* + + + + + + + + + + + + + .. .. .. m anya /// /// + + *[nā] vā pa .[i]* + + + + + + + + + + + + + .. .. sudā[r]. .. ///
 
 26\) IOL Toch 400 (H. 149 unnumbered): Catuṣpariṣatsūtra, cf. CPS E.20-25
 
@@ -213,7 +213,7 @@ proofread: "second pass against page images, 2026-11-15"
 
 34\) H. 149/232 [Or. 15000/559(4)]: Prātimokṣasūtra, cf. PrMoSū E.I-II
 
-/// gr(a)[ḥ s]\(saṃ)gh(a)[ḥ] + [n]n[i]pat[it]. + + /// /// [ya]ta āroc[it]\(e) ca praveda[th]\(a) .. .. /// /// + rāmaraṇaṃ pralujyate śāstuḥ [ś]\(ā) /// /// + .[y]. viv[r]yaṃte apāyadvā[r]\(ā) + /// /// [n]\(i)śām[y]\(a) + .. dharmol[k]ā utpāṭya(t)[e] + ///
+/// gr(a)[ḥ s]\(saṃ)gh(a)[ḥ] + [n]n[i]pat[it]. + + /// /// [ya]ta āroc[it]\(e) ca praveda[th]\(a) .. .. /// /// + rāmaraṇaṃ pralujyate śāstuḥ [ś]\(ā) /// /// + .[y]. viv[ṛ]yaṃte apāyadvā[r]\(ā) + /// /// [n]\(i)śām[y]\(a) + .. dharmol[k]ā utpāṭya(t)[e] + ///
 
 (Fragments 35–67, H. 150/53–98, are only identified by title and parallel; no transliteration is given.)
 
@@ -233,7 +233,7 @@ Reconstruction of r3 (by the editor): yadi nyāyāvāptaṃ vibhavam i[h]\(a) �
 
 \+ gra āttamanā prīti + /// [ṭ]yam anuprradattaḥ .. [nt]e .. /// jitasena bhagav. .. .. .. /// abhūvan\* sa cānta[ḥ] + /// p[rravr]\(aj)ā .. yitvā .. + ///
 
-[m evam ā] .. : ayaṃ + + /// [ne] pravrrajito 'bh[ū]t\* [a] + /// yā pa[rik]irtit(aṃ) [a] .. /// apari[m]itaiḥ ka[l]p[ai]ḥ .. /// [lo]ke bhaviṣyati ⟨⟨·⟩⟩ vidyā ///
+[m evam ā] .. : ayaṃ + + /// [ne] pravrrajito 'bh[ūt]\* [a] + /// yā pa[rik]irtit(aṃ) [a] .. /// apari[m]itaiḥ ka[l]p[ai]ḥ .. /// [lo]ke bhaviṣyati ⟨⟨·⟩⟩ vidyā ///
 
 70\) Kha. i.95 [microfilm IOL 17B fol. 13, 1st row, right]: Buddhanāmasūtra
 
@@ -265,7 +265,7 @@ tadya[thā] vipu[l]e (vipule) gagana[vipu]le svāhā .. nama[ḥ] ratnaśrīpra 
 
 vi[ni] .. + + + + + + + /// ma .[ā] + + + + + + + + /// deśa[ya]ti ta[s]mā ta[r]hi [p]a[ṇ]\(ḍ)[i] /// tyau deṣṭavyaḥ satkṛtyaṃ pa ○ /// maṃ bhagavan dharmaparyāyaṃ [li] /// trāṇāṃ guṇānuśaṃsā + + /// nenāyaṃ sa[ddh]. + + + + ///
 
-myaksaṃbuddhaḥ sa + + + + + /// [hu]janahitāya [p]. + + /// vāci[ntyasaṃgra]hītena c[itt]. /// putra samantabhad[rr]asya ○ /// tathāgato 'rhān sa[m]yaksaṃ [○] /// [taḥ] + + +[ṃ] + .. .[ā] .. /// [ky]a .. + + + + + + ///
+myaksaṃbuddhaḥ sa + + + + + /// [hu]janahitāya [p]. + + /// vāci[ntyasaṃgra]hītena c[itt]. /// putra samantabhad[rr]asya ○ /// s tathāgato 'rhān sa[m]yaksaṃ [○] /// [taḥ] + + +[ṃ] + .. .[ā] .. /// [ky]a .. + + + + + + ///
 
 77\) H. 150.vii.32 (IOL San Hoernle fol. 203; microfilm IOL 17A fol. 203, 2nd row, right): Vajracchedikā, cf. Vajr(C) 47.11-49.6
 
@@ -277,7 +277,7 @@ myaksaṃbuddhaḥ sa + + + + + /// [hu]janahitāya [p]. + + /// vāci[ntyasaṃ
 
 79\) H. 150.vii.39 (microfilm IOL 17A fol. 208): Saddharmapuṇḍarīkasūtra (folded-down parts of the MS are underlined)
 
-(ś) c(a)[t]\(a)sraḥ pariṣada āma[ntra]yati sma [• p]aśya[tha y]ūyaṃ bhikṣavo rājānaṃ śu[bh]aviyūhaṃ gaga[na]tale sthitaṃ si[ṃ]ha[n]ā[da] .. .. .. ma purataḥ sthitaḥ [pr]āṃjalībhūtaṃ te ā[h]uḥ paśyā[m]o [bhaga]van\* paśyāma su[g]ata eṣa bhoḥ punar bhikṣavo rājā śubha .. + ho mama śāsane bhikṣubhā ○ va[n]e āsi[tv]ā śālendrarājā [n]āma tathāgato loke bhaviṣyaty arhān saṃyaksaṃbuddho vi .. [c]. + ṇasaṃpanna[ḥ] sugato ○ lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyānāṃ buddho bhagavā .. + stīrṇavatyāṃ loka[dhā]tau [a**bh]yu(d)[g]\(a**)tarājā nāma sa kalpo bha[v]iṣyati : [ta]sya bhoḥ punar bh[ik]\(ṣa)[v]aḥ śālendrarā .. .. .. thāgatasyā[pr]\(a) **.. yo bodh[i**]satvasaṃgho bha[vi]ṣya[ti] apra[m]\(e)[y]\(a)ś cāsya śrāva[ka]saṃgho [bhavi] .. ..
+(ś) c(a)[t]\(a)sraḥ pariṣada āma[ntra]yati sma [• p]aśya[tha y]ūyaṃ bhikṣavo rājānaṃ śu[bh]aviyūhaṃ gaga[na]tale sthitaṃ si[ṃ]ha[n]ā[da] .. .. .. ma purataḥ sthitaḥ [pr]āṃjalībhūtaṃ te ā[h]uḥ paśyā[m]o [bhaga]van\* paśyāma su[g]ata eṣa bhoḥ punar bhikṣavo rājā śubha .. + ho mama śāsane bhikṣubhā ○ va[n]e āsi[tv]ā śālendrarājā [n]āma tathāgato loke bhaviṣyaty arhān saṃyaksaṃbuddho vi .. [c]. + ṇasaṃpanna[ḥ] sugato ○ lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyānāṃ buddho bhagavā .. + stīrṇavatyāṃ loka[dhāt]au [a**bh]yu(d)[g]\(a**)tarājā nāma sa kalpo bha[v]iṣyati : [ta]sya bhoḥ punar bh[ik]\(ṣa)[v]aḥ śālendrarā .. .. .. thāgatasyā[pr]\(a) **.. yo bodh[i**]satvasaṃgho bha[vi]ṣya[ti] apra[m]\(e)[y]\(a)ś cāsya śrāva[kasaṃ]gho [bhavi] .. ..
 
 .. [ma] pā[ṇ]italaj(ā)[t]. + + (vi)[s]t[ī]rṇāvatī lokadhātu[r bha]viṣyati [eva] mahātmyācintyatulyabuddhakṣe[tra] .. [gu**ṇa] ..** + hāya [sa]ma[nvā] .. .. + + [t]\(a)[th]āga[to] bhaviṣyaty arhān saṃyaksaṃbuddha[ḥ syā]t [kh]alu punaḥ kulaputrā [y]u[ṣmā]kaṃ kāṃkṣā [vā v]ima + .. .. nya[ḥ sa] te(**na**) [kāle] ○ na tena samayena śubhaviyūh[au] nāma rājā babhū[va •] na bhoḥ punar evaṃ [draṣṭavyaṃ] ta(t ka) sya heto[r ayam] eva [sa pa ○] dma[ś]r[īr bo]dhisatvo mahāsatvas te[na] kālena te[n]a samayena śubhaviyūho n[ā]ma rā[j]\(ā ba) bhūva • syāt [t]e bho[ḥ] pu[naḥ ku]laputraivaṃ kāṃkṣā [v]ā [v]\(i)[ma]tir vā anyā sā tena kā[l]ena tena samayena [vimaladat]\(tā nā) (ma) [r]ājabhāryā [babhūva] • na bhoḥ punar eva[ṃ] draṣṭa[v]ya[ṃ] • tat kasya [h]e[t]or ayam e[va sa vai]rocanara[ś]\(m)[i] .. .. .. .. +
 
@@ -287,4 +287,4 @@ myaksaṃbuddhaḥ sa + + + + + /// [hu]janahitāya [p]. + + /// vāci[ntyasaṃ
 
 /// + + + + + + + + + .. [s]. .. + .. [d]\(a)rśa .. + + + .[m]. [bh]āv. + + + + .. + + + /// /// + + + (bodhisatvagaṇa)par[iv]ṛto bodhisatvagaṇapuraskṛt[o] ekav[i]ṃśati d(ivase) /// /// + + + + + .. m āga[mi]ṣy[ā]m[i] āgatva ca [ta]sya [dha]rmabhāṇakasya sāntike taṃ dharma .. .. + /// /// .. .. .. .. .. tt(e)jayiṣyāmi saṃprraharṣayiṣyāmi [dhā]raṇīṃ cāsya dāsyāmi yathā [s]. .. .. + /// /// .. .. [ṣ]yat[i] na cās[y]a manuṣyāmanuṣyā vā [a]vatārap[r]e .. + + + [r]aṃ na lapsya .. + .. .. + ///
 
-/// + + [r]\(a)kṣā(ṃ) cā .. .. [r]\(i)ṣyāmi sva[st]ya[y]\(a)[na]\(ṃ) [ka]r[i]ṣy[āmi] da[ṇ]ḍ(a) + + + + [r]\(i)ṣy(ā)[m]\(i) [v]. .. + + /// /// .. [ṇa]kānām ārakṣānugu[ptyā] dhāraṇipadāni bhāṣi[ṣ]y(ā)m(i) [t]. .. māni bhagav. .. .. /// /// + .. .. tadyathā • adaṇḍe • daṇḍāpat[i]vate • daṇḍāvarte • daṇḍāvartani • da[ṇḍakuśal]\(e) /// /// + + + + + .. .i • buddhapa[ś]\(ya)ne • [sarvvadh]āraṇi-āvarttane • sarvvabhāṣyāva[r]ta .. .. + /// /// + + + + + + + + + + + + .. kṣi[t]e (•) [a]saṃge • [saṃ] .. pagate • tri-adh(va)[saṃga]tu[l]y(a)[p]\(r)ā .. + /// /// + + + + + + + + + + + + + + + + + + + + + + te .. + + (v)i(kr)īḍi + + + + + + + + ///
+/// + + [r]\(a)kṣā(ṃ) cā .. .. [r]\(i)ṣyāmi sva[st]ya[y]\(a)[na]\(ṃ) [ka]r[i]ṣy[āmi] da[ṇ]ḍ(a) + + + + [r]\(i)ṣy(ā)[m]\(i) [v]. .. + + /// /// .. [ṇa]kānām ārakṣānugu[ptyā] dhāraṇipadāni bhāṣi[ṣ]y(ā)m(i) [t]. .. māni bhagav. .. .. /// /// + .. .. tadyathā • adaṇḍe • daṇḍāpat[i]vate • daṇḍāvarte • daṇḍāvartani • da[ṇḍakuśal]\(e) /// /// + + + + + .. .i • buddhapa[ś]\(ya)ne • [sarvvadh]āraṇi-āvarttane • sarvvabhāṣyāva[r]ta .. .. + /// /// + + + + + + + + + + + + .. kṣi[t]e (•) [a]saṃge • [saṃ] .. pagate • tri-adh(va)[saṃga]tu[ly]\(a)[p]\(r)ā .. + /// /// + + + + + + + + + + + + + + + + + + + + + + te .. + + (v)i(kr)īḍi + + + + + + + + ///

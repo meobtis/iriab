@@ -5,7 +5,7 @@ editor: "Saerji"
 source_edition: "ARIRIAB XIII (2010), pp. 111–120"
 manuscript: "Further fragments of the Ratnaketuparivarta found among the Institute's photocopies, in Upright Gupta script; some probably belong to the same manuscript as the folio published in ARIRIAB XI (2008), two probably to other manuscripts of the Ratnaketuparivarta. This instalment edits fragments 1 and 2 (each recto and verso, nine lines), together with the Tibetan and Chinese versions; only the Sanskrit transliteration of the fragments is given here"
 conventions: "() restorations in a gap; [] damaged akṣara(s); {} superfluous (part of) akṣara; + one destroyed akṣara; .. one illegible akṣara; . illegible part of an akṣara; /// beginning or end of a fragment when broken; * virāma; ○ string hole. Punctuation (ms., ed., rec. alike): • ; : ; ‖"
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 script: iast
 language: sa
 buddhist: true

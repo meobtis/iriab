@@ -5,7 +5,7 @@ editor: "Peter Skilling and Oskar von Hinüber"
 source_edition: "ARIRIAB XIV (2011), pp. 7–12 (text on pp. 7–8)"
 manuscript: "Ten-line inscription on an octagonal pillar from Phanigiri (Andhra Pradesh), year 16 of King Rudrapuruṣadatta; the date and four verses are Sanskrit, the closing donation formula is Prakrit (not reproduced)"
 conventions: "( ) = uncertain or editorial; [ ] = restored; (') = avagraha; x = lost akṣara; (1)–(4) = verse numbers"
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 script: iast
 language: sa
 buddhist: true

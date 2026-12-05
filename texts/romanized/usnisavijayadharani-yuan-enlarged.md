@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XV (2012).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The article is printed in Devanāgarī; this file is a transliteration into IAST of the printed Devanāgarī, by the converter."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Āryasarvadurgatipariśodhanoṣṇīṣavijayadhāraṇī (enlarged version transmitted in the Yüan period)

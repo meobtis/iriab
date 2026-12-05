@@ -10,12 +10,12 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced. The parallel passages printed under each line (KP(V-D), Prasannapadā) are omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Kāśyapaparivarta (St. Petersburg fragment SI P/20/2)
 
-.. .. [ā] .i[mān]i[kā imām a]nāsravāṃ śīlaviśuddhiṃ nāvataraṃti • [n]āvagāhante [n]ā[dhi]mucya[ṃ]t[i] (•) [ga] .[bhī]r[o] kāśyapa g. + + + .. [r]. ga .bh. rā [buddhānāṃ bhaga]○[vantān]āṃ bo[dh]i sā na śakyaṃm avaropitakuśalamūlaiḥ pāpamitraparigṛhītai[r a] .. .[i]mukt. + lai[r adhimok]tu[m]. .. [ni] kāśya○pa paṃca bhikṣuśatāni kāśyapasya [ta] .. ga[t]. sya [p]rāvacane tīrthikaśrāvak. abhū + s te kāśyapasya tathāgatasyāntikād upāraṃbhābhiprāyair ekā [dha] .. + [śanā] ś[r]. ... .[r]. [tvā c]\(') [e]kac[i]ttaprasādo [l]. bdha [ā]ś[c]. r[y].[^1]
+.. .. [ā] .i[mān]i[kā imām a]nāsravāṃ śīlaviśuddhiṃ nāvataraṃti • [n]āvagāhante [n]ā[dhi]mucya[ṃ]t[i] (•) [ga] .[bhī]r[o] kāśyapa g. + + + .. [r]. ga .bh. rā [buddhānāṃ bhaga]○[vantān]āṃ bo[dh]i sā na śakyaṃm avaropitakuśalamūlaiḥ pāpamitraparigṛhītai[r a] .. .[i]mukt. + + lai[r adhimok]tu[m]. .. [ni] kāśya○pa paṃca bhikṣuśatāni kāśyapasya [ta] .. ga[t]. sya [p]rāvacane tīrthikaśrāvak. abhū + s te kāśyapasya tathāgatasyāntikād upāraṃbhābhiprāyair ekā [dha] .. + [śanā] ś[r]. .. .[r]. [tvā c]\(') [e]kac[i]ttaprasādo [l]. bdha [ā]ś[c]. r[y].[^1]
 
 yāvan madhurapriya[bh]āṇī tathāgato + .. myaksaṃbuddha iti • te eke[na c]. tta[pr]. + [d]. [n]. .. .. ga[tā]s tr[ā]yastr. .. + .. .. .[ū] + .. ās tenaiva ca hetunā i○ + mama śāsane pravra[j]itās tā.y e[t]ā[n]i [kā] .. pa paṃ[ca] bhikṣuśatāni dṛṣṭipra[s]kandhitā + [i]mā dharmadeśanā[ṃ] nāvata○[ra]ṃ[t]. .āva[gā]hanti • nādhimucyante .ṛtaṃ [pu] .. [r e]ṣ[ām]. .. yāṃ dharma .e[śa] .. + + [p]. .[ik]. [rm]. na bhūyo [vi] .[ip]ātagāmino bhaviṣya<ṃ>ti • ebhir e .. [ska]ndhai[s] pa[r]i[n]irvā[sy]. .. + + +[^2]
 

@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, abbreviations, notes and apparatus (incl. variants from the other versions) are not reproduced. Anusvāra is given as ṃ throughout."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Maitreyavyākaraṇa
@@ -23,7 +23,7 @@ evaṃ mayā śrutam ekasmin samaye bhagavān rājagṛhe viharati sma | veṇuv
 trilokasyānuka○mpārthaṃ śāstāraṃ paripṛcchati || (1)
 
 yo (')sāv anāgato buddho nirddiṣṭo lokanāyakaḥ  
-maitreya iti nā'mnā[sau] sūtre pūrvvāparāntake || (2)
+maitreya iti nā¦mnā[sau] sūtre pūrvvāparāntake || (2)
 
 tasyāhaṃ vistaraṃ sarvvaṃ śro○tum icchāmi nāyaka  
 ṛddhiñ cāsyānubhāvañ ca tan me brūhi narottama || 3 ||
@@ -32,7 +32,7 @@ athainam avadac chāstā śṛṇum andho mahāmato |
 vistaraṃ tasya buddhasya maitreyasya mahātmanaḥ || (4)
 
 udadhis tena kālena dvātriṃśat\*śatayojanaḥ |  
-śoṣam āyāsyate yasmāc cakravarttī yatho hy a'sau || (5)
+śoṣam āyāsyate yasmāc cakravarttī yatho hy a¦sau || (5)
 
 daśayojanasāhasro janbūdīpo bhaviṣyati |  
 ā○layaḥ sarvvabhūtānāṃ vistarāya samantataḥ || (6)
@@ -68,7 +68,7 @@ parikhāś ca bhaviṣyanti ratna iṣṭakasaṃcitāḥ |
 padmo[tpalā]samā kīrṇṇāś cakravā○kopaśobhitāḥ || (16)
 
 samantataḥ parivṛtāḥ saptabhis talāpaṅktibhiḥ |  
-catūratnamayās tālāḥ kiṃkiṇī jāla'śobhitāḥ || (17)
+catūratnamayās tālāḥ kiṃkiṇī jāla¦śobhitāḥ || (17)
 
 tenaiva tālaśabdena krīḍiṣyanti pramoditāḥ |  
 puṣkariṇyo bhaviṣyanti kumudotpalasañcetāḥ || (18)
@@ -92,7 +92,7 @@ elapatraś ca gāndhāre saṃkho vārāṇasīpure |
 caturbhir ebhir nnidhibhiḥ sa rājā susamanvitaḥ || (24)
 
 bhaviṣyati mahāvīraḥ śatapuṇyavaloditaḥ |  
-brahma'○ṇas tasya rājñasya subrahmā nāma purohitaḥ || (25)
+brahma¦○ṇas tasya rājñasya subrahmā nāma purohitaḥ || (25)
 
 bahuśrutaś caturvveda upādhyāyo bhaviṣyati |  
 adhyāpako mantradharaḥ smṛtimān vedapāragaḥ || (26)
@@ -104,7 +104,7 @@ prāsādikā darśanīyā abhirūpā yasasvinī |
 tuṣitebhyaś cyavitvā maitreyo hy agrapudgalaḥ || (28)
 
 tasyāḥ kukṣau sa niyataṃ pratisandhiṃ grahiṣyati |  
-daśamāsāṃś ca nikhilāṃ dhārayitvā mahādyutiṃ || (29)
+daśamāsāṃś ca nikhilāṃ dhārayitvā mahādyutim || (29)
 
 supuṣpite ca udyāne gatvā maitreyamātaraḥ |  
 mahatyā rāja-ṛddhyā ca nānāpakṣiṇi nādite || (30)
@@ -238,7 +238,7 @@ kṛtvā śākyamuneḥ pūjām āgatā mama śāsane || (72)
 kuṃkumodakasekena candanena vilepanam |  
 kṛtvā śākyamuneḥ stūpe āgatā mama śāsane || (73)
 
-datvā saṃghāya dānāni cīvaram pā○nabhojanaṃ <|>  
+datvā saṃghāya dānāni cīvaraṃ pā○nabhojanaṃ <|>  
 vicitraṃ glānabhaiṣajyam āgatā mama śāsane || (74)
 
 buddhaṃ dharmmañ ca saṃghañ ca gatvā tu śaraṇatrayaṃ sadā |  

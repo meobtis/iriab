@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced; the Tibetan parallel text printed beside the Sanskrit is omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
@@ -205,7 +205,7 @@ kaḥ puna○r asau viśeṣa iti ‹·› utpādakasthā[pa]*(kabhaṅgakāḥ 
 
 āha · ghaṭasyaiva te utpādakasthāpaka-bhaṃga○ kā ity adoṣa[ḥ ||
 
-ucyate] (_· na tarhi te ghaṭasya lakṣaṇaṃ bhavanti · karkṛtvāt\* ·_) [na hi puttra]syotpādakaḥ pitā {·} puttrasya lakṣaṇaṃ bhavati · ⟨⟨ [nāpy] ādhāro ghaṭa[lakṣa]ṇaṃ bhavati · na muggaraḥ ⟩⟩ · tasmān notpādādayaḥ saṃskṛtāḥ saṃskṛtalakṣaṇa○ upapadyaṃte · **athāsaṃskṛta utpādaḥ** parikalpyate · tattrāpi brūmaḥ **kathaṃ saṃskṛtalakṣaṇaṃ ||**
+ucyate] (_· na tarhi te ghaṭasya lakṣaṇaṃ bhavanti · kartṛtvāt\* ·_) [na hi puttra]syotpādakaḥ pitā {·} puttrasya lakṣaṇaṃ bhavati · ⟨⟨ [nāpy] ādhāro ghaṭa[lakṣa]ṇaṃ bhavati · na muggaraḥ ⟩⟩ · tasmān notpādādayaḥ saṃskṛtāḥ saṃskṛtalakṣaṇa○ upapadyaṃte · **athāsaṃskṛta utpādaḥ** parikalpyate · tattrāpi brūmaḥ **kathaṃ saṃskṛtalakṣaṇaṃ ||**
 
 (VII.1d)
 

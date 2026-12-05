@@ -10,14 +10,14 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XV (2012).pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Karmavibhaṅgopadeśa
 
 yathā ca Bhagavān\* dharmaprītyarthaṃ Nandakasya bhikṣādharmasramaṇīyopasaṃkrāntaḥ | yathā cÔpasthāpakasūtre uktaṃ |
 
-"paryeṣetha bhikṣavaḥ | upasthāpayati dharmañ ca me dhārayi○kṣati | sūtraṃ geyaṃ vyākaraṇaṃ itivṛttaṃ gāthodānaṃ <|> evan navāṅgaśāsanaṃ yo mama dhārayati tam mārgatha | na mātāpitṛsaṃbhava{ta}sya śa○rīrasya {|} upasthākaṃ mārgayati <<| kīṃ>> kāraṇaṃ | yathā uktaṃ Ṛddhipādanipāte Mṛgārāmātuḥ prāsāde <|> "eva\<m> bhāṣiteṣu bhikṣavaḥ | Tathāga○ta<ś> caturṣu ṛddhipādeṣu kalpaṃ vā tiṣṭhet\* kalpāvaśeṣaṃ vā |"
+"paryeṣetha bhikṣavaḥ | upasthāpayati dharmañ ca me dhārayi○kṣati | sūtraṃ geyaṃ vyākaraṇaṃ itivṛttaṃ gāthodānaṃ <|> evan navāṅgaśāsanaṃ yo mama dhārayati tam mārgatha | na mātāpitṛsaṃbhava{ta}sya śa○rīrasya {|} upasthākaṃ mārgayati <<|" kīṃ>> kāraṇaṃ | yathā uktaṃ Ṛddhipādanipāte Mṛgāramātuḥ prāsāde <|> "eva\<m> bhāṣiteṣu bhikṣavaḥ | Tathāga○ta<ś> caturṣu ṛddhipādeṣu kalpaṃ vā tiṣṭhet\* kalpāvaśeṣaṃ vā |"
 
 etad darśayati | "na yūyaṃ; samarthā mama śarīraṃ kalpaṃ vā {d}dhārayituṃ | eṣa tu dharmo dhārayitavya{{ṃ}}ḥ etan mama śarīraṃ |"
 
@@ -35,7 +35,7 @@ tathā Catusparṣadasūtraṃ <|>
 
 api ca | eka○pudgale (')pi tāvac ca āsmākaṃ vītarāga aprameya {|} dakṣiṇa <|> yathā uktaṃ Ugrasūtre |
 
-pasya Ugra bhikṣu cīvareṇa prāvṛtena apramāṇaṁ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ | tathā piṇḍapāta{{sya}}śayanāsanaglānapratyayabhaiṣajya paribhukt\<v>ā apramāṇaṃ samādhim upasaṃpadya viharati | tadyathā | Ugra \<gṛha>pate sām\<bahulā> mahānadya {|} ekībhāvam gacchamti <|> na sakyaṃ tad udakaṃ parisaṃkhyetuṃ | atha ca punar aprameyo 'saṁkhyeyo ma○hān udakaskandha iti saṁkhyā gacchanti | katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī <|> na śakyaṃ tadadukam parisaṃkhyātuṃ | atha ca punar apra○meyo 'saṃkhyeyo mahān udakaskandhaḥ sakhyāṃ gacchati | evam eva Ugra pasya bhikṣuś cīvaram paribhujann apramāṇaṃ samādhim upasaṃpadya viharati | evam pi○ṇḍapātaśayanāsanaglānabhaiṣajyaṃ paribhujann apramāṇaṁ samādhim upasa(ṃ)padya viharati | apramāṇas tasya puṇyasya puṇyābhisyandasya kuśalābhisyandasya sukhasyāhāraḥ | evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattam aprameyaphalaṃ bhavati | tathā ārāmadānavihāradānāni |
+pasya Ugra bhikṣu cīvareṇa prāvṛtena apramāṇaṁ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ | tathā piṇḍapāta{{sya}}śayanāśanaglānapratyayabhaiṣajya paribhukt\<v>ā apramāṇaṃ samādhim upasaṃpadya viharati | tadyathā | Ugra \<gṛha>pate sām\<bahulā> mahānadya {|} ekībhāvam gacchamti <|> na sakyaṃ tad udakaṃ parisaṃkhyetuṃ | atha ca punar aprameyo 'saṁkhyeyo ma○hān udakaskandha iti saṁkhyā gacchanti | katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī <|> na śakyaṃ tadadukam parisaṃkhyātuṃ | atha ca punar apra○meyo 'saṃkhyeyo mahān udakaskandhaḥ sakhyāṃ gacchati | evam eva Ugra pasya bhikṣuś cīvaram paribhujann apramāṇaṃ samādhim upasaṃpadya viharati | evam pi○ṇḍapātaśayanāśanaglānabhaiṣajyaṃ paribhujann apramāṇaṁ samādhim upasa(ṃ)padya viharati | apramāṇas tasya puṇyasya puṇyābhisyandasya kuśalābhisyandasya sukhasyāhāraḥ | evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattam aprameyaphalaṃ bhavati | tathā ārāmadānavihāradānāni |
 
 Velāmasūtre | Dakṣiṇāsūtre vistaraḥ pratyavagantavyaḥ |
 

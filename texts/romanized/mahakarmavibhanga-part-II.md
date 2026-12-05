@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. 2 (1999) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, footnotes (textual notes, parallels) and appendix are not reproduced. Facsimile placeholders are omitted."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment II)
@@ -117,9 +117,9 @@ adhirūḍhaṃ cai<\<na>>m evam āha|
 
 bhuktanta cainam evaṃm eva-m āha|
 
-"saced bhavā{taṃ} sa<ṃ>khaḥ kukuro 'smākaṃ pūrvikāyā jātau pitābhū Taudeyaḥ, ya te 'smā○kaṃ maraṇasamaye mama satuṃ svāpateyaṃ nopada rsi<\<taṃ>> tad upadarsaya|"
+"saced bhavā{taṃ} sa<ṃ>khaḥ kukuro 'smākaṃ pūrvikāyā jātau pitābhū Taudeyaḥ, ya te 'smā○kaṃ maraṇasamaye mama satuṃ svāpateyaṃ nopadarsi<\<taṃ>> tad upadarsaya|"
 
-atha saṃkhaḥ kukuro gonikāstṛtā paryaṅkād avatīrya ○yenānyatamapurāṇavāsagṛhaṃ tenopasaṁkrāntaḥ| upasa(ṃ)kramya caturu parya<ṃ>kapādakā po danakharikābhir ava{tī}likhitama○dhyañ ca mukha{ṃ}tu\<n>dakenopajighrati| yataḥ{|} sa Śuko māna\<va>ṣ Ṭaudeva[pṛ]traḥ kṛtākṛtasya hiraṃṇyaśuvarṇṇasya catu<\<ro>> loha{ṃ}saṃ<\<ghā>>ṭār adhiga\<ta>vān madhyāc ca sauvarṇṇa daṇḍakamaṇḍalu|
+atha saṃkhaḥ kukuro gonikāstṛtā paryaṅkād avatīrya ○yenānyatamapurāṇavāsagṛhaṃ tenopasaṁkrāntaḥ| upasa(ṃ)kramya caturu parya<ṃ>kapādakā podanakharikābhir ava{tī}likhitama○dhyañ ca mukha{ṃ}tu\<n>dakenopajighrati| yataḥ{|} sa Śuko māna\<va>ṣ Ṭaudeva[pṛ]traḥ kṛtākṛtasya hiraṃṇyaśuvarṇṇasya catu<\<ro>> loha{ṃ}saṃ<\<ghā>>ṭār adhiga\<ta>vān madhyāc ca sauvarṇṇa daṇḍakamaṇḍalu|
 
 atha Suko māṇavaṣ Ṭaudeyaputraṣ ṭan suvarṇṇa gopayitvā hṛṣṭatuṣṭodagrapītisomaṇa\<sya>jātaḥ| Savastyān niṣkramya <\<ye>>na bhagavāṃṣ ṭenopasaṃkrāntaḥ|
 
@@ -136,8 +136,7 @@ athānyatamo bhikṣu tasyaṃ velāyāṃ gā\<thāṃ> bhākhate|
 prasannacitta dṛṣṭ\<v>aiva e<\<ka>>tyam iha pudgala|  
 etam arthaṃ vyā<\<kā>>ṣīt\* sā{tā}ṣṭā bhikṣugaṇāṃtike||
 
-idāni gatadoṣo <'>yaṃ kālaṃ kurvvita māṇavaḥ|
-
+idānī gatadoṣo <'>yaṃ kālaṃ kurvvīta māṇavaḥ|  
 upapadyaita deveṣu {ciṃttama} ciṃttam asya prasāditaṃ|
 
 yathā duritaṃ nikhiptaṃm evam \<e>va tathāgate|  
@@ -153,7 +152,7 @@ atha śaṅkhakukkuro goṇikāstṛtāt paryaṅkād avatīrya yenānya{s}tamap
 
 atha Śuko māṇavas Taudeyaputras tan suvarṇṇa gopayitvā ○ [hṛ]ṣṭatuṣṭodagraprītisaumaṇasya jāto Śrāvastyā niṣkramya yena Bhagavāṃs tenopasaṃkrāntas.
 
-tena khalu samaye+ + + vān anekasatāyāṃ bhi<..>kṣuparṣadi purastān niṣarṇṇo dharman deśaya○ti| adrākṣic Chuka[ṃ] māṇavaṃ Taudeyaputraṃ dūrād evāgacchantan dṛṣṭvā ca puna bhikṣūnām āmantrayate sma||
+tena khalu samaye+ + + vān anekasatāyāṃ bhi<..>kṣuparṣadi purastān niṣarṇṇo dharman deśaya○ti| adrākṣīc Chuka[ṃ] māṇavaṃ Taudeyaputraṃ dūrād evāgacchantan dṛṣṭvā ca puna bhikṣūnām āmantrayate sma||
 
 "paśyatha yū+ + + vaḥ Śukan māṇava[ṃ] Taudeyaputraṃ dūrata evāgacchantam."
 
@@ -161,15 +160,14 @@ tena khalu samaye+ + + vān anekasatāyāṃ bhi<..>kṣuparṣadi purastān ni�
 
 "sacec Chuko māṇavas Taudeyaputrā 'smin samaye kālaṃ kuryād yathā bhallo nikṣip.. .. ..ṃ .. .. .. s.g.[tau] sva+ + + .. .. .. .. .. ..[nt]e.
 
-tathā hy anena mamānti<..>ke cittam prasāditaṃ cittaprasādanā heto bhikṣavaḥ| evam ihaike satvāḥ kāyasya bhedān sugatau svargalo.[e] + + + + + + + +(||)
+tathā hy anena mamānti<..>ke cittam prasāditaṃ cittaprasādanā heto bhikṣavaḥ| evam ihaike satvāḥ kāyasya bhedān sugatau svargalo.[e] + + + + + + +(||)
 
 \+ + + + + + + s tasyāṁ v[e]lāyāṃ gāthām bhāṣate |
 
 prasannacitta dṛṣṭvaiva ekadyam iha pudgal[a] |  
 etam arthaṃ vyākārṣīc chāstā bhikṣugaṇāntike ||
 
-idānī \<gatadoṣo' yaṃ> kālaṅ kurvīta māṇavaḥ |
-
+idānī \<gatadoṣo' yaṃ> kālaṅ kurvīta māṇavaḥ |  
 upa[p]. + + + + + + + + + + + + + (|)
 
 \+ + dūritaṃ nikṣipta evam eva tathāgate |  

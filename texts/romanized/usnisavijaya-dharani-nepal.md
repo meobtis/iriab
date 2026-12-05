@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. 3 (2000) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced (the footnote numbers of the reconstructed text are dropped)."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Uṣṇīṣavijayā Dhāraṇī (version from Nepal)
@@ -23,7 +23,7 @@ oṃ mudre 2 mahā-mudre vajra-kāya-sa<ṃ>hata\<na>-pariśuddhe ‘, sarvva-ka
 
 oṃ śuddhe 2 buddhe 2 ma{va?!}j\<r>e 2 mahā-vaj\<r>e su-vaj\<r>e // vaj\<r>a-garbhe jaya-garbhe vijaya-garbhe ‘, vaj\<r>a-jvāsā{jvālā?!}-garbhe ‘, vaj\<r>odbhave // vaj\<r>odbhave sarvva-\<va>j\<r>a-sambhave // vaj\<r>iṇi vaj\<r>a-stambha \<bha>va\<n>tu mama śarīraṃ sarvva-satvānāṃ ca kāya-pariśu\<ddhir> bhavantu , mama \<sadā> sarvva-gati-pariśuddhiś ca sarvva-tathāgata-hṛdayâ\<dhiṣṭhānâ>dhiṣṭhite // sarvva-tathāgatāś ca samāśvāsayantu // oṃ buddhe 2 siddhya 2 bodhaya 2 vibodhaya <2> // mocaya 2 vimocaya 2 śodhaya 2 śodhaya 2 {so repeated} viśodhaya 2 samantān mocaya 2 samanta-rasmi-parasmita-pariśuddhiṃ sarvva-tathāgata-hṛdayādhiṣṭhānā(ṃ)dhiṣṭhite //
 
-oṃ mudre 2 \<mahā-mudre> mahā-mudrā-mantra-padaiḥ svāhā // // āryya-u[ṣṇī]ṣa-vījayā nāma dhāraṇī parisamāptaṃ // ye [dha]rmmā vā ‘, hetu-prabhavā ‘, hetu<ṃ> tekhāṃ {?} tathāgataḥ h\<y>avadat teṣāṃś ca ‘, yo nirodha ‘, evaṃ-vādi mahā-śravan\<aḥ> // // śubhaṃ // //
+oṃ mudre 2 \<mahā-mudre> mahā-mudrā-mantra-padaiḥ svāhā // // āryya-u[ṣṇī]ṣa-vījayā nāma dhāraṇī parisamāptaṃ // ye [dha]rmmā vā ‘, hetu-prabhāvā ‘, hetu<ṃ> tekhāṃ {?} tathāgataḥ h\<y>avadat teṣāṃś ca ‘, yo nirodha ‘, evaṃ-vādi mahā-śravan\<aḥ> // // śubhaṃ // //
 
 ## Reconstructed text
 
@@ -47,6 +47,6 @@ oṃ mudre mudre mahā-mudre // mahā-mudrā-mantra-pade // svāhā // //
 
 ārya-uṣṇīṣa-vijayā nāma dhāraṇī parisamāptā //
 
-ye dharmā hetu-prabhavā hetuṃ teṣāṃ tathāgato hy avadat / teṣāṃ ca yo nirodha evaṃ-vādi mahā-śramaṇaḥ //
+ye dharmā hetu-prabhavā hetuṃ teṣāṃ tathāgato hy avadat / teṣāṃ ca yo nirodha evaṃ-vādī mahā-śramaṇaḥ //
 
 // śubhaṃ //

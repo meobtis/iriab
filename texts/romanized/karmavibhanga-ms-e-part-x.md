@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
 omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Karmavibhaṅgasūtra, Manuscript E (part 2: ff. 4v.2–10v.10, sections 1–32 with the opening of § 32-a)
@@ -70,20 +70,17 @@ ya Eṇikūle janatāṃ gṛhītvā |
 
 Eṇi nāma nadī tasyāḥ kūle rājā kaścid gṛhītaḥ <|> pratyamitreṇa Himavantam anupraviśya sabalavāhanaḥ sa nīyamāno vadhyaprāptaḥ sabalavāhanas tad dṛṣṭvā riṣiṇā riddhyā vātavarṣaṃ pātitaṃ | sarvopāyena pratyamitrajanakāyo vibhrāmitaḥ <|> sa ca rājā mokṣitaḥ |
 
-tat te dvitīyaṃ vrataśīlavṛttaṃ |
-
+tat te dvitīyaṃ vrataśīlavṛttaṃ |  
 svapnā(d) vibuddho (')ham iha smarāmi |
 
 sa ca rājā =(space for approximately 5 akṣaras)= babhūva |
 
-Gaṅgāsrotasi nāvā gṛhītā <|>
-
+Gaṅgāśrotasi nāvā gṛhītā <|>  
 nāgena ghorena maharddhikena |
 
 sa ca tadā ṛṣiḥ Gaṃgākūle maharddhikaḥ paṃcābhijñaḥ prativasati | tena sa janakāyaḥ krandamāno jīvitanirāśaḥ tato mokṣitaḥ |
 
-tat te tṛtīyaṃ vrataśīlavṛttaṃ <|>
-
+tat te tṛtīyaṃ vrataśīlavṛttaṃ <|>  
 svapnā(d) vibuddho (')ham iha smarāmi |
 
 tasyāṃ ca nāvāyāṃ nausvāmī tena kālena | evaṃvidhaṃ tena trividhaṃ karma kṛtaṃ | tenātīva dīrghāyuḥ <|>
@@ -106,11 +103,11 @@ ahaṃ sa bhikṣavas tena kālena tena samayena Sarvauṣadhivaidyarājo babhū
 
 idam api dīrghāyuḥsaṃvarttanīyaṃ || ||
 
-3\. tatra katamat karma bahvābādhasaṃvarttanīyaṃ | ucyate |
+3\. tatra katamat karma bahvābādhasamvarttanīyaṃ | ucyate |
 
 khaṭacapeṭāpradānaṃ | khaṭacapeṭāpradā<\<nā>>numodanaṃ | khaṭacapeṭāprahāradānasya varṇṇavāditā <|> teṣāṃ pradānena tuṣṭiḥ | mātāpitroś cittapīḍākaraṇaṃ | tathānyeṣāṃ ca pravrajitādīnāṃ cittaṃ saṃkleśayati | amithyādhinā saṃtuṣṭiḥ <|> tuṣṭiḥ tasya vyādhivyutthānenātuṣṭiḥ | vyādhitānāṃ satvānām abhaiṣajyapradānaṃ | tathā aparijīrṇṇabhojanaṃ ||
 
-idaṃ karma bahvābādhasaṃvarttanīyaṃ || ||
+idaṃ karma bahvābādhasamvarttanīyaṃ || ||
 
 4\. tatra katamat karma alpābādhasaṃvarttanīyaṃ | ucyate |
 
@@ -122,7 +119,7 @@ idaṃ karma alpābādhasaṃvarttanīyaṃ || ||
 
 krodhaḥ | amanāpa | mrakṣaḥ <|> pradoṣaḥ | mātāpitror avarṇṇavāditā | anyeṣāṃ ca gṛhasthapravrajitabālavṛddhānāṃ | stūpāṅganacaityavihārāṇāṃ ca bhūmivināśanaṃ <|> stūpānāṃ pratimānāṃ ca dīpavyucchedanaṃ <|> durvarṇṇānāṃ satvānām avahasanāṃ <|> acaukṣasamudācāratā |
 
-idaṃ karma durvvarṇṇasaṃvarttanīyaṃ || ||
+idaṃ karma durvvarṇṇasamvarttanīyaṃ || ||
 
 6\. tatra katamat karma prasādika .. .. rttanīyaṃ | ucyate |
 
@@ -130,8 +127,7 @@ akrodhaḥ | amrakṣa | vastrapradānaṃ <|> stūpacaityagṛheṣu ca sudhāp
 
 a) yathā cāryāSundaranandena kila Krakutsande samyaksambuddhe bhikṣusaṃghasya jentakasnānaṃ kṛtaṃ <|> tāṃ dṛṣṭvā prasāditaṃ cittaṃ | bhūyaś ca suvarṇṇavarṇṇena haritālena pratyekabuddhastūpe lepo dattaḥ | tad api dṛṣṭvā prasāditaṃ cittaṃ | [abhi]rūpatāyāṃ ca pariṇāmitaṃ | bhūyaś ca stūpe kriyamāṇe prathamaṃ cchatraṃ kāritaṃ | tathā paścimabhave sa eva vyākaroti |
 
-jentakasya snānena haritālasyāpalepanena ca <|>
-
+jentakasya snānena haritālasyāpalepanena ca <|>  
 ekacchatrapradānāc ca prāptā me suvarṇṇavarṇṇatā <|>
 
 tathaivāyaṃ śobhitavān\* ||
@@ -152,9 +148,10 @@ a) yathoktaṃ Bhagavatā =(space for 4 akṣaras)= Pūrvāparāntake sūtre ||
 
 Ajitabodhisatvasya samantajanaṃ kṛtaṃ <|> mahate khalu te Ajita autsukyāya cittaṃ namayati <|> yad idaṃ saṃghaparivayāyai vakṣyati ca |
 
-Maitreyas tu = dhivāsī prāptavyā divi bhuvi ceha yena pūjā <|>
-
-sa śrīmān daśabalatām avāpya śīghraṃ lokānāṃ bhavatu saśīva nityapūjyāya |
+Maitreyas tu = dhivāsī  
+prāptavyā divi bhuvi ceha yena pūjā <|>  
+sa śrīmān daśabalatām avāpya śīghraṃ  
+lokānāṃ bhavatu saśīva nityapūjyāya |
 
 idaṃ karma maheśākhyasaṃvarttanīyaṃ || ||
 
@@ -232,15 +229,15 @@ Bhagavān āha |
 
 idaṃ karma duṣprajñasaṃvarttanīyaṃ || ||
 
-14\. tatra katamat karma mahāprajñasaṃvarttanīyaṃ | ucyate |
+14\. tatra katamat karma mahāprajñāsaṃvarttanīyaṃ | ucyate |
 
-ihaikatyaḥ paripṛcchanajātīyo bhavati <|> paṇḍitāñ cchramaṇabrāhmaṇānāṃ sevati <|> duṣprajñāṃ parivarjayati <|> saddharmaṃ dīpayati | asaddharmaṃ vigarhayati | dharmabhāṇakānāṃ vaiśāradyaṃ varṇṇayati <|> sahitabhāṣināṃ sādhukāraṃ dadāti | ahitabhāṣiṇaṃ pariharati <|> samyagdṛṣṭiṃ varṇṇayati <|> mithyādṛṣṭiṃ vigarhayati <|> masipustakalekhanīpradānāni dadāti | na ca madyaṃ pibati |
+ihaikatyaḥ paripṛcchanajātīyo bhavati <|> paṇḍitāñ cchramaṇabrāhmaṇānāṃ sevati <|> duṣprajñāṃ parivarjayati <|> saddharmaṃ dīpayati | asaddharmaṃ vigarhayati | dharmabhāṇakānāṃ vaiśāradyaṃ varṇṇayati <|> sahitabhāṣiṇāṃ sādhukāraṃ dadāti | ahitabhāṣiṇaṃ pariharati <|> samyagdṛṣṭiṃ varṇṇayati <|> mithyādṛṣṭiṃ vigarhayati <|> masipustakalekhanīpradānāni dadāti | na ca madyaṃ pibati |
 
 yathoktaṃ ca {|} Nandikasūtre <|>
 
 pañcatriṃśan madyapānadoṣā akuśalapathe yojayitavyāḥ |
 
-idaṃ karma mahāprajñasaṃvarttanīyaṃ || ||
+idaṃ karma mahāprajñāsaṃvarttanīyaṃ || ||
 
 15\. tatra katamat karma narakopapattisaṃvarttanīyaṃ || ucyate |
 
@@ -285,9 +282,9 @@ dīrgho bālasya saṃsāraḥ saddharmam avijānataḥ ||
 
 idaṃ karma tiryagyonyupapattisaṃvarttanīyaṃ || ||
 
-17\. tatra katamat karma pretalokopapattisaṃvarttanīyaṃ || ucyate ||
+17\. tatra katamat karma pretalokopapattisamvarttanīyaṃ || ucyate ||
 
-tatra katamat karma yamalokopapattisaṃvarttanīyaṃ || ucyate |
+tatra katamat karma yamalokopapattisamvarttanīyaṃ || ucyate |
 
 kruddhasya pratihatacittasya kāyavāṅmanoduścaritaṃ | lobho viṣamalobho mithyājīvaḥ jighānsitapipāsātasya kruddhasya kālakriyā <|> vastuṣv abhiṣaktacittasya kruddhasya kālakriyā <|>
 
@@ -322,7 +319,7 @@ susamāptāḥ susamāhitāḥ tato viśiṣṭatarāḥ paripūrṇṇā daśa 
 
 idaṃ karma rūpāvacaradevopapattisaṃvarttanīyaṃ || ||
 
-22\. tatra katamat karma ārūpyāvacaradevopapattisaṃvarttanīyaṃ || ucyate |
+22\. tatra katamat karma ārūpyāvacaradevopapattisamvarttanīyaṃ || ucyate |
 
 catvāry ārūpyasamāpattayaḥ | ākāśānaṃtyāyatanaṃ <|> vijñānānaṃtyāyatanaṃ <|> naivasaṃjñānāsaṃjñāyatanaṃ | ākiñcanyāyatanaṃ || etāḥ samāpattayo bhāvitā bahulīkṛtāś ca bhavanti ||
 
@@ -347,12 +344,10 @@ yat karma sāṃcetanikaṃ |
 a) yathoktaṃ Bhagavatā |
 
 manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā manojavāḥ |  
-manasā ca praduṣṭena bhāṣate ca karoti vā ||
-
+manasā ca praduṣṭena bhāṣate ca karoti vā ||  
 tatas taṃ duḥkham anveti cakraṃ vā vahate śire ||
 
-manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā manojavāḥ |
-
+manaḥpūrvaṃgamā dharmā manaḥśreṣṭhā manojavāḥ |  
 manasā cet prasannena bhāṣate vā karoti vā |  
 tatas taṃ sukham anveti cchāyā vā anuyāyinī ||
 
@@ -386,13 +381,13 @@ Amoghaphalasūtre atyayadeśanaṃ kṛtaṃ | pratisaṃdadhāti kuśalamūlān
 
 idaṃ karma yena samanvāgataḥ pudgalo narakeṣūpapannamātra eva cyavati || ||
 
-30\. tatra katamat karma niyatopapattisaṃvarttanīyaṃ | ucyate |
+30\. tatra katamat karma niyatopapattisamvarttanīyaṃ | ucyate |
 
 yat kṛtvā upapattau pariṇā<\<ma>>yati | "amutropapadyayam" iti <|> sa tatropapadyate |
 
 yathā Bhagavato jātake Syāmākajātakaprabhṛtiṣu praṇidhānavaśād upapattir varṇṇyate ||
 
-idaṃ karma niyatopapattisaṃvarttanīyaṃ || ||
+idaṃ karma niyatopapattisamvarttanīyaṃ || ||
 
 31\. tatra katamat karma aniyatopapattisaṃvarttanīyaṃ | ucyate |
 
@@ -518,9 +513,10 @@ evam uktvā sa puraṣaḥ kālagataḥ <|>
 
 Maitrāyajño bhītas trastaḥ saṃvignaḥ <|> sarveṇa bhāvena mātāpitror namaskāraṃ kṛtvā āha |
 
-ūrdhvaṃ bhavāgrād api tathā adhā 'vīci tiryakpradhāna gaṇitān api lokadhātūn\* |
-
-asmiṃ surāsuranaroragabhūtakāye satvāni yāny upagatāni sukhī bhavantu |
+ūrdhvaṃ bhavāgrād api tathā adhā 'vīci  
+tiryakpradhāna gaṇitān api lokadhātūn\* |  
+asmiṃ surāsuranaroragabhūtakāye  
+satvāni yāny upagatāni sukhī bhavantu |
 
 iti cintayitvā sarveṇa bhāvena mātāpitror namaskāraṃ kṛtvā praṇidhāṃ ca kṛtavān\* <|>
 

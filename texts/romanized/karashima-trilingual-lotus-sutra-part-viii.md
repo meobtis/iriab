@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010].pdf"
 omitted: "Introduction, Tibetan and Chinese versions, translation, notes, apparatus, indexes and tables are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Saddharmapuṇḍarīkasūtra, ch. XIII (Sukhavihāraparivarta) §§ 19–25 (KN 287.11–296.3): Sanskrit versions G/N, O, Khā, F

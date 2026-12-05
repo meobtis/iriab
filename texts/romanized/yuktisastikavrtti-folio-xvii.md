@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVII (2014).pdf"
 omitted: "Introduction, Tibetan text and Tibetan apparatus, and footnotes are not reproduced. Continues ARIRIAB XVI (2013), pp. 233–240."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Yuktiṣaṣṭikāvṛtti (Candrakīrti)

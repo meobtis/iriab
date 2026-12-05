@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VI (2003) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes, apparatus and parallel passages are not reproduced. Transcribed from the page images (scanned PDF); the number of + marks in damaged lines is approximate."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Saddharmapuṇḍarīkasūtra (Otani Collection No. 623)

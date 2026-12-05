@@ -5,7 +5,7 @@ editor: "Oskar von Hinüber"
 source_edition: "ARIRIAB XIII (2010), pp. 3–8 (text on p. 3)"
 manuscript: "Inscription in one and a half lines along the handle of an incense burner (MacLean Collection, Chicago), read from a rubbing and enlarged photographs; corroded"
 conventions: "# = siddhaṃ/om-sign; ( ) uncertain or editorial; [ ] damaged; { } superfluous; || || daṇḍas as printed; numerals as printed"
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 script: iast
 language: sa
 buddhist: true

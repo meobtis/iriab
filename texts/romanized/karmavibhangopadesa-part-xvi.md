@@ -9,13 +9,13 @@ script: iast
 language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced. Anusvāra is given as ṃ throughout; the scan does not reliably show whether the dot is printed above (ṁ) or below the line in the editor's 'additional anusvāra' spellings."
-proofread: "second pass against page images, 2026-11-15"
+omitted: "Introduction, translation, notes and apparatus are not reproduced. Anusvāra is given as printed, ṃ or ṁ (the editor's 'additional anusvāra' spellings)."
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Karmavibhaṅgopadeśa
 
-na yathānyeṣā vākyānā devadattam ane\<na> gṛhṇaṃti | a<\<ka>>smākaṃ ya;○ stūpe dattam apaharati | tasyāparimāṇaṃ pāpaṁ teṣām upamāṇaṃ na teṣā pramāṇaṃ kriyati | yat{a} kiñcid asmiṃ pṛthavīmaṇḍale sarvasatvānāṃ hiraṃnyasuvarṇṇaṃ dhanadhānyaṃ vastrālaṁṅkārādīnāṁ tasya sarvasya yaḥ kaścid apahāraṃ karoti | tasmāt pāpāt prabhūtataraṃ pāpaṃ ya stūpe dattam apaharati | eṣo 'smākaṃ siddhāntaḥ | yaḥ stūpe dattaṃ tat{a} stūpa eva yojyaṃ | yaḥ saṃghe tat saṃgha evopayojyaṃ | eṣa svaśiddhāntaḥ pratiṣṭhāpitaḥ | yathā'smākaṃ Bhagavān\* {|} tiṣṭhati tasmiṃś ca kṛtaḥ adhikā○raḥ aprameyavipākaḥ | kathaṃ punar bāhyā ye devās teṣāṃ datte kiṃ puṇya phalata <|> evaṃ saṁpratipannaḥ |
+na yathānyeṣā vākyānā devadattam ane\<na> gṛhṇaṃti | a<\<ka>>smākaṃ ya;○ stūpe dattam apaharati | tasyāparimāṇaṃ pāpaṁ teṣām upamāṇaṃ na teṣā pramāṇaṃ kriyati | yat{a} kiñcid asmiṃ pṛthavīmaṇḍale sarvasatvānāṃ hiraṃṇyasuvarṇṇaṃ dhanadhānyaṃ vastrālaṁṅkārādīnāṁ tasya sarvasya yaḥ kaścid apahāraṃ karoti | tasmāt pāpāt prabhūtataraṃ pāpaṃ ya stūpe dattam apaharati | eṣo 'smākaṃ siddhāntaḥ | yaḥ stūpe dattaṃ tat{a} stūpa eva yojyaṃ | yaḥ saṃghe tat saṃgha evopayojyaṃ | eṣa svaśiddhāntaḥ pratiṣṭhāpitaḥ | yathā'smākaṃ Bhagavān\* {|} tiṣṭhati tasmiṃś ca kṛtaḥ adhikā○raḥ aprameyavipākaḥ | kathaṃ punar bāhyā ye devās teṣāṃ datte kiṃ puṇya phalata <|> evaṃ saṁpratipannaḥ |
 
 buddhaḥ pariṇirvṛtaḥ asmākaṃ devā tiṣṭhanti | e○vañ ca brūmaḥ | yas tiṣṭhati yed eva bhaktā vā dhūpaṃ vā puṣpam vā gandhaṃ vā dīpam vā bhojanam vā vastram vā alaṅkāram vā hiraṇyam vā suvarṇṇam vā prayacchanti ki○m ajaṃ hastena hastaṁ na pratigṛhnanti | atha na pratigṛhnanti <|> buddhasya teṣāñ ca kaḥ prativiśeṣaḥ | atha mataṃ <|> devānāṃ vārccas teṣāṁ pratikṛtayaḥ pujyaṃnti |asmākam api buddhasya dharmaśarīraṃ tiṣṭhati | gunāś ca pujyante | pratimāstūpāyāś ca dhūpaṃ gandhaṃ pra{{..}}tiyacchanti | evaṃ kṛte 'smākaṃ eva datte stūpeṣu praṇyam asti pujyate yasmān na pratigṛhnanti tasmān nāsti devā | athāsti kasmān na pratigṛhnanti | kiṅ kāraṇaṃ | uktaṃ Bhagavatā <|>
 

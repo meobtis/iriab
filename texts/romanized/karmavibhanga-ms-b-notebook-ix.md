@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. VIII (2005) [rev.4Aug2010]A______Vol. IX (2006) [rev.4Aug2010].pdf"
 omitted: "Introduction, translation, notes and apparatus (including the 'MS: x → y' variant lines) are not reproduced."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Karmavibhaṅga, Hemraj Sharman's notebook transcription of MS B (romanized text of fourth folio, pp. 1 and 3 of the notebook)

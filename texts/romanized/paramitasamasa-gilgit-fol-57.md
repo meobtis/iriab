@@ -10,7 +10,7 @@ language: sa
 buddhist: true
 source_pdf: "Vol. XVI (2013).pdf"
 omitted: "Introduction, notes, the editor's variant readings of K, M, S and T (given under each verse), footnotes and bibliography are not reproduced. In the printed edition the verse number is not given in the manuscript for verse 6; the editor adds the verse numbers in (// n //) as printed."
-proofread: "second pass against page images, 2026-11-15"
+proofread: "third pass against page images, 2026-12-06"
 ---
 
 # Pāramitāsamāsa (Dānapāramitāsamāsa, chapter 1, verses 6–46)
@@ -30,7 +30,7 @@ duẖkhe kṛtaghne satatāśucau ca dehe parasmāy upayujyamāne • (// 9 //)
 ādhyātmike caiva mahījalādye bāhye mahābhūta[ga]ṇe ca tulye •  
 idaṃ mamedaṃ na mameti ko (')yam ajñānapaṃkāṅkavidhir mmamāpi • (// 10 //)
 
-gṛhṇīta gātrāṇy api me yatheṣṭaṃ mā kārṣur asmiṃ parakīyabuddhim\* (/)  
+gṛhṇīta gāttrāṇy api me yatheṣṭaṃ mā kārṣur asmiṃ parakīyabuddhim\* (/)  
 yuṣmākam eva svam idaṃ hi sarvaṃ na svābhimāno mama kaścid attra : (// 11 //)
 
 ity adbhutā yasya bhavanty abhīkṣṇaṃ saṃbuddhabhāvānuguṇā vitarkāḥ (/)  
@@ -64,7 +64,7 @@ saṃbuddhavarṇasya ca hemabhāso lajjāmayasyaiva ca bhūṣaṇasya (/)
 niṣpattaye vastravidhīn udārāṃ • satkṛtya kālānuguṇāṃ dadāti (// 21 //)
 
 saṃbodhimaṇḍāsanam āsanāni • śayyāś ca śayyāttrayam īkṣamāṇas (/)  
-sarvajñacakṣuẖpratilabdhaye ca caityeṣu rathyāsu ca dīpadānaṃ (// 22 //)
+sarvajñacakṣuḫpratilabdhaye ca caityeṣu rathyāsu ca dīpadānaṃ (// 22 //)
 
 vādyāni divyaśrutisaṃgrahārtha[m\*] saṃbuddhaśīlāya ca gandhadānaṃ •  
 sabhāprapārāmavihāragehāṃ ccharaṇyadānābhimukho dadāti • (// 23 //)
@@ -81,7 +81,7 @@ ratnapradīpāni ca bhūṣaṇāni cittrāṇy anuvyañjanasauṣṭhavāya : (
 dhyānārtham utpādya tapovanāni saddharmmakoṣāya ca vittakoṣam\* (/)  
 munīndrarājyāya dadāty akhinno rājyāni cājñāpanamaṇḍitāni • (// 27 // = M, S 28)
 
-dadāti puttrān duhittrīẖ pṛyaś ca bodhipriyatvād anavadyadānam\* (/)  
+dadāti puttrān duhittrīḫ pṛyaś ca bodhipriyatvād anavadyadānam\* (/)  
 ekāntasaddharmmaratipṛyaś ca krīḍāviśeṣān ratihetubhūtān\* (// 28 // = M, S 26)
 
 cakrāṅkitābhyāṃ caraṇottamābhyāṃ saṃbodhimaṇḍākramaṇotsukatvāt\* (/)  
@@ -90,7 +90,7 @@ sa nirvicāraś caraṇapradānaṃ lokārthaniṣpattikaro dadāti • (// 29 /
 duẖkhāpagāyām atiśīghragāyāṃ magnasya lokasya kathan nu dadyām\* (/)  
 saddharmmahastān iti sa pradatte hastān vikoṣāmburuhaprakāśān\* (// 30 //)
 
-śraddhendriyādeḥ paripūraṇārthaṃ sa karṇanāsādi dadāty akhinnaḥ (/)  
+śraddhendriyādeḫ paripūraṇārthaṃ sa karṇanāsādi dadāty akhinnaḥ (/)  
 cakṣuś ca cakṣur vimalīkariṣya○n lokasya sarvāvaraṇaprahāṇāt\* (// 31 //)
 
 utkṛtya māṃsāni saśoṇitāni dadāti kāruṇyavaśena nāthaḥ (/)  
@@ -100,7 +100,7 @@ majjānam apy adbhutavīraceṣṭo dadāti lokasya kathaṃ na kuryām\* (/)
 tāthāgataṃ vigraham apradhṛṣyaṃ vṛṣṭyāpi va○jrojvalayā patantyā • (// 33 // = M, S 34)
 
 lokottamajñānasamāpanārthaṃ sa uttamāṅgair api satkaroti •  
-abhyāgatasyārthijanasya yācñāṃ prāg eva gātrāvayavais tadanyaiḥ // (34 // = M, S 33)
+abhyāgatasyārthijanasya yācñāṃ prāg eva gāttrāvayavais tadanyaiḥ // (34 // = M, S 33)
 
 ity evamādyaṃ satatānavadyaṃ tad bodhisatvāmbudharapramuktam\* (/)  
 prahlādya dānāmbu jagat samagraṃ sarvajñatāsāgaram abhyupai○ti • // (35 //)
@@ -123,7 +123,7 @@ na yācakānām upaghātadānaṃ yadvā bhaved vipratipattihetuḥ (// 40 //)
 nākāladānaṃ sa dadāti kiñcid dadāti kāle viṣame (')pi naiva :  
 na devabhāvāya na rājyahetor nna hīnayānaspṛhayālubhāvā • (// 41 //)
 
-nāsau mukhālokanayā dadāti • na kīrttiśabdāya na hāsyahetoẖ (/)  
+nāsau mukhālokanayā dadāti • na kīrttiśabdāya na hāsyahetoḫ (/)  
 paryāyam etac ca mamaiva naivaṃ • yadvā vihiṃsāsahitaṃ pareṣām (// 42 //)
 
 sarvajñabhāvāpariṇāmitaṃ vā • sadgarhitaṃ vā sa dadāti naiva (/)  
@@ -133,7 +133,7 @@ dānodbhavaṃ tasya ca puṇyarāśiṃ • lokāt samagrān api piṇḍitāni
 puṇyāni naivābhibhavanti yasmāt\* lokottamatvaṃ sa tato (')bhyupaiti • // (44 //)
 
 paṃcasv abhijñāsu ca niścitātmā lokāya yad varṣati dānavarṣam\* (/)  
-samantatas tasya kutaẖ pramāṇaṃ parikṣayo vā satataẖ pravṛtteḥ // (45 //)
+samantatas tasya kutaḫ pramāṇaṃ parikṣayo vā satataḫ pravṛtteḥ // (45 //)
 
 tad akṣayāṇāṃ jagatāṃ hitāya jñānasya hetuś ca tad akṣayasya •  
 ttraidhātukena kṣayiṇā (na tac ca saṃlipyate vyomavad ambudena // 46 //)
