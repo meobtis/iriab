@@ -12,7 +12,7 @@ source_pdf: Vol. XVI (2013).pdf
 omitted: Introduction, notes, the editor's variant readings of K, M, S and T (given under each verse), footnotes and bibliography are not reproduced. In the printed edition the verse number is not given in the manuscript for verse 6; the editor adds the verse numbers in (// n //) as printed.
 proofread: third pass against page images, 2026-12-06
 english_title: Compendium of the Perfections
-summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's training through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
+summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
 intro_updated: 2026-12-30
 ---
 

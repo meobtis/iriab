@@ -12,7 +12,7 @@ source_pdf: Vol. 3 (2000) [rev.4Aug2010].pdf
 omitted: Introduction, translation, notes and apparatus are not reproduced.
 proofread: third pass against page images, 2026-12-06
 english_title: Commentary on the Verses that Summarise the Perfection of Wisdom
-summary: A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and meditative training.
+summary: A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and meditative progress.
 intro_updated: 2026-12-30
 ---
 
