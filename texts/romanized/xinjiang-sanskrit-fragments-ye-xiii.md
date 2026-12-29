@@ -1,19 +1,71 @@
 ---
-title: "Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)"
-author: "various (as identified by the editor)"
-editor: "Ye Shaoyong"
-source_edition: "ARIRIAB XIII (2010), pp. 87–110"
+title: Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)
+author: various (as identified by the editor)
+editor: Ye Shaoyong
+source_edition: ARIRIAB XIII (2010), pp. 87–110
 manuscript: "Twenty Sanskrit manuscript fragments recently found in Xinjiang: 1 Avadānaśataka (Avś I 2.7–3.13); 2–4 Saddharmapuṇḍarīkasūtra (SP(KN) 101.8–102.14; 231.3–232.7; 250.12–254.3); 5+6 Saddharmapuṇḍarīkasūtra (SP(KN) 386.4–389.6; Or.15009/219 + SHT 4458; fragment 5 in bold); 7 Saddharmapuṇḍarīkasūtra(?) (SP(KN) 486.11–487.6); 8–9 Suvarṇabhāsottamasūtra, same manuscript (Suv(N) 77.4–79.1; 184.1–187.3); 10–15 Pañcaviṃśatisāhasrikā Prajñāpāramitā (PvsP I-1 102.18–103.10, 104.23–105.28; I-2 49.20–25, 53.24–54.6; I-2 114.11–25, 115.18–27; II-III 134.21–135.21, 137.18–138.19; IV 160.12–19, 161.24–28; V 169.12–30, VI-VIII 1.4–18); 16 Suvikrāntavikrāmiparipṛcchā Prajñāpāramitā (SuPP 118.14–119.10, 119.27–120.22); 17 Sadāprarudita story (cf. AAA 946.11–947.1, 948.9–949.5; AsP 497.3–18, 499.2–500.5); 18–20 unidentified"
 conventions: "() restored akṣara(s); [] akṣara(s) whose reading(s) is(are) uncertain; ‹› omitted (part of) akṣara(s) without gap in the manuscript; « » interlinear insertion; {} superfluous akṣara(s); + one lost akṣara; .. one illegible akṣara; . illegible part of an akṣara; * virāma; • dot for punctuation; ◦ gap for punctuation; : visarga used as punctuation; ' avagraha (if not written in the manuscript, added in brackets); ○ string hole; ḫ upadhmānīya"
-proofread: "third pass against page images, 2026-12-06"
+proofread: third pass against page images, 2026-12-06
 script: iast
 language: sa
 buddhist: true
-source_pdf: "Vol. XIII (2010).pdf"
-omitted: "Introduction, parallels (the editor's quoted parallel passages), footnotes, the fragments list, the abbreviations and bibliography are not reproduced. Transcribed from the page images (the OCR text used only as a cross-check); anusvāra ṃ and plain m are kept as printed; bold type (fragment 5) is shown as ** **. Footnote numbers are omitted."
+source_pdf: Vol. XIII (2010).pdf
+omitted: Introduction, parallels (the editor's quoted parallel passages), footnotes, the fragments list, the abbreviations and bibliography are not reproduced. Transcribed from the page images (the OCR text used only as a cross-check); anusvāra ṃ and plain m are kept as printed; bold type (fragment 5) is shown as ** **. Footnote numbers are omitted.
+summary: Twenty Sanskrit fragments from Xinjiang preserving portions of the Avadānaśataka, Lotus Sūtra, Suvarṇabhāsottamasūtra, Pañcaviṃśatisāhasrikā Prajñāpāramitā, Suvikrāntavikrāmiparipṛcchā, and the Sadāprarudita story, plus three unidentified pieces.
+parallels:
+  - tradition: chinese
+    ref: T 200, 203a13–b12 (fragment 1)
+    title: 撰集百緣經
+    url: https://cbetaonline.dila.edu.tw/en/T0200_001
+  - tradition: chinese
+    ref: T 262, 51c17–18 (fragments 5 and 6)
+    title: 妙法蓮華經
+    url: https://cbetaonline.dila.edu.tw/en/T0262_006
+  - tradition: chinese
+    ref: T 263, 124a12–13 (fragments 5 and 6)
+    title: 正法華經
+    url: https://cbetaonline.dila.edu.tw/en/T0263_009
+  - tradition: chinese
+    ref: T 663, 352c8–9 (fragment 9)
+    title: 金光明經
+    url: https://cbetaonline.dila.edu.tw/en/T0663_004
+  - tradition: chinese
+    ref: T 223, 419a29–b1 (fragment 17)
+    title: 摩訶般若波羅蜜經
+    url: https://cbetaonline.dila.edu.tw/en/T0223_027
+intro_updated: 2026-12-30
 ---
 
 # Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)
+
+## Introduction
+
+### Background
+
+This group of twenty fragmentary Sanskrit passages from Xinjiang brings together remains from several distinct Buddhist works rather than a single text.[^ye2010] Later catalogue research by Duan Qing links the corpus to the oasis kingdom of Khotan along the southern Silk Road, a major centre of Mahāyāna Buddhism where Sanskrit scriptures written in Brāhmī script circulated alongside Khotanese and Chinese traditions across different periods and scribal hands.[^duan2013]
+
+The seventeen identified pieces represent five works—the *Avadānaśataka*, the *Saddharmapuṇḍarīkasūtra* ("Lotus Sūtra"), the *Suvarṇabhāsottamasūtra* ("Sūtra of Golden Light"), the *Pañcaviṃśatisāhasrikā Prajñāpāramitā* ("Perfection of Wisdom in Twenty-five Thousand Lines"), and the *Suvikrāntavikrāmiparipṛcchā*—together with the *Sadāprarudita* narrative known from the *Aṣṭasāhasrikā Prajñāpāramitā* tradition, all of which are also preserved in Chinese and Tibetan translations.[^ye2010]
+
+Analysing the textual variants against known Sanskrit and Chinese witnesses, Ye Shaoyong highlights two notable divergences: the closing *Lotus Sūtra* fragment gives the chapter title *nigamanaparivarta* instead of the usual *anuparīndanāparivarta*, and a passage on scorching heat in the *Jalavāhana* episode of the *Sūtra of Golden Light* agrees with Dharmakṣema's early fifth-century Chinese translation (T 663) against other Sanskrit witnesses.[^ye2010] Duan Qing further observes that the *nigamanaparivarta* ending in the Khotan *Lotus Sūtra* material matches Dharmarakṣa's early Chinese translation (T 263), which closes at its twenty-seventh chapter, suggesting that a distinct regional recension circulated in Khotan.[^duan2013]
+
+### Summary
+
+The text on disk presents twenty damaged Sanskrit fragments (with fragments 5 and 6 joined into a single passage), each headed by its identified title and parallel references; seventeen are assigned to known works and three remain unidentified.
+
+- ***Avadānaśataka* (Fragment 1):** Preserves part of the opening *avadāna*, in which the brahmin Pūrṇa climbs to a rooftop, resolves to invite the Buddha to his sacrificial ground, and greets the Buddha—who arrives with a thousand bhikṣus and displays the thirty-two physical characteristics and eighty secondary features—with varied foods and drinks.
+- ***Saddharmapuṇḍarīkasūtra* (Fragments 2–7):** Five passages cover the parable of the poor son seeking a livelihood while his wealthy father settles elsewhere; instruction to Bhaiṣajyarāja on honouring places where the method of teaching (*dharmaparyāya*) is recited or kept in book form with song, dance, and music; verses praising the *Tathāgata* Prabhūtaratna inside the jewelled stūpa and urging listeners to teach the sūtra after the Buddha's extinguishment; the display of the tathāgatas' tongues across world systems before Mañjuśrī and the fourfold assembly (fragments 5 and 6); and a closing passage ending with the chapter title *nigamanaparivarta* followed by a line drawing of a stūpa (fragment 7).
+- ***Suvarṇabhāsottamasūtra* (Fragments 8–9):** Two passages address how a human king seeking protection and blessing should prepare a clean, flower-strewn, canopy-hung seat for the Dharma reciter (*dharmabhāṇaka*), and recount how the merchant's son Jalavāhana wanders in the wilderness, sees dying fish in a drying pool scorched by heat and threatened by scavenging animals, and asks a deity how to save them.
+- ***Pañcaviṃśatisāhasrikā Prajñāpāramitā* (Fragments 10–15):** Six passages span early to later parts of the discourse, covering a bodhisattva's training in the six perfections without conceiving giving, virtue, or focus as fixed things; endurance under bodily assault through patience; why the *Mahāyāna* is so called across the form and formless realms; dedication of roots of wholesome merit toward awakening by bhikṣus and bodhisattvas; Śakra and Subhūti's exchange on Māra and the hearer's ground; and the six experiential understandings (*abhijñā*), four mental dispositions (*dhyāna*), and Subhūti's discussion of the prior practices.
+- ***Suvikrāntavikrāmiparipṛcchā* and *Sadāprarudita* story (Fragments 16–17):** Fragment 16 compares a bodhisattva upholding the perfection of wisdom through generosity and kindly speech to rain refreshing trees and dry ground, addressed to Suvikrāntavikrāmin. Fragment 17 preserves part of the bodhisattva Sadāprarudita's resolve in seeking the perfection of wisdom despite severe trials, recalling the thirty-two characteristics and eighteen unshared qualities of a buddha.
+- **Unidentified fragments (Fragments 18–20):** Three short pieces mention Upatiṣya and Pāpīmat (Māra); a figure named Gautama (*Gotamu*) with references to the water component (*āpaskandha*) and beings; and goodwill (*maitrā*), the sense-desire realm (*kāmadhātu*), and non-conceiving (*manyanā*).
+
+### About this edition
+
+The text follows Ye Shaoyong's transliteration of 2010 (*ARIRIAB* 13, pp. 87–110).[^ye2010] It leaves out the parallel passages, footnotes, list of fragments, abbreviations and bibliography, and was transcribed from the page images, with a second proofreading pass on 15 November 2026.[^iriab-record] The preface to a catalogue of 2013 says that some fragments reprinted there improve on their earlier publication, with further small joins and readings made possible by clearer photographs.[^duan2013]
+
+[^ye2010]: Ye, S. (2010). Buddhist Sanskrit fragments recently found in Xinjiang Province. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, *13*, 87–110. https://cir.nii.ac.jp/crid/1520853833754203392
+[^duan2013]: Duan, Q. (2013). 前言 [Preface]. In Q. Duan & Z. Zhang (Eds.), *中国国家图书馆藏西域文书：梵文、佉卢文卷* [Xinjiang manuscripts preserved in the National Library of China: Sanskrit fragments and Kharoṣṭhī documents] (pp. 1–5). Zhongxi Book Company. https://fanfoyan.com/publi/national-lib-skt.pdf
+[^iriab-record]: MEOBTIS. (n.d.). *Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)* [Digital transliteration]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/xinjiang-sanskrit-fragments-ye-xiii.md
 
 ## Fragment 1
 

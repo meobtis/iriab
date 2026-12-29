@@ -1,19 +1,65 @@
 ---
-title: "Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)"
-author: "Nāgārjuna"
-editor: "Ye Shaoyong"
+title: Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
+author: Nāgārjuna
+editor: Ye Shaoyong
 source_edition: "ARIRIAB X (2007), pp. 121–130 (in 'The Mūlamadhyamakakārikā and Buddhapālita's Commentary (1): Romanized Texts Based on the Newly Identified Sanskrit Manuscripts from Tibet', pp. 117–147)"
-manuscript: "Three surviving folios, palm-leaf, c. 7th century (editor's estimate), from the collection of Sanskrit manuscripts brought from Tibetan monasteries to Beijing in 1961; edition based on microfilm; verses IX.10–XII.7, XVII.29–XVIII.12, XIX.1–XXII.5 (de Jong numbering)"
-conventions: "restored akṣara(s) ( ); uncertain restoration or back-translation from Tibetan in italics; damaged akṣara(s) [ ]; omitted akṣara(s) ⟨ ⟩; insertion ⟨⟨ ⟩⟩; superfluous { }; deleted {{ }}; + one destroyed akṣara; . one illegible akṣara; .. illegible part of an akṣara; ...... indefinite number of lost akṣaras; * virāma; avagraha not used in the manuscript; ○ decorative circle / string hole; ‹·› and ‹||› gap for punctuation in the manuscript; · and || punctuation as in the manuscript. Verse numbers (e.g. IX.10) follow de Jong. Words transcribed as in the manuscript without correction."
+manuscript: Three surviving folios, palm-leaf, c. 7th century (editor's estimate), from the collection of Sanskrit manuscripts brought from Tibetan monasteries to Beijing in 1961; edition based on microfilm; verses IX.10–XII.7, XVII.29–XVIII.12, XIX.1–XXII.5 (de Jong numbering)
+conventions: restored akṣara(s) ( ); uncertain restoration or back-translation from Tibetan in italics; damaged akṣara(s) [ ]; omitted akṣara(s) ⟨ ⟩; insertion ⟨⟨ ⟩⟩; superfluous { }; deleted {{ }}; + one destroyed akṣara; . one illegible akṣara; .. illegible part of an akṣara; ...... indefinite number of lost akṣaras; * virāma; avagraha not used in the manuscript; ○ decorative circle / string hole; ‹·› and ‹||› gap for punctuation in the manuscript; · and || punctuation as in the manuscript. Verse numbers (e.g. IX.10) follow de Jong. Words transcribed as in the manuscript without correction.
 script: iast
 language: sa
 buddhist: true
-source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "third pass against page images, 2026-12-06"
+source_pdf: Vol. X (2007) [rev.7Oct2010].pdf
+omitted: Introduction, translation, notes and apparatus are not reproduced.
+proofread: third pass against page images, 2026-12-06
+summary_override: true
+summary: Three Sanskrit palm-leaf folios of Nāgārjuna’s Mūlamadhyamakakārikā from Tibet, preserving 107 verses across chapters 9–12 and 17–22.
+english_title: Root Verses on the Middle Way
+parallels:
+  - tradition: chinese
+    ref: T 1564
+    title: 中論
+    url: https://cbetaonline.dila.edu.tw/en/T1564_001
+  - tradition: chinese
+    ref: T 1566
+    title: 般若燈論釋
+    url: https://cbetaonline.dila.edu.tw/en/T1566_001
+  - tradition: chinese
+    ref: T 1567
+    title: 大乘中觀釋論
+    url: https://cbetaonline.dila.edu.tw/en/T1567_001
+intro_updated: 2026-12-30
 ---
 
 # Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
+
+## Introduction
+
+### Background
+
+The *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way"), also known in Tibetan translation as *Prajñānāma-mūlamadhyamakakārikā* ("Root Verses on the Middle Way Called Wisdom"), is a 27-chapter verse treatise of roughly 450 stanzas at the centre of the Madhyamaka ("Middle Way") tradition.[^westerhoff2026][^ye2011] Traditional biographies of its author, Nāgārjuna, are filled with legend, and Jan Westerhoff notes that while several later Indian writers bore the name Nāgārjuna, the attribution of this treatise to him is largely uncontested.[^westerhoff2026] On the whole, Westerhoff observes, modern scholars place Nāgārjuna roughly between 150 and 250 CE, most likely in southern India.[^westerhoff2026] Joseph Walser attempts to pin down that setting more tightly: setting late hagiographies aside, he draws on royal inscriptions, art history, and institutional evidence to place Nāgārjuna in a Mahāsāṃghika community in the Lower Krishna River Valley of Andhra—near centres such as Amarāvatī—under the late Sātavāhana ruler Gautamīputra Yajñaśrī Sātakarṇi, narrowing his active literary period to roughly 175–204 CE.[^walser2005]
+
+The treatise took shape at the meeting point of two major currents in early Indian Buddhism: the *Prajñāpāramitā* ("Perfection of Wisdom") literature on emptiness and the systematic categories of Abhidharma scholasticism.[^westerhoff2026][^siderits2013] In his philosophical study of Nāgārjuna's thought, Westerhoff argues against reading emptiness as either mystical ineffability or nihilism, interpreting the treatise instead as a sustained philosophical challenge to ontological foundationalism—the assumption that anything possesses an independent, intrinsic nature (*svabhāva*).[^westerhoff2009] Mark Siderits and Shōryū Katsura, who read the compressed stanzas through their surviving classical Indian commentaries, similarly show how Nāgārjuna engages directly with Abhidharma analysis while anchoring his middle way in early canonical scripture, pointing to the *Kātyāyanāvavāda* (corresponding to the Pāli *Kaccānagottasutta*, SN 12.15) to demonstrate that rejecting both absolute existence and non-existence stands in continuity with the Buddha's own teaching.[^siderits2013]
+
+Because the verses are terse and aphoristic, written to be memorised, they circulated alongside prose commentaries that unpacked each step of the argument.[^ye2011] Ye Shaoyong's comparative study of the Sanskrit, Tibetan, and Chinese transmissions traces how closely the earliest layers of commentary overlap—namely the *Akutobhayā* ("Fearless"), traditionally attributed to Nāgārjuna himself though generally treated by modern scholars as an anonymous early work, the commentary attributed to Qingmu (Piṅgala), and Buddhapālita's *Mūlamadhyamakavṛtti*.[^ye2011] Later Indian commentators split sharply over how Nāgārjuna's reasoning should be framed. Buddhapālita (c. 470–550 CE) drew out unwanted consequences (*prasaṅga*) from an opponent's own assumptions without offering independent proofs.[^ye2011][^siderits2013] Bhāviveka (also spelled Bhāvaviveka, c. 500–578 CE) criticised that method in his *Prajñāpradīpa* ("Lamp of Wisdom"), arguing that a Mādhyamika should formulate formal, independent syllogisms (*svatantra*).[^ye2011][^siderits2013] In the seventh century, Candrakīrti's *Prasannapadā* ("Clear Words")—the major Indian commentary to survive in Sanskrit—defended Buddhapālita against Bhāviveka, sharpening the methodological divide later classified in Tibet as Prāsaṅgika and Svātantrika Madhyamaka.[^ye2011][^siderits2013] The sixth-century Yogācāra scholar Sthiramati also composed a commentary on the root verses, bringing Yogācāra and Madhyamaka exegesis into direct dialogue.[^ye2011]
+
+Outside India, the verses travelled primarily within these commentarial lineages. In China, Kumārajīva translated the root verses together with Qingmu's commentary in 409 CE as the *Zhonglun* (*T 1564*), a work that shaped East Asian Madhyamaka.[^ye2011] Two later Chinese translations preserved the verses inside Bhāviveka's commentary—translated by Prabhākaramitra in the seventh century as the *Bore deng lun shi* (*T 1566*)—and inside Sthiramati's commentary, translated during the Song dynasty by Weijing and colleagues as the *Dasheng zhongguan shilun* (*T 1567*).[^ye2011] In Tibet, the root verses were translated into the Tengyur (*Toh 3824*, *Dbu ma rtsa ba'i tshig le'ur byas pa shes rab ces bya ba*) by the Indian scholar Jñānagarbha and the Tibetan translator Cog ro Klu'i rgyal mtshan, alongside Tibetan versions of the *Akutobhayā*, Buddhapālita, Bhāviveka, and Candrakīrti, and generated an extensive Tibetan commentarial literature including Tsongkhapa's exposition.[^ye2011][^westerhoff2026]
+
+### Summary
+
+This witness preserves 107 verses on three palm-leaf folios from Tibet (verses IX.10–XII.7, XVII.29–XVIII.12 and XIX.1–XXII.5 in de Jong’s numbering).
+
+### About this edition
+
+Ye Shaoyong's romanised transcription, made from microfilm, of three palm-leaf folios (verses IX.10–XII.7, XVII.29–XVIII.12 and XIX.1–XXII.5, in de Jong's numbering), published in the *Annual Report of the International Research Institute for Advanced Buddhology at Soka University*, volume 10 (2007), pp. 121–130; the introduction, translation, notes and apparatus are not reproduced.[^iriab-mmk]
+
+[^westerhoff2026]: Westerhoff, J. C. (2026). Nāgārjuna. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy* (Summer 2026 ed.). https://plato.stanford.edu/archives/sum2026/entries/nagarjuna/
+[^ye2011]: Ye, S. (2011). *Zhonglun song: Fan Zang Han hejiao, daodu, yizhu* [Mūlamadhyamakakārikā: New editions of the Sanskrit, Tibetan and Chinese versions, with introduction, translation and notes] (Sanskrit–Tibetan–Chinese Buddhist Texts Series, Vol. 1). Zhongxi Book Company.
+[^walser2005]: Walser, J. (2005). *Nāgārjuna in context: Mahāyāna Buddhism and early Indian culture*. Columbia University Press.
+[^siderits2013]: Siderits, M., & Katsura, S. (2013). *Nāgārjuna's Middle Way: Mūlamadhyamakakārikā*. Wisdom Publications.
+[^westerhoff2009]: Westerhoff, J. (2009). *Nāgārjuna's Madhyamaka: A philosophical introduction*. Oxford University Press.
+[^iriab-mmk]: MEOBTIS. (n.d.). *Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet* [Digital transliteration of leaves edited by Ye Shaoyong, ARIRIAB 10, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mulamadhyamakakarika-tibet-manuscripts-part-x.md
+
+## Text
 
 Around 4 folios from the beginning are lost.
 

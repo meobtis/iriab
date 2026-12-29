@@ -1,19 +1,52 @@
 ---
-title: "Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā (fragment)"
-author: "Haribhadra"
-editor: "Zhongxin Jiang"
-source_edition: "ARIRIAB III (2000), pp. 115–123 (romanized text on pp. 119–123)"
-manuscript: "Palm-leaf folio of Haribhadra's Ratnaguṇasaṃcayagāthāvyākhyā in the China Ethnic Library, Beijing; recto 11 lines, verso 10 lines"
-conventions: "( ) restored akṣara(s); [ ] damaged akṣara(s); { } akṣara(s) blacked out by the scribe or to be deleted; < > akṣara(s) written additionally under a line or in the lower margin; + lost akṣara; .. illegible akṣara; * virāma; ˪ external sandhi (first syllable of a word and last consonant of the preceding one form one akṣara); - parts of a compound; ○ punch hole; (') avagraha omitted in the manuscript (only two occurrences)"
+title: Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā (fragment)
+author: Haribhadra
+editor: Zhongxin Jiang
+source_edition: ARIRIAB III (2000), pp. 115–123 (romanized text on pp. 119–123)
+manuscript: Palm-leaf folio of Haribhadra's Ratnaguṇasaṃcayagāthāvyākhyā in the China Ethnic Library, Beijing; recto 11 lines, verso 10 lines
+conventions: ( ) restored akṣara(s); [ ] damaged akṣara(s); { } akṣara(s) blacked out by the scribe or to be deleted; < > akṣara(s) written additionally under a line or in the lower margin; + lost akṣara; .. illegible akṣara; * virāma; ˪ external sandhi (first syllable of a word and last consonant of the preceding one form one akṣara); - parts of a compound; ○ punch hole; (') avagraha omitted in the manuscript (only two occurrences)
 script: iast
 language: sa
 buddhist: true
-source_pdf: "Vol. 3 (2000) [rev.4Aug2010].pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced."
-proofread: "third pass against page images, 2026-12-06"
+source_pdf: Vol. 3 (2000) [rev.4Aug2010].pdf
+omitted: Introduction, translation, notes and apparatus are not reproduced.
+proofread: third pass against page images, 2026-12-06
+english_title: Commentary on the Verses that Summarise the Perfection of Wisdom
+summary: A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and meditative training.
+intro_updated: 2026-12-30
 ---
 
 # Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā (fragment)
+
+## Introduction
+
+### Background
+
+The *Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā* is a classical Sanskrit prose commentary on the *Ratnaguṇasaṃcayagāthā* ("Verses on the Collection of Precious Qualities"), the Buddhist Hybrid Sanskrit verse counterpart to the *Aṣṭasāhasrikā Prajñāpāramitā*.[^conze1978][^jiang2000] The surviving Sanskrit fragment closes with a colophon attributing the commentary to the teacher Haribhadra.[^jiang2000] Active in eastern India during the late eighth century CE under the Pāla king Dharmapāla, Haribhadra is known chiefly for harmonising the *Prajñāpāramitā* scriptures with the path-structure of Maitreya's *Abhisamayālaṃkāra*.[^conze1978][^sparham2006]
+
+Haribhadra's involvement with the *Ratnaguṇasaṃcayagāthā* extended beyond commentary to editorial arrangement. As Eugeniusz Obermiller and Edward Conze observed from the closing stanzas of the *Ratnaguṇasaṃcayagāthā* itself, Haribhadra rearranged the verse root text so that its chapters corresponded to those of the *Aṣṭasāhasrikā* and the topical scheme of the *Abhisamayālaṃkāra*.[^obermiller1937][^conze1978]
+
+In the Tibetan Tengyur, a commentary on the verses titled *Subodhinī* ("Easy to Comprehend", Toh 3792) is likewise transmitted under Haribhadra's name, alongside two other Tibetan commentaries that interpret the verses through the *Abhisamayālaṃkāra*.[^conze1978][^obermiller1937] Obermiller noted that Tibetan scholars long debated whether Haribhadra actually wrote the *Subodhinī*: the Indian master Sthirapāla and the translator Ngok Loden Sherab rejected Haribhadra's authorship, whereas Abhayākaragupta and later Tsongkhapa accepted it.[^obermiller1937] How the surviving Sanskrit fragment relates to that Tibetan *Subodhinī* has not been settled.[^jiang2000]
+
+### Summary
+
+Only the closing portion of the commentary survives in Sanskrit, commenting in prose on verses 8–18 of chapter 31 (*Dharmodgataparivarta*) and verses 1–6 of chapter 32 (*Parīndanāparivarta*), followed by closing stanzas, Haribhadra's colophon, and a scribal dedication. The commentary quotes the opening words (*pratīka*) of each verse of the *Ratnaguṇasaṃcayagāthā* and unpacks its doctrinal and meditative sense.
+
+- **Virtue, generosity, and dedication of merit (Chapter 31):** Explains that a bodhisattva grounded in virtue (*śīla*) who has no self-apperception (*ātmasaṃjñā*) or other-apperception (*parasattvasaṃjñā*)—and is therefore free from attraction, aversion, and seizing on signs—practises generosity without possessiveness, even giving away limbs or life. Because phenomena lack intrinsic nature (*svabhāva*), stinginess cannot take hold, whereas those clouded by apprehension (*upalambha*) withhold gifts and risk rebirth as pretas or in poverty. Giving with purity of the three spheres (*trimaṇḍalapariśuddhi*)—not apprehending gift, giver, or recipient—and dedicating the act to unsurpassed awakening without expecting karmic reward yields immeasurable fruit through skill in means. Rejoicing in the merit of all beings who make offerings to buddhas, arhats, and pratyekabuddhas and dedicating it to awakening surpasses all ordinary giving, just as a single *vaidūrya* gem outweighs heaps of glass; practising the remaining perfections without possessiveness, the bodhisattva grows in wholesome qualities like the waxing moon in a cloudless sky, concluding Dharmodgata's instruction as a spiritual friend (*kalyāṇamitra*).
+- **The bodhisattva grounds and their rewards (Chapter 32):** Maps the fruits of the six perfections onto the sequence of bodhisattva grounds (*bhūmi*) from the first (*Pramuditā*) to the tenth (*Dharmameghā*) and the eleventh buddha ground (*Samantaprabhā*). Generosity on *Pramuditā* ends stinginess, preta rebirth, and poverty; virtue on *Vimalā* avoids animal birth and the eight inopportune states; patience on *Prabhākarī* removes ill will and brings a golden, pleasing body; vigour on *Arciṣmatī* guards bright qualities and brings boundless knowledge; mental disposition (*dhyāna*) on *Sudurjayā* relinquishes sense pleasures and yields the five experiential understandings (*abhijñā*) and focuses (*samādhi*); wisdom on *Abhimukhī* breaks the bonds of distorted views; higher grounds up to *Dharmameghā* purify both the vessel and inhabitants of a buddha-field and uphold the lineages of Buddha, Dharma, and Saṅgha; and the eleventh ground removes all obstructions together with their habitual impressions (*vāsanā*).
+- **Title, meditative sequence, and closing verses (Chapter 32 & colophon):** Explains the title *Ratnaguṇasaṃcaya* as a verse collection of jewel-like qualities beginning from the awakening mind, entrusted to Ānanda and his companions so the teaching may endure. Sets out a step-by-step contemplation of the perfection of wisdom: visualising the Bhagavān on a lion throne in the *dharmacakramudrā* surrounded by buddhas and bodhisattvas, sitting upright in *vajraparyaṅka*, taking up the non-self of all phenomena, and examining it across the eight clear realisations (*abhisamaya*) through counting, weighing, investigating, and inspecting, while contemplating all phenomena as illusion-like, empty, signless, and wishless out of great compassion. Details how six faults of focus (*samādhi*)—laziness, forgetting the object, sinking, agitation, non-application, and over-application—are overcome by eight antidotes (confidence, aspiration, vigour, pliancy, awareness, clear comprehension, volition, and equanimity), before emerging in the form of Śrī Vajradhara to teach and dedicate merit. Closes with verses linking the commentary to the *Abhisamayālaṃkāra*, recording its length as over two thousand ślokas, and naming Haribhadra as its author.
+
+### About this edition
+
+Zhongxin Jiang's romanised text of the leaf in the China Ethnic Library, Beijing, published in *ARIRIAB* III (2000), pp. 119–123, and prepared from photographs given to him in the summer of 1986; Seishi Karashima translated the article from Jiang's Chinese.[^jiang2000] The digital text omits the article's introduction and apparatus; its record notes a second proofreading against page images on 15 November 2026.[^record]
+
+[^conze1978]: Conze, E. (1978). *The Prajñāpāramitā literature* (2nd ed., *Bibliographia Philologica Buddhica: Series Maior*, Vol. 1). The Reiyukai.
+[^jiang2000]: Jiang, Z. (2000). A Sanskrit fragment of the *Prajñā-pāramitā-ratna-guṇa-saṃcaya-gāthā-vyākhyā* of Haribhadra: A romanized text. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 3*, 115–123.
+[^sparham2006]: Sparham, G. (Trans.). (2006). *Abhisamayālaṃkāra with Vṛtti and Ālokā: Vol. 1. First Abhisamaya*. Jain Publishing.
+[^obermiller1937]: Obermiller, E. (Ed.). (1937). *Prajñā pāramitā-ratna-guṇa-saṃcaya-gāthā: Sanscrit and Tibetan text* (*Bibliotheca Buddhica*, Vol. 29). USSR Academy of Sciences.
+[^record]: MEOBTIS. (n.d.). *Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā (fragment)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ratnagunasamcayagathavyakhya-fragment.md
+
+## Text
 
 /// .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. + + + + .. .. .. .. ○ r˪ ity˪ āha / yasyo nêtyādi / yasya māyôpama-dharmatā-balān˪ nâsty˪ ātma-saṃjñā na ca para-satva-saṃjñā tasya sva-para-vibhāgâbhāvenânunaya-pratigha-virahān˪ nimittôdgrahaṇa-vaimukhye sati niṣiddha-vastv-ācaraṇâbhāvān˪ nâivâsamvaro 'sti evañ˪ ca yasya na samvare śīla-vrata-parāmarśa-doṣatvān˪ nâpy˪ asamvare 'kuśalôdayâvagraho 'sti / .. .. .. .. + + + + + + + + + + + + + + + + [nāya]k(e)na // ś[ī]lânv[i]tasyâivan˪ dāne pravṛttir˪ ity˪ āha // yo evêtyādi / ya evânantarôkta-śīlena samvṛtyā samanvāgataḥ paramârthena ca niṣprapa○ñco 'ta evâvagrahâbhāvāt˪ so 'napekṣako bhavati /
 

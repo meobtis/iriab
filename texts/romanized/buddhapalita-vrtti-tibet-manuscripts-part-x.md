@@ -1,19 +1,57 @@
 ---
-title: "Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)"
-author: "Buddhapālita"
-editor: "Ye Shaoyong"
+title: Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
+author: Buddhapālita
+editor: Ye Shaoyong
 source_edition: "ARIRIAB X (2007), pp. 131–147 (in 'The Mūlamadhyamakakārikā and Buddhapālita's Commentary (1): Romanized Texts Based on the Newly Identified Sanskrit Manuscripts from Tibet', pp. 117–147; to be continued)"
 manuscript: "Eleven surviving palm-leaf folios, c. 7th century (editor's estimate), same collection as the Mūlamadhyamakakārikā manuscript; edition based on microfilm; commentary on MMK II.5–16 and VII.1–2 (de Jong numbering). Bold: MMK verse words as printed; italics: uncertain restoration or back-translation from Tibetan"
-conventions: "restored akṣara(s) ( ); uncertain restoration or back-translation from Tibetan in italics; damaged akṣara(s) [ ]; omitted akṣara(s) ⟨ ⟩; insertion ⟨⟨ ⟩⟩; superfluous { }; deleted {{ }}; + one destroyed akṣara; . one illegible akṣara; .. illegible part of an akṣara; ...... indefinite number of lost akṣaras; * virāma; avagraha not used in the manuscript; ○ decorative circle / string hole; ‹·› and ‹||› gap for punctuation in the manuscript; · and || punctuation as in the manuscript. Verse numbers (e.g. IX.10) follow de Jong. Words transcribed as in the manuscript without correction."
+conventions: restored akṣara(s) ( ); uncertain restoration or back-translation from Tibetan in italics; damaged akṣara(s) [ ]; omitted akṣara(s) ⟨ ⟩; insertion ⟨⟨ ⟩⟩; superfluous { }; deleted {{ }}; + one destroyed akṣara; . one illegible akṣara; .. illegible part of an akṣara; ...... indefinite number of lost akṣaras; * virāma; avagraha not used in the manuscript; ○ decorative circle / string hole; ‹·› and ‹||› gap for punctuation in the manuscript; · and || punctuation as in the manuscript. Verse numbers (e.g. IX.10) follow de Jong. Words transcribed as in the manuscript without correction.
 script: iast
 language: sa
 buddhist: true
-source_pdf: "Vol. X (2007) [rev.7Oct2010].pdf"
-omitted: "Introduction, translation, notes and apparatus are not reproduced; the Tibetan parallel text printed beside the Sanskrit is omitted."
-proofread: "third pass against page images, 2026-12-06"
+source_pdf: Vol. X (2007) [rev.7Oct2010].pdf
+omitted: Introduction, translation, notes and apparatus are not reproduced; the Tibetan parallel text printed beside the Sanskrit is omitted.
+proofread: third pass against page images, 2026-12-06
+english_title: Buddhapālita's Commentary on Nāgārjuna's Middle Way
+summary: Buddhapālita's prose commentary on Nāgārjuna's Mūlamadhyamakakārikā using consequence arguments; the Sanskrit fragments on disk cover portions of chapters 2, 7–10, 13–14, and 20.
+intro_updated: 2026-12-30
 ---
 
 # Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)
+
+## Introduction
+
+### Background
+
+The *Buddhapālitamūlamadhyamakavṛtti* is a prose commentary on Nāgārjuna's *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way") composed by the Indian master Buddhapālita (c. 470–540 CE), the only work of his known to survive.[^ye2011] Rather than constructing independent logical proofs of his own, Buddhapālita unpacked Nāgārjuna's verses through consequence arguments (*prasaṅga*), showing how an opponent's own assumptions collapse into contradiction.[^ames1986][^ye2011] That method soon sparked a major Indian Madhyamaka debate: Bhāviveka (c. 500–578 CE) criticised Buddhapālita's procedure in his *Prajñāpradīpa* and called for autonomous syllogisms (*svatantra*), whereas in the seventh century Candrakīrti defended Buddhapālita in his *Prasannapadā*.[^ames1986][^ye2011] Tibetan doxographers later framed that divide as the distinction between Svātantrika and Prāsaṅgika Madhyamaka, treating Buddhapālita's commentary as the starting point of the Prāsaṅgika lineage.[^ames1986][^ye2011]
+
+Modern scholars examine both the commentary's argumentative style and its textual history. William L. Ames, analysing Buddhapālita's exposition of Madhyamaka dialectic, notes that he keeps closely to Nāgārjuna's verses in plain, direct prose and relies on drawing out absurd consequences rather than building elaborate epistemological machinery.[^ames1986] Akira Saito, who collated the Tibetan canonical witnesses and translated the work, traces Buddhapālita's *prasaṅga* patterns alongside the text's close overlap with the earlier *Akutobhayā* commentary, especially in chapters 23 to 27.[^saito1984] Ye Shaoyong similarly points out that Bhāviveka quotes Buddhapālita repeatedly up through chapter 22 yet never cites him from chapter 23 onwards—leaving open whether Buddhapālita left the closing chapters unannotated or whether his own final comments were lost and later filled from the *Akutobhayā*—and describes the work as a bridge between early Madhyamaka exegesis and the later classical school.[^ye2011]
+
+No Chinese translation of the commentary was ever made.[^ye2011] In the early ninth century, the Indian scholar Jñānagarbha and the Tibetan translator Cog ro Klu'i rgyal mtshan translated it into Tibetan, where it stands in the Tengyur (*Dbu ma rtsa ba'i 'grel pa buddha pā li ta*, Toh 3842) and became a standard reference in Tibetan monastic Madhyamaka study, as Ian James Coghlan highlights in his complete English translation.[^saito1984][^ye2011][^coghlan2021]
+
+### Summary
+
+The two fragmentary Sanskrit texts on disk preserve portions of Buddhapālita's running prose commentary across chapters 2, 7, 8, 9, 10, 13, 14, and 20 of Nāgārjuna's *Mūlamadhyamakakārikā*. Each root verse is introduced and analysed through exchanges between an unnamed objector (*āha*, *atrāha*) and the commentator (*ucyate*, *brūmaḥ*), exposing internal contradictions and infinite regresses (*anavasthā*) in the opponent's positions.
+
+- **Going and the goer (Chapter 2, vv. 5–16):** Examines the claim that what is currently being gone (*gamyamāna*) is gone, showing that it entails two goings and two goers. It then refutes the fallback claim that going resides in a goer—since a goer cannot be established apart from going, nor can going begin in what is gone, not yet gone, or being gone—and extends the same symmetry to standing still (*sthāna*), arguing that standing and going are mutually contradictory and cannot share one subject.
+- **Arising, enduring, and dissolution (Chapter 7, vv. 1–14, 17–22, 30–33):** Tests the three characteristics of constructed phenomena (*saṃskṛta*)—whether arising is itself constructed (producing an infinite regress, even under the scheme of a primary arising paired with a secondary arising and its fifteenfold retinue) or unconstructed (in which case it cannot mark the constructed). It rejects the lamp analogy—since darkness neither coexists with a lamp nor is reached by it—argues that neither an arisen, unarisen, nor arising existent can arise, endure, or cease, and concludes that without these three characteristics neither constructed nor unconstructed phenomena are established.
+- **Agent, action, and prior subject (Chapters 8–9, vv. 8.13, 9.1–3):** Closes the examination of agent and action (*kartṛkarmaparīkṣā*) by extending its mutual-dependence analysis to the taker of fuel (*upādātṛ*) and fuel (*upādāna*), cause and fruit, whole and parts, fire and firewood, quality and possessor, and mark and marked, showing that each is only a mutually dependent designation (*āpekṣikī prajñapti*). Chapter 9 opens with an opponent arguing that a subject must already exist prior to seeing, hearing, and feeling as their basis, and asks in reply how any such prior existent could be designated apart from those faculties.
+- **Fire and firewood (Chapter 10, vv. 2–8):** Argues that if fire existed apart from firewood, it would require no kindling, burn perpetually, and perform no burning, never making contact with the wood; appealing to "wood while being burnt" or mutual dependence fails because neither fire nor firewood can be established first for the other to depend upon.
+- **Emptiness and conjunction (Chapters 13–14, vv. 13.7–8, 14.1–2):** Closes the examination of emptiness (*śūnyatāparīkṣā*) by arguing that since nothing non-empty is found, emptiness cannot exist as a thing either; comparing the end of mistaken views to mistaking a mirage city (*gandharvanagara*) for a real city, it quotes the Buddhas' teaching that emptiness is the exit from all views while those who hold a view of emptiness itself are incurable. Chapter 14 opens by rejecting the appeal to the sensory meeting of object, faculty, and consciousness, arguing that seer, seeing, and seen—like passion, the impassioned, and its object—never conjoin in pairs or all three together.
+- **Primary cause and fruit (Chapter 20, vv. 11–18):** Examines whether a primary cause produces its fruit having seen it or without seeing it, and whether past, future, or present causes ever meet past, future, or present fruits. Because no meeting occurs—and because a cause either empty or non-empty of the fruit's intrinsic nature fails to produce it (just as butter comes from curd rather than water)—a fruit with intrinsic nature can neither arise nor cease, nor can one empty of intrinsic nature be shown to arise or cease on its own.
+
+### About this edition
+
+Ye Shaoyong's first instalment (ARIRIAB X, 2007, pp. 131–147, within an article that also edits three folios of the root verses) covers folios 9, 10 and 21, with verses 2.5–16 and 7.1–2; it is a tentative edition made from microfilm.[^ye2007] The digital text leaves out the introduction, notes, apparatus and parallel Tibetan; italics mark uncertain restorations or back-translations from Tibetan.[^record-x] A correction printed with the second instalment, *karkṛtvāt* to *kartṛtvāt*, is not applied in it.[^ye2008][^record-x]
+
+[^ye2011]: Ye, S. (2011). *Zhonglun song: Fan Zang Han hejiao, daodu, yizhu* [Mūlamadhyamakakārikā: New editions of the Sanskrit, Tibetan and Chinese versions, with introduction, translation and notes] (Sanskrit–Tibetan–Chinese Buddhist Texts Series, Vol. 1). Zhongxi Book Company.
+[^ames1986]: Ames, W. L. (1986). Buddhapālita's exposition of the Madhyamaka. *Journal of Indian Philosophy*, *14*(4), 313–348.
+[^saito1984]: Saito, A. (1984). *A study of the Buddhapālita-Mūlamadhyamaka-vṛtti* [Doctoral dissertation, Australian National University]. ANU Open Research.
+[^coghlan2021]: Buddhapālita. (2021). *Buddhapālita's commentary on Nāgārjuna's Middle Way: Buddhapālita-Mūlamadhyamaka-Vṛtti* (I. J. Coghlan, Trans.). Wisdom Publications.
+[^ye2007]: Ye, S. (2007). The *Mūlamadhyamakakārikā* and Buddhapālita's commentary (1): Romanized texts based on the newly identified Sanskrit manuscripts from Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 117–147. https://cir.nii.ac.jp/crid/1520853832932381312
+[^record-x]: MEOBTIS. (n.d.). *Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet* [Markdown edition record]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/buddhapalita-vrtti-tibet-manuscripts-part-x.md
+[^ye2008]: Ye, S. (2008). The *Mūlamadhyamakakārikā* and Buddhapālita's commentary (2): Romanized texts based on the newly identified Sanskrit manuscripts from Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 11*, 105–151. https://cir.nii.ac.jp/crid/1520009407433481088
+
+## Text
 
 Around 8 folios from the beginning are lost.
 
