@@ -59,7 +59,7 @@ nanu kathaṃ niḥsvabhāvo mārga ity āha
 
 **na ca nāma tvayā⊙kiñcid dṛṣṭaṃ bauddhena cakṣurṣā** (| 2ab) iti
 
-co yasmāt\* | abhisambodhikālena **nāma tva**¦**yā kiñcid** vastu svabhāvasiddhaṃ **dṛṣṭam** upalabdhaṃ bauddhena cakṣu¦⊙ṣeti | buddhatatvo buddhaḥ | yathā bhīmaseno bhīmaḥ | tasyedaṃ bauddhaṃ cakṣu<\<va>>s tena bhāvanāmayaprajñācakṣuśā |
+co yasmāt\* | abhisambodhikālena **nāma tva**¦**yā kiñcid** vastu svabhāvasiddhaṃ **dṛṣṭam** upalabdhaṃ bauddhena cakṣu¦⊙ṣeti | buddhatatvo buddhaḥ | yathā bhīmaseno bhīmaḥ | tasyedaṃ bauddhaṃ cakṣu⟨⟨va⟩⟩s tena bhāvanāmayaprajñācakṣuśā |
 
 **anuttarā ca te nātha dṛṣṭis tattvārthadarśinī** (|| 2cd) ti
 

@@ -187,12 +187,12 @@ tato *hiri* ca ś*ra*ddhāṃ ca bhūyo śikṣiya māma*k*a ǀǀ
 
 verse 21
 
-na pāraṃ dviguṇāyati nâpi câi*ka*guṇa<ṃ> yat*aṃ ǀ*  
+na pāraṃ dviguṇāyati nâpi câi*ka*guṇa⟨ṃ⟩ yat*aṃ ǀ*  
 uccāvacā pratipadā śrāmaṇyena prakāśitā ǀǀ
 
 verse 22
 
-taṃ nadīṣu vijānāti \<r>andheṣu pra*d*areṣu ca ǀ  
+taṃ nadīṣu vijānāti ⟨r⟩andheṣu pra*d*areṣu ca ǀ  
 sannādaya*ṃ*ti kunadyo ś*āṃ*ta-m-eva mahodadhi ǀǀ
 
 verse 23

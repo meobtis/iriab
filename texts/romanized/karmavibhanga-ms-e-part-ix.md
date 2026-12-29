@@ -93,9 +93,9 @@ evaṃ kukkurasūtra || ||
 
 .. namaḥ śṛī mahāboddhāya |
 
-evaṃ mayā śrutam ekasmiṃ samaye Bhagavāṃ Śrāvastyām viharati sma <|> Jetavane mahāvihāre 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārddhaṃ |
+evaṃ mayā śrutam ekasmiṃ samaye Bhagavāṃ Śrāvastyām viharati sma ⟨|⟩ Jetavane mahāvihāre 'nāthapiṇḍadasyārāme mahatā bhikṣusaṃghena sārddhaṃ |
 
-atha sa Bhagavān pūrvāhne nivāsya pā + + + [ram ā]dāya Śrāvastīm piṇḍāya prāvikṣat sāvadānaṃ Śrāvastīm piṇḍāya caran\* <|> yena ŚukamāṇavaTaudeyaputrasya niveśanaṃ tenopasaṃkrāṃtas <|>
+atha sa Bhagavān pūrvāhne nivāsya pā + + + [ram ā]dāya Śrāvastīm piṇḍāya prāvikṣat sāvadānaṃ Śrāvastīm piṇḍāya caran\* ⟨|⟩ yena ŚukamāṇavaTaudeyaputrasya niveśanaṃ tenopasaṃkrāṃtas ⟨|⟩
 
 tena khalu punaḥ samayena Śukasya mānavasya Taudeyaputrasya niveśane śa + + + ro goṇikāstṛte paryaṅkaṃ niṣaṇṇaḥ | asyāntaropadhyānāyāṃ kāṃsapātryā(ṃ) śālimāṃsodanaṃ paribhuṅkte | adrākṣīt\* śaṅkhakukuro Bhagavaṃtaṃ dvāramūle dṛṣṭvā ca punar bukkati |
 
@@ -105,15 +105,15 @@ atha Bhagavān\* śaṃkhaku .. tad avocat\* |
 
 evam ukte śaṅkhakukuro 'bhiṣiktaḥ kupitaś caṇḍībhūto 'nāttamanā goṇikāstṛtāt paryaṅkād avatīryādhastāt paryaṃkasya + + + ndanikāyāṃ niṣaṇṇaḥ |
 
-tena khalu punaḥ samayena Śuko mānavas Taudeyaputro bahirnirgato 'bhūt <|> kenacid eva karaṇīyena |
+tena khalu punaḥ samayena Śuko mānavas Taudeyaputro bahirnirgato 'bhūt ⟨|⟩ kenacid eva karaṇīyena |
 
-athāta āgataḥ Śuko māṇavas Taudeyaputraḥ <|> adrākṣīt\* Śuko māṇavas Taudeyapu .[r]. + ṅkhakukuram adhastāt paryaṃkastha dārusyandanikāyāṃ niṣaṇṇaṃ dṛṣṭvā ca punar antarjanam āmantrayate |
+athāta āgataḥ Śuko māṇavas Taudeyaputraḥ ⟨|⟩ adrākṣīt\* Śuko māṇavas Taudeyapu .[r]. + ṅkhakukuram adhastāt paryaṃkastha dārusyandanikāyāṃ niṣaṇṇaṃ dṛṣṭvā ca punar antarjanam āmantrayate |
 
 "kenaivāyaṃ śaṃkhakukuraḥ kiṃcid uktaḥ |"
 
 antarjana āha |
 
-"ko 'smākaṃ āryaputra śaṅkhakukuraṃ kiñcid vak[s]. + <|>
+"ko 'smākaṃ āryaputra śaṅkhakukuraṃ kiñcid vak[s]. + ⟨|⟩
 
 api tv āgato (')bhūc chramaṇo Gauttamaḥ | taṃ dvāramūle dṛṣṭvā cāyaṃ punar bukkati | tam enaṃ śramaṇo Gauttama evam āha |
 
@@ -121,7 +121,7 @@ api tv āgato (')bhūc chramaṇo Gauttamaḥ | taṃ dvāramūle dṛṣṭvā 
 
 evam ukte śaṅkhakuku .. (')bhiṣiktaḥ kupitaḥ caṇḍībhūto (')nāttamaṇā goṇikāstṛtāt paryaṅkād avatīryādhastāt paryaṅkastha dārusyandanikāyāṃ niṣaṇṇaḥ |"
 
-atha Śukamāṇavas Taudeyaputro 'bhiṣiktaḥ kupitaś caṇḍībhūto (')nāttamanā Śrāvastyāṃ niṣkramya yena Jetavanam Anāthapiṇḍadasyarāmaṃ tenopasaṃkrāntas <|>
+atha Śukamāṇavas Taudeyaputro 'bhiṣiktaḥ kupitaś caṇḍībhūto (')nāttamanā Śrāvastyāṃ niṣkramya yena Jetavanam Anāthapiṇḍadasyarāmaṃ tenopasaṃkrāntas ⟨|⟩
 
 tena khalu punaḥ samayena Bhagavān anekaśatāyāṃ bhikṣuparṣadi purastān niṣaṇṇo dharman deśayati | adrākṣīd Bhagavān\* Śukaṃ māṇavaṃ Taudeyaputraṃ dūrād evāgacchantaṃ dṛṣṭvā ca punar bhikṣūṇām āmantrayate sma |
 
@@ -140,7 +140,7 @@ idānīṃ bata doṣo (')yaṃ kālaṃ kurvīta māṇavaḥ |
 narakeṣūpapadyate cittaṃ hy etena dūṣitaṃ |
 
 yathā hy ucitaṃ nikṣiptaṃ evam eva tathāgate |  
-cittapradūṣaṇahetos sa\<tvā> gacchanti durgatiṃ ||
+cittapradūṣaṇahetos sa⟨tvā⟩ gacchanti durgatiṃ ||
 
 atha Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta upasaṃkramya Bhagavatā sārddhaṃ saṃmukhaṃ saṃmodanīṃ vividhāṃ kathāṃ vyatisāryaikānte niṣaṇṇaḥ | Śuko māṇavas Taudeyaputro Bhagavantam etad avocat\* |
 
@@ -150,7 +150,7 @@ atha Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta upasaṃ
 
 "mā bhavatā Gautameṇa{ṃ} śaṅkhakukkuraṃ kiṃcid uktaḥ |"
 
-"ihāhaṃ māṇava pūrvāhṇe nivāsya pātracīvaram ādāya Śrāvastīm piṇḍāya prāvikṣaṃ <|> sāvadānaṃ Śrāvastīm piṇḍāya caran yena tava niveśanaṃ tenopasaṃkrānta upasaṃkrāmya dvāramūle sthita āsaṃ | tadāsau māṇava te śaṅkhakukkuro goṇikāstṛte mañcake (')dhiruhe (')syāntaropadhānāyāṃ kāṃsapātryāṃ śālimā(ṃ)sodanaṃ paribhu(ṃ)kte | adrākṣīc chaṅkhakukkuro māṃ dvāramūle sthitaṃ dṛṣṭvā bukkarim akarot tadāham eva vadāmi |
+"ihāhaṃ māṇava pūrvāhṇe nivāsya pātracīvaram ādāya Śrāvastīm piṇḍāya prāvikṣaṃ ⟨|⟩ sāvadānaṃ Śrāvastīm piṇḍāya caran yena tava niveśanaṃ tenopasaṃkrānta upasaṃkrāmya dvāramūle sthita āsaṃ | tadāsau māṇava te śaṅkhakukkuro goṇikāstṛte mañcake (')dhiruhe (')syāntaropadhānāyāṃ kāṃsapātryāṃ śālimā(ṃ)sodanaṃ paribhu(ṃ)kte | adrākṣīc chaṅkhakukkuro māṃ dvāramūle sthitaṃ dṛṣṭvā bukkarim akarot tadāham eva vadāmi |
 
 'etad api śaṅkha na damayasi yad api bhokārād bukkāram āgataḥ |'
 
@@ -164,7 +164,7 @@ dvir api trir api Śuko māṇavas Taudeyaputro Bhagavantam etad avocat\* |
 
 "kiṃ punar bhavān\* Gauttamo 'smākaṃ śaṅkhakukkuraṃ pūrvikāyāṃ jātau saṃjānīte |"
 
-"alaṃ māṇava tiṣṭha mā me etam arthaṃ pariprākṣīr mā te bhaviṣyati āghātaś cākṣāntiś ca cetaso daurmanasyaṃ <|>"
+"alaṃ māṇava tiṣṭha mā me etam arthaṃ pariprākṣīr mā te bhaviṣyati āghātaś cākṣāntiś ca cetaso daurmanasyaṃ ⟨|⟩"
 
 a{r}ddhā va māṇava {|} yāvat trir apy etam arthenālabdhāḥ |
 
@@ -172,43 +172,43 @@ a{r}ddhā va māṇava {|} yāvat trir apy etam arthenālabdhāḥ |
 
 "kim etad bho Gautama evaṃ bhaviṣyati | asmākaṃ pitā Taudeya iṣṭayajña āhitāgnir ucchritayūpaḥ | sa niyataṃ kāyasya bhedāc chubhe brahmaloke upapanno bhaviṣyati ||"
 
-"anenaiva te māṇava mānābhimānena pitā Taudeyo hīnāyāṃ śvānayonāv upapanno 'pi tu māṇava yadi me bhāṣitaṃ na śraddadhāsi tena hi tvaṃ māṇava yena svakaṃ niveśanaṃ tenopasaṃkrāma upasaṃkramya śaṅkhaṃ kukkuram evaṃ vada <|>
+"anenaiva te māṇava mānābhimānena pitā Taudeyo hīnāyāṃ śvānayonāv upapanno 'pi tu māṇava yadi me bhāṣitaṃ na śraddadhāsi tena hi tvaṃ māṇava yena svakaṃ niveśanaṃ tenopasaṃkrāma upasaṃkramya śaṅkhaṃ kukkuram evaṃ vada ⟨|⟩
 
-'saced bhavāṃc chaṅkhakukkuro 'smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇi\<kā>stṛtaṃ paryaṅkam' adhirokṣati | adhiruha«ntaṃ» cainam evam vada <|>
+'saced bhavāṃc chaṅkhakukkuro 'smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇi⟨kā⟩stṛtaṃ paryaṅkam' adhirokṣati | adhiruha«ntaṃ» cainam evam vada ⟨|⟩
 
 'saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyaḥ paribhuṃjīta bhavān asyāntaropadhānāyāṃ kāṃsapātryāṃ śālimāṃsodanaṃ' paribhokṣate |
 
-bhuktavantaṃ cenam evaṃ vada <|>
+bhuktavantaṃ cenam evaṃ vada ⟨|⟩
 
-'saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo yat te 'smākaṃ maraṇasamaye satta svāpateyaṃ nopadarśitaṃ tad upadarśaya <|>'
+'saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo yat te 'smākaṃ maraṇasamaye satta svāpateyaṃ nopadarśitaṃ tad upadarśaya ⟨|⟩'
 
 upadarśayiṣyati |"
 
 atha Śuko māṇavas Taudeyaputro Bhagavato bhāṣita{{ṃ}}m udgṛhya paryavāpya yena svakaṃ niveśanaṃ tenopasaṃkrānta upasaṃkramya śaṅkhakukkuram idam avocat\* |
 
-"saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇikāstṛtaṃ paryaṅkam <|>"
+"saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo 'dhirohatu goṇikāstṛtaṃ paryaṅkam ⟨|⟩"
 
 adhirūḍho 'dhiruhaṃ cainam evam āha |
 
-"saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyaḥ paribhuñjatu bhavān asyātaropadhānāyāṃ kāṃsapātryāṃ śālimāṃsodanaṃ <|>"
+"saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyaḥ paribhuñjatu bhavān asyātaropadhānāyāṃ kāṃsapātryāṃ śālimāṃsodanaṃ ⟨|⟩"
 
 paribhuktavān\* | bhuktavantaṃ cainam evam āha |
 
 "saced bhavāṃc chaṅkhakukkuro (')smākaṃ pūrvikāyāṃ jātau pitābhūt Taudeyo yat te 'smākaṃ maraṇasamaye satta svāpateyaṃ nopadarśitaṃ tad upadarśaya |"
 
-atha śaṅkhakukkuro goṇikāstṛtāt paryaṅkād avatīrya yenānyattamapurāṇavāsagṛhaṃ tenopasaṃkrānta upasaṃkramya catura paryaṅkapādakān pādena pari«taḥ samullikhati» {{karṣayati}} madhyaṃ ca mukhatuṇḍakenopajighrati <|> {yataḥ}
+atha śaṅkhakukkuro goṇikāstṛtāt paryaṅkād avatīrya yenānyattamapurāṇavāsagṛhaṃ tenopasaṃkrānta upasaṃkramya catura paryaṅkapādakān pādena pari«taḥ samullikhati» {{karṣayati}} madhyaṃ ca mukhatuṇḍakenopajighrati ⟨|⟩ {yataḥ}
 
 yataḥ Śuko māṇavas Taudeyaputro kṛtākṛtasya hiraṇyasuvarṇṇasya caturo lohīsaṃghāṭān adhigatavān madhyāc ca sauvarṇakamaṇḍaluṃ |
 
-atha Śuko māṇavas Taudeyaputras tatsuvarṇaṃ gopayitvā hṛṣṭatuṣṭodagraprītisaumanasyajātaḥ <|> Śrāvastyā niṣkramya yena Bhagavāṃs tenopasaṃkrāntas <|>
+atha Śuko māṇavas Taudeyaputras tatsuvarṇaṃ gopayitvā hṛṣṭatuṣṭodagraprītisaumanasyajātaḥ ⟨|⟩ Śrāvastyā niṣkramya yena Bhagavāṃs tenopasaṃkrāntas ⟨|⟩
 
-tena khalu samayena Bhagavān anekaśatāyāṃ bhikṣuparṣadi purastān niṣaṇṇo dharmaṃ deśayati | adrākṣīc Chukaṃ māṇavaṃ Taudeyaputraṃ dūrād evāgacchantaṃ <|> dṛṣṭvā ca punar bhikṣūn āmantrayati sma |
+tena khalu samayena Bhagavān anekaśatāyāṃ bhikṣuparṣadi purastān niṣaṇṇo dharmaṃ deśayati | adrākṣīc Chukaṃ māṇavaṃ Taudeyaputraṃ dūrād evāgacchantaṃ ⟨|⟩ dṛṣṭvā ca punar bhikṣūn āmantrayati sma |
 
 "paśyatha yūyaṃ bhikṣavaḥ Śukaṃ māṇavaṃ Taudeyaputraṃ dūrata evāgacchantaṃ |"
 
 "evaṃ Bhagavan\* |"
 
-"sacec Chuko māṇavas Taudeyaputro 'smin samaye kālaṃ kuryād yathā bhallo nikṣipta <|> evaṃ kāyasya bhedāt\* sugatau svargalokadeveṣūpapadyate | tathā hy anena mamāntike cittaṃ prasāditaṃ cittaprasādanā hetor bhikṣava evam ihaike satvāḥ kāyasya bhedāt sugatau svargalokadeveṣūpapadyante |"
+"sacec Chuko māṇavas Taudeyaputro 'smin samaye kālaṃ kuryād yathā bhallo nikṣipta ⟨|⟩ evaṃ kāyasya bhedāt\* sugatau svargalokadeveṣūpapadyate | tathā hy anena mamāntike cittaṃ prasāditaṃ cittaprasādanā hetor bhikṣava evam ihaike satvāḥ kāyasya bhedāt sugatau svargalokadeveṣūpapadyante |"
 
 athānyatamo bhikṣus tasyāṃ velāyāṃ gāthāṃ bhāṣate |
 
@@ -221,25 +221,25 @@ upapadyeta deveṣu cittaṃ hy etena prasāditaṃ ||
 yathā dūritaṃ nikṣiptaṃ evam eva tathāgate |  
 cittaprasādanā hetoḥ satvā gacchanti sadgatiṃ ||
 
-atha Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta <|> upasaṃkramya Bhagavatā sārddhaṃ saṃmukhaṃ saṃmodanīṃ saṃrañjanīṃ vividhāṃ kathāṃ vyatisāyaikānte niṣaṇṇaḥ | ekānta{ṃ}niṣaṇṇaṃ Śukaṃ māṇavaṃ Taudeyaputraṃ Bhagavānn idam avocat\* |
+atha Śuko māṇavas Taudeyaputro yena Bhagavāṃs tenopasaṃkrānta ⟨|⟩ upasaṃkramya Bhagavatā sārddhaṃ saṃmukhaṃ saṃmodanīṃ saṃrañjanīṃ vividhāṃ kathāṃ vyatisāyaikānte niṣaṇṇaḥ | ekānta{ṃ}niṣaṇṇaṃ Śukaṃ māṇavaṃ Taudeyaputraṃ Bhagavānn idam avocat\* |
 
 "kaccin māṇava tat tathaivaṃ yathā mayā śaṅkhakukkuro vyākṛtaḥ |"
 
-"tathā bho Gautama tat tathaiva yathā Bha\<ga>vatā Gautamena śaṅkhakukkuro vyākṛtaḥ | anyad api tāvad vayaṃ Bhagavantaṃ Gautamaṃ pṛcchema kaṃcid eva pradeśaṃ saced avakāśaṃ kuryāt\* praśnasya vyākaraṇāya Bhagavān\* |"
+"tathā bho Gautama tat tathaiva yathā Bha⟨ga⟩vatā Gautamena śaṅkhakukkuro vyākṛtaḥ | anyad api tāvad vayaṃ Bhagavantaṃ Gautamaṃ pṛcchema kaṃcid eva pradeśaṃ saced avakāśaṃ kuryāt\* praśnasya vyākaraṇāya Bhagavān\* |"
 
 "śṛṇu .. māṇava yadyad eva kāṃkṣasi |"
 
-"ko bho Gautama ko hetuḥ <|> kaḥ pratyayo yenehaike satvā alpāyuṣo (')pi dīrghāyuṣo (')pi bahvābādhā api alpābādhā api durvarṇṇā api suvarṇṇā api alpeśākhyā api maheśākhyā api nīcakulīnā api uccakulīnā api anādeyavākyā api | ādeyavākyā api | alpabhogā api mahābhogā api duṣprajñā api mahāprajñā api | kasya nu bho karmaṇo vipākenedaṃ satvānāṃ nānātvaṃ prajñāyate ||"
+"ko bho Gautama ko hetuḥ ⟨|⟩ kaḥ pratyayo yenehaike satvā alpāyuṣo (')pi dīrghāyuṣo (')pi bahvābādhā api alpābādhā api durvarṇṇā api suvarṇṇā api alpeśākhyā api maheśākhyā api nīcakulīnā api uccakulīnā api anādeyavākyā api | ādeyavākyā api | alpabhogā api mahābhogā api duṣprajñā api mahāprajñā api | kasya nu bho karmaṇo vipākenedaṃ satvānāṃ nānātvaṃ prajñāyate ||"
 
 tatra Bhagavāṃ Śukaṃ māṇavaṃ Taudeyaputram idam avocat\* |
 
-"karmavibhaṅgan te māṇava dharmaparyāyaṃ deśayiṣyāmi | tac chṛṇu sādhu ca suṣṭhu ca manasi\<kuru> bhāṣiṣye 'haṃ te |"
+"karmavibhaṅgan te māṇava dharmaparyāyaṃ deśayiṣyāmi | tac chṛṇu sādhu ca suṣṭhu ca manasi⟨kuru⟩ bhāṣiṣye 'haṃ te |"
 
 "evaṃ Bhagavann" iti Śuko māṇavas Taudeyaputro Bhagavataḥ pratyaśrauṣīt\* |
 
 Bhagavān idam avocat\* |
 
-"karmasvakān ahaṃ māṇava satvān vadāmi | karmadāyādā karmayonayaḥ karmapratiśaraṇāḥ | karma māṇava satvān vibhajati <|> yad idaṃ hīnotkṛṣṭamadhyamatāyāṃ |"
+"karmasvakān ahaṃ māṇava satvān vadāmi | karmadāyādā karmayonayaḥ karmapratiśaraṇāḥ | karma māṇava satvān vibhajati ⟨|⟩ yad idaṃ hīnotkṛṣṭamadhyamatāyāṃ |"
 
 tadyathā |
 

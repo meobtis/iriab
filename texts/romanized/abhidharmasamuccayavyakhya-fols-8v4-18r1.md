@@ -63,7 +63,7 @@ avyavahārakuśalasyāśikṣitabhāṣatayā rūpe saṃjñā bhavati na tu rū
 
 **saṃskāraskandhavyavasthānaṃ katamat\*| ṣaṭ cetanā kāyāḥ | cakṣuḥsaṃsparśajā cetanā śrotraghrāṇajihvākāyamanaḥsaṃsparśajā cetanā | yayā kuśalatvāya cetayate {|} saṃkleśāya cetayate {|} avasthābhedāya cetayate | itīya(ṃ) cetanā**
 
-**\<vedanāṃ> saṃjñāñ ca sthāpayitvā tad anye caitasikā dharmmāś cittaviprayuktāś ca saṃskārās [sa]ṃskāraskandha ity ucyate || ||**
+**⟨vedanāṃ⟩ saṃjñāñ ca sthāpayitvā tad anye caitasikā dharmmāś cittaviprayuktāś ca saṃskārās [sa]ṃskāraskandha ity ucyate || ||**
 
 vedanāsaṃjñāvarjyānāṃ sarvveṣāṃ caitasikānāñ cittaviprayuktānāñ ca saṃskāraskandha-lakṣaṇatvāt\* | cetanāmātrasyaiva tannirdeśe grahaṇaṃ tatpūrvakatvād itareṣām iti kāraṇajñāpanārtham āha | yayā kuśalatvāya cetayata i◯ty evamādi || ||
 

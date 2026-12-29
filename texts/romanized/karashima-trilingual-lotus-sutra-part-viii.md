@@ -77,7 +77,7 @@ punar aparaṃ Maṃjuśrīr yo bodhisatvo mahāsatvaḥ tathāgatasya parinirv�
 
 ### O (Khādaliq MS. = "Kashgar" MS.)
 
-punar aparaṃ maṃjuśrīr bodhisatvo mahāsatvas tathāgatasya parinirvṛtasya *paścime kāle paścime samaye* saddharmapratikṣepakāle vartamāne ya imaṃ dharmaparyāyaṃ dhārayati • *maitrāvihāra<ṃ> vihāriṇā []* bhikṣūṇā *vihartavyaṃ* gṛhasthānāṃ ca pravṛttatānāṃ ca *satvānāṃm* antike *bodhisatvānāṃ vā abodhisatvānāṃ* vā sarveṣāṃ sāntike [] maitrī bhāvayi{t}tavyā ye ca satvā bodhāya asaṃprasthitā bhavaṃnti teṣāṃ sarveṣā<ṃ> sānti○ke kṛpôtpādayitavyā evaṃ ca [] cintayitavyaṃ • mohajīrṇībhūtā batême satvā ye *imaṃ* tathāgatasyôpāyakauśalyaṃ sandhābhāṣitaṃ na śṛṇvaṃti na jānanti na buddhyaṃti na pṛcchaṃnti na śrandadhaṃti • tâdhimucyanti • kiṃ câpi ete satvā ime dharmaparyāyaṃ nâva{t}taraṃti *{n}na śrandadhanti* nâdhimucyanti • api tu khalv imām eva-m-anuttarāṃ samyaksaṃbodhim abhisaṃbuddhvā *ete satvā* yo *yaḥ satvo* yatra *yatra* sthito bhaviṣyati • taṃ tatra *tatra sthitaś c*âiva r\<d>dhibalena *tam iha dharmaparyāye hy []* avatārayiṣyāmi • pattīyāpayi<ṣyā>mi paripācayiṣyāmi
+punar aparaṃ maṃjuśrīr bodhisatvo mahāsatvas tathāgatasya parinirvṛtasya *paścime kāle paścime samaye* saddharmapratikṣepakāle vartamāne ya imaṃ dharmaparyāyaṃ dhārayati • *maitrāvihāra⟨ṃ⟩ vihāriṇā []* bhikṣūṇā *vihartavyaṃ* gṛhasthānāṃ ca pravṛttatānāṃ ca *satvānāṃm* antike *bodhisatvānāṃ vā abodhisatvānāṃ* vā sarveṣāṃ sāntike [] maitrī bhāvayi{t}tavyā ye ca satvā bodhāya asaṃprasthitā bhavaṃnti teṣāṃ sarveṣā⟨ṃ⟩ sānti○ke kṛpôtpādayitavyā evaṃ ca [] cintayitavyaṃ • mohajīrṇībhūtā batême satvā ye *imaṃ* tathāgatasyôpāyakauśalyaṃ sandhābhāṣitaṃ na śṛṇvaṃti na jānanti na buddhyaṃti na pṛcchaṃnti na śrandadhaṃti • tâdhimucyanti • kiṃ câpi ete satvā ime dharmaparyāyaṃ nâva{t}taraṃti *{n}na śrandadhanti* nâdhimucyanti • api tu khalv imām eva-m-anuttarāṃ samyaksaṃbodhim abhisaṃbuddhvā *ete satvā* yo *yaḥ satvo* yatra *yatra* sthito bhaviṣyati • taṃ tatra *tatra sthitaś c*âiva r⟨d⟩dhibalena *tam iha dharmaparyāye hy []* avatārayiṣyāmi • pattīyāpayi⟨ṣyā⟩mi paripācayiṣyāmi
 
 ### Khā (frag. from Khādaliq) (cf. Wille 2000: 87\~88)
 
@@ -85,7 +85,7 @@ punar aparaṃ maṃjuśrīr bodhisatvo mahāsatvas tathāgatasya parinirvṛtas
 
 ### F (Farhād-Bēg)
 
-punar aparaṃ manyuśrīḥ *paścime kāles* tathāgatasya parinirvṛtasya bodhisatvo mahāsatvaḥ saddharmapratikṣepakāle varttamāne ya imaṃ dharmaparyāyaṃ dhārayete *maitrāvihāra<ṃ> vihāriṇā* [] bhi(k)[ṣ]uṇā *viharttavyaṃ* gṛha[ṃ]sthā(nāṃ ca pra)[vrā]jitānā ca *satvānānām* antike { : } *bodhisatvānāṃ vā • abodhisatvānā vā{ṃ}* sarvveṣāṃ sāntike [m]ai[tr]ī [bhāva]yitavy(ā) (ye)ca (sat)[v]ā bodhāya asaṃprāsthitā bhavanti teṣā sarve[ṣ]āṃ [s]ā[n]tike kṛ[p]\(ô)tpādayitavyā[ṃ] • evaṃ ca [] cint[a]yitavyaṃ mo(ha)○jīrṇṇobhūtā batême satvā ye *imaṃ* tathāgatasyôpāyakośalyaṃ sandhābh(ā)ṣitaṃ na śṛṇvanti na jāna(nt)i na bu○ddhyanti [na] pṛcchanti • na śraddhadhanti nâdhimucyanti • ki<ṃ> câpi ete satvā imaṃ dharmaparyāyaṃ nâvataranti • na śraddhadhanti [n]â(dh)i[mu]cya[nti] api tu khalv imām eva-m-anuttarā samyaksaṃbodhim abhisa<ṃ>buddhvā {ete satvā yā}yo *satvo* yattra *yattra* sthitto bhaviṣyati • ta{ṃ tt}attra *[ta]ttra* sthitto câiva{i} r\<d>dhi[bal]e(na) *i(ha ta)[n dha]rmaparyāye-m-ava[tā*]rayiṣyāmi pattiyāpayiṣyāmi paripācayiṣyāmi
+punar aparaṃ manyuśrīḥ *paścime kāles* tathāgatasya parinirvṛtasya bodhisatvo mahāsatvaḥ saddharmapratikṣepakāle varttamāne ya imaṃ dharmaparyāyaṃ dhārayete *maitrāvihāra⟨ṃ⟩ vihāriṇā* [] bhi(k)[ṣ]uṇā *viharttavyaṃ* gṛha[ṃ]sthā(nāṃ ca pra)[vrā]jitānā ca *satvānānām* antike { : } *bodhisatvānāṃ vā • abodhisatvānā vā{ṃ}* sarvveṣāṃ sāntike [m]ai[tr]ī [bhāva]yitavy(ā) (ye)ca (sat)[v]ā bodhāya asaṃprāsthitā bhavanti teṣā sarve[ṣ]āṃ [s]ā[n]tike kṛ[p]\(ô)tpādayitavyā[ṃ] • evaṃ ca [] cint[a]yitavyaṃ mo(ha)○jīrṇṇobhūtā batême satvā ye *imaṃ* tathāgatasyôpāyakośalyaṃ sandhābh(ā)ṣitaṃ na śṛṇvanti na jāna(nt)i na bu○ddhyanti [na] pṛcchanti • na śraddhadhanti nâdhimucyanti • ki⟨ṃ⟩ câpi ete satvā imaṃ dharmaparyāyaṃ nâvataranti • na śraddhadhanti [n]â(dh)i[mu]cya[nti] api tu khalv imām eva-m-anuttarā samyaksaṃbodhim abhisa⟨ṃ⟩buddhvā {ete satvā yā}yo *satvo* yattra *yattra* sthitto bhaviṣyati • ta{ṃ tt}attra *[ta]ttra* sthitto câiva{i} r⟨d⟩dhi[bal]e(na) *i(ha ta)[n dha]rmaparyāye-m-ava[tā*]rayiṣyāmi pattiyāpayiṣyāmi paripācayiṣyāmi
 
 ## XIII § 20
 
@@ -95,11 +95,11 @@ anena Maṃjuśrīś caturthena dharmeṇa samanvāgato bodhisatvo mahāsatvas t
 
 ### O (Khādaliq MS. = "Kashgar" MS.)
 
-anena Maṃjuśrīḥ caturthena dharmena ○ samanvāgato bodhisatvo mahāsatvas tathāgatasya parinirvṛtasyêmaṃ dharmaparyāyaṃ saṃprakāśa\<ya>māna avyāvadyo bhavati • satkṛtaś *ca bhavati* • gurukṛtaś *ca bhavati* • mānitaś *ca bhavati* • pūjitaś *ca bhavati* bhikṣubhikṣuṇyupāsakôpāsikānāṃ rājñāṃ rājaputrāṇāṃ rājāmātyānāṃ rājamahāmātrāṇāṃ naigamajānapadānāṃ brāhmaṇagṛhapatīnāṃ antarīkṣâvacārā câsya devatā • śraddhā *abhiprasannā* pṛṣṭataḥ *pṛṣṭata* {•} *sadā sam*anubaddhā bhaviṣya<ṃ>ti dharmaśravaṇāya devaputrā (')sya sa{n}dā samanubaddhā bhaviṣyanti {dharmaśravaṇāya devaputtrā sya sadā samanubandhā bhaviṣyanti} • cakṣânuguptyā grāmagata○sya vā vihāragatasya vā upasaṃkrramiṣya<ṃ>ti rātri<ṃ>divaṃ *ca* dharmaparipṛcchanāya *paripraśnanāya* • tasya ca *praśna*vyākaraṇena *te* devaputrās tuṣṭā *hy* udagrā *hy* āptamanasau bhaviṣyanti • tat kasya hetauḥ sarvabuddhâdhiṣṭhitau {hi Maṃjuśrīḥ ayaṃ dharmaparyāya • atītânāgatapratyutpanair Maṃjuśrīs tathāgatai[ḥ] ra dharmaparyāyo nityâdhiṣṭhito} *hi* Maṃjuśrī • ayaṃ dharmaparyāyaḥ atītânāgatapratyutpannair Maṃjuśrīs tathāgatair [] ayaṃ dharmaparyāyo nityâdhiṣṭhito *hi* durrlabho *hi* Maṃjuśrī asya dharmaparyāyasya *śravaḥ* bahuṣu lokadhātuṣu • *kadācit kathaṃcid asya dharmaparyāyasya* śabdo vā ghoṣo ○ vā *gautrau vā* nāmaśravo vā *śrūyate* •
+anena Maṃjuśrīḥ caturthena dharmena ○ samanvāgato bodhisatvo mahāsatvas tathāgatasya parinirvṛtasyêmaṃ dharmaparyāyaṃ saṃprakāśa⟨ya⟩māna avyāvadyo bhavati • satkṛtaś *ca bhavati* • gurukṛtaś *ca bhavati* • mānitaś *ca bhavati* • pūjitaś *ca bhavati* bhikṣubhikṣuṇyupāsakôpāsikānāṃ rājñāṃ rājaputrāṇāṃ rājāmātyānāṃ rājamahāmātrāṇāṃ naigamajānapadānāṃ brāhmaṇagṛhapatīnāṃ antarīkṣâvacārā câsya devatā • śraddhā *abhiprasannā* pṛṣṭataḥ *pṛṣṭata* {•} *sadā sam*anubaddhā bhaviṣya⟨ṃ⟩ti dharmaśravaṇāya devaputrā (')sya sa{n}dā samanubaddhā bhaviṣyanti {dharmaśravaṇāya devaputtrā sya sadā samanubandhā bhaviṣyanti} • cakṣânuguptyā grāmagata○sya vā vihāragatasya vā upasaṃkrramiṣya⟨ṃ⟩ti rātri⟨ṃ⟩divaṃ *ca* dharmaparipṛcchanāya *paripraśnanāya* • tasya ca *praśna*vyākaraṇena *te* devaputrās tuṣṭā *hy* udagrā *hy* āptamanasau bhaviṣyanti • tat kasya hetauḥ sarvabuddhâdhiṣṭhitau {hi Maṃjuśrīḥ ayaṃ dharmaparyāya • atītânāgatapratyutpanair Maṃjuśrīs tathāgatai[ḥ] ra dharmaparyāyo nityâdhiṣṭhito} *hi* Maṃjuśrī • ayaṃ dharmaparyāyaḥ atītânāgatapratyutpannair Maṃjuśrīs tathāgatair [] ayaṃ dharmaparyāyo nityâdhiṣṭhito *hi* durrlabho *hi* Maṃjuśrī asya dharmaparyāyasya *śravaḥ* bahuṣu lokadhātuṣu • *kadācit kathaṃcid asya dharmaparyāyasya* śabdo vā ghoṣo ○ vā *gautrau vā* nāmaśravo vā *śrūyate* •
 
 ### F (Farhād-Bēg)
 
-anena many[u]śrīś caturthena dharmeṇa samanvāgato bodhisatva tathāgatasya parinirvṛtasyâimaṃ dharmaparyāyaṃ mahāsatvas saṃprakāśayamāno avyāvaddhyo bhavati satkṛtaś *(ca) bhavati* gurukṛtaś *ca [bha]vati* mānitaś *ca bhavati* pūjitaś *ca [bha]vati* bhikṣubhikṣuṇī(u)pāsakô{u}pāsikānāṃ rājñāṃ rājaputrāṇāṃ (r)[ā]ja(mā)[ty]ānā (rā)ja[mah]āmātrāṇāṃ naigamajānapadānā : brāhmaṇagṛhapat[ī]nā[ṃ] • a(nta)rīkṣāvacarā câsya de[vatā]{ṃ}ḥ śraddhā ○ *[a]bhi(pra)sa\<n>nāṃ* pṛṣṭataḥ *pṛṣṭata* sadā *sam*anubaddhā bhaviṣyaṃnti dharmaśravaṇāya : devaputrā[ś c]âsya [sa]dā (*sam*a)○(nu)baddh(ā) bhaviṣyantu rakṣânuguptyā • grāmagatasya vā : vihāragatasya vā [ū]pasaṃkkrami[ṣya]\(nt)i • rā(tr)i(ṃ)divaṃ [dharma]paripṛcchanāya • *paripraśnanāya* : tasya ca *praśna*vyākaraṇena devaputrā tuṣṭā udāgrā āttamanasau bhaviṣyanti tat kasya hetoḥ sarvvabuddhâdhiṣṭhito *hi* manyuśrīr ayaṃ dharmaparyāyo atī[tâ]nāgatapratyutpannaiḥ manyuśrīs tathāgatair [] ayaṃ dharmaparyāyaḥ nityâdhiṣ(ṭh)ito .. durrlabho *hi* manyuśrīḥ asya dharmaparyāyasya *śravaṇa* bahuṣu lokadhātuṣu *kadāci[t] kathaṃcid asya dharmaparyāyasya* śabdo vā[ṃ] ghoṣo vā • *gotro vā* : nāmaśravo vā *śrūyate* •
+anena many[u]śrīś caturthena dharmeṇa samanvāgato bodhisatva tathāgatasya parinirvṛtasyâimaṃ dharmaparyāyaṃ mahāsatvas saṃprakāśayamāno avyāvaddhyo bhavati satkṛtaś *(ca) bhavati* gurukṛtaś *ca [bha]vati* mānitaś *ca bhavati* pūjitaś *ca [bha]vati* bhikṣubhikṣuṇī(u)pāsakô{u}pāsikānāṃ rājñāṃ rājaputrāṇāṃ (r)[ā]ja(mā)[ty]ānā (rā)ja[mah]āmātrāṇāṃ naigamajānapadānā : brāhmaṇagṛhapat[ī]nā[ṃ] • a(nta)rīkṣāvacarā câsya de[vatā]{ṃ}ḥ śraddhā ○ *[a]bhi(pra)sa⟨n⟩nāṃ* pṛṣṭataḥ *pṛṣṭata* sadā *sam*anubaddhā bhaviṣyaṃnti dharmaśravaṇāya : devaputrā[ś c]âsya [sa]dā (*sam*a)○(nu)baddh(ā) bhaviṣyantu rakṣânuguptyā • grāmagatasya vā : vihāragatasya vā [ū]pasaṃkkrami[ṣya]\(nt)i • rā(tr)i(ṃ)divaṃ [dharma]paripṛcchanāya • *paripraśnanāya* : tasya ca *praśna*vyākaraṇena devaputrā tuṣṭā udāgrā āttamanasau bhaviṣyanti tat kasya hetoḥ sarvvabuddhâdhiṣṭhito *hi* manyuśrīr ayaṃ dharmaparyāyo atī[tâ]nāgatapratyutpannaiḥ manyuśrīs tathāgatair [] ayaṃ dharmaparyāyaḥ nityâdhiṣ(ṭh)ito .. durrlabho *hi* manyuśrīḥ asya dharmaparyāyasya *śravaṇa* bahuṣu lokadhātuṣu *kadāci[t] kathaṃcid asya dharmaparyāyasya* śabdo vā[ṃ] ghoṣo vā • *gotro vā* : nāmaśravo vā *śrūyate* •
 
 ## XIII § 21
 
@@ -109,7 +109,7 @@ tadyathâpi nāma Maṃjuśrī rājā bhavati balacakravartī balena taṃ svar�
 
 ### O (Khādaliq MS. = "Kashgar" MS.)
 
-*upamā te Maṃjuśrī kariṣyāmi* • tadyathâpi nāma Maṃjuśrī rājā bhavati balacakravartī balena taṃ sarvaṃ rājyaṃ nirjitāni • tato (')sya pratyarthikāḥ pratirājānas tena sārdhaṃ vigraham āpannā bhava<ṃ>ti • atha tasya rājño balacakravartino *rājye* vividhā yoddhā bhavanti • te tebhi • *prati*śatru*rājāne*bhi • sārdhaṃ yudhyanti • atha sa rājā tāṃ yauddhāṃ yudhyamānāṃ dṛṣṭvā teṣāṃ yoddhānāṃ prītau bhavaty āptamanāḥ *somanasyajātaḥ* sa prītaḥ samāna āptamanāḥ {saumanasyajāta •} teṣāṃ yodhānāṃ vividhāṃ dāyāṃ dadāti • tadyathā grāmaṇy *api dadāti* • grāmakṣetrāṇy a○pi dadāti • nagarāṇy *api dadāti* • nagarakṣetrāṇy *api dadāti* < • vastrāṇy *api dadāti* • > veṣṭanāny *api dadāti* • *vastrābharaṇāny api dadāti* • hastābharaṇāny *api dadāti* • kaṇṭhābharaṇāny *api dadāti* • suvarṇasūtrāṇy *api dadāti* • karṇābharaṇāny *api dadāti* • hārārdhahāra*muktihārāṇy api dadāti* • dhānaṃ hiraṇyaṃ suvarṇamaṇimuktivaiḍūryaśaṃkhaśilapravāḍam api dadāti • hasti*rathā<ṃ>* aśvarathā<ṃ> patti*rathāny api dadāti* • {da}dāsīdāsāny api dadāti • śivikayānāny api dadāti • na punaḥ kasyacid *ātmano mūrdhasthāyinī* cūḍāmaṇi dadāti • tat kasya heto○r eka eva hi sā *bhavati* cūḍāmaṇi rājño *balacakrravarti*no mūrdhasthāyinī || yadā punar Maṃjuśrī rājā *balacakrravartī kadācit karhacit* tad api cūḍāmaṇi *mukt\<v>ā* dadyāt\* atha [] tasya rājño *balacakrravartinaḥ sa* sarvaś caturaṃgo balakāya • āścaryaprāpto [bha]vaty adbhataprāptaḥ evam eva Maṃjuśrīḥ tathāgato (')rhā samyaksaṃbuddhaḥ svakena [b]āhu*nirjitena* • sva*puṇyanirjitena* • sva*balanirjitena prajñānirjitena* • *dharmanirjitena* • *dharmarājatvena* • traidhātuke dharmarājatvaṃ kārāpayati *dharmarājêśvaryaṃ ca* tasya Māra pāpīmāṃs traidhātukam ākrramati *vihe○hayārpihbânahṭ* atha khalu tathāgatasya (')py ārya yoddhā bhavaṃti *catasraḥ pariṣado bhikṣubhikṣuṇyupāsakôpāsikās* te Māreṇa *pāpīmatā* sārdhaṃ yuddhyanti • tatra Maṃjuśrīḥ tathāgato (')py arhān samyaksaṃbuddho dharmarājā dharmasvāmī • teṣāṃm āryāṇāṃ yoddhānā<ṃ> *bhikṣubhikṣuṇyupāsakôpāsikā{•}nāṃ Māreṇa sārdhaṃ* yuddhyamānānāṃ vividhāni sūtrāntaśatasahasrāṇi *dharmaparyāyā<ṇi>* bhāṣati sma • catasṛṇāṃ pariṣadāṃ saṃharṣaṇârthaṃ nirvāṇanagaraṃ ca *tathāgato* mahādharmanagaraṃ *catasṛṇāṃ pariṣadāṃ* dāyaṃ dadāti nirvṛtyā{ṃ} câiṣāṃ saṃlobhayati [] • na punaḥ *kasyaci*○d idam evarūpaṃ *mūrdhaprāptaṃ* dharmaparyāyaṃ bhāṣati [] •
+*upamā te Maṃjuśrī kariṣyāmi* • tadyathâpi nāma Maṃjuśrī rājā bhavati balacakravartī balena taṃ sarvaṃ rājyaṃ nirjitāni • tato (')sya pratyarthikāḥ pratirājānas tena sārdhaṃ vigraham āpannā bhava⟨ṃ⟩ti • atha tasya rājño balacakravartino *rājye* vividhā yoddhā bhavanti • te tebhi • *prati*śatru*rājāne*bhi • sārdhaṃ yudhyanti • atha sa rājā tāṃ yauddhāṃ yudhyamānāṃ dṛṣṭvā teṣāṃ yoddhānāṃ prītau bhavaty āptamanāḥ *somanasyajātaḥ* sa prītaḥ samāna āptamanāḥ {saumanasyajāta •} teṣāṃ yodhānāṃ vividhāṃ dāyāṃ dadāti • tadyathā grāmaṇy *api dadāti* • grāmakṣetrāṇy a○pi dadāti • nagarāṇy *api dadāti* • nagarakṣetrāṇy *api dadāti* ⟨ • vastrāṇy *api dadāti* • ⟩ veṣṭanāny *api dadāti* • *vastrābharaṇāny api dadāti* • hastābharaṇāny *api dadāti* • kaṇṭhābharaṇāny *api dadāti* • suvarṇasūtrāṇy *api dadāti* • karṇābharaṇāny *api dadāti* • hārārdhahāra*muktihārāṇy api dadāti* • dhānaṃ hiraṇyaṃ suvarṇamaṇimuktivaiḍūryaśaṃkhaśilapravāḍam api dadāti • hasti*rathā⟨ṃ⟩* aśvarathā⟨ṃ⟩ patti*rathāny api dadāti* • {da}dāsīdāsāny api dadāti • śivikayānāny api dadāti • na punaḥ kasyacid *ātmano mūrdhasthāyinī* cūḍāmaṇi dadāti • tat kasya heto○r eka eva hi sā *bhavati* cūḍāmaṇi rājño *balacakrravarti*no mūrdhasthāyinī || yadā punar Maṃjuśrī rājā *balacakrravartī kadācit karhacit* tad api cūḍāmaṇi *mukt⟨v⟩ā* dadyāt\* atha [] tasya rājño *balacakrravartinaḥ sa* sarvaś caturaṃgo balakāya • āścaryaprāpto [bha]vaty adbhataprāptaḥ evam eva Maṃjuśrīḥ tathāgato (')rhā samyaksaṃbuddhaḥ svakena [b]āhu*nirjitena* • sva*puṇyanirjitena* • sva*balanirjitena prajñānirjitena* • *dharmanirjitena* • *dharmarājatvena* • traidhātuke dharmarājatvaṃ kārāpayati *dharmarājêśvaryaṃ ca* tasya Māra pāpīmāṃs traidhātukam ākrramati *vihe○hayārpihbânahṭ* atha khalu tathāgatasya (')py ārya yoddhā bhavaṃti *catasraḥ pariṣado bhikṣubhikṣuṇyupāsakôpāsikās* te Māreṇa *pāpīmatā* sārdhaṃ yuddhyanti • tatra Maṃjuśrīḥ tathāgato (')py arhān samyaksaṃbuddho dharmarājā dharmasvāmī • teṣāṃm āryāṇāṃ yoddhānā⟨ṃ⟩ *bhikṣubhikṣuṇyupāsakôpāsikā{•}nāṃ Māreṇa sārdhaṃ* yuddhyamānānāṃ vividhāni sūtrāntaśatasahasrāṇi *dharmaparyāyā⟨ṇi⟩* bhāṣati sma • catasṛṇāṃ pariṣadāṃ saṃharṣaṇârthaṃ nirvāṇanagaraṃ ca *tathāgato* mahādharmanagaraṃ *catasṛṇāṃ pariṣadāṃ* dāyaṃ dadāti nirvṛtyā{ṃ} câiṣāṃ saṃlobhayati [] • na punaḥ *kasyaci*○d idam evarūpaṃ *mūrdhaprāptaṃ* dharmaparyāyaṃ bhāṣati [] •
 
 ### Khā (frag. from Khādaliq) (cf. Wille 2000: 88)
 
@@ -117,7 +117,7 @@ tadyathâpi nāma Maṃjuśrī rājā bhavati balacakravartī balena taṃ svar�
 
 ### F (Farhād-Bēg)
 
-*opamān te Manyuśrīḥ kariṣyāmi* • tadyathâpi nāma Manyuśrī rājā bhavati balacakkravartti(r) (ba)lena taṃ [] rājyaṃ nirjitāni tato (')sya (pratyarth)i[kāḥ pra]tirājā(nas t)[e]na sārddhaṃ vigraham āpannā{ṃ} bhava<ṃ>ti a[tha] tasya (r)[ā]jño balacakravarttina *rājye{ḥ}* vividhā yodhā bhava○nti • te tebhiḥ *prati*śatru*rājāne*bhiḥ sārddhaṃ yuddhyanti atha sa rājā tā yodhā yuddhyamānāṃ dṛṣṭbā teṣā[ṃ] yodhānāṃ ○ pr[ī]to (bha)[va]ty āptamanā *somanasyajātaḥ* sa{ṃ} prītaḥ samānaḥ āptamanas{as} teṣā<ṃ> yodhānāṃ vivi[dh]ān dāyā [da]\(dā)ti • [tad]yathā grāmāṇy *api dadāti* • grāmakṣetrāṇy api dadāti • nagarāṇy *a[pi]* • nagarakṣetrāṇy *api* dadāti vastrāṇy *api dad[ā]ti* vaiṣṭanāṃny *api dadāti* : vastrā[bhara]ṇāṃny *a[pi]* dadāt[i] hastā{ṃ}bharaṇāṃny *api dadāti* • kaṇṭhābharaṇāny *api dadāti* • suvarṇasūtrāṇy *api dadāti* • karṇṇabharaṇāny *api dadāti* • hārārdhahāramuktihārā[ṇy *a]pi dad[āt]i* dhanaṃ hiraṇyaṃ suvarṇamaṇimuktivaiḍūryaśaṃkha[ś]i[la]pravāḍam api dadāti • hasti*rathā* aśvarathā patti*rathāny api dadāti* dāsīdāsāny api [dadā]ti śivikāyānāny api dadāti na ~~mu~~-«pu»na kasyacid *ātmano m[ū]rddhnasthāyinī* [c]\(ūḍāma)ṇi (da)dāti tat kasya hetor eka eva hi sā *bhavati* cūḍāmaṇi rājño *[ba]la[ca]kkravarttinaḥ* mūrddhnasthāyinī yadā p(u)○(nar Manyu)śrī rājā *balacakkravartti kadācit karhacit* tad api cūḍāmaṇi *muktvā* daddhyāt\* atha [] tasya rājño *[ba]llacakkra*○*(va)rttina[ḥ] sa* sarva caturaṅgo balakāyaḥ āścaryaprāpto bhavaty adbhutaprāptāḥ evam eva Manyuśrī ta(thā)[ga]to (')(r)[h]\(ā) [sa]myaksaṃbu(ddhaḥ sva)kena bāhu*nirjitena* : sva*puṇyanirjitena* \<sva*balanirjitena*> *p[r]a[jñ]ānirjitena* dharma[n]irjitena • dharmarājatvena tr(ai)[dh]ātuke dharmarājatva<ṃ> kārāpayati • *dharmarājeśvaryaṃ ca* : tasya Māraḥ pāpīm(āṃs tr)ai(dhāt)[u]kam ākkrama(t)i *viheṭanâbhiprāya* • atha khalu tathāgatasyâpy āryā yodhā *bhavanti catasraḥ pariṣadaḥ bhikṣubhikṣuṇīupāsa{sa}kôpāsikā{ḥ}s* te Māreṇa *pāpīmatā* sārdhaṃ yuddhyanti{s} tatra Manyuśrīs tathāgato (')py arhā sa[myak]saṃbuddha[ḥ] dharmarājā dharmasvāmī teṣām āryāṇāṃ yodhānāṃ *bhikṣubhikṣuṇyupāsakôpāsikānāṃ* [M]āreṇa sārdhaṃ yuddhyamānānāṃ vividhāni sūtrāntaśatasahasrāṇi *[dharmaparyā]yāni* bhāṣa{n}ti sma catasṛṇāṃ pariṣadāṃ saṃharṣaṇârthaṃ • nirvāṇanagaraṃ ca *tathāgato* mahādharmanagaraṃ *ca(ta)sṛṇāṃ [pari]○[ṣa]dāṃ* dāyaṃ dadāti nirvṛtyā câiṣā saṃlobhayati [] na puna *kasyacid* idam evarūpaṃ *mūrddhap[r]āptaṃ* dharmaparyāyaṃ bhā○(ṣa)ti []
+*opamān te Manyuśrīḥ kariṣyāmi* • tadyathâpi nāma Manyuśrī rājā bhavati balacakkravartti(r) (ba)lena taṃ [] rājyaṃ nirjitāni tato (')sya (pratyarth)i[kāḥ pra]tirājā(nas t)[e]na sārddhaṃ vigraham āpannā{ṃ} bhava⟨ṃ⟩ti a[tha] tasya (r)[ā]jño balacakravarttina *rājye{ḥ}* vividhā yodhā bhava○nti • te tebhiḥ *prati*śatru*rājāne*bhiḥ sārddhaṃ yuddhyanti atha sa rājā tā yodhā yuddhyamānāṃ dṛṣṭbā teṣā[ṃ] yodhānāṃ ○ pr[ī]to (bha)[va]ty āptamanā *somanasyajātaḥ* sa{ṃ} prītaḥ samānaḥ āptamanas{as} teṣā⟨ṃ⟩ yodhānāṃ vivi[dh]ān dāyā [da]\(dā)ti • [tad]yathā grāmāṇy *api dadāti* • grāmakṣetrāṇy api dadāti • nagarāṇy *a[pi]* • nagarakṣetrāṇy *api* dadāti vastrāṇy *api dad[ā]ti* vaiṣṭanāṃny *api dadāti* : vastrā[bhara]ṇāṃny *a[pi]* dadāt[i] hastā{ṃ}bharaṇāṃny *api dadāti* • kaṇṭhābharaṇāny *api dadāti* • suvarṇasūtrāṇy *api dadāti* • karṇṇabharaṇāny *api dadāti* • hārārdhahāramuktihārā[ṇy *a]pi dad[āt]i* dhanaṃ hiraṇyaṃ suvarṇamaṇimuktivaiḍūryaśaṃkha[ś]i[la]pravāḍam api dadāti • hasti*rathā* aśvarathā patti*rathāny api dadāti* dāsīdāsāny api [dadā]ti śivikāyānāny api dadāti na ~~mu~~-«pu»na kasyacid *ātmano m[ū]rddhnasthāyinī* [c]\(ūḍāma)ṇi (da)dāti tat kasya hetor eka eva hi sā *bhavati* cūḍāmaṇi rājño *[ba]la[ca]kkravarttinaḥ* mūrddhnasthāyinī yadā p(u)○(nar Manyu)śrī rājā *balacakkravartti kadācit karhacit* tad api cūḍāmaṇi *muktvā* daddhyāt\* atha [] tasya rājño *[ba]llacakkra*○*(va)rttina[ḥ] sa* sarva caturaṅgo balakāyaḥ āścaryaprāpto bhavaty adbhutaprāptāḥ evam eva Manyuśrī ta(thā)[ga]to (')(r)[h]\(ā) [sa]myaksaṃbu(ddhaḥ sva)kena bāhu*nirjitena* : sva*puṇyanirjitena* ⟨sva*balanirjitena*⟩ *p[r]a[jñ]ānirjitena* dharma[n]irjitena • dharmarājatvena tr(ai)[dh]ātuke dharmarājatva⟨ṃ⟩ kārāpayati • *dharmarājeśvaryaṃ ca* : tasya Māraḥ pāpīm(āṃs tr)ai(dhāt)[u]kam ākkrama(t)i *viheṭanâbhiprāya* • atha khalu tathāgatasyâpy āryā yodhā *bhavanti catasraḥ pariṣadaḥ bhikṣubhikṣuṇīupāsa{sa}kôpāsikā{ḥ}s* te Māreṇa *pāpīmatā* sārdhaṃ yuddhyanti{s} tatra Manyuśrīs tathāgato (')py arhā sa[myak]saṃbuddha[ḥ] dharmarājā dharmasvāmī teṣām āryāṇāṃ yodhānāṃ *bhikṣubhikṣuṇyupāsakôpāsikānāṃ* [M]āreṇa sārdhaṃ yuddhyamānānāṃ vividhāni sūtrāntaśatasahasrāṇi *[dharmaparyā]yāni* bhāṣa{n}ti sma catasṛṇāṃ pariṣadāṃ saṃharṣaṇârthaṃ • nirvāṇanagaraṃ ca *tathāgato* mahādharmanagaraṃ *ca(ta)sṛṇāṃ [pari]○[ṣa]dāṃ* dāyaṃ dadāti nirvṛtyā câiṣā saṃlobhayati [] na puna *kasyacid* idam evarūpaṃ *mūrddhap[r]āptaṃ* dharmaparyāyaṃ bhā○(ṣa)ti []
 
 ## XIII § 22
 
@@ -127,7 +127,7 @@ tatra Maṃjuśrīr yathā sa rājā balacakravartī teṣāṃ **yo**dhānāṃ
 
 ### O (Khādaliq MS. = "Kashgar" MS.)
 
-tatra Maṃjuśrī • yadā sa rājā balacakkrravartī • teṣāṃ yoddhānāṃ yuddhyamānānāṃ mahāpuruṣakāreṇa *kṛtena vismito bhavati* • *saṃ*vismitaḥ samānā • paścāt taṃ sarva[]paścimakaṃ *ātmano mūrdhasthāyinī* cūḍā(ma)ṇi *mukt(v)ā yoddhānāṃ* dadāti • sarvalokâśraddadhanīyaṃ vismayan(ī)ya(ṃ) *āścaryâdbhutaṃ ca sarva{loka}sya caturaṃgasya balakāyasya bhavati* • *tad*yathā Maṃjuśrīḥ tasya rājño *balacakrravartina* • sā cūḍāmaṇī cirārakṣitā mūrdhasthāyinī • evam eva Maṃjuśrī • tathāgato (')py arhān samyaksaṃbuddhas traidhātuke mahādharma○rājā dharmeṇa rāj\<y>aṃ kārāpayamāṇo yasmin samaye *tathāgata<ḥ>* paśyati śrāvakān bodhisatvā<ṃ>ś ca skandhamāreṇa vā kleśamāreṇa vā *mṛtyumāreṇa* vā devaputramāreṇa vā aribhi<ḥ> sārdhaṃ yuddhyamānān *āryāṃ yoddhāṃs* taiś ca *tai* • sārdhaṃ yuddhyamānebhir yadā rāgadveṣamoha*śatra*kṣayaḥ *kṛto bhavati kleśā jitā bhavaṃti* sarvatraidhātukā niḥsaraṇaṃ sarvamāranirghātanaṃ mahāpuruṣadāraḥ kṛto bhavati • tatas tathāgato (')rhān samyaksaṃbuddho (')py ārādhito *bhavati* • ārādhitaḥ samānas teṣām āryaṇāṃ yoddhānāṃ *tathāgata* idam evarūpaṃ sarvalokavipratya\<yanī>yaṃ sarvalokaśraddadhanīyaṃ a○bhāṣitapūrvam anirdiṣṭapūrvaṃ dharmaparyāyaṃ bhāṣati sma • sarveṣām *āryāṇā<ṃ>* yoddhānāṃ sarvajñatā*dharmāṇām* āhārakaṃ mahācūḍāmaṇim iva tathāgata *imaṃ dharmaparyāyaṃ* śrāvakānām anuprayacchati *sma* : eṣā hi Maṃjuśrīḥ tathāgatānāṃ paramā dharmadeśanā imaṃ [pa]ścimakaṃ tathāgato dharmaparyāyaṃ *bhāṣati* • sarveṣu Maṃjuśrī(r dharma)paryāy(e)ṣu *sa(mpa)śyamānaḥ{ṃ}* ayam *eva* dharmaparyāyaḥ sarvaga(ṃ)bhīraḥ sarvalokavipratyayanīyaḥ so (')yaṃ Maṃjuśrī adya tathāgatena *śrāvakānāṃ* prakāśita • tadyathā tena [] rājñā balacakkrravartinā *sā su*cirārakṣitā cūḍāmaṇi rājā iva muktvā ○ yoddhānāṃ datta-m-evam eva{ṃ} *Maṃjuśrīḥ* tathāgatenâpi imaṃ *dharmaniṣkūṭaṃ* dharmaguhya*sthānaṃ* cir*arātr*ārakṣitaṃ sarvadharmaparyāyāṇāṃ mūrdhasthāyi{na} *tathāgatâbhijñas* tathāgatavijñeya so (')yam adya tathāgatena *śrāvakānāṃ* prakāśitaḥ []
+tatra Maṃjuśrī • yadā sa rājā balacakkrravartī • teṣāṃ yoddhānāṃ yuddhyamānānāṃ mahāpuruṣakāreṇa *kṛtena vismito bhavati* • *saṃ*vismitaḥ samānā • paścāt taṃ sarva[]paścimakaṃ *ātmano mūrdhasthāyinī* cūḍā(ma)ṇi *mukt(v)ā yoddhānāṃ* dadāti • sarvalokâśraddadhanīyaṃ vismayan(ī)ya(ṃ) *āścaryâdbhutaṃ ca sarva{loka}sya caturaṃgasya balakāyasya bhavati* • *tad*yathā Maṃjuśrīḥ tasya rājño *balacakrravartina* • sā cūḍāmaṇī cirārakṣitā mūrdhasthāyinī • evam eva Maṃjuśrī • tathāgato (')py arhān samyaksaṃbuddhas traidhātuke mahādharma○rājā dharmeṇa rāj⟨y⟩aṃ kārāpayamāṇo yasmin samaye *tathāgata⟨ḥ⟩* paśyati śrāvakān bodhisatvā⟨ṃ⟩ś ca skandhamāreṇa vā kleśamāreṇa vā *mṛtyumāreṇa* vā devaputramāreṇa vā aribhi⟨ḥ⟩ sārdhaṃ yuddhyamānān *āryāṃ yoddhāṃs* taiś ca *tai* • sārdhaṃ yuddhyamānebhir yadā rāgadveṣamoha*śatra*kṣayaḥ *kṛto bhavati kleśā jitā bhavaṃti* sarvatraidhātukā niḥsaraṇaṃ sarvamāranirghātanaṃ mahāpuruṣadāraḥ kṛto bhavati • tatas tathāgato (')rhān samyaksaṃbuddho (')py ārādhito *bhavati* • ārādhitaḥ samānas teṣām āryaṇāṃ yoddhānāṃ *tathāgata* idam evarūpaṃ sarvalokavipratya⟨yanī⟩yaṃ sarvalokaśraddadhanīyaṃ a○bhāṣitapūrvam anirdiṣṭapūrvaṃ dharmaparyāyaṃ bhāṣati sma • sarveṣām *āryāṇā⟨ṃ⟩* yoddhānāṃ sarvajñatā*dharmāṇām* āhārakaṃ mahācūḍāmaṇim iva tathāgata *imaṃ dharmaparyāyaṃ* śrāvakānām anuprayacchati *sma* : eṣā hi Maṃjuśrīḥ tathāgatānāṃ paramā dharmadeśanā imaṃ [pa]ścimakaṃ tathāgato dharmaparyāyaṃ *bhāṣati* • sarveṣu Maṃjuśrī(r dharma)paryāy(e)ṣu *sa(mpa)śyamānaḥ{ṃ}* ayam *eva* dharmaparyāyaḥ sarvaga(ṃ)bhīraḥ sarvalokavipratyayanīyaḥ so (')yaṃ Maṃjuśrī adya tathāgatena *śrāvakānāṃ* prakāśita • tadyathā tena [] rājñā balacakkrravartinā *sā su*cirārakṣitā cūḍāmaṇi rājā iva muktvā ○ yoddhānāṃ datta-m-evam eva{ṃ} *Maṃjuśrīḥ* tathāgatenâpi imaṃ *dharmaniṣkūṭaṃ* dharmaguhya*sthānaṃ* cir*arātr*ārakṣitaṃ sarvadharmaparyāyāṇāṃ mūrdhasthāyi{na} *tathāgatâbhijñas* tathāgatavijñeya so (')yam adya tathāgatena *śrāvakānāṃ* prakāśitaḥ []
 
 ### Khā (frag. from Khādaliq) (cf. Wille 2000: 88)
 
@@ -135,7 +135,7 @@ tatra Maṃjuśrī • yadā sa rājā balacakkrravartī • teṣāṃ yoddhān
 
 ### F (Farhād-Bēg)
 
-tattra Manyuśrī yathā sa rājā balacakkravarttis teṣā<ṃ> yodhānāṃ yuddhyamānānāṃ mahāpuru[ṣa]kāreṇāṃ .. .. .. *vismito bhavati* : sa<ṃ>vismitaḥ samānaḥ paścāt taṃ sarvva[]paścimakaṃ *[ā]tmano mū*rddhasthāyinī cūḍāmaṇi *muktvā yodhānāṃ* [da]dāti sarvalokâśraddhadhanīya[ṃ] vismayanīyaṃ *[ā]ścaryabhūtaṃ ca sarvvasya caturaṅgasya balakāyasya bhavati* : *tad*yathā Manyuśrīs tasya rājñaḥ *balacakkravartinaḥ* sā cūḍāmaṇī {•} cirārakṣita{ṃ} mūrddhasthāyinī • evam eva Manyuśrī[s] tathāgato (')py arhā samyaksaṃbuddhaḥ traidhātukai mahādharmarājā dharmeṇa rājyaṃ kārayamāno yasmi<ṃ> samaye *tathāgato* paśyati śrāvakā<ṃ> bodhisatvāṃś ca skandha[mār]eṇa vā k[l]e[śamā]reṇa vā *(mṛtyu)[m]āreṇa* vā • devaputramāreṇa vā{ṃ} aribhiḥ (s)ā(rddhaṃ yuddhyam)ā[nā]ṃ *[ā]ryā yodhā* taiś ca *tebhiḥ* sārddha<ṃ> yud\<dh>yamānebhi yadā rāga(dve)ṣamoha(*śa)[tru*]kṣayaḥ *kṛtt(o) bhavati :* kleśā (j)it(ā) (bha)○(vant)i sa(rva)traidhātukaḥ niḥsaraṇaṃ sarvvamāranirghātanaṃ mahāpuruṣakāra<ṃ> kṛtaṃ bhavati tatas [ta]thā[ga]to (')r(h)ā [sa]myaksaṃ○[b]\(u)ddho (')py ārādhito *bhavati ārādhitaḥ* samānaḥ teṣām āryāṇāṃ yodhānāṃ *tathāgato* idam evarū[pa]ṃ sar(va)lo(kavipratya)nīya<ṃ> sar[va]lokâśraddha\<dha>nīyam abhāṣitapūrvam anirdiṣṭapūrva dharmaparyāyaṃ bhāṣati sma sarveṣāṃm *āryā[ṇā]<ṃ> yo[dh]ānāṃ* sar[v]ajñatāṃ *dharmāṇāṃm* āhārakaṃ mahācūḍāmaṇim iva ta[thā]ga[ta] *ida(ṃ) dharma(pa)ryāyaṃ* śrāvakānām anuprayacchati • eṣā hi Manyuśrī tathāgatānāṃ paramā dharmade(śan)āṃ imaṃ paścimakaṃ tathāgato dharmaparyāyaṃ *bhāṣati* sarveṣu *Manyuśrī* dharmaparyāyeṣu *saṃpaśyamāna-m*-ayam *eva* dharmaparyāyaḥ sarvagambhīraḥ sarvalokavipratyanīyaḥ so (')yaṃ Manyuśrī adya{s} tathāgatena *śrāvakānāṃ prakāśitaḥ* tadyathā tena [] rājñā balacakkravarttinaḥ sā su cirārakṣitaṃ cūḍāmaṇi ~~rā~~ rā«jā»-m-iva m(u)ktvā yo(dhānāṃ da)ttaḥ evam e[va *Ma]nyuśrīḥ* tathāgatenâpi imaṃ *dharmaniṣkuṭe* dharmaguhya*sthāna<ṃ>* cir*arātr*ārakṣitaṃ sa[rva]dharmaparyāyā(ṇ)ā(ṃ) mū[r]ddha[s]th[ā]○yī *tathāgatâ{ṃ}bhijñā* : tathāgatavijñeyaṃ so (')yam adya tathāgatena *śrāvakānāṃ* prakā(ś)itaḥ []
+tattra Manyuśrī yathā sa rājā balacakkravarttis teṣā⟨ṃ⟩ yodhānāṃ yuddhyamānānāṃ mahāpuru[ṣa]kāreṇāṃ .. .. .. *vismito bhavati* : sa⟨ṃ⟩vismitaḥ samānaḥ paścāt taṃ sarvva[]paścimakaṃ *[ā]tmano mū*rddhasthāyinī cūḍāmaṇi *muktvā yodhānāṃ* [da]dāti sarvalokâśraddhadhanīya[ṃ] vismayanīyaṃ *[ā]ścaryabhūtaṃ ca sarvvasya caturaṅgasya balakāyasya bhavati* : *tad*yathā Manyuśrīs tasya rājñaḥ *balacakkravartinaḥ* sā cūḍāmaṇī {•} cirārakṣita{ṃ} mūrddhasthāyinī • evam eva Manyuśrī[s] tathāgato (')py arhā samyaksaṃbuddhaḥ traidhātukai mahādharmarājā dharmeṇa rājyaṃ kārayamāno yasmi⟨ṃ⟩ samaye *tathāgato* paśyati śrāvakā⟨ṃ⟩ bodhisatvāṃś ca skandha[mār]eṇa vā k[l]e[śamā]reṇa vā *(mṛtyu)[m]āreṇa* vā • devaputramāreṇa vā{ṃ} aribhiḥ (s)ā(rddhaṃ yuddhyam)ā[nā]ṃ *[ā]ryā yodhā* taiś ca *tebhiḥ* sārddha⟨ṃ⟩ yud⟨dh⟩yamānebhi yadā rāga(dve)ṣamoha(*śa)[tru*]kṣayaḥ *kṛtt(o) bhavati :* kleśā (j)it(ā) (bha)○(vant)i sa(rva)traidhātukaḥ niḥsaraṇaṃ sarvvamāranirghātanaṃ mahāpuruṣakāra⟨ṃ⟩ kṛtaṃ bhavati tatas [ta]thā[ga]to (')r(h)ā [sa]myaksaṃ○[b]\(u)ddho (')py ārādhito *bhavati ārādhitaḥ* samānaḥ teṣām āryāṇāṃ yodhānāṃ *tathāgato* idam evarū[pa]ṃ sar(va)lo(kavipratya)nīya⟨ṃ⟩ sar[va]lokâśraddha⟨dha⟩nīyam abhāṣitapūrvam anirdiṣṭapūrva dharmaparyāyaṃ bhāṣati sma sarveṣāṃm *āryā[ṇā]⟨ṃ⟩ yo[dh]ānāṃ* sar[v]ajñatāṃ *dharmāṇāṃm* āhārakaṃ mahācūḍāmaṇim iva ta[thā]ga[ta] *ida(ṃ) dharma(pa)ryāyaṃ* śrāvakānām anuprayacchati • eṣā hi Manyuśrī tathāgatānāṃ paramā dharmade(śan)āṃ imaṃ paścimakaṃ tathāgato dharmaparyāyaṃ *bhāṣati* sarveṣu *Manyuśrī* dharmaparyāyeṣu *saṃpaśyamāna-m*-ayam *eva* dharmaparyāyaḥ sarvagambhīraḥ sarvalokavipratyanīyaḥ so (')yaṃ Manyuśrī adya{s} tathāgatena *śrāvakānāṃ prakāśitaḥ* tadyathā tena [] rājñā balacakkravarttinaḥ sā su cirārakṣitaṃ cūḍāmaṇi ~~rā~~ rā«jā»-m-iva m(u)ktvā yo(dhānāṃ da)ttaḥ evam e[va *Ma]nyuśrīḥ* tathāgatenâpi imaṃ *dharmaniṣkuṭe* dharmaguhya*sthāna⟨ṃ⟩* cir*arātr*ārakṣitaṃ sa[rva]dharmaparyāyā(ṇ)ā(ṃ) mū[r]ddha[s]th[ā]○yī *tathāgatâ{ṃ}bhijñā* : tathāgatavijñeyaṃ so (')yam adya tathāgatena *śrāvakānāṃ* prakā(ś)itaḥ []
 
 ## XIII § 23
 
@@ -185,12 +185,12 @@ ahaṃ tu bodhim anuprāpunitvā yadā sthito bheṣyu tathāgatatve •
 tato (')na upaneṣyi upāyakoṭibhiḥ saṃśrāvayiṣye imam agrabodhim\* 3 (= 47)
 
 yathā (')pi rājā balacakrravartī yoddhāna dadyād vividhaṃ [h]i[ra]ṇyam\*  
-hastī<ṃ>ś ca a[śv]ān rratha pattipīthakā nagaraṃ ca grrāmaṃ ca dadāti rāṣṭram\* 4 (= 48)
+hastī⟨ṃ⟩ś ca a[śv]ān rratha pattipīthakā nagaraṃ ca grrāmaṃ ca dadāti rāṣṭram\* 4 (= 48)
 
-keṣāṃca vastrābhara[ṇā]ni prīto ratnāni rūpyaṃ ca suvarṇasūtrān\* muktiṃ maṇiṃ śaṃkhaśilapravāḍa<ṃ> vividhā<ṃ>ś ca dāyāṃ sa dadāti prīta 5 (= 49)
+keṣāṃca vastrābhara[ṇā]ni prīto ratnāni rūpyaṃ ca suvarṇasūtrān\* muktiṃ maṇiṃ śaṃkhaśilapravāḍa⟨ṃ⟩ vividhā⟨ṃ⟩ś ca dāyāṃ sa dadāti prīta 5 (= 49)
 
 yadā ca so uttamasāhasena vismāpito bhavati sa tatra kenacit\*  
-vijñāya āścaryam idaṃ \<kṛtaṃ> ti mukuṭātu muṃcitva maṇiṃ dadā○ti 6 (= 50)
+vijñāya āścaryam idaṃ ⟨kṛtaṃ⟩ ti mukuṭātu muṃcitva maṇiṃ dadā○ti 6 (= 50)
 
 emeva buddho (')py aha dharmarājā kṣāntibalī jñānaprabhūtakauśa •  
 dharmeṇa śās{t}āmy aha sarvalokaṃ hitânukaṃpī karuṇāyamānaḥ (7) (= 51)
@@ -228,7 +228,7 @@ tato tam upanaiṣyi upāyakoṭibhiḥ sa(ṃ)śrāvayiṣye imam agrabodhim\* 
 yathā pi rājā balacakkravartti • [yo]\(dhāna da)[d]yā vividhaṃ hiraṇyam\*  
 hastīṃś ca aśvā ratha pattipeṭakāṃ nagaraṃ ca grāma(ṃ) ca dadāti rāṣṭram\* 4 (= 48)
 
-keṣā<ṃ>ci vastrābharaṇāni prīto ratnāni rū[pya]ṃ ca s[u]varṇasūt[ra]ṃ  
+keṣā⟨ṃ⟩ci vastrābharaṇāni prīto ratnāni rū[pya]ṃ ca s[u]varṇasūt[ra]ṃ  
 m[u]ktiṃ maṇi(ṃ) śa(ṃ)khaśilapravāṭaṃ vividhā(ṃ)ś ca dāyā(ṃ) sa [da]dati prī[ta] (5) (= 49)
 
 (yadā ca s)[o u]tta[ma]sāhasena vismāpito bhavati sa tattra kenacit\*  
@@ -243,7 +243,7 @@ parākramaṃ jāniya t[e]ṣa (pr)ā(ṇ)i(nāṃ) ye śuddha satvā iha kleśa
 atha dharmarājā pi mahābhiṣaṭ[k]aḥ paryāyakoṭiśata bhāṣamāṇā{ṃ}ḥ  
 jñā(t)v(āna) satv(āṃ) balavanta jñ(ānī) cūḍāmaṇîva (i)[m]a{ṃ} sūtra bhāṣati (9) (= 53)
 
-ima paścima(ṃ) loka vad(ā)mi \<sūtraṃ> sūtrāṇa sarveṣv ima śṛṅgabhūta : saṃrakṣitaṃ me na \<ca> jātu bhāṣita taṃ śrāvayāmy adya śṛṇotha sarve 10 (= 54)
+ima paścima(ṃ) loka vad(ā)mi ⟨sūtraṃ⟩ sūtrāṇa sarveṣv ima śṛṅgabhūta : saṃrakṣitaṃ me na ⟨ca⟩ jātu bhāṣita taṃ śrāvayāmy adya śṛṇotha sarve 10 (= 54)
 
 ## XIII § 24
 
@@ -300,13 +300,13 @@ priyadarśanau (')sau satataṃ maharṣī tathāgatau vā yatha pūjitau bhavet
 upasthāyakās tasya bhavanti nityaṃ y(e) [d]\(e)[v]\(a)[p]utrā daharā bhavanti 13 (= 57)
 
 na tasya śastra(ṃ) na [v]\(i)ṣaṃ kadācit kāye krrame daṇḍaprahāratarjanā •  
-samlāyate tasya mukhaṃ avidvasau yas tasya ākrośa vadeta kaścit\* 1<4> (= 58)
+samlāyate tasya mukhaṃ avidvasau yas tasya ākrośa vadeta kaścit\* 1⟨4⟩ (= 58)
 
 sa śṛṅgabhūto bhavi prāṇakoṭināṃ ālokabhūtau vicaranti medinīm\*  
-timirā hananto bahuprāṇakoṭināṃ yaḥ sūtra dhāre ima nirvṛte mama <1>5 (= 59)
+timirā hananto bahuprāṇakoṭināṃ yaḥ sūtra dhāre ima nirvṛte mama ⟨1⟩5 (= 59)
 
-supināṃś ca s<\<au>> śuddha<\<viśu\<d>dha>> paśyati bhikṣūṃś ca so paśyati bhikṣuṇī ca  
-siṃhāsanasthaṃ ca sa ātma{na} paśyati dharma prakāśe<ṃ>ta bahuprakāraṃ (16) (= 60)
+supināṃś ca s⟨⟨au⟩⟩ śuddha⟨⟨viśu⟨d⟩dha⟩⟩ paśyati bhikṣūṃś ca so paśyati bhikṣuṇī ca  
+siṃhāsanasthaṃ ca sa ātma{na} paśyati dharma prakāśe⟨ṃ⟩ta bahuprakāraṃ (16) (= 60)
 
 devāś ca yakṣā yatha gaṃgavālikā asurāś ca nāgāś ca bahuprakārā •  
 (te)ṣāṃ ca sau bhāṣati agrradharmaṃ svapnasmi sarveṣa kṛtâṃjalī{ji}nān\* 17 (= 61)
@@ -314,7 +314,7 @@ devāś ca yakṣā yatha gaṃgavālikā asurāś ca nāgāś ca bahuprakārā 
 tathāgataṃ [s]\(o) supinasmi paśyati deśenta dharmaṃ bahuprāṇakoṭinām\*  
 raśmissahasrāṇi pramuṃcamāno valgusvaraṃ kāṃcanavarṇa nātho 18 (= 62)
 
-sa ce tahi<ṃ> bho{n}ti kṛtâṃjalī sthitaḥ abhistavanto dvipadānam uttamam\*  
+sa ce tahi⟨ṃ⟩ bho{n}ti kṛtâṃjalī sthitaḥ abhistavanto dvipadānam uttamam\*  
 sa ca jino bhāṣati agradharmaṃ caturṇa pariṣāṇa mahābhiśakya 19 (= 63)
 
 sa ca prahṛṣṭo bhavate śruṇitvā prāmodyajātaś ca karoti pūjām\*  
@@ -326,7 +326,7 @@ kulaputra tvaṃ pîha-m-a[n]\(u)(ttaraṃ śivaṃ) (sp)[ṛś]\(i)ṣyase jñ�
 tavâpi kṣetraṃ vipulaṃ bhaviṣyati pare .. ś ca catvāri yathâiva mahyam\*  
 śrroṣyanti dharma bruvatā hy anāsrava sagauravā bhūtva kṛtâṃjaliś ca 22 (= 66)
 
-punar api so paśyati ātma\<bhāvaṃ> bhāventa dharmaṅ girikandarasmi  
+punar api so paśyati ātma⟨bhāvaṃ⟩ bhāventa dharmaṅ girikandarasmi  
 bhāvitva dharmaṃ ca spṛśitva bodhiṃ sa○mādhi sau labdh[v]a jināś ca paśyati (2)3 (= 67)
 
 ### Khā (frag. from Khādaliq) (cf. Wille 2000: 89)
@@ -362,7 +362,7 @@ jñātvā [ca] so .. śa[ya] lokanāyakas taṃ vyā[ka]roti puru[ṣarṣabha]t
 ### F (Farhād-Bēg)
 
 catvāri dharmā imi evarūpā ni«ṣe»vita{ta}vyā parinirvṛte mama  
-ye arthikā ut\<t>a{va}ma\<yâ>grabodhiyā vyākaraṇaṃ teṣa ahaṃ karomi 11 (= 55)
+ye arthikā ut⟨t⟩a{va}ma⟨yâ⟩grabodhiyā vyākaraṇaṃ teṣa ahaṃ karomi 11 (= 55)
 
 na tasya śoko bhavi antarāyo dovarṇikaṃ nâpi gilānaka[t]vaṃ  
 nâpi cchavī kṛṣṇika tasya bhaiṣyatti nâpy asya hīne nagarasmi vāsaṃ 12 (= 56)
@@ -383,9 +383,9 @@ devāś ca yakṣā {ca} yatha gaṅgavālikā asurāś ca nāgāś ca bahuprak�
 teṣā ca so bhāṣati agradharma svapnasmi sarveṣa kṛtâ[ṃ]jalīnām\* (17) (= 61)
 
 tathāgataṃ so supinasmi paśyati deśenta dharma(ṃ) bahuprāṇakoṭināṃm\*  
-raśmisahasrāṇi pramuñcamāno valgusvaraṃ kā(ṃ)ca\<na>varṇa nāthā 18 (= 62)
+raśmisahasrāṇi pramuñcamāno valgusvaraṃ kā(ṃ)ca⟨na⟩varṇa nāthā 18 (= 62)
 
-sa taś ca sahi bhoti kṛtâ<ṃ>jalī sthitā abhistavanto dbipadāna[m] u[tta]ma<ṃ>  
+sa taś ca sahi bhoti kṛtâ⟨ṃ⟩jalī sthitā abhistavanto dbipadāna[m] u[tta]ma⟨ṃ⟩  
 sa ca jino bhāṣati agradharma[ṃ] caturṇa pariṣāṇa mahābhiśakya (19) (= 63)
 
 sa ca [p]rah[ṛ]\(ṣṭ)o [bha]\(va)te [śru]ṇitvā prāmodyajātaś ca karoti pūj{y}ām\*  
@@ -426,9 +426,9 @@ Sukhavihāraparivartas trayodaśamaḥ // ◎ //
 ### O (Khādaliq MS. = "Kashgar" MS.)
 
 suvarṇavarṇaṃ śatapuṇyalakṣaṇaṃ svaptasmi dṛ○ṣṭvā ca śṛṇoti dharmam\*  
-(śrutv)ā ca ta<ṃ> pariṣadi saṃprakāśayet svap(n)aṃ tu tasya idam evar(ū)pa[m\* • ] (24) (= 68)
+(śrutv)ā ca ta⟨ṃ⟩ pariṣadi saṃprakāśayet svap(n)aṃ tu tasya idam evar(ū)pa[m\* • ] (24) (= 68)
 
-[pun]\(o p)i so rāj[y]a [ja]hitva sarvam antaḥpuraṃ (jñā)t[r]igaṇa<ṃ> ca sarvam\*  
+[pun]\(o p)i so rāj[y]a [ja]hitva sarvam antaḥpuraṃ (jñā)t[r]igaṇa⟨ṃ⟩ ca sarvam\*  
 a(bhin)i(ṣkrramīt sarva ja)h(i)tva (k)ā[m]\(ān upa)saṃkrramī{mī}d yena ca bo(dhi)maṇḍam\* (25) (= 69)
 
 siṃhāsane va.i + + + + + + + sya (mūle tahi bo)dhi-arthikaḥ  
@@ -438,7 +438,7 @@ divasāna .. ptāna ca atyayena anuprā[pu]\(ni) (jñā)na ta(thāga)tānām\* (
 caturṇa pariṣāna ca dharma deśayed acintikāḥ kalpasahasra○koṭayaḥ 27 (= 71)
 
 prakāśayitvā tahi dharma (')nāsrava nirvāpayitvā bahuprāṇakoṭayaḥ  
-nirvāyati hetukṣayā va jyotiṃ supinā (')sya bho<ṃ>ti imi evarūpā 28 (= 72)
+nirvāyati hetukṣayā va jyotiṃ supinā (')sya bho⟨ṃ⟩ti imi evarūpā 28 (= 72)
 
 bahu ānuśaṃsā (')sya anantakāni ye manyughoṣaḥ sada tasya bhonti •  
 ya(ḥ paścime kāl)i im[â]grradhar(m)aṃ sūtra pra[k]āśeta mayā sudeśita (29) (= 73) iti //  
@@ -469,7 +469,7 @@ ba[hu ā]nuśaṃsā (')sya [a] + + .. .. + [manyugh]o .. .. .. .. .. [bh]o .. +
 ### F (Farhād-Bēg)
 
 suvarṇavarṇaṃ śatapuṇyakṣalaṃ svapnasmi dṛṣṭbā ca śṛṇonti dharmam\*  
-śrutvā ca ta<ṃ> pariṣadi saṃprakā[śa]yet svapnam [tu] tasya idam evarūpam\* 2(4) (= 68)
+śrutvā ca ta⟨ṃ⟩ pariṣadi saṃprakā[śa]yet svapnam [tu] tasya idam evarūpam\* 2(4) (= 68)
 
 puno pi so rājya jahitva sarvam antaḥpuraṃ jñātigaṇaṃ ca sarvam\*  
 abhiniṣkkramīt sarva jahitva kāmām upasaṃkkramed yena ca bodhimaṇḍam\*(25) (= 69)
@@ -481,7 +481,7 @@ bodhiñ ca prāpta(s ta)da usthahitvā pravarttaye cakkraṃm anāsravaṃ tahi
 caturṇa pariṣāna ca dharma deśayed acintikāḥ kalpasahasrakoṭaya 27 ○ (= 71)
 
 prakāśayitvā tahi dharma (')nāsravaṃ nirvāpayātvā bahuprāṇakoṭayaḥ  
-nirvāyati hetukṣayā va jyoti supinā (')sya bho<ṃ>ti ○ imi evarūpā 28 (= 72)
+nirvāyati hetukṣayā va jyoti supinā (')sya bho⟨ṃ⟩ti ○ imi evarūpā 28 (= 72)
 
 bahu ānṛśaṃsā (')sya anantakāni ye manyughoṣa sada tasya bhonti  
 yaḥ paścime kāli imâgradhar[ma] sūtraṃ prakāśeta mayā sudeśita : 29 (= 73) //

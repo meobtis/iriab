@@ -100,7 +100,7 @@ keci alābuśreṇiyo apare puna simbalimayāṃ phalakāṃ ǀ
 (ʼ)pare dṛtiṃ grahetvā tūlasya ca raṃhiyo apare ǀǀ
 
 aparo paraṃ vadhitvā ālambati jīvitārthāye ǀ  
-na hi mṛtakuṇapena \<saha> lavaṇajaladharo vasati rātriṃ ǀǀ
+na hi mṛtakuṇapena ⟨saha⟩ lavaṇajaladharo vasati rātriṃ ǀǀ
 
 te tahiṃ pariplavaṃtā vāhati yayāṃ rātrīṃ jaladhare lavaṇatoye ǀ  
 atha sandassensu tīre tīraruhāṃ pādapapravarāṃ ǀǀ
@@ -466,7 +466,7 @@ svastinā .. gamiṣyanti Vālāhenêva vāṇijā ǀǀ
 pūrvenivāsaṃ bhagavāṃ pūrvejātim anusmaran ǀ  
 jātakam idam ākhyāsi śāstā bhikṣūṇa santike ǀǀ
 
-te .. skandhāḥ te dhātavaḥ \<tāni āyatanāni ca> ǀ  
+te .. skandhāḥ te dhātavaḥ ⟨tāni āyatanāni ca⟩ ǀ  
 ātmanam adhikṛtya bhagavāṃ etam arthan vyākare ǀǀ
 
 anavarāgrasmi saṃsāre yatra me uṣitaṃ purā ǀ  

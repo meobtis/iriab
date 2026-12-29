@@ -60,11 +60,11 @@ iti | tatvatayathā nirhetuka¦m eva kāryaṃ syāt\* | nāpi **sadasad**bhāva
 
 [Commentary on Lokātītastava 13]
 
-nanu kāryakāraṇayor anyataraniṣedha ubhayaniṣedhaḥ syāt\* | tat kathaṃ pratyekam utthāpya niṣedhaḥ | naiṣa doṣaḥ yato bhāvikāryāpekṣyā tadapratītāv api vastumātre <’>pi kāraṇatāṃ vyavaharābhiyogatām āropya lokaṃ sta<ṃ> praty āha –
+nanu kāryakāraṇayor anyataraniṣedha ubhayaniṣedhaḥ syāt\* | tat kathaṃ pratyekam utthāpya niṣedhaḥ | naiṣa doṣaḥ yato bhāvikāryāpekṣyā tadapratītāv api vastumātre ⟨’⟩pi kāraṇatāṃ vyavaharābhiyogatām āropya lokaṃ sta⟨ṃ⟩ praty āha –
 
 **na svato nāpi parato na dvābhyāṃ jāyate katham ||**
 
-iti | kāryātmanaḥ kāraṇaṃ bhavata<ḥ> svarūpaṃ para ¦⊙rūpam ubhayarūpaṃ\* syāt\* | **svatas** tāvan **na** bhavati | svasya tenātmanāvidyamanatvāt\* | punar utpādena kiñcit\* prayojanaṃ | svarūpāt svarūpaṃ ¦⊙ jāyata iti kathaṃ na virodhaḥ | ajasrotpattipasaṃgaś ca | tataś ca svotpattivyagratayā na kāryāntarotpādanāvasaraḥ | atha kāraṇam eva kāryībha⊙vatīti abhivyaktimātreṇa jāyata iti vyapadeśaḥ | yady evaṃ rasavīryavipākaprabhāvavarṇṇansaṃsthānato do(ṣo) na syāt\* | tasmāt akāraṇam eva kāryībhavatīti **svata** utpattyartho **na** yujyate | **nāpi parataḥ** parābhavāt\* | svatve paratvam iṣya ¦ te | caitramaitrayor iva parasparāpekṣayā | āha ca–
+iti | kāryātmanaḥ kāraṇaṃ bhavata⟨ḥ⟩ svarūpaṃ para ¦⊙rūpam ubhayarūpaṃ\* syāt\* | **svatas** tāvan **na** bhavati | svasya tenātmanāvidyamanatvāt\* | punar utpādena kiñcit\* prayojanaṃ | svarūpāt svarūpaṃ ¦⊙ jāyata iti kathaṃ na virodhaḥ | ajasrotpattipasaṃgaś ca | tataś ca svotpattivyagratayā na kāryāntarotpādanāvasaraḥ | atha kāraṇam eva kāryībha⊙vatīti abhivyaktimātreṇa jāyata iti vyapadeśaḥ | yady evaṃ rasavīryavipākaprabhāvavarṇṇansaṃsthānato do(ṣo) na syāt\* | tasmāt akāraṇam eva kāryībhavatīti **svata** utpattyartho **na** yujyate | **nāpi parataḥ** parābhavāt\* | svatve paratvam iṣya ¦ te | caitramaitrayor iva parasparāpekṣayā | āha ca–
 
 svātmasiddhau paropādhir bhavaḥ para iti smṛtaḥ |  
 svātmāsiddhau paratvaṃ kiṃ parasmād yady asiddhatā ||
@@ -73,29 +73,29 @@ iti | nāsti svaparasiddhiḥ | tadabhāvān **na dvābhyāṃ** kāryasaṃbhav
 
 [Commentary on Lokātītastava 14]
 
-nanv anityāḥ sarvvasaṃskārā iti vacanāt vināśas tāvad asti | tat\*sadbhāvāddhatpādo <’>pi bhaviṣyati | ta ¦⊙taḥ sthitir apīti sarvvaṃ svasthaṃ | naitat\* | yato
+nanv anityāḥ sarvvasaṃskārā iti vacanāt vināśas tāvad asti | tat\*sadbhāvāddhatpādo ⟨’⟩pi bhaviṣyati | ta ¦⊙taḥ sthitir apīti sarvvaṃ svasthaṃ | naitat\* | yato
 
 **na sataḥ sthitiyuktasya vināśa upapadyate |**
 
-ityādi | **sato** vidyamānasya **sthiti**dharmmiṇas tāvad **vinā**⊙**śo nopapadyate** | **nā**py **asato** bhūtasy**āśvaviṣāṇina samasya** ’vidyamānasyāpi asthitidharmmiṇaḥ kim **śamatā** vināśitā **katham** iti na kathañcid api | yadvā – **aśvaviṣāṇena samasya sa** vināśo **mataḥ katham** iti gāṇantaraḥ <|>
+ityādi | **sato** vidyamānasya **sthiti**dharmmiṇas tāvad **vinā**⊙**śo nopapadyate** | **nā**py **asato** bhūtasy**āśvaviṣāṇina samasya** ’vidyamānasyāpi asthitidharmmiṇaḥ kim **śamatā** vināśitā **katham** iti na kathañcid api | yadvā – **aśvaviṣāṇena samasya sa** vināśo **mataḥ katham** iti gāṇantaraḥ ⟨|⟩
 
 [Commentary on Lokātītastava 15]
 
-kiñ ca nāśo <’>pi bhavan\* bhāvebhyo bhinno ’bhinno vety ubhayathāpi na yujyate |
+kiñ ca nāśo ⟨’⟩pi bhavan\* bhāvebhyo bhinno ’bhinno vety ubhayathāpi na yujyate |
 
-**bhāvān nā**<<**rthā**>>**ntaraṃ nāśo nāpy anarthāntaraṃ bhavet\* |**
+**bhāvān nā**⟨⟨**rthā**⟩⟩**ntaraṃ nāśo nāpy anarthāntaraṃ bhavet\* |**
 
 kutaḥ | **arthāntare bhaven nityo**
 
 bhāvaḥ **nāpy anarthāntare bhavet**
 
-bhāvo vi\<nā>śo veti sambandhaḥ | atha dva ¦ ⊙yaśūnyaṃ bhāvat tatvānyatvāvācyo bhaved iti | tad āha |
+bhāvo vi⟨nā⟩śo veti sambandhaḥ | atha dva ¦ ⊙yaśūnyaṃ bhāvat tatvānyatvāvācyo bhaved iti | tad āha |
 
 [Commentary on Lokātītastava 16]
 
 **ekatve na hi bhāvasya vināśa upapadyate** | **pṛthaktve na hi bhāvasya vināśa upapadyate** | ¦⊙
 
-ubhayathāpi bhāvena saha sa sambandhābhāvād evety abhiprāyaḥ | yas tu tatvānyatvena vācyo na bhavati nāsau kvacit\* sambandhyate | tadyathā vandhyā ¦⊙sūnaḥ {|} tattvāna{{tva}}vācyaś ca anityatālakṣaṇo vastudharmma iti vyāpakavirūddho ’nu\<t>panadvivyavahāraḥ | na tasya kiñcid bhavati | kin tarhi bhāvo na bhavaty eva kevalam iti cet\* | tat\* kiṃ bhavan dharmmābhavo na bhavati | abhavan\* dharmmā vā | yadi bhavan dharmmābhāvo na bhavati kathaṃ | athābhavan dharmmā tathā na bhavati kathaṃ | na hy u\<pa>lambasattā kasyānyathābhāvo bhavadbhir abhidhīyate | atha bhavan dharmābhāvo dvitīyakṣaṇānavasthāyitvena na bhavaty eva ke⊙canam ity ucyate | yadi svahetor bhavan\* svabhāvas tadārthabhāvasyānapāyitvāt\* katham anyathā bhavati | varam bhāvāḥ svayāma na bhaveyur na punaḥ svaṃ\*⊙ abhāvaṃ vijahyuḥ | kiñ ca –
+ubhayathāpi bhāvena saha sa sambandhābhāvād evety abhiprāyaḥ | yas tu tatvānyatvena vācyo na bhavati nāsau kvacit\* sambandhyate | tadyathā vandhyā ¦⊙sūnaḥ {|} tattvāna{{tva}}vācyaś ca anityatālakṣaṇo vastudharmma iti vyāpakavirūddho ’nu⟨t⟩panadvivyavahāraḥ | na tasya kiñcid bhavati | kin tarhi bhāvo na bhavaty eva kevalam iti cet\* | tat\* kiṃ bhavan dharmmābhavo na bhavati | abhavan\* dharmmā vā | yadi bhavan dharmmābhāvo na bhavati kathaṃ | athābhavan dharmmā tathā na bhavati kathaṃ | na hy u⟨pa⟩lambasattā kasyānyathābhāvo bhavadbhir abhidhīyate | atha bhavan dharmābhāvo dvitīyakṣaṇānavasthāyitvena na bhavaty eva ke⊙canam ity ucyate | yadi svahetor bhavan\* svabhāvas tadārthabhāvasyānapāyitvāt\* katham anyathā bhavati | varam bhāvāḥ svayāma na bhaveyur na punaḥ svaṃ\*⊙ abhāvaṃ vijahyuḥ | kiñ ca –
 
 svakṣaṇasthitidharmmā cet\* kalpa sthāyī bhaven na kīṃ\* | svakṣaṇāsthitidharmmā cet\* punar nāśo bhavet\* kathaṃ |
 
@@ -105,7 +105,7 @@ asti yadā svabhāvena tad ivāsan na yujyate | tat\* kathaṃ\* tatsvebhāvaḥ
 
 kiñ ca –
 
-ājātasya svabhā{{ne}}<\<ve>>na śāśvatocchedatā kutaḥ |
+ājātasya svabhā{{ne}}⟨⟨ve⟩⟩na śāśvatocchedatā kutaḥ |
 
 iti pravacanān neyaṃ kalpanā sādhvī | ye tu manyante ’ṅkurādyupakāriṇo jalatvādayaḥ sahakāripratyayā bījasya vipariṇatim ā⊙pādayanto ’ṅkuraṃ na jalayantīti tā praty āha |
 
@@ -114,7 +114,7 @@ iti pravacanān neyaṃ kalpanā sādhvī | ye tu manyante ’ṅkurādyupakāri
 **vinaṣṭāt kāraṇāt tāvat\* kāryotpattir na yujyate** |  
 **{{na}} cavinaṣṭāt svapnena tulyo**⊙**tpattir mmatā tava** ||
 
-iti | ubhayor apy atītanāgatāvasthayoḥ śaśaviṣāṇayor iva na janyaja\<na>kabhāvaḥ | nāpy a**vinaṣṭa**yoḥ savye⊙na goviṣāṇatulyayor ataḥ **supnena tulyā** kumārīprasūtivad utpattir **mma** ¦**tā tava** | tarhi katham utkaṃ —
+iti | ubhayor apy atītanāgatāvasthayoḥ śaśaviṣāṇayor iva na janyaja⟨na⟩kabhāvaḥ | nāpy a**vinaṣṭa**yoḥ savye⊙na goviṣāṇatulyayor ataḥ **supnena tulyā** kumārīprasūtivad utpattir **mma** ¦**tā tava** | tarhi katham utkaṃ —
 
 catvāraḥ pratyayā hetur ārambanam anantaraṃ\* |  
 tathaivādhipateyañ ca pratyayo nāsti pañcamaḥ ||
@@ -131,7 +131,7 @@ ataḥ svakāraṇe bījena saha | avasthānavirodhād bijaṃ vināśayann aṅ
 
 **atas tvayā jagad idaṃ parikalpasamudbhavam** ity avidyāmātrasamudbhavaṃ | **parijñatam asadbhūtam** alīkaṃ | ata ev**ānutpannaṃ\* na naśyati** |
 
-svabhāvān utpannaṃ\* marīcijalavan na naśyati | yathotkaṃ | ṇa viṇaṭuṃ ṇa upannaṃ\* dha\<r>mmadhāusamaṃjanaṃ | sattadhātuṃ ca daṃsesi eṣālokyanuvarttaneti | idānīṃ\* sarvvāstivādamatanirāśe na stutin darśayati | satyaṃ mābhūnnāśaḥ skandhānāṃ kin tarhi adhvatraya saṃkrānirastu | tāniṣedhayati
+svabhāvān utpannaṃ\* marīcijalavan na naśyati | yathotkaṃ | ṇa viṇaṭuṃ ṇa upannaṃ\* dha⟨r⟩mmadhāusamaṃjanaṃ | sattadhātuṃ ca daṃsesi eṣālokyanuvarttaneti | idānīṃ\* sarvvāstivādamatanirāśe na stutin darśayati | satyaṃ mābhūnnāśaḥ skandhānāṃ kin tarhi adhvatraya saṃkrānirastu | tāniṣedhayati
 
 [Commentary on Lokātītastava 20]
 
@@ -141,7 +141,7 @@ skandhapañca kasya saṃsara ṇātkila | atītāskandhā anāgatāvarttamānā
 
 **svapnavat\* saṃsṛtiḥ proktā tvayā tattvavidām vara**{{ā}} |
 
-śreṣṭha⊙yad āha | pratītadarppaṇaṃ yadvat\* saṃkrāntaṃ sukhamaṇulas iti vālajanolokaḥ nanu tatra saṃkramastasya <\<na>> ca tenavinātat tat || tadvat skandhasya jāye⊙ta prati sandhibhavāntare | asaṃkramaṇu vidvadbhir avadhrāryo ’sya sarvvathā svapneṣude | hoyathā caṃkramanti deśānta regrāmagṛhāntare cetyā⊙di | etad eva katham ity āha ||
+śreṣṭha⊙yad āha | pratītadarppaṇaṃ yadvat\* saṃkrāntaṃ sukhamaṇulas iti vālajanolokaḥ nanu tatra saṃkramastasya ⟨⟨na⟩⟩ ca tenavinātat tat || tadvat skandhasya jāye⊙ta prati sandhibhavāntare | asaṃkramaṇu vidvadbhir avadhrāryo ’sya sarvvathā svapneṣude | hoyathā caṃkramanti deśānta regrāmagṛhāntare cetyā⊙di | etad eva katham ity āha ||
 
 [Commentary on Lokātītastava 21]
 
@@ -161,7 +161,7 @@ yady evaṃ dvayaśūnyaṃ parataṃ trasvabhāvaṃ\* jagad astu | na ⊙ tadi
 
 **sarvva saṃkalpa hānāya śūnyatāmṛta deśanā** | **yasya tasyām āpi grāhas tvayā** ¦**sāv avasādita** iti |
 
-yasyau iti dugṛhīta śūnyatāyadeśa⊙sya tasyām api grāhaśūnyatopalam bhādbhāvāti niveśaḥ | tvayāsau [du]ści kim tvatayānindita iti | yadāha | ye hi kāśyapa śūnyatopalam tena śūnyatāṃ pratisaranti tān ahaṃ na ṣṭapranaṣtān iti vadāmītyataḥ pravacanāt\* | **sarvva sakalpa hānāya** prahāṇāya **śūnyatā** pravacana sāgarodvṛtā **mṛta deśanā** bhavataḥ | ataḥ śūnyatā svabhāvāti niviṣṭaḥ pudgalo ’vasāditaḥ | tathā cāha | śūnyataiva bhavedbhāvo<\<va>>sanā vasitāsatī | dvayaśūnyatayā śūnyebodhamātretukā kathā |
+yasyau iti dugṛhīta śūnyatāyadeśa⊙sya tasyām api grāhaśūnyatopalam bhādbhāvāti niveśaḥ | tvayāsau [du]ści kim tvatayānindita iti | yadāha | ye hi kāśyapa śūnyatopalam tena śūnyatāṃ pratisaranti tān ahaṃ na ṣṭapranaṣtān iti vadāmītyataḥ pravacanāt\* | **sarvva sakalpa hānāya** prahāṇāya **śūnyatā** pravacana sāgarodvṛtā **mṛta deśanā** bhavataḥ | ataḥ śūnyatā svabhāvāti niviṣṭaḥ pudgalo ’vasāditaḥ | tathā cāha | śūnyataiva bhavedbhāvo⟨⟨va⟩⟩sanā vasitāsatī | dvayaśūnyatayā śūnyebodhamātretukā kathā |
 
 [Commentary on Lokātītastava 24]
 
@@ -205,8 +205,8 @@ yadāha bhagavān\* | ekihi satya⊙m anutpāda mamātmakam iti |
 
 **yad avāptaṃ mayā puṇyaṃ stutvā tvāṃ stutibhājanaṃ** |
 
-stutipātraṃ sa vitāṃ sāgaram iva <|> **nimittabandhanāpetaṃ** {|} kleśakarmmākhyabandhanāpetaṃ, yadvā nimittam ahaṃkāras, tadapagataṃ **bhūyāt tenākhilaṃ jagad** ||
+stutipātraṃ sa vitāṃ sāgaram iva ⟨|⟩ **nimittabandhanāpetaṃ** {|} kleśakarmmākhyabandhanāpetaṃ, yadvā nimittam ahaṃkāras, tadapagataṃ **bhūyāt tenākhilaṃ jagad** ||
 
-iti || (28cd) ⊙|| svābhāvikaḥ sarvvasugatasādhāraṇaḥ sarvvabuddhadharmmasvabhāvānutpādalakṣaṇo bhagavān\* dharmmadhātvātmako lokātītas tasya stutir utpā{{dyā}}<\<dvyā>>ta⊙nyayena sādhāraṇī || tadanantaraṃ viśeṣeṇa stūyante trikāyās tato munimāttaḥ khaṇuprabhedena pratipādyate | tatra nirmmāṇakāyaḥ | tadana⊙ntaraṃ sambhogakāyaḥ | tato dharmmakāyaḥ | atraiva vakṣyati | janmadharmmaśarīrābhyām acintyas tvam mahāmune | tathā cāha –
+iti || (28cd) ⊙|| svābhāvikaḥ sarvvasugatasādhāraṇaḥ sarvvabuddhadharmmasvabhāvānutpādalakṣaṇo bhagavān\* dharmmadhātvātmako lokātītas tasya stutir utpā{{dyā}}⟨⟨dvyā⟩⟩ta⊙nyayena sādhāraṇī || tadanantaraṃ viśeṣeṇa stūyante trikāyās tato munimāttaḥ khaṇuprabhedena pratipādyate | tatra nirmmāṇakāyaḥ | tadana⊙ntaraṃ sambhogakāyaḥ | tato dharmmakāyaḥ | atraiva vakṣyati | janmadharmmaśarīrābhyām acintyas tvam mahāmune | tathā cāha –
 
 vaiśākhamāsasya hipauntumāsyāni śāntavīpe praharemahiṣyājagrāhagartaṃ ttaṣitādhirāja iti || (End of the commentary of the Lokātītastava.)

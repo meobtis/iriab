@@ -155,7 +155,7 @@ kena kāraṇena bījatvaṃ na sambhavati ṣaṇṇāṃ vijñānakāyānām a
 
 kena kāraṇenāsatyāṃ ◯ yugapadvijñānapravṛttau karmma na saṃbhavati | tathā hi samāsataś caturvvidhaṃ karmma | bhājanavijñaptiḥ {|} āśrayavijñaptiḥ {|} aham iti vijñaptir viṣayavijñaptiś ca | ity etā vijñaptayaḥ kṣaṇe kṣaṇe ◯ yugapat\*vartamānā upalabhyante | na caikasya vijñānasya ekasmin kṣaṇe | idam eva rūpaṃ | vyatibhinnaṅ karmma yujyate ||
 
-kena kāraṇenāsaty ālayavijñāne kāyiko ’nubhavo na yujyate | ◯ tathā hy ekasya yoniśo vā ’yoniśo vā cintayato vā anuvitarkkayato vā | samāhitacetaso vā ’samāhitacetaso vā | ye kāye kāyānubhavā utpadyante anekavidhā bahudhā\<nā>nāprakārās te na bhaveyuḥ | upalabhyante tad asmād apy asty ālayavijñānam ||
+kena kāraṇenāsaty ālayavijñāne kāyiko ’nubhavo na yujyate | ◯ tathā hy ekasya yoniśo vā ’yoniśo vā cintayato vā anuvitarkkayato vā | samāhitacetaso vā ’samāhitacetaso vā | ye kāye kāyānubhavā utpadyante anekavidhā bahudhā⟨nā⟩nāprakārās te na bhaveyuḥ | upalabhyante tad asmād apy asty ālayavijñānam ||
 
 kena kāraṇenāsaty ālayavijñāne ’cittā samāpattir na bhavati | tathā hy asaṃjñisamāpannasya vā nirodhasamāpannasya vā vijñānam eva kāyād apakrāntaṃ syān (|) nānapakrāntaṃ tataḥ kālavikriyaiva bhavet\* | yathoktam bhagavatā vijñānañ cāsya kāyād apakrāntaṃ bhavati ||
 
@@ -163,7 +163,7 @@ kena kāraṇenāsaty ālayavijñāne cyutir api na yujyate | tathā hi cyavamā
 
 **manaḥ katamat (|) yan nityakālaṃ manyanātmākam ālayavijñānālambanaṃ caturbhiḥ kleśaiḥ saṃprayuktaṃ {|} ātma◯dṛṣṭyā ātmasnehenāsmimānenāvidyayā ca | tac ca sarvatragaṃ kuśale (’)py {|} akuśale (’)py avyākṛte (’)pi sthāpayitvā mārgasaṃmukhībhāvaṃ nirodhasamāpattiṃ {|} aśaikṣabhūmiñ ca | yac ca ṣa◯ṇṇāṃ vijñānānāṃ samanantaraniruddhaṃ vijñānam || ||**
 
-tanmano nirvacanata ālambanataḥ saṃprayogataḥ pravṛttikālataś ca nirddiṣṭaṃ veditavyaṃ || mārgasaṃmukhībhāve tadabhāvaḥ | paramārthajñānasyātmadṛṣṭisamudācāreṇātyantavirodhāt\* | tadūrddham ālayavijñānāt\* pravṛttiḥ śaikṣasyāprahīṇatvāt\* | asaṃjñisamāpattito nirodhasamāpatteḥ {|} sānta\<ta>ratvan tadasamudācārād eva veditavyaṃ | samanantaraniruddham manaḥ {|} anumatam iti kṛtvā anantaraṃ matam ity arthaḥ ||
+tanmano nirvacanata ālambanataḥ saṃprayogataḥ pravṛttikālataś ca nirddiṣṭaṃ veditavyaṃ || mārgasaṃmukhībhāve tadabhāvaḥ | paramārthajñānasyātmadṛṣṭisamudācāreṇātyantavirodhāt\* | tadūrddham ālayavijñānāt\* pravṛttiḥ śaikṣasyāprahīṇatvāt\* | asaṃjñisamāpattito nirodhasamāpatteḥ {|} sānta⟨ta⟩ratvan tadasamudācārād eva veditavyaṃ | samanantaraniruddham manaḥ {|} anumatam iti kṛtvā anantaraṃ matam ity arthaḥ ||
 
 **vijñānaṃ katamat** | **ṣaḍ vijñānakāyāḥ** | **cakṣurvijñānaṃ śrotravijñānaṃ ghrāṇajihvākāyamanovijñānaṃ || cakṣurvijñānaṃ katamat | cakṣurāśrayā rūpā◯lambanā prativijñaptiḥ | śrotravijñānaṃ katamat | śrotrāśrayā śabdālambanā prativijñaptiḥ | ghrāṇavijñānaṃ katamat | ghrāṇāśrayā gandhālambanā prativijñaptiḥ | jihvāvijñānaṃ katamat | jihvā◯śrayā rasālambanā prativijñaptiḥ || kāyavijñānaṃ katamat\* | kāyāśrayā spraṣṭavyālambanā prativijñaptiḥ | manovijñānaṃ katamat\* | manaāśrayā dharmmālambanā prativijñaptiḥ ||**
 

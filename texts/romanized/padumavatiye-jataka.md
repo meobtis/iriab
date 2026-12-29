@@ -72,11 +72,11 @@ The *jātaka* of Padumāvatī from the same parallel edition, taken from manuscr
 
 Padumāvatīye jātakaṃ
 
-abhūd rājā Pañcālānāṃ \<Brahmadatto> nararṣabho ǀ  
+abhūd rājā Pañcālānāṃ ⟨Brahmadatto⟩ nararṣabho ǀ  
 so mṛgavyena niryāsi amātyaparivārito ǀǀ
 
-tasmiṃś ca mṛgacaryāyāṃ apanaṣṭo tadā \<mṛgo> ǀ  
-so taṃ pradeśam āgamya riṣisya \<ca> vanāśrayaṃ ǀǀ
+tasmiṃś ca mṛgacaryāyāṃ apanaṣṭo tadā ⟨mṛgo⟩ ǀ  
+so taṃ pradeśam āgamya riṣisya ⟨ca⟩ vanāśrayaṃ ǀǀ
 
 so adṛśi hradatīre kanyāṃ udakahārikāṃ ǀ  
 vidyutāṃ viya ākāśe upaniṣîva tārakāḥ ǀǀ
@@ -103,7 +103,7 @@ bālā ca udārā prāvaraṃ kīdṛśaṃ tava vanesmiṃ?” ǀǀ
 Padumāvatī āha
 
 “mūlaphala-āharo ajināni ca dhārayāmi.  
-\<ta>paścar(’) asmi ǀ  
+⟨ta⟩paścar(’) asmi ǀ  
 na tu eva ca sūkṣmāṇi yādṛśāni imā tava” ǀǀ
 
 rājā āha
@@ -241,7 +241,7 @@ dṛṣṭvā ca si samagrā putrehi mayā tvaṃ amitrabhūri ǀ
 dṛṣṭvā ca te na ghātensuḥ sapattinīyo anāryā ǀǀ
 
 kiṃ sāṇa praśāṇanidaṇḍaṃ vyasanaṃ vā kīdṛśaṃ nigacchatu ǀ  
-bhavatu sānaṃ akāmakānāṃ tava pādamūle oro\<hi>tvā ǀǀ
+bhavatu sānaṃ akāmakānāṃ tava pādamūle oro⟨hi⟩tvā ǀǀ
 
 athavâpi nigalabaddhā śaṇaśāṭakanivastā ǀ  
 sarvā te paricarituṃ sapattīyo anāryāḥ” ǀǀ
@@ -333,7 +333,7 @@ na ca
 
 Kāśi rājā āha
 
-“aṣṭāpadasya (’)nugīti na me etādṛśī śrutā ko tvaṃ kasya ca \<te> eṣā?  
+“aṣṭāpadasya (’)nugīti na me etādṛśī śrutā ko tvaṃ kasya ca ⟨te⟩ eṣā?  
 kathaṃ jānema te vayaṃ?” ǀ
 
 Brahmadatto āha
@@ -346,18 +346,18 @@ Kāśirājā āha
 bhotu teṣāṃ naravyāghra bhotu teṣāṃ nararṣabha ǀǀ
 
 kṣipraṃ (’)dehi svakāṃ bhāryāṃ sarvaṃ saṃvibhajāmi te ǀ  
-hasti-aśvarathā patti senā \<ca> caturaṃgino ǀ  
-svayaṃ \<te >anuyāsyāmi nehi bhāryā nararṣabha ǀ  
+hasti-aśvarathā patti senā ⟨ca⟩ caturaṃgino ǀ  
+svayaṃ ⟨te ⟩anuyāsyāmi nehi bhāryā nararṣabha ǀ  
 candro yathā pañcadaśi tārakādhipatī nabhe obhāseti diśā sarvāṃ nakṣatraparivārito ǀǀ
 
 evaṃ rājā Brahmadatto devī ca Padumāvatī samagro putradāreṇa jñātimitragaṇena ca ǀǀ
 
 pūrvenivāsaṃ bhagavāṃ pūrvajātim anusmaran\* jātakam idaṃm ākhyāsi śāstā bhikṣūṇā santike ǀǀ
 
-te \<ca> skandhā te dhātavaḥ tāny āyatanāni ca ātmānam \<ca> adhikṛtya etam arthaṃ viyākare ǀǀ
+te ⟨ca⟩ skandhā te dhātavaḥ tāny āyatanāni ca ātmānam ⟨ca⟩ adhikṛtya etam arthaṃ viyākare ǀǀ
 
 anavarāgrasmi saṃsāre yatra me uṣitaṃ purā Maṇḍavyo (’)haṃ riṣi āsi Padmāvatī Yaśodharā rājā Śuddhodano āsi Brahmadatto evaṃ dhāretha jātakaṃ ǀǀ
 
-evaṃ idaṃ aparimitabahuduḥkhaṃ ucca<ṃ ca> nīca<ṃ> caritaṃ purāṇam vigatajvaro vigatabhayo aśoko svajātakaṃ bhāṣati bhikṣusaṃghe ǀǀ
+evaṃ idaṃ aparimitabahuduḥkhaṃ ucca⟨ṃ ca⟩ nīca⟨ṃ⟩ caritaṃ purāṇam vigatajvaro vigatabhayo aśoko svajātakaṃ bhāṣati bhikṣusaṃghe ǀǀ
 
 Padumāvatīye jātakaṃ samāptaṃ

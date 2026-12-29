@@ -117,7 +117,7 @@ nānāvasthāsu ceti sukhaduḥkhādyavasthāsu || ||
 
 yena cakṣuṣā rūpāṇi dṛṣṭavān iti | atītavijñānopabhogadhārakatvena dhātu ddarśayati | paśyatīti varttamānavijñānopabhogadhārakatvena | yac ca tasya cakṣuṣo bījam upacitam ālayavijñānaṃ yata āyatyāṃ ◯ cakṣur nnivarttiṣyate | vaipākyañ ca yato nirvṛttaṃ tad api dvividhañ cakṣurddhātur ity ucyate cakṣuṣo hetutvāt\* || ||
 
-**yathā cakṣurdhātulakṣaṇaṃ | evaṃ śrotraghrāṇajihvākāyamanodhātula◯kṣaṇaṃ || rūpadhātulakṣaṇaṃ katamat\* | yāni cakṣuṣā rūpāṇi dṛṣṭāni dṛśyante ca yac \<ca> cakṣurddhātos tatrādhipatyaṃ tad rūpadhātulakṣaṇaṃ ||**
+**yathā cakṣurdhātulakṣaṇaṃ | evaṃ śrotraghrāṇajihvākāyamanodhātula◯kṣaṇaṃ || rūpadhātulakṣaṇaṃ katamat\* | yāni cakṣuṣā rūpāṇi dṛṣṭāni dṛśyante ca yac ⟨ca⟩ cakṣurddhātos tatrādhipatyaṃ tad rūpadhātulakṣaṇaṃ ||**
 
 yac cakṣurddhātos tatrādhipatyam iti | i◯ndriyādhipatyena bāhyaviṣayanirvartanāt\* || ||
 
@@ -129,7 +129,7 @@ tad dhātuvad draṣṭavyan tac ca yathāyogam iti | yena cakṣuṣā rūpā�
 
 **rūpaskandhavyavasthānaṃ katamat\* | yat kiñcid rūpan tat sarvañ catvāri mahābhūtāni catvāri ca mahābhūtāny upādāya || ||**
 
-catvāri \<ca> mahābhūtāny upādāyeti katham upā◯dāyarūpañ catvāri mahābhūtāny upādāya | jananasanniśrayapratiṣṭasavastambhopabṛṃhaṇahetutvena | jananādi-hetutvaṃ punar bhūtānām upādāyarūpe pañcavidhahetutvam adhikṛ◯tya | utpattihetutvaṃ tair vinā tadanutpatteḥ | vṛttihetutvaṃ bhūtāni pratyākhyāyopādāyarūpasya pṛthag-deśāvaṣṭambhasāmarthyābhāvāt\* | anuvṛttihetutvaṃ bhūtavikāreṇa ta¦◯tpratiṣṭhitopādāya-rūpavikriyāgamāt\* | sthitihetutvaṃ sadṛśotpattikāle bhūtair upādāyarūpa{rūpa}¦-santānasyānucchedayogena sandhāraṇāt\* | upacayahetutvaṃ vṛddhikā◯labhūtair upādāya-rūpāpyāyanād iti || ||
+catvāri ⟨ca⟩ mahābhūtāny upādāyeti katham upā◯dāyarūpañ catvāri mahābhūtāny upādāya | jananasanniśrayapratiṣṭasavastambhopabṛṃhaṇahetutvena | jananādi-hetutvaṃ punar bhūtānām upādāyarūpe pañcavidhahetutvam adhikṛ◯tya | utpattihetutvaṃ tair vinā tadanutpatteḥ | vṛttihetutvaṃ bhūtāni pratyākhyāyopādāyarūpasya pṛthag-deśāvaṣṭambhasāmarthyābhāvāt\* | anuvṛttihetutvaṃ bhūtavikāreṇa ta¦◯tpratiṣṭhitopādāya-rūpavikriyāgamāt\* | sthitihetutvaṃ sadṛśotpattikāle bhūtair upādāyarūpa{rūpa}¦-santānasyānucchedayogena sandhāraṇāt\* | upacayahetutvaṃ vṛddhikā◯labhūtair upādāya-rūpāpyāyanād iti || ||
 
 **catvāri mahābhūtāni katamāni | pṛthivīdhātur abdhātu¦s tejodhātur vāyudhātuḥ | pṛthivīdhātuḥ katamaḥ | kakkhyaṭatvaṃ | abdhātuḥ katamaḥ | dravatvaṃ | tejodhātuḥ katama(ḥ |) uṣṇatvaṃ | vāyudhātuḥ katamaḥ (|) laghusamudīraṇatvaṃ | upādāyarūpaṅ katamat\* | cakṣurindriyaṃ śrotrendriyaṃ ghrāṇendriyaṃ jihvendriyaṃ kāyendriyaṃ | rūpaṃ śabdo gandho rasaḥ spraṣṭavyaikadeśo dhārmmāyatanādikañ ca rūpaṃ | cakṣurindriyaṃ katamat\* | catvāri mahābhūtāny upādāya cakṣuḥvijñānasanniśrayo rūpa{||}prasādaḥ | śrotrendriyaṃ katamat\* | catvāri mahā◯bhūtāny upādāya śrotravijñānasanniśrayo rūpaprasādaḥ |{|} ghrāṇendriyaṃ katamat\* |**
 
@@ -139,13 +139,13 @@ catvāri \<ca> mahābhūtāny upādāyeti katham upā◯dāyarūpañ catvāri ma
 
 nīlādīnāṃ pañcaviṃśatīnāṃ rūpāṇāṃ vyavasthānaṃ ṣaḍbhir ākārair veditavyaṃ (|) lakṣaṇataḥ sanniveśataḥ {|} anugrahopaghātataḥ {|} kriyāsanniśrayataḥ kriyā-lakṣaṇataḥ {|} maṇḍalataś ca | caturṇṇān daśānām aṣṭānām ekasyaikasyaikasya ca yathākramaṃ | tatrābhyavakāśaḥ | tadanyaprativārakaspraṣṭavyarahito yo deśa upalabhyate | nabho yad upariṣṭān nīlaṃ dṛśyate ||
 
-**śabdaḥ katamaś (|) catvāri mahābhūtāny upādāya śro◯trendriyagrāhyo yo ’rthaḥ | mano\<vi>jño vā amano\<vi>jño vā nobhayo vā | upāttamahābhūtahetuko vā anupāttamahābhūtahetuko vā tadubhayo vā | lokaprasiddho vā siddhopanīto◯ vā | parikalpito vā | āryavyavahāriko vā | anāryavyavahāriko vā ||**
+**śabdaḥ katamaś (|) catvāri mahābhūtāny upādāya śro◯trendriyagrāhyo yo ’rthaḥ | mano⟨vi⟩jño vā amano⟨vi⟩jño vā nobhayo vā | upāttamahābhūtahetuko vā anupāttamahābhūtahetuko vā tadubhayo vā | lokaprasiddho vā siddhopanīto◯ vā | parikalpito vā | āryavyavahāriko vā | anāryavyavahāriko vā ||**
 
 śabdaḥ vyavasthānaṃ (|) lakṣaṇataḥ {|} anugrāhopaghātataḥ {|} hetuprabhedataḥ {|} deśanāprabhedataḥ {|} vyava◯hāraprabhedataś ca | lakṣaṇataḥ śrotrendriyagrāhyo yo ’rtha iti | deśanāprabhedato lokaprasiddhādayo yathāyogam veditavyāḥ | tatropātta-mahābhūtahetukaḥ {|}◯tadyathā vākchabdaḥ | anupāttamahābhūtahetukas tadyathā vṛkṣa-śabdaḥ | {s}tadubhayo hastamṛdaṅgaśabdaḥ | lokaprasiddho laukikabhāsāsaṃgṛhītaḥ
 
 | siddhopanīta āryair ddeśitaḥ | parikalpitas tīrthyair ddeśitaḥ | āryānāryavyavahārikau tu dṛṣṭādīn aṣṭau vyavahārān adhikṛtya veditavyau || ||
 
-**gandhaḥ katamaḥ | catvāri mahābhūtāny upā\<dā>ya ghrāṇendriyagrāhyo yo ’rthaḥ| sugandho vā durgandho vā sahajo vā sāṃyogiko vā pāriṇāmiko vā || ||**
+**gandhaḥ katamaḥ | catvāri mahābhūtāny upā⟨dā⟩ya ghrāṇendriyagrāhyo yo ’rthaḥ| sugandho vā durgandho vā sahajo vā sāṃyogiko vā pāriṇāmiko vā || ||**
 
 gandhavyavasthānaṃ lakṣaṇataḥ | anugrahopaghātataḥ (|) prabhedataś ca | tatra sahajo yo gandhaś candanād{{i}}īnāṃ | sāṃyogi◯ko dhūpayuktyādīnāṃ pāriṇāmikaḥ pakva-phalādīnām iti |
 

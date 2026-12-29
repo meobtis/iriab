@@ -76,7 +76,7 @@ bhūtapūrvaṃ bhikṣavo atīta-m-adhvāne Himavantapārśve Caṇḍagirir n�
 
 so yadā saṃvardhito, tadā mātāṃ gurugauraveṇa premnena ca paricarati. tasya pūrvaṃ bhojanaṃ pānīyaṃ ca datvā, paścād ātmanā paribhuṃjati. kālena ca tāṃ kālena va uddhataśarīrā vanalatāyāṃ parimārjati snāpayati. evaṃ so hastipoto saṃvardhito prasādena premnena ca gauraveṇa ca sarvakālaṃ janetriṃ paricarati. so dāni kadāci taṃ mātuṃ snāpayitvā parivisitvā āsitaṃ jñātvā gajagaṇena ca sārdhañ caranto bāhyena nirgato. so dāni mṛgalubdhakehi mṛgavyaṃ aṇvatehi dṛṣṭo. tehi gatvā Kāśirājño niveditaṃ “deva amutra vanaṣaṇḍe edṛśo gajapotako prativasati prāsādiko darśanīyo. devasya yogyo bhaveya”. atha khalu bhikṣavaḥ Kāśirājā teṣāṃ lubdhakānāṃ śrutvā sabalo savāhano taṃ vanaṣaṇḍaṃ āgame. tena so hastipoto vanaṣaṇḍāto nigṛhya aparehi kaṇeruhi parivārito, Vārāṇasiṃ praveśitvā, hastiśālāyāṃ ca dhāvito. tasya dāni rājño bhavati “bhadrako me ayaṃ yāno bhaviṣyatî”ti.
 
-so dāni sarvasatkārehi satkriyati svayaṃ rājā tasya bhojanaṃ ca pānīyañ ca dadāti. tasya taṃ sarvasatkāraṃ na prīṇayati, śokena taṃ mātaraṃ anusmarantasya, gambhīraṃ ca niśvasati, aśrūṇi ca pāteti, śuṣyati ca milāyati ca. so dāni rājā premnânugato aṃjaliṃ pragṛhṇitvā taṃ gajapotakaṃ pṛcchati “sarvasatkārehi te gajottama satkaromi, atha ca puna tvaṃ śuṣyasi ca milāyasi ca parihāyasi ca. varṇarūpato na ca te paśyāmi udagraṃ āttamanaṃ prahṛṣṭamukhavarṇaṃ. dehi me vācaṃ, ākhyāhi kena te upakaraṇena vaikalyaṃ upasthāpayiṣyāmi? priyo ca me tvaṃ gajottama manāpo ca. ākhyāhi me kena tvaṃ parihāyasi, bhojanañ ca pānīyañ ca \<na> pratīcchasi?”. so dāni gajapoto rājñā pṛcchīyamāno mānuṣikāye vācāye āha “deva na me kenaci vaikalyaṃ upakaraṇena, nâivam āhāreṇa mama kṛtyaṃ.
+so dāni sarvasatkārehi satkriyati svayaṃ rājā tasya bhojanaṃ ca pānīyañ ca dadāti. tasya taṃ sarvasatkāraṃ na prīṇayati, śokena taṃ mātaraṃ anusmarantasya, gambhīraṃ ca niśvasati, aśrūṇi ca pāteti, śuṣyati ca milāyati ca. so dāni rājā premnânugato aṃjaliṃ pragṛhṇitvā taṃ gajapotakaṃ pṛcchati “sarvasatkārehi te gajottama satkaromi, atha ca puna tvaṃ śuṣyasi ca milāyasi ca parihāyasi ca. varṇarūpato na ca te paśyāmi udagraṃ āttamanaṃ prahṛṣṭamukhavarṇaṃ. dehi me vācaṃ, ākhyāhi kena te upakaraṇena vaikalyaṃ upasthāpayiṣyāmi? priyo ca me tvaṃ gajottama manāpo ca. ākhyāhi me kena tvaṃ parihāyasi, bhojanañ ca pānīyañ ca ⟨na⟩ pratīcchasi?”. so dāni gajapoto rājñā pṛcchīyamāno mānuṣikāye vācāye āha “deva na me kenaci vaikalyaṃ upakaraṇena, nâivam āhāreṇa mama kṛtyaṃ.
 
 mama mātā tahiṃ vanaṣaṇḍaṃ prativasati, jīrṇā vṛddhā gatavayā cakṣuvihīnā durbalakāyā. yadā vijñaprāpto (ʼ)smi nâbhijānāmi mātu pūrvaṃ adatvā bhojanam vā pānam vā svayaṃ paribhuṃjituṃ. eṣa me samādāno "mama maraṇaṃ ihâiva bhaviṣyati, na punar ahaṃ adatvā mātāye svayaṃ paribhuñjeyaṃ bhojanam vā pānīyaṃ vā"”.
 
@@ -88,7 +88,7 @@ so dāni mahāmātrāṇām ahaṃsu “muñcatha etaṃ hastipotaṃ. gacchatu 
 
 so dāni taṃ vanaṣaṇḍaṃ gatvā nâivâhāraṃ karoti, na pānīyaṃ pibati, taṃ mātaraṃ mārgati. tasya dāni sā mātā śokena rudamānā ca taṃ putrakaṃ apaśyantī andhībhūtā. so dāni gajapotako tāṃ mātaraṃ alabhaṃto, parvataśikharaṃ abhiruhitvā kuñjararāvāṃ muñcati. tasya mahāntaṃ kuñjararāvaṃ muñcato, tasya tāye mātare taṃ svaraṃ pratyabhijñātaṃ “putrasya me eṣo svaro” ti, tāye pi mahāninādaṃ muktaṃ. tato tena mātusvaro pratyabhijñāto. so dāni tasya mātu mūle upasaṃkrame. tasya sā mātā udakahradasya mūle āsati, andhā paribhramati, putraśabdaṃ śrutvā reṇuguṇḍitaśarīrā. so dāni gajapotako tato tato vanalatāṃ sukumārāṃ bhajitvā taṃ mātaraṃ parimārjati, reṇuṃ câsya śarīrāto apaneti. tato ca udakahradāto śuṇḍaṃ udakasya pūretvā hṛṣṭo tuṣṭo attamano prītisaumanasyajāto tāṃ mātāṃ snapeti. sā dāni snātā ca, tāni ca akṣīṇi dhotāni, sarvaṃ malaṃ akṣīṣu vyapagataṃ, vimalā câsya pariśuddhā dṛṣṭī saṃvṛttā. sā dāni hastinikā taṃ putrakaṃ paśyitvā prītisaumanasyajātā pṛcchati “putra kahiṃ (ʼ)si gato?” ti “mama mellitvā anāthāye durbalacakṣūye” ti. so tasya mātāye taṃ prakṛtiṃ vistareṇa ācikṣati, yathā ca gṛhīto, yathā ca osṛṣṭo.
 
-sā taṃ putrakaṃ āha “evaṃ putraka nandatu Kāśirājā saparivāro, yathā adya tava dṛṣṭvā ahaṃ nandāmi”. “syāt khalu punar bhikṣavo yuṣmākam evam asyād "anya sa tena kālena tena samayena Kāśirājā abhūṣi". na khalv etad evaṃ draṣṭavyaṃ. tat kasya heto? eṣo Nando mama pitrīyaputro bhrātā tena kālena tena samayena so Kāśirājā abhūṣi. syāt khalu puna bhikṣavo yuṣmākam evam asyād "anya tena kālena tena samayena gajapotako abhūṣi". na khalv etad evaṃ draṣtavyaṃ. tat kasya heto? ahaṃ sa bhikṣavaḥ tena kālena tena samayena vanaṣaṇḍe \<gajapotako abhūṣi. sā Mahāprajāpatī Gautamī> tasya gajapotasya mātā abhūṣi. tadâpi eṣā mama śokena ruṇṇena ca andhā saṃjātā, mama yeva câgamya anandhā saṃjātā. etarahi pi eṣā Mahāprajāpatī Gautamī mama śokena andhā saṃjātā, mama yeva câgamya anandhā saṃjātā.
+sā taṃ putrakaṃ āha “evaṃ putraka nandatu Kāśirājā saparivāro, yathā adya tava dṛṣṭvā ahaṃ nandāmi”. “syāt khalu punar bhikṣavo yuṣmākam evam asyād "anya sa tena kālena tena samayena Kāśirājā abhūṣi". na khalv etad evaṃ draṣṭavyaṃ. tat kasya heto? eṣo Nando mama pitrīyaputro bhrātā tena kālena tena samayena so Kāśirājā abhūṣi. syāt khalu puna bhikṣavo yuṣmākam evam asyād "anya tena kālena tena samayena gajapotako abhūṣi". na khalv etad evaṃ draṣtavyaṃ. tat kasya heto? ahaṃ sa bhikṣavaḥ tena kālena tena samayena vanaṣaṇḍe ⟨gajapotako abhūṣi. sā Mahāprajāpatī Gautamī⟩ tasya gajapotasya mātā abhūṣi. tadâpi eṣā mama śokena ruṇṇena ca andhā saṃjātā, mama yeva câgamya anandhā saṃjātā. etarahi pi eṣā Mahāprajāpatī Gautamī mama śokena andhā saṃjātā, mama yeva câgamya anandhā saṃjātā.
 
 samāptaṃ Hastinikājātakasya parikalpaṃ
 
@@ -140,7 +140,7 @@ so nâiva pibati pānīyaṃ na ca bhuṃjati śvasati ca so (ʼ)bhīkṣṇaṃ
 taṃ avaca madhuragirayā sa hastiratnaṃ pṛthivīpāla ǀǀ
 
 “nāgavaro mā kṛśo bhava pratīccha bhaktaṃ pibāhi pānīyaṃ ǀ  
-abhirāmayiṣyāmi idha purottame \<mā> khu śocittha” ǀǀ
+abhirāmayiṣyāmi idha purottame ⟨mā⟩ khu śocittha” ǀǀ
 
 gajottamo āha “na khu śocāmi narapate bandhanam uparodhanaṃ kṣudhāṃ pipāsāṃ ǀ  
 idañ ca me duḥkhataraṃ nareśvara tena śocāmi” ǀǀ
@@ -212,7 +212,7 @@ pūrvejātim abhijñāya saṃbuddho vadatām varo ǀ
 jātakaṃ idam ākhyāsi śāstā bhikṣūṇa santike ǀǀ
 
 “ahaṃ gajavaro āsi mātu sā āsi hastinī ǀ  
-tenâdyâpi \<mayi> putre va gāḍhasnehā ca Gautamī ǀǀ
+tenâdyâpi ⟨mayi⟩ putre va gāḍhasnehā ca Gautamī ǀǀ
 
 evaṃ dīrghasmi sansāre sansarantā ca prāṇinā ǀ  
 snehadveṣeṇa .. .. .. .. .. .. atiduḥkhitā ǀ  

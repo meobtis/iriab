@@ -59,7 +59,7 @@ tañ caiva śraddhu parigṛhṇayimānu prajñā atikramya bhūmi-dvaya prāpsy
 
 ## Reconstructed Text
 
-[ye te bhavanti vara-prajña-pa]r[i]g\<g>ṛhītā  
+[ye te bhavanti vara-prajña-pa]r[i]g⟨g⟩ṛhītā  
 bhāva-svabhāva-kuś[a]lā p[a]ra[mārtha-darśī /  
 te puṇya-jñāna-dha]na-saṃbhṛta-yāna-pātrā  
 parādbhutāṃ sugata-bodhi [spṛśanti śīghraṃ // 4 //

@@ -142,7 +142,7 @@ bhagavān āha. śṛṇu kulaputra. tad yathāpi nāma sarvaśūra kaścid eva 
 
 [32] atha khalu sarvaśūro bodhisatvo mahāsatvo bhagavantam etad avocat\* ahaṃ bhagavan saṃghāṭasūtraṃ mahādharmaparyāyaṃ śroṣyāmi. kiyantaṃ bhagavan puṇyaskandhaṃ prasaviṣyāmi.
 
-bhagavān āha. yāvanto gaṃgānadībālikāsamānāṃ buddhānāṃ bhagavatāṃ puṇyaskandhas tāvantaṃ sarvaśūra sa satvaḥ puṇyaskandhaṃ pra\<sa>viṣyati.
+bhagavān āha. yāvanto gaṃgānadībālikāsamānāṃ buddhānāṃ bhagavatāṃ puṇyaskandhas tāvantaṃ sarvaśūra sa satvaḥ puṇyaskandhaṃ pra⟨sa⟩viṣyati.
 
 [33] sarvaśūro bodhisatva āha. yad ahaṃ bhagavan saṃghāṭasūtraṃ dharmaparyāyaṃ śṛṇomi nāhaṃ bhagavaṃs tṛptiṃ saṃjānāmi.
 
@@ -188,7 +188,7 @@ narake yathaikāntaduḥkhe satvā vindanti vedanām\*
 (2) yat karoti śubhaṃ karmaṃ sukhaṃ tasya bhaviṣyati.  
 yaḥ karoty aśubhaṃ karma duḥkham eva bhaviṣyati.
 
-(3) jātasya maraṇaṃ duḥkhaṃ śokaṃ duḥkho tha bandha\<na>m\*  
+(3) jātasya maraṇaṃ duḥkhaṃ śokaṃ duḥkho tha bandha⟨na⟩m\*  
 nityaṃ duḥkhaṃ hi bālasya sukhaheto na vetti ya.
 
 (4) paṇḍitānāṃ sukhaṃ yo vai smarate buddham uttamam\*  
@@ -300,7 +300,7 @@ atha khalu sarvaśūro bodhisatvo mahāsatva utthāyāsanād bhagavantaṃ prada
 
 [57] evaṃ bhagavatā jātinidānaṃ bahuprakāraṃ dharman deśayata:
 
-tena kālena tena samayena \<teṣā>m anyatīrthikānāṃ nigranthānāṃ mahāsantrāso bhavad evaṃ cāhuḥ na bhūyo vayaṃ bhagavann utsahāmahe jāti{r}duḥkham anubhavitum\*
+tena kālena tena samayena ⟨teṣā⟩m anyatīrthikānāṃ nigranthānāṃ mahāsantrāso bhavad evaṃ cāhuḥ na bhūyo vayaṃ bhagavann utsahāmahe jāti{r}duḥkham anubhavitum\*
 
 [58] asmin khalu punaḥ saṃghāṭe dharmaparyāye bhagavatā bhāṣyamāṇe te ṣṭādaśa koṭyo nigranthā anyatīrthikāḥ pariniṣpannā abhūvann anuttarasyāḥ samyaksaṃbodheḥ svakāye cāṣṭādaśa bodhisatvasahasrāḥ daśamahābhūmipratiṣṭhitāḥ.
 
@@ -338,7 +338,7 @@ te tathāgatā āhuḥ vayan te kulaputra taṃ padmagarbhaṃ tathāgataṃ dar
 
 [69] atha tatkṣaṇād eva te sarve tathāgatakāyā antardhitāḥ sarve ca bodhisatvarūpāṇi sandṛśyante. ekam eva tathāgataṃ paśyāmi. yathāhaṃ tasya tathāgatasya pādau śirasābhivandya purataḥ sthitaḥ āsanaṃ ca prādurbhūtaṃ. sa ca māṃ tathāgata evam āha. niṣīda kulaputrātra āsane.
 
-[70] athāhaṃ tasminn āsane niṣaṇṇaḥ tadā ca bhagavann anekāny āsanāni prādurbhūtāni. na ca ka<ṃ>ścit teṣv āsaneṣu niṣaṇṇaṃ paśyāmi.
+[70] athāhaṃ tasminn āsane niṣaṇṇaḥ tadā ca bhagavann anekāny āsanāni prādurbhūtāni. na ca ka⟨ṃ⟩ścit teṣv āsaneṣu niṣaṇṇaṃ paśyāmi.
 
 sa bhagavān mām evam āha. nākṛtakuśalamūlāḥ kulaputra satvā eṣv āsaneṣu śaknuvanti niṣattum\*
 
@@ -418,7 +418,7 @@ atha khalu sa puruṣas teṣāṃ sarveṣāṃ rājñāṃ cakravartināṃ ya
 
 āha. bahu bhagavan bahu sugata:
 
-bhagavān āha. yāvantaḥ kulaputra teṣāṃ rājñāṃ cakravartināṃ dānan da\<da>taḥ puṇyaskandhaḥ yaś caikasya. srotaāpannasya dānan dadyād ayaṃ tato bahutaraṃ puṇyaskandhaṃ prasavati.
+bhagavān āha. yāvantaḥ kulaputra teṣāṃ rājñāṃ cakravartināṃ dānan da⟨da⟩taḥ puṇyaskandhaḥ yaś caikasya. srotaāpannasya dānan dadyād ayaṃ tato bahutaraṃ puṇyaskandhaṃ prasavati.
 
 [89] ye trisāhasramahāsāhasryāṃ lokadhātau satvās te sarve srotaāpannā bhaveyus teṣāṃ sarveṣāṃ dānan dadato yat puṇyaskandhaṃ ayaṃ tato bahutaraṃ puṇyaskandhaṃ prasavati. ya ekasya sakṛdāgāmino dānan dadyād
 
@@ -699,7 +699,7 @@ tatraiva ca me vyākaraṇam anuttarāyāṃ samyaksaṃbodhau pratilabdhaṃ. n
 
 [126] śṛṇu sarvaśūrānusmarāmy ahaṃ paṃcanavatir buddhakoṭyo loka utpannāny abhūvan sarve śākyamunisahanāmānas tathāgatā arhantaḥ samyaksaṃbuddhāḥ ahaṃ ca tena kālena tena samayena ca rājā bhūd dhārmiko dharmarājā: paryupāsitā me paṃcanavatir buddhakoṭyaḥ śākyamunināmadheyās tathāgatāḥ gandhena mālyena vilepanenāstaraṇaprāvaraṇena cchatradhvajapatākābhiś ca. tatraiva ca me vyākaraṇam anuttarāyāṃ samyaksaṃbodhau pratilabdham\* ||
 
-[127] anusmarāmy ahaṃ sarvaśūra navatir buddhakoṭyaḥ krakatsundanāmānas tathāgatā arhantaḥ samyaksaṃbuddhā loka udapadyanta: ahaṃ ca tena kālena tena samayena brahma<ṇa>kumāro bhūva āḍhyo mahādhano mahābhogaḥ pradānadātā sarvasvaparityāgī. te ca mayā tathāgatā sarve upasthitāḥ gandhena mālyena vilepanenāstarāṇaprāvaraṇena vibhūṣaṇācchādanena. yādṛśaṃ ca tathāgatānām upasthānaṃ kṛtaṃ tatraiva ca me vyākaraṇaṃ anuttarāyāṃ samyaksaṃbodhau pratilabdhaṃ na ca me kālaṃ na samayaṃ vyākaraṇāya.||
+[127] anusmarāmy ahaṃ sarvaśūra navatir buddhakoṭyaḥ krakatsundanāmānas tathāgatā arhantaḥ samyaksaṃbuddhā loka udapadyanta: ahaṃ ca tena kālena tena samayena brahma⟨ṇa⟩kumāro bhūva āḍhyo mahādhano mahābhogaḥ pradānadātā sarvasvaparityāgī. te ca mayā tathāgatā sarve upasthitāḥ gandhena mālyena vilepanenāstarāṇaprāvaraṇena vibhūṣaṇācchādanena. yādṛśaṃ ca tathāgatānām upasthānaṃ kṛtaṃ tatraiva ca me vyākaraṇaṃ anuttarāyāṃ samyaksaṃbodhau pratilabdhaṃ na ca me kālaṃ na samayaṃ vyākaraṇāya.||
 
 [128] anusmarāmy ahaṃ sarvaśūrāṣṭādaśa buddhakoṭyaḥ loka udapadyanta: sarve kanakamunināmānas tathāgatā arhantaḥ samyaksaṃbuddhāḥ ahaṃ ca tena kālena tena samayena pradānaśūro bhūvan\* paryupāsitā me te tathāgatā arhantaḥ samyaksaṃbuddhāḥ pūjitāś ca gandhena mālyena vilepanenāstaraṇaprāvaraṇena vibhūṣaṇena. yathā tathāgatānāṃ gurūpasthānāṃ tathā me upasthitāḥ tatraiva ca me vyākaraṇam anuttarāyāṃ samyaksaṃbodhau pratilabdhaṃ na ca me kālaṃ na samayaṃ vyākaraṇāyai.
 
@@ -807,7 +807,7 @@ teṣu ca caturaśītiṣu puṣpakūṭāgārasahasreṣu caturaśīti sahasrā
 
 bhagavān āha. tad yathā kaścid eva puruṣaḥ syāc cañcalaś capalo haṃkāramamakārasthitaḥ sa ca daridro bhavet tasya rājā śīrṣaṃ parimārjayed atha sa puruṣo dhimānād yāvad rājadvāraṃ gatvā balasā taṃ rājakulaṃ praveṣṭum icched atha te rājāmātyapārṣadyās taṃ puruṣaṃ gṛhṇīyur bahubhiś ca prakārais tāḍayeyur
 
-[163] atha tena kālena tena samayena sa rājā śṛṇuyād etāṃ prakṛtiṃ sa \<da>ridrapuruṣo balasābhyantaraṃ praveṣṭukāma iti. śrutvā cāsyaivaṃ bhaved avaśyam ayaṃ mama ghātayitukāmaḥ
+[163] atha tena kālena tena samayena sa rājā śṛṇuyād etāṃ prakṛtiṃ sa ⟨da⟩ridrapuruṣo balasābhyantaraṃ praveṣṭukāma iti. śrutvā cāsyaivaṃ bhaved avaśyam ayaṃ mama ghātayitukāmaḥ
 
 tataḥ sa rājā ruṣṭas tān pārṣadyān evaṃ vaded gacchantu bhavanta etaṃ puruṣaṃ parvatavivaraṃ nītvā jīvitād vyaparopayatha: sarvaparivāraṃ mātāpitṛputraduhitṛdāsīdāsakarmakarāṇāṃ ca vyasanam āpādayatha.
 
@@ -823,7 +823,7 @@ atha te sarve jīvitād vyaparopitāḥ tasya sarve svajanabandhuvargāḥ param
 
 [168] tatra te satvā nānāprakāraṃ paridevayiṣyanti. yathā tasyaikapudgalasyārthena bahavo jñātṛsaṃghā jīvitād vyavaropitā anaparādhinaḥ svakarmapratyayena.
 
-evam eva te satvā maraṇakālasamaye teṣāṃ paridevatāṃ narakatiryagyoniparāyaṇam ātmānaṃ samanupaśyantaḥ \<a>kalyāṇamitrahetoḥ evam eva yuṣmākaṃ brāhmaṇānām anyatīrthikacarakaparibrājakanigranthānām evaṃ vadāmi.
+evam eva te satvā maraṇakālasamaye teṣāṃ paridevatāṃ narakatiryagyoniparāyaṇam ātmānaṃ samanupaśyantaḥ ⟨a⟩kalyāṇamitrahetoḥ evam eva yuṣmākaṃ brāhmaṇānām anyatīrthikacarakaparibrājakanigranthānām evaṃ vadāmi.
 
 mā yūyaṃ pramattā bhavatha: tad yathāpi nāmājātapakṣaḥ śakunir na śaknoty ākāśe prakramituṃ devalokagamanāya. evam eva yuṣmābhir na śakyaṃ nirvāṇaṃ anuprāptum\* na yuṣmākaṃ tathā ṛddhiḥ saṃvidyate.
 
@@ -879,13 +879,13 @@ atha tāvad eva te sarve bhagavata uparimūrdhni sthitvā bhagavantaṃ nānāpu
 
 [182] evaṃ ca vācam abhāṣanta: mahālābhaḥ śramaṇo gautamaḥ mahākṣetraṃ lokanāthaḥ samādhibalādhānaprāptaḥ vijño vijñārthikaḥ ya īdṛśān satvān saṃsārād anupūrveṇopāyakauśalena parimocayaty ekena subhāṣitamātreṇa etāvanti satvāni saṃsārāt parimucyante. ||
 
-[183] atha khalu bhaiṣajyaseno bodhisatvo mahāsatva utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavantam etad avocat\* ko bhagavan hetuḥ kaḥ pratyayo ya ete devaputrā evaṃ vān niścārayanti. bahūni cardhyabhisaṃs\<kāraṃ> kurvanti. bahubhiś ca guṇavarṇastavais tathāgatam abhistavanti sma.
+[183] atha khalu bhaiṣajyaseno bodhisatvo mahāsatva utthāyāsanād ekāṃsam uttarāsaṃgaṃ kṛtvā dakṣiṇaṃ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāṃjaliṃ praṇamya bhagavantam etad avocat\* ko bhagavan hetuḥ kaḥ pratyayo ya ete devaputrā evaṃ vān niścārayanti. bahūni cardhyabhisaṃs⟨kāraṃ⟩ kurvanti. bahubhiś ca guṇavarṇastavais tathāgatam abhistavanti sma.
 
 bhagavān āha. śṛṇu kulaputra na hi te māṃ stunvanti. svakāyam eva stunvanti. svakāyam eva dharmarājāsane sthāpayiṣyanti. svakāyam evāgradharmāsane pratiṣṭhāpayiṣyanti. svakāyād eva dharmaraśmin niścārayiṣyanti. sarvabuddhaparigṛhītāś ca bhaviṣyanty anuttarāsyāḥ samyaksaṃbodher abhisaṃbodhāyābhisaṃbudhya ca dharman deśayiṣyanti.||
 
 [184] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat\* bahavo bhadanta bhagavan satvāḥ bahavo bhadanta sugataḥ satvā rātrindivaṃ parimucyante tad adyāpi satvānāṃ kṣayo na bhavati.
 
-bhagavān āha. sādhu sādhu bhaiṣajyasena yas tvaṃ tathāgatam etam arthaṃ paripraṣṭavyaṃ manyase. śṛṇu bhaiṣajyasena tad yathāpi nāma bhaiṣajyasena kaścid eva puruṣo bhaved āḍhyo mahādhano mahābhogaḥ prabhūtabhogaḥ bahudhanadhānyakośakoṣṭhāgārasamanvāgataḥ {bahudhanadhānyakośakoṣṭhāgārasamanvāgataḥ} bahudāsadāsīkarmakarapauruṣeyāni cāsya syuḥ bahūni ca dhanaskandhāni bhaveyuḥ bahūni ca kṣetrārāmāṇi saṃvidyeran\* bahūni ca dhanadhānyāni. ta\<d ya>thā yavagodhumaśālitilamāṣamudgādīni sa ca puruṣo vasantakāle sarvāṇi tāni dhanadhānyāni vāpayeta.
+bhagavān āha. sādhu sādhu bhaiṣajyasena yas tvaṃ tathāgatam etam arthaṃ paripraṣṭavyaṃ manyase. śṛṇu bhaiṣajyasena tad yathāpi nāma bhaiṣajyasena kaścid eva puruṣo bhaved āḍhyo mahādhano mahābhogaḥ prabhūtabhogaḥ bahudhanadhānyakośakoṣṭhāgārasamanvāgataḥ {bahudhanadhānyakośakoṣṭhāgārasamanvāgataḥ} bahudāsadāsīkarmakarapauruṣeyāni cāsya syuḥ bahūni ca dhanaskandhāni bhaveyuḥ bahūni ca kṣetrārāmāṇi saṃvidyeran\* bahūni ca dhanadhānyāni. ta⟨d ya⟩thā yavagodhumaśālitilamāṣamudgādīni sa ca puruṣo vasantakāle sarvāṇi tāni dhanadhānyāni vāpayeta.
 
 atha yāvad apareṇa kālasamayena sarvāṇi tāni dhanadhānyāni paripacyeran\* sa paripakvānīti viditvā sa yāvad abhyantaragṛhe praveśayeta: sa puruṣas tāni dhanadhānyāni gṛhasyābhyantare pṛthak pṛthak sthāpayati. sthāpayitvā paribhuṃkte. yāvad vasantakāle punar eva tāni bījāni vāpayati.
 
@@ -917,7 +917,7 @@ bhagavān āha. katamaṃ bhaiṣajyasena dharmasthānaṃ.
 
 āha. dharma ucyate bhagavann ārabdhavīryatā. ārabdhaśīlatā. śīlasamanvāgamatā. dharmanidhānam ity ucyate. idaṃ bhagavan dharmanidhānaṃ saṃbhavati.
 
-bhagavān āha. sādhu sādhu bhaiṣajyasena yas \<tvaṃ> tathāgatam etam arthaṃ paripraṣṭavyaṃ manyase.
+bhagavān āha. sādhu sādhu bhaiṣajyasena yas ⟨tvaṃ⟩ tathāgatam etam arthaṃ paripraṣṭavyaṃ manyase.
 
 [193] āha. kena kāraṇena bhagavan tathāgatā loka utpadyante.
 
@@ -987,7 +987,7 @@ atha tau mātāpitarau tasyāṃ velāyām evaṃ cintayataḥ kiṃ kariṣyām
 
 [201] atha tau śīghraśīghraṃ svagṛhaṃ gatvā yat kiṃcid gṛhe pariṣkāraṃ saṃvidyate tat sarvaṃ vikrīya: paśukrayārthe gacchataḥ
 
-atha tāvad anyataraṃ puruṣaṃ evaṃ vadeyuḥ dehi [bhoḥ puruṣaḥ] suvarṇam asmākaṃ yācitaṃ yadi śaknumo daśame divase punar api dātuṃ tac chobhanam atha na śaknumo dātuṃ \<ta>d vayaṃ tava dāsā bhaviṣyāmaḥ karmakarāḥ tau ca taṃ suvarṇaṃ gṛhītvā gaccheyuḥ paśuṃ puruṣaṃ kretuṃ.
+atha tāvad anyataraṃ puruṣaṃ evaṃ vadeyuḥ dehi [bhoḥ puruṣaḥ] suvarṇam asmākaṃ yācitaṃ yadi śaknumo daśame divase punar api dātuṃ tac chobhanam atha na śaknumo dātuṃ ⟨ta⟩d vayaṃ tava dāsā bhaviṣyāmaḥ karmakarāḥ tau ca taṃ suvarṇaṃ gṛhītvā gaccheyuḥ paśuṃ puruṣaṃ kretuṃ.
 
 [202] atha tābhyāṃ ca paśuḥ puruṣa krītaḥ sa ca puruṣo na jānīyād yan mām ete jīvitād vyavaropayiṣyanti.
 
@@ -1015,11 +1015,11 @@ bhagavān āha. tatra bhaiṣajyasena mātā raurave mahānarake upapannā: pit�
 
 [204] āha. anaparādhikasya bhagavan puruṣasya kutropapattiḥ ko syābhisaṃparāyaḥ. bhagavān āha. iha bhaiṣajyasenānaparādhikasya puruṣasya trāyastriṃśānān devānāṃ sahabhāvyatāyām upapattir draṣṭavyā:
 
-āha. ko bhagavan hetuḥ kaḥ pratyayo yat sa puruṣas trāyastriṃśatā<ṃ> devānāṃ sahabhāvyatāyām upapannaḥ
+āha. ko bhagavan hetuḥ kaḥ pratyayo yat sa puruṣas trāyastriṃśatā⟨ṃ⟩ devānāṃ sahabhāvyatāyām upapannaḥ
 
 bhagavān āha. śṛṇu bhaiṣajyasena sa puruṣo maraṇakālasamaye jīvitād vyavaropyamāṇas tathāgatasyopari cittaṃ prasādyaivaṃ vācam abhāṣata: namas tasya bhagavate tathāgatasyārhataḥ samyaksaṃbuddhasyety ekavārā kṛtaṃ. sa tena bhaiṣajyasena kuśalamūlena ṣaṣṭiḥ kalpān trāyastriṃśatāṃ devānāṃ sukham anubhaviṣyati. aśītiḥ kalpāṃ jātyā jātismaro bhaviṣyati. jātau jātau ca sarvaśokavigato bhaviṣyati. jātamātraś ca sarvaduḥkhāni nirvāpayiṣyati. na hi te sarvasatvā śakyaṃ parinirvāpayitum\*
 
-[205] evam ukte bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avoca\<t\*> kathaṃ bhagavan na śakyaṃ sarvasatvāḥ parinirvāpayitum\*
+[205] evam ukte bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avoca⟨t\*⟩ kathaṃ bhagavan na śakyaṃ sarvasatvāḥ parinirvāpayitum\*
 
 bhagavān āha. vīryaṃ bhaiṣajyasenārabdhavyam\*
 
@@ -1041,7 +1041,7 @@ evaṃ deveti sa puruṣas tasya rā(jñaḥ) pratiśrutya tvaramāṇarūpaḥ 
 
 atha tāvad eva tatraika puruṣa bhītas trasta dvitīyaś ca puruṣo bhīto (nutra)staḥ yena sa rājā tenopanītāv upanīya rājña purataḥ sthāpitā(v atha sa rājā) tayor evam āha. (kim idaṃ) bho yuvayoḥ kalahabhaṇḍanavigrahavivādo jātaḥ
 
-[208] atha khalu tau dvau puruṣāv utthāya taṃ rājānam etad avocatāṃ śṛṇu mahārājāsmākaṃ na kiṃcit pṛthivīpradeśaḥ saṃvidyate. yācitake pṛthivīpradeśe vṛkṣo vāpitaḥ tatraiva divase vāpitas tatraiva divase ṅkuraṃ patrāṇi puṣpāṇi phalāni ca prādurbhūtāni āmārdhaṃ pa\<kvā>rdhaṃ ca. etena ca dvitīyena puruṣeṇa tatraiva divase tasmin pṛthivīpradeśe vṛkṣo vāpita. tasya ca vṛkṣasya nāṃkurāṇi rohanti. vātena kṣubhikṣutena «na» patrāṇi na puṣpāṇi na phalāni prādurbhūtāni. na ca mahārāja yojanam adhastād asya mūlaṃ gacchati. sa eṣa puruṣo mayā sārdhaṃ vivadati tavāparādha iti. api ca deva svayam eva parīkṣya jānīyān nātra mama kiṃcid aparādhaḥ saṃvidyate.
+[208] atha khalu tau dvau puruṣāv utthāya taṃ rājānam etad avocatāṃ śṛṇu mahārājāsmākaṃ na kiṃcit pṛthivīpradeśaḥ saṃvidyate. yācitake pṛthivīpradeśe vṛkṣo vāpitaḥ tatraiva divase vāpitas tatraiva divase ṅkuraṃ patrāṇi puṣpāṇi phalāni ca prādurbhūtāni āmārdhaṃ pa⟨kvā⟩rdhaṃ ca. etena ca dvitīyena puruṣeṇa tatraiva divase tasmin pṛthivīpradeśe vṛkṣo vāpita. tasya ca vṛkṣasya nāṃkurāṇi rohanti. vātena kṣubhikṣutena «na» patrāṇi na puṣpāṇi na phalāni prādurbhūtāni. na ca mahārāja yojanam adhastād asya mūlaṃ gacchati. sa eṣa puruṣo mayā sārdhaṃ vivadati tavāparādha iti. api ca deva svayam eva parīkṣya jānīyān nātra mama kiṃcid aparādhaḥ saṃvidyate.
 
 [209] atha khalu sa rājā triṃśatkoṭyo mātyānām āhūyaikadhye saṃpātyaivam āha. kathayatha yūyaṃ.
 
@@ -1091,7 +1091,7 @@ atha sa puruṣas tān amātyān gāthābhiḥ pratyabhāṣata:||
 brajen nirvāṇadhātau hi śānte yatra tathāgataḥ
 
 (68) deśeya dharmaṃ yuṣmākaṃ nirvāṇapuragāminaṃ. ||  
-paryaṃ[kam a\<va>]bandhitvā pratijñāṃ akarot tataḥ
+paryaṃ[kam a⟨va⟩]bandhitvā pratijñāṃ akarot tataḥ
 
 (69) [p]ūrvaṃ mayā kṛtaṃ pāpaṃ rājño bandhanam āgataḥ  
 idan tu kṛtvā praṇi«dhiṃ» mama pāpakṣayo (bha)vet\* ||
@@ -1210,7 +1210,7 @@ bhagavān āha. santi bhaiṣajyasena daharāḥ satvā santi vṛddhāḥ.
 
 [226] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat\* kim ete bhagavan satvās tathāgataṃ nālapanti na saṃlapanti tūṣṇīṃbhāvenādhivāsayanti.
 
-bhagavān āha. na jānāsi bhaiṣajyasena acetanaḥ pṛthivīpradeśo nālapanti na saṃlapanti. dharmaskandhaṃ \<na> prajānāti. tat kasya hetoḥ ihaikatyā bhaiṣajyasena daharā satvāḥ notpādaṃ jānanti na nirodhaṃ jānanti. dṛṣṭvā ca na jarā na vyādhir na śoko na paridevaḥ na priyaviprayogo nāpriyasaṃprayogaḥ na priyād vinābhāvaḥ na maraṇaṃ nākālamṛtyu. nāpi tāni sarvakaṭukāni duḥkhāṇi dṛṣṭvā udyogam āpadyante kutas te jñāsyanti. punaḥ punas te bhaiṣajyasena śikṣayitavyāni.
+bhagavān āha. na jānāsi bhaiṣajyasena acetanaḥ pṛthivīpradeśo nālapanti na saṃlapanti. dharmaskandhaṃ ⟨na⟩ prajānāti. tat kasya hetoḥ ihaikatyā bhaiṣajyasena daharā satvāḥ notpādaṃ jānanti na nirodhaṃ jānanti. dṛṣṭvā ca na jarā na vyādhir na śoko na paridevaḥ na priyaviprayogo nāpriyasaṃprayogaḥ na priyād vinābhāvaḥ na maraṇaṃ nākālamṛtyu. nāpi tāni sarvakaṭukāni duḥkhāṇi dṛṣṭvā udyogam āpadyante kutas te jñāsyanti. punaḥ punas te bhaiṣajyasena śikṣayitavyāni.
 
 [227] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo bhagavantam etad avocat\* kuto bhagavan daharā satvā āgacchanti. kutaś cyavanti. kutropapadyante. ye dharmaṃ na jānanti.
 
@@ -1269,7 +1269,7 @@ bhagavān āha. sarva ete bhaiṣajyasenādyaiva daśabhūmipratiṣṭhitā bod
 
 [234] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo śītir yojanasahasrāṇy ūrdhvam upary antarīkṣe sthād athāśītir devaputrakoṭīsahasrāṇi bhagavata upari puṣpavarṣaṃ pravarṣanti te ca daharāḥ satvā dṛṣṭvā sarve ñjalayaḥ kṛtvā namaskurvanti.
 
-[235] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo ntarīkṣastha evaṃ vāg bhāṣate. yena trisāhasramahāsāhasro lokadhātuḥ śabdenāpūrayati. dvātriṃśan mahānarakopa\<pa>nnāḥ satvās taṃ śabdaṃ śṛṇvanti. dvātriṃśac ca devanikāyās taṃ śabdaṃ śṛṇvanti. trisāhasramahāsāhasraś ca lokadhātuḥ ṣaḍvikāraṃ prakampitaḥ caturaśītiś ca nāgarājasahasrāṇi mahāsamudre saṃkṣubdhāni. triṃśat koṭīsahasrāṇi rākṣasānām imaṃ jaṃbūdvīpam āgatāni. paṃcaviṃśat koṭīsahasrāṇi pretānāṃ yakṣāṇāṃ rākṣasānā(m aḍa)kavatyāṃ rājadhānyām āgatāni bhagavataḥ purato mahāsannipātaḥ saṃsthitaḥ ||
+[235] atha khalu bhaiṣajyaseno bodhisatvo mahāsatvo ntarīkṣastha evaṃ vāg bhāṣate. yena trisāhasramahāsāhasro lokadhātuḥ śabdenāpūrayati. dvātriṃśan mahānarakopa⟨pa⟩nnāḥ satvās taṃ śabdaṃ śṛṇvanti. dvātriṃśac ca devanikāyās taṃ śabdaṃ śṛṇvanti. trisāhasramahāsāhasraś ca lokadhātuḥ ṣaḍvikāraṃ prakampitaḥ caturaśītiś ca nāgarājasahasrāṇi mahāsamudre saṃkṣubdhāni. triṃśat koṭīsahasrāṇi rākṣasānām imaṃ jaṃbūdvīpam āgatāni. paṃcaviṃśat koṭīsahasrāṇi pretānāṃ yakṣāṇāṃ rākṣasānā(m aḍa)kavatyāṃ rājadhānyām āgatāni bhagavataḥ purato mahāsannipātaḥ saṃsthitaḥ ||
 
 [236] (atha) khalu bhagavāṃs t(eṣān daharāṇāṃ) satvānān dharman deśayati. daśasu dikṣu lokadhātukoṭīniyutaśatasahasreṣu bodhisatvā mahāsatvāḥ svakasvakābhyo ṛddhibhir āgatāni.
 
@@ -1319,9 +1319,9 @@ atha maraṇakālasamaye ucyate sādhupuruṣaiḥ kiṃ tvaṃ bho puruṣa vi�
 
 kiṃ tvayā bhoḥ puruṣa na śrutaṃ. pṛthivyāṃ gaṇḍyām ākoṭanaśabdaṃ. na ca dṛṣṭā jāṃbūdvīpakā manuṣyā dānāni dadantaḥ puṇyāni ca kurvantaḥ upavāsam upavasantaḥ tathāgatakṣetre kuśalamūlabījāny avaropayantaḥ gandhaṃ vā mālyaṃ vā dīpaṃ vā na tvayā dṛṣṭaṃ khādanīyabhojanīyaṃ vā dīyamānam\* na ca te dṛṣṭās tathāgatasya catasraḥ parṣadaḥ santarpyamānāḥ bhikṣur vā bhikṣuṇī vā upāsako vā upāsikā vā imāṃś catasraḥ parṣadaḥ śāsane bhinivustāḥ evaṃ tasya hitāni vadanty ālapanti ca. na hi devakṛtaṃ kiṃcit\* asādhus tvayā bhoḥ puruṣa kṛtam imaṃ jaṃbudvīpam āgatya:
 
-[242] tasya mṛ\<ya>tasya dharmarājā tasmin kāle taṃ puruṣaṃ anuśāsan tā gāthā bhāṣate:
+[242] tasya mṛ⟨ya⟩tasya dharmarājā tasmin kāle taṃ puruṣaṃ anuśāsan tā gāthā bhāṣate:
 
-(83) dṛṣṭvā tathāgatotpādaḥ śrutvā gaṇḍī<ṃ> parāhatām\*  
+(83) dṛṣṭvā tathāgatotpādaḥ śrutvā gaṇḍī⟨ṃ⟩ parāhatām\*  
 śrutvā dharman deśayamānaṃ śāntaṃ nirvāṇagāminaṃ.
 
 (84) kasmāt te na kṛtaṃ puṇyaṃ paralokasukhāvaham\*  

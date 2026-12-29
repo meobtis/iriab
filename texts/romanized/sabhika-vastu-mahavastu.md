@@ -168,7 +168,7 @@ nāgo tāyi pravuccati tathatvā” ǀǀ
 ### Verse 13
 
 atha khalu Sabhiko parivrājako bhagavantam etad uvāca  
-“kiṃprāptinam āhu vedako ti” \<ti> Sabhiko  
+“kiṃprāptinam āhu vedako ti” ⟨ti⟩ Sabhiko  
 “anuvideti kiṃ ti kathaṃ ti vīryavā ti ǀ  
 ājāneyo kahi ti nāma bhoti?  
 praśnaṃ me bhagavāṃ pṛṣṭo anupūrvaṃ anulomaṃ anusandhiṃ anudharmaṃ  
@@ -236,7 +236,7 @@ paṇḍita tāyi pravuccati tathatvā ǀǀ
 
 ### Verse 22
 
-asatāṃ ca \<satāṃ ca> jñātvā dharmaṃ  
+asatāṃ ca ⟨satāṃ ca⟩ jñātvā dharmaṃ  
 adhyātmaṃ bahirdhā ca muktacitto ǀ  
 devamanuṣyehi pūjiyo so  
 saṃgamalam atītya so muni” ǀǀ

@@ -57,11 +57,11 @@ oṃ bhrūṃ svāhā oṃ namo bhagavate sarvatrailokya-
 
 [Fragment U 4763/h/]
 
-prativiśiṣṭāya buddhāya te namaḥ tadyathā oṃ bhrūṃ bhrūṃ bhrūṃ śodhaya <śodhaya> viśodhaya \<viśodhaya> asamasamantāvabhāsaspharaṇagatigaganasvabhāvaviśuddhe abhiṣiñcantu
+prativiśiṣṭāya buddhāya te namaḥ tadyathā oṃ bhrūṃ bhrūṃ bhrūṃ śodhaya ⟨śodhaya⟩ viśodhaya ⟨viśodhaya⟩ asamasamantāvabhāsaspharaṇagatigaganasvabhāvaviśuddhe abhiṣiñcantu
 
 [Fragment U 4636]
 
-māṃ sarvatathāgatāḥ sugatavaravacanāmṛtābhiṣekair mahāmudrāmantrapadaiḥ āhara <āhara mama-> āyuḥsaṃdhāraṇi śodhaya <śodhaya> viśodhaya \<viśodhaya> gaganasvabhāva-
+māṃ sarvatathāgatāḥ sugatavaravacanāmṛtābhiṣekair mahāmudrāmantrapadaiḥ āhara ⟨āhara mama-⟩ āyuḥsaṃdhāraṇi śodhaya ⟨śodhaya⟩ viśodhaya ⟨viśodhaya⟩ gaganasvabhāva-
 
 [Fragment U 4763/j/]
 
@@ -73,11 +73,11 @@ dhiṣṭhite mudre mudre mahāmudre vajrakāyasaṃhatana pariśuddhe sarvakarm
 
 [Fragment U 4456 + U 4556a + Mainz 96/a/]
 
-oṃ muni \<muni> vimuni \<vimuni> mahāvimuni mati mahāmati mamati sumati tathāgata bhūtakoṭipariśuddhe vispuṭha buddhi śuddhe he he jaya jaya vijaya \<vijaya> smara
+oṃ muni ⟨muni⟩ vimuni ⟨vimuni⟩ mahāvimuni mati mahāmati mamati sumati tathāgata bhūtakoṭipariśuddhe vispuṭha buddhi śuddhe he he jaya jaya vijaya ⟨vijaya⟩ smara
 
 [Fragment U 4635]
 
-smara sphara \<sphara> sphāraya \<sphāraya> sarvabuddhādhiṣṭhānādiṣṭhite śuddhe <śuddhe> buddhe \<buddhe> vajre \<vajre> mahāvajre suvajre vajragarbhe jayagarbhe vijayagarbhe vajra-
+smara sphara ⟨sphara⟩ sphāraya ⟨sphāraya⟩ sarvabuddhādhiṣṭhānādiṣṭhite śuddhe ⟨śuddhe⟩ buddhe ⟨buddhe⟩ vajre ⟨vajre⟩ mahāvajre suvajre vajragarbhe jayagarbhe vijayagarbhe vajra-
 
 [Fragment U 4639/a/]
 
@@ -85,8 +85,8 @@ jvālāgarbhe vajrodbhave vajrasambhave vajre vajriṇi vajraṃ bhavatu mama ś
 
 [Fragment U 4639/b/]
 
-samāśvāsayantu budhya \<budhya> sidhya \<sidhya> bodhaya \<bodhaya> vibodhaya \<vibodhaya> mocaya \<mocaya> vimocaya \<vimocaya> śodhaya <śodhaya> viśodhaya \<viśodhaya> samantān mocaya \<mocaya>
+samāśvāsayantu budhya ⟨budhya⟩ sidhya ⟨sidhya⟩ bodhaya ⟨bodhaya⟩ vibodhaya ⟨vibodhaya⟩ mocaya ⟨mocaya⟩ vimocaya ⟨vimocaya⟩ śodhaya ⟨śodhaya⟩ viśodhaya ⟨viśodhaya⟩ samantān mocaya ⟨mocaya⟩
 
 [Fragment U 4467]
 
-samantaraśmipariśuddhe sarvatathāgatahṛdayādhiṣṭhānādhiṣṭhite mudre \<mudre> mahāmudre \<mahāmudre> mahāmudrāmantrapade svāhā
+samantaraśmipariśuddhe sarvatathāgatahṛdayādhiṣṭhānādhiṣṭhite mudre ⟨mudre⟩ mahāmudre ⟨mahāmudre⟩ mahāmudrāmantrapade svāhā

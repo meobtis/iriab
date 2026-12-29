@@ -97,7 +97,7 @@ kathaṃ kati kimarthibhir iti praśnatrayavyavasthāpanaṃ lakṣaṇe vastusa
 
 **kathaṃ prajñaptisat\*** ◯ **kati prajñaptisanti kimarthaṃ prajñaptisatparīkṣā | abhilāpa{{ya}}tadanyasāpekṣendriyagocaraḥ prajña¦ptisat\* | sarvvāṇi prajñaptisanti | ātmadravyābhiniveśatyājanārthaṃ ||**
 
-**ka**◯**thaṃ samvṛtisat\* | kati samvṛtisanti | kimarthaṃ samvṛtisat\*parīkṣā | saṃkleśālambanaṃ samvṛtisat\* (|)** saṃ¦kleṣālambanaṃ sa<ṃ>kliśyavṛtyarthena || ||
+**ka**◯**thaṃ samvṛtisat\* | kati samvṛtisanti | kimarthaṃ samvṛtisat\*parīkṣā | saṃkleśālambanaṃ samvṛtisat\* (|)** saṃ¦kleṣālambanaṃ sa⟨ṃ⟩kliśyavṛtyarthena || ||
 
 **sarvvāṇi samvṛtisanti | ātmasaṃkle¦**◯**śanimittābhiniveśatyājanārthaṃ || kathaṃ paramārthasat\* kati paramārthasanti kimarthaṃ paramārthasat\*parīkṣā | viśuddhyālambanaṃ paramārthasat\* | viśuddhaye ālambanaṃ paramārthasat\* | paramajñānagocarārthena sarvvāṇi paramārthasanti | ātmaviśuddhinimittābhiniveśatyājanārthaṃ || ||**
 
@@ -139,7 +139,7 @@ rūpāvacarasya samāpa◯tticittatṛṣṇāsaṃbhūtatvāt\* | ata evāsya m
 
 **kathaṃ sanidarśanaṃ kati sanidarśanāni kimarthaṃ sanidarśanaparīkṣā | cakṣurggocaraḥ sanidarśanaṃ | śiṣṭasya rūpivat\* prabhedaḥ || ||**
 
-kathaṃ¦ ◯ yathā rūpi tadātmato (’)pīti vistareṇa rūpīty uktaṃ tathā sanidarśana<ṃ> ta{{a}}‹‹dā››tmato (’)pi sanidarśanaṃ vistareṇa yojayitavyaṃ ||
+kathaṃ¦ ◯ yathā rūpi tadātmato (’)pīti vistareṇa rūpīty uktaṃ tathā sanidarśana⟨ṃ⟩ ta{{a}}‹‹dā››tmato (’)pi sanidarśanaṃ vistareṇa yojayitavyaṃ ||
 
 **sarvāṇi sanidarśanāni yathāyogam vā || ||**
 

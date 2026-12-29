@@ -48,27 +48,27 @@ The first part of Noriyuki Kudo's transliteration of Nepalese manuscript A (ARIR
 
 jayatu saddharma ity āha bhikṣo śrutasomā ||
 
-aṣṭi ka(r)ma alpāyu{|}«samvarttanīyaṃ |» aṣṭi karmma alpāyuḥsaṃvattanīyam i«ti» | karmagati(r) yathānyāyāṃ vistareṇa vibhaktā <|>
+aṣṭi ka(r)ma alpāyu{|}«samvarttanīyaṃ |» aṣṭi karmma alpāyuḥsaṃvattanīyam i«ti» | karmagati(r) yathānyāyāṃ vistareṇa vibhaktā ⟨|⟩
 
 daśānuśa(ṃ)sāḥ pravakṣā ā;raṇyakatve | bhaikṣyacaryāyā(ṃ) daśa vaiśāradyānīti | sarve kāmaguṇā yathānyāya(ṃ) yuktāḥ |
 
-daśānusaṃśā Tathāgatacaityāñjalikarmagandhapuṣpacchatrāṇāṃ <|> kathaṃ daśānuśaṃśāḥ |
+daśānusaṃśā Tathāgatacaityāñjalikarmagandhapuṣpacchatrāṇāṃ ⟨|⟩ kathaṃ daśānuśaṃśāḥ |
 
-nanu Bhagavatā sūtram uktam Eko○ttarika <|> "yāvastrā bhikṣavaḥ satvā apadā vā dvipadā vā catuṣpa«dā» vā bahupadā vā Tathāgatas teṣāṃ satvānām agrata ākhyāyate | ya;○di arhan samyak\*saṃbuddham" iti vistaraḥ |
+nanu Bhagavatā sūtram uktam Eko○ttarika ⟨|⟩ "yāvastrā bhikṣavaḥ satvā apadā vā dvipadā vā catuṣpa«dā» vā bahupadā vā Tathāgatas teṣāṃ satvānām agrata ākhyāyate | ya;○di arhan samyak\*saṃbuddham" iti vistaraḥ |
 
 gāthā coktā |
 
-evaṃ aciṃtanīyā buddhadharmo (')py acinteyaṃ | yadi tava nu acintyā buddhā 'py aci;○ntyā acinte prasannasya vipāko acintyaḥ katha(ṃ) daśa guṇāḥ puṣpacchatrādīnām ucyate | evam etad yathā sūtram uktaṃ <|> tatheva taṃ nānyathā ye buddho {{pi}} śraddadhanti | dharmaś cāpy etatā saṃghamapratipattiṃ | teṣām acintyaprasannasya vipāko (')py aci;ntyaḥ <|> ye tu mithyādarśanopahatacittā <|> yathā buddhaparinirvṛtasya stūpe dattasya phalaṃ kutaḥ | kasmān nāsti pratigrāha iti | teṣāṃ viparītadṛṣṭīnā(ṃ) {|} Bhagavān āha | daśeme guṇā cchatrādīnām <|> anenāpi tāvat sukheṇa pu○ṇyāni ku(r)vantu ta(t) teṣāṁ bhavipyati | dīrgharātraṃ hitāya suṣāya | api ca sarve (')pi guṇā eteṣv evāntargatā ucyate | kathaṃ punar Bhagavati kṛtapra○sādaḥ | acintya iti ucyate |
+evaṃ aciṃtanīyā buddhadharmo (')py acinteyaṃ | yadi tava nu acintyā buddhā 'py aci;○ntyā acinte prasannasya vipāko acintyaḥ katha(ṃ) daśa guṇāḥ puṣpacchatrādīnām ucyate | evam etad yathā sūtram uktaṃ ⟨|⟩ tatheva taṃ nānyathā ye buddho {{pi}} śraddadhanti | dharmaś cāpy etatā saṃghamapratipattiṃ | teṣām acintyaprasannasya vipāko (')py aci;ntyaḥ ⟨|⟩ ye tu mithyādarśanopahatacittā ⟨|⟩ yathā buddhaparinirvṛtasya stūpe dattasya phalaṃ kutaḥ | kasmān nāsti pratigrāha iti | teṣāṃ viparītadṛṣṭīnā(ṃ) {|} Bhagavān āha | daśeme guṇā cchatrādīnām ⟨|⟩ anenāpi tāvat sukheṇa pu○ṇyāni ku(r)vantu ta(t) teṣāṁ bhavipyati | dīrgharātraṃ hitāya suṣāya | api ca sarve (')pi guṇā eteṣv evāntargatā ucyate | kathaṃ punar Bhagavati kṛtapra○sādaḥ | acintya iti ucyate |
 
 yathā atraiva Karmavibhaṅgaṃ uktam aṇyeṣu sūtrānteṣu |
 
 api tu mandabuddhīnām arthāya punar uktaṃ kriyate | ya○thā Karṇṇesumanaḥprabhṛtīnāṃ sthavireṇa | ekapuṣpapradānenāśītikalpakotayaḥ |
 
-idaṃ saddhāmaśraddadhānīyaṁ <|>
+idaṃ saddhāmaśraddadhānīyaṁ ⟨|⟩
 
 evam acintyo vipākaḥ | tathā Aśokaprabhṛtināṃ pāṃśudāne cakravarttirājya(ṃ) śrotāpattiphala(m)
 
-<|> idam acentām aśraddheyañ ca |
+⟨|⟩ idam acentām aśraddheyañ ca |
 
 tathā cĀniruddhaprabhūtīnāṃ caikapiṇḍapātapradānena cakravarttirājya sapta devarājā pacime ca bhave a{{ra}}rhatvaṃ cāgrata evamādīni ca bahūni vaktavyāni |
 

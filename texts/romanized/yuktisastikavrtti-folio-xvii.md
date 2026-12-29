@@ -54,15 +54,15 @@ The edition by Li Xuezhu, Kano Kazuo and Ye Shaoyong (2014) of a folio from a bu
 **viviktam iti paśyaṃti**  
 **bhāvaṃ bhāvavicakṣaṇoḥ || (25)**
 
-bhavatīti **bhāva** iti saṃskṛtaṃ bhāva-śabdenocya[te] | ○ sa cāyaṃ bhāvaḥ pratikṣaṇavinaśvaratvād **anityaḥ** | niḥsvabhāvam eva ca bhāvajātaṃ yasmāt sasvabhāvatvena khyāti bālā○nāṃ [t]as[m]ān māyādivad visamvādakatvāt\* sa eva bhāvo **moṣadharmā** | cirāvasthānasāma[rthya]viraha[ḥ] prakṛtidurbalatvena **suktaḥ** | svabhāva-rahitatvāc **chū○nyaḥ** | ātmaśūnyatvād **anātmakaḥ** | bhāvo hi dṛśyamānaḥ karma bhavatīti | tadviśeṣaṇāny api karma bhavantīti karma○tvena nirdiśati | **anityam** ityādi | anena ca bhāvasya svarūpam v{a}yākhyātaṃ | tad amum bhāvam evaṃ vipaśyanto **vicakṣaṇās** te **viviktam iti paśyanti** | viviktaṃ śūnyam ucyate | ta○thā hi janarahitāny araṇyāni viviktāny ucyante | vivekahitatvāt\* | evam ihāpi yogino bhāva<ṃ> viviktam i○ti paśyantīti śūnyam iti paśyantīti yāvat\* | na ca te sadbhūtapadā[rthā]pavādād vivikta[ṃ]paśyanti | kiṃ tu śūnyam eva santaṃ bhāvaṃ śūnyaṃ paśyanti <|> śūnyam eva ca dyotayitum anitvādiviśeṣaṇopādānaṃ ○ |
+bhavatīti **bhāva** iti saṃskṛtaṃ bhāva-śabdenocya[te] | ○ sa cāyaṃ bhāvaḥ pratikṣaṇavinaśvaratvād **anityaḥ** | niḥsvabhāvam eva ca bhāvajātaṃ yasmāt sasvabhāvatvena khyāti bālā○nāṃ [t]as[m]ān māyādivad visamvādakatvāt\* sa eva bhāvo **moṣadharmā** | cirāvasthānasāma[rthya]viraha[ḥ] prakṛtidurbalatvena **suktaḥ** | svabhāva-rahitatvāc **chū○nyaḥ** | ātmaśūnyatvād **anātmakaḥ** | bhāvo hi dṛśyamānaḥ karma bhavatīti | tadviśeṣaṇāny api karma bhavantīti karma○tvena nirdiśati | **anityam** ityādi | anena ca bhāvasya svarūpam v{a}yākhyātaṃ | tad amum bhāvam evaṃ vipaśyanto **vicakṣaṇās** te **viviktam iti paśyanti** | viviktaṃ śūnyam ucyate | ta○thā hi janarahitāny araṇyāni viviktāny ucyante | vivekahitatvāt\* | evam ihāpi yogino bhāva⟨ṃ⟩ viviktam i○ti paśyantīti śūnyam iti paśyantīti yāvat\* | na ca te sadbhūtapadā[rthā]pavādād vivikta[ṃ]paśyanti | kiṃ tu śūnyam eva santaṃ bhāvaṃ śūnyaṃ paśyanti ⟨|⟩ śūnyam eva ca dyotayitum anitvādiviśeṣaṇopādānaṃ ○ |
 
-atha vā nirmalaṃ viviktaṃ <|> tathā hi pṛthagjanāḥ prakṛtipariśuddham api bhāvaṃ svakalpanān malīmalinaṃ viparītaṃ pra○tipa[d]yante naivam āryāḥ | te tv abhūtā\<na>dhyāropād viviktam iti | nirmalam eveti paśyanti |
+atha vā nirmalaṃ viviktaṃ ⟨|⟩ tathā hi pṛthagjanāḥ prakṛtipariśuddham api bhāvaṃ svakalpanān malīmalinaṃ viparītaṃ pra○tipa[d]yante naivam āryāḥ | te tv abhūtā⟨na⟩dhyāropād viviktam iti | nirmalam eveti paśyanti |
 
 atha vā vyutthitā api tatvajñānād āryā bhāvaṃ paśyant[i] viviktam iti paśyantīty arthaḥ |
 
-na ca kevalam āryā eva pariniṣṭhi○takāryā evaṃ paśyanti | api khalv ācāryo 'pi svajñānāpekṣayā sayuktiḥ kāryā[ḥ] dharmatāyāḥ pratyā\<tmā>dhigamane○na svasamvedyatāyāveda[y]an samupajātadharmatābahumāna āha |
+na ca kevalam āryā eva pariniṣṭhi○takāryā evaṃ paśyanti | api khalv ācāryo 'pi svajñānāpekṣayā sayuktiḥ kāryā[ḥ] dharmatāyāḥ pratyā⟨tmā⟩dhigamane○na svasamvedyatāyāveda[y]an samupajātadharmatābahumāna āha |
 
-**apratiṣṭham ānālamba<ṃ>**  
+**apratiṣṭham ānālamba⟨ṃ⟩**  
 **nirmūlam anavasthitaṃ |**  
 **avidyābījasā[mbh]ūtam**  
 **ādimadhyāntavarjitam\* || (26)**
@@ -72,19 +72,19 @@ na ca kevalam āryā eva pariniṣṭhi○takāryā evaṃ paśyanti | api khalv
 **sammoha{ṃ}nagaraṃ ghoraṃ**  
 **jagan māyeva dṛśyate || (27)**
 
-pratiṣṭhanty asminn iti pratiṣṭhā ādhāraḥ | avasthānahetu○ḥ pṛthivīva sasyānāṃ <|> nāsya pratiṣṭhāstīty **apratiṣṭham\*** |
+pratiṣṭhanty asminn iti pratiṣṭhā ādhāraḥ | avasthānahetu○ḥ pṛthivīva sasyānāṃ ⟨|⟩ nāsya pratiṣṭhāstīty **apratiṣṭham\*** |
 
-[ā]lambata ity ālambaṃ <|> daṇḍa ivotthāt(u)m aśa[ktā]nām apy utthito | nāsyālambanam ast[ī]ti <|> mūlaṃ pradhānaṃ kāraṇaṃ | tac cotpādasthiti-vṛddhihetus tatprabhāvānām\* | tadyathā vṛ○kṣāṇāṃ mūlāni <|> nirgata<ṃ> mūlam asyeti **nirmūlaṃ** <|> sthity-abhāvād **anavasthitaṃ** | anena cāśrayālambanotpattikāraṇasthi○ty-abhāvena jagato 'siddhim evodbhāvayati | etad dhi bhāvānāṃ siddhikāraṇaṃ | tat tu nāsti jagata i[ty ato] (mithyā)jagat\* |
+[ā]lambata ity ālambaṃ ⟨|⟩ daṇḍa ivotthāt(u)m aśa[ktā]nām apy utthito | nāsyālambanam ast[ī]ti ⟨|⟩ mūlaṃ pradhānaṃ kāraṇaṃ | tac cotpādasthiti-vṛddhihetus tatprabhāvānām\* | tadyathā vṛ○kṣāṇāṃ mūlāni ⟨|⟩ nirgata⟨ṃ⟩ mūlam asyeti **nirmūlaṃ** ⟨|⟩ sthity-abhāvād **anavasthitaṃ** | anena cāśrayālambanotpattikāraṇasthi○ty-abhāvena jagato 'siddhim evodbhāvayati | etad dhi bhāvānāṃ siddhikāraṇaṃ | tat tu nāsti jagata i[ty ato] (mithyā)jagat\* |
 
-tatrāśrayaḥ ṣaḍāyatanaṃ | ālambanaṃ sarvadharmā yathāsambhavaṃ | mūlaṃ hetupratyay[o] bījadharmayogena <|> ti○ṣṭhaty anayeti sthiti āyotpannasyāvasthānāt\* <|> sarveṣāñ ca pratītyasamutpannatvāt svabhāvenāsatvaṃ | uktaṃ hi pūrvvam\* | ○
+tatrāśrayaḥ ṣaḍāyatanaṃ | ālambanaṃ sarvadharmā yathāsambhavaṃ | mūlaṃ hetupratyay[o] bījadharmayogena ⟨|⟩ ti○ṣṭhaty anayeti sthiti āyotpannasyāvasthānāt\* ⟨|⟩ sarveṣāñ ca pratītyasamutpannatvāt svabhāvenāsatvaṃ | uktaṃ hi pūrvvam\* | ○
 
-tat tat prāpya yad utpannaṃ notpannaṃ tat svabhāva\<ta> (19ab) iti | tad evaṃ pratiṣṭhādirahitasya jagato na yuktaṃ v(i)dyamā[na]tvaṃ | tad ya{{dye}}d evaṃ jagan nāsti | kathaṃ tarhy asya svarūpaṃ citrākāram upalabhyate | naiva hy āryā vicitrākāraṃ jagad u○palabhante | śūnyataikarasam eva hi jagat teṣāṃ <|> na ca śūnyatāyāṃ vaicitryam asti |
+tat tat prāpya yad utpannaṃ notpannaṃ tat svabhāva⟨ta⟩ (19ab) iti | tad evaṃ pratiṣṭhādirahitasya jagato na yuktaṃ v(i)dyamā[na]tvaṃ | tad ya{{dye}}d evaṃ jagan nāsti | kathaṃ tarhy asya svarūpaṃ citrākāram upalabhyate | naiva hy āryā vicitrākāraṃ jagad u○palabhante | śūnyataikarasam eva hi jagat teṣāṃ ⟨|⟩ na ca śūnyatāyāṃ vaicitryam asti |
 
 tasmād avidyānidrāvipa○ryastā bālā avyutthitasvapnāvasthā ivaitad vicitram upalabhanta iti pratipādayann āha |
 
 **avidyāb(īja)saṃbhūtam (26c) [i]ti** | svābhāvikyāḥ siddher abhāvāt\* | avidyāsadbhāvabhāvitvāc ca | avidyā-{{hetu}}bījahetutvam eva dhru○van jagato niścīyate | na svabhāvasiddhiḥ | yathā ca svābhāvikī siddhir nāsti tathā pratipādayann āha | ādima○dhyāntavarjitatvād utpādasthitibhaṃgarahitatvād it[y] arthaḥ | itaś cāvidyābīja[vaśā]t saṃbhūtaṃ yasmā[t\*]
 
-**ka[da]līgarbhaniḥsāraṃ <|> (27a)** yady etad avidyābījasaṃbhūtaṃ na syāt\* tadāsya nirūpyamāṇasya sāram upalabhyeta | na ca saṃskṛ○tasya vicāryamāṇasya kadalīskandhasyeva sāram upalabhyate | yā cāsārasya sāratva{ṃ}khyātiḥ | sā mohaba○lād evety evam avidyābījasaṃbhūtaṃ jagat\* <|> itaś cāvidyābījasaṃbhūtaṃ | yasmād **gandharvanagaropamaṃ | (27b)** yathā gandharvanagaraṃ saṃbhūtanagarākāraṃ khyāti na ca sadbhūtaṃ nagaraṃ vicāryamāṇasya tathāsaṃvi○dyamānatvāt\* | yataś caivaṃ vicāryamāṇaṃ avidyābījahetukaṃ jagan na svabhāvasiddham ato niyatam etat
+**ka[da]līgarbhaniḥsāraṃ ⟨|⟩ (27a)** yady etad avidyābījasaṃbhūtaṃ na syāt\* tadāsya nirūpyamāṇasya sāram upalabhyeta | na ca saṃskṛ○tasya vicāryamāṇasya kadalīskandhasyeva sāram upalabhyate | yā cāsārasya sāratva{ṃ}khyātiḥ | sā mohaba○lād evety evam avidyābījasaṃbhūtaṃ jagat\* ⟨|⟩ itaś cāvidyābījasaṃbhūtaṃ | yasmād **gandharvanagaropamaṃ | (27b)** yathā gandharvanagaraṃ saṃbhūtanagarākāraṃ khyāti na ca sadbhūtaṃ nagaraṃ vicāryamāṇasya tathāsaṃvi○dyamānatvāt\* | yataś caivaṃ vicāryamāṇaṃ avidyābījahetukaṃ jagan na svabhāvasiddham ato niyatam etat
 
 **sa○mmohanagaraṃ ghoraṃ**  
 **jagan māyeva (dṛśyate ||) (27cd)**

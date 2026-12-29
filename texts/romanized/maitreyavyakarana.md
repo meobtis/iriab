@@ -206,7 +206,7 @@ viśālacakṣuḥ pī○nāṃsaḥ padmapatranibhekṣaṇaḥ || (48)
 aśī«ta»hastam ucchrayas tasya kāyo bhaviṣyati |  
 vistaraṃ viṅśahastāni tato (')rddham mukhaṃ maṇḍalaṃ || (49)
 
-aśītibhiś catu\<r>bhiś ca sahasraiḥ saṃpuraskṛtaḥ |  
+aśītibhiś catu⟨r⟩bhiś ca sahasraiḥ saṃpuraskṛtaḥ |  
 māṇavānāṃ sa maitreyo mantrān adhyāpayiṣyati || (50)
 
 tataḥ saṃkho mahārājā yūpam ucchrāpayiṣyati |  
@@ -227,7 +227,7 @@ aśītibhiś caturbhiś ca sahasraiḥ saṃpu○raskṛtaḥ || (55)
 niḥkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ |  
 nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣyati || (56)
 
-pañcāśadyojanās tasya ūrddhva[ṃ] śākhāḥ samudgatāḥ <|> ○  
+pañcāśadyojanās tasya ūrddhva[ṃ] śākhāḥ samudgatāḥ ⟨|⟩ ○  
 ṣaṭkrośaviṭapānyāni vivṛtāni samantataḥ || (57)
 
 tasya mūle niṣaṇṇo (')sau maitreyo dvipadottamaḥ |  
@@ -267,7 +267,7 @@ pravrajyām upayāsyanti maitreyasyā○nuśāsane |
 tataḥ kāruṇikaḥ śāstā maitreyo dvipadottamaḥ || (69)
 
 samitiṃ vyavalokyātha idam arthaṃ pravakṣyati |  
-sarvve te śākyasiṃhena muniśreṣṭhe\<na> tāyinā || (70)
+sarvve te śākyasiṃhena muniśreṣṭhe⟨na⟩ tāyinā || (70)
 
 arthato lokanāthena spṛṣṭāḥ saddharmmadhātunā |  
 ropitā mokṣamārggeva nikṣiptā mama śāsane || (71)
@@ -278,14 +278,14 @@ kṛtvā śākyamuneḥ pūjām āgatā mama śāsane || (72)
 kuṃkumodakasekena candanena vilepanam |  
 kṛtvā śākyamuneḥ stūpe āgatā mama śāsane || (73)
 
-datvā saṃghāya dānāni cīvaraṃ pā○nabhojanaṃ <|>  
+datvā saṃghāya dānāni cīvaraṃ pā○nabhojanaṃ ⟨|⟩  
 vicitraṃ glānabhaiṣajyam āgatā mama śāsane || (74)
 
 buddhaṃ dharmmañ ca saṃghañ ca gatvā tu śaraṇatrayaṃ sadā |  
 kṛtvā kuśalaṃ karmma āgatā mama śāsane || (75)
 
 śikṣā○padāṃ samādāya śākyasiṃha«sya» śāsane |{|}  
-pratipālya yathābhūtam āgatā mama śāsane <||> (76)
+pratipālya yathābhūtam āgatā mama śāsane ⟨||⟩ (76)
 
 caturddaśīṃ pañcadaśīṃ pakṣasyehāṣṭamīn tathā |  
 prātihārakapa«kṣa»ñ ca aṣṭāṅgaṃ○ susamāhitāḥ |  
@@ -338,7 +338,7 @@ namas te puruṣājanya namas te puruṣottama || (92)
 anukampasva janatāṃ bhagavān agrapudgala |  
 śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ || (93)
 
-pravekṣate ketumatī<ṃ> maitre○yo lokanandanaḥ |  
+pravekṣate ketumatī⟨ṃ⟩ maitre○yo lokanandanaḥ |  
 brāhma{ṇe}naparivāreṇa brahmāś caiva puraskṛtaḥ || (94)
 
 kathayiṣyati saddharmmaṃ brahmaghoṣam udīrayan\* |  
@@ -358,7 +358,7 @@ ajātarūparajatā aniketā asaṃbhavāḥ |
 brahmacaryañ cariṣyanti maitreyasyānuśasane || (99)
 
 te vai nūnaṃ bhaviṣyanti cchitvā jālam ivāṇḍajāḥ |  
-ye dhyānāny upasampādya prītisaukhyasamanvitāḥ |<|> (100)
+ye dhyānāny upasampādya prītisaukhyasamanvitāḥ |⟨|⟩ (100)
 
 brahmacaryaṃ cariṣyanti maitreyasyānuśasane |  
 ṣaṣṭiṃ varṣasahasrāṇi maitreyo dvipadottamaḥ || (101)

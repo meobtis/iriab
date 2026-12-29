@@ -98,7 +98,7 @@ Ser. no. 51c.; FE 3268L.
 
 Ser. no. 51c.; FE 3277 + Ser. no. 52c.; FE 3304 (in italics).
 
-/// [#Tib. § 28] + [g]ṛh. [tā] [Tib. § 29] yāvad ā\<yu>ṣmān ānando vṛddhānte sthitvā ārocayati • yo yu«ṣmākaṃ» {{syā}} riddhe labhi«na» te{{na}} śva pūrṇavardhanā .. /// /// [#Tib. § 30] prabhātāyāṃ rajanyāṃ riddhir vikurvaṃto bhikṣava saṃprasthitā keci cāturmmahā\<rā>jākaveṣeṇa kecic chakrave .. /// /// + sumāgadhā{ḥ} puṣpa◯dhūpagaṃndhāny ādāya sārdhaṃ śvaśureṇa śvaśrūsvāminā[m\*] [u*pa]r*[i *p]rā[s]. + ///* /// + [na] śrāvastī tad abhimukhaṃ prekṣitum ārab*dhā* [Tib. § 31] *yāvad attrāntare āyuṣmān ājñātakauṇḍinya uragaratham abhi + ///* [ma]ndaṃ ca deva pra{{ka}}«va»rṣati evaṃvidhāṃ svarriddhi [*v*]i*darśamāno* (’)*bhyāgacchati* [Tib. § 32] *tataḥ samāgadhāyā svāmiṃ {{sumāgadhāṃ}} pṛccha[t]i* + ///
+/// [#Tib. § 28] + [g]ṛh. [tā] [Tib. § 29] yāvad ā⟨yu⟩ṣmān ānando vṛddhānte sthitvā ārocayati • yo yu«ṣmākaṃ» {{syā}} riddhe labhi«na» te{{na}} śva pūrṇavardhanā .. /// /// [#Tib. § 30] prabhātāyāṃ rajanyāṃ riddhir vikurvaṃto bhikṣava saṃprasthitā keci cāturmmahā⟨rā⟩jākaveṣeṇa kecic chakrave .. /// /// + sumāgadhā{ḥ} puṣpa◯dhūpagaṃndhāny ādāya sārdhaṃ śvaśureṇa śvaśrūsvāminā[m\*] [u*pa]r*[i *p]rā[s]. + ///* /// + [na] śrāvastī tad abhimukhaṃ prekṣitum ārab*dhā* [Tib. § 31] *yāvad attrāntare āyuṣmān ājñātakauṇḍinya uragaratham abhi + ///* [ma]ndaṃ ca deva pra{{ka}}«va»rṣati evaṃvidhāṃ svarriddhi [*v*]i*darśamāno* (’)*bhyāgacchati* [Tib. § 32] *tataḥ samāgadhāyā svāmiṃ {{sumāgadhāṃ}} pṛccha[t]i* + ///
 
 Ser. no. 51c; FE 3278 + Ser. no. 52c; FE 3303 (in italics).
 
@@ -122,7 +122,7 @@ Ser. no. 51c; FE 3278 + Ser. no. 52c; FE 3303 (in italics).
 
 **verso, Ser. no. 51c; FE 3273.**
 
-**/// [#Tib. § 46] + + [g]. [hapati] p. c. [ti] s. māgadhe ayaṃ te sa śāstā yo (’)yaṃ garuḍarathenāgacchati • sā kathaya .. /// /// + [kṣu] bhagavatā dharma[ka]thikānām agro [n]ird[i]ṣṭa sa eṣa garuḍarathenābhyāgata • || [Tib. § 47] atrāntare āyu[ṣ].. /// /// + bhyāgaccha◯ti • [Tib. § 48] tatas sa gṛhapati pṛcchati sumāgadhe ayaṃ te sa śāstā • yo (’)yaṃ pāttravya .. /// /// + m aśvaji ◯ nāmnā .. ..u [a]yaṃ īryāpathena praśāṃtena mattāṃ dviradāṃ damayati [Tib. § 49] a .. /// /// .[ā]riputra dṛṣṭasatya saṃvṛttaḥ \</> sa niṣkramya bhagavacchāsane pravrajita \</> pravrajitvārhatvaṃ prāptaṃ .. .. + + /// /// [#Tib. § 50] ntare āyuṣmān upālī kāṃcanamayaṃ tālavanam a[bh]i[n]irmā upari ridh.ā [ā] + + + + + + + [Tib. § 51] + ///**
+**/// [#Tib. § 46] + + [g]. [hapati] p. c. [ti] s. māgadhe ayaṃ te sa śāstā yo (’)yaṃ garuḍarathenāgacchati • sā kathaya .. /// /// + [kṣu] bhagavatā dharma[ka]thikānām agro [n]ird[i]ṣṭa sa eṣa garuḍarathenābhyāgata • || [Tib. § 47] atrāntare āyu[ṣ].. /// /// + bhyāgaccha◯ti • [Tib. § 48] tatas sa gṛhapati pṛcchati sumāgadhe ayaṃ te sa śāstā • yo (’)yaṃ pāttravya .. /// /// + m aśvaji ◯ nāmnā .. ..u [a]yaṃ īryāpathena praśāṃtena mattāṃ dviradāṃ damayati [Tib. § 49] a .. /// /// .[ā]riputra dṛṣṭasatya saṃvṛttaḥ ⟨/⟩ sa niṣkramya bhagavacchāsane pravrajita ⟨/⟩ pravrajitvārhatvaṃ prāptaṃ .. .. + + /// /// [#Tib. § 50] ntare āyuṣmān upālī kāṃcanamayaṃ tālavanam a[bh]i[n]irmā upari ridh.ā [ā] + + + + + + + [Tib. § 51] + ///**
 
 **recto, Ser no. 52c; FE 3310L (left) + Ser. no. 51c; FE 3274 (right, in bold).**
 

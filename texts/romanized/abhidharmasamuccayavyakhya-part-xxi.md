@@ -97,7 +97,7 @@ yo nirodho na ca visaṃyoga ity anuśayāsamuddhātāt\* || ||
 
 [**pra]tisaṃkhyānirodhaḥ katamaḥ | yo nirodhaḥ sa ca visaṃyoga (||)**
 
-ity anuśayasamuddhā◯tā\<t\*> | dvayam idaṃ prahātavyaṃ kleśāś ca tadāśrayañ ca vastu veditaṃ | tat\* punar dvividhaṃ | vaikārikam avaikārikañ ca | sukhaṃ duḥkhaṃ aduḥkhāsukhañ ca yathākramaṃ | tatra kleśaprahā◯ṇāt\* pratisaṃkhyānirodhavyavasthānaṃ | dvividhaveditagra(hā )ṇād yathākrama{{gla}}‹‹m ā››niñjyasya saṃjñāveditanirodhasya ca vyavasthānaṃ | tatra kleśaprahāṇan tat\*pakṣadauṣṭhulyāpagamād āśrayaparivṛttiḥ || veditaprahāṇaṃn tat\*pratipakṣabhūtāyāḥ samāpatter āvaraṇāpagamā{{pa}}d āśrayaparivṛttir ata eva dvitīye dhyāne duḥkhanirodhasyāvyavasthānam vaikārika veditasyāśeṣam aprahāṇāt\* | ata āha |
+ity anuśayasamuddhā◯tā⟨t\*⟩ | dvayam idaṃ prahātavyaṃ kleśāś ca tadāśrayañ ca vastu veditaṃ | tat\* punar dvividhaṃ | vaikārikam avaikārikañ ca | sukhaṃ duḥkhaṃ aduḥkhāsukhañ ca yathākramaṃ | tatra kleśaprahā◯ṇāt\* pratisaṃkhyānirodhavyavasthānaṃ | dvividhaveditagra(hā )ṇād yathākrama{{gla}}‹‹m ā››niñjyasya saṃjñāveditanirodhasya ca vyavasthānaṃ | tatra kleśaprahāṇan tat\*pakṣadauṣṭhulyāpagamād āśrayaparivṛttiḥ || veditaprahāṇaṃn tat\*pratipakṣabhūtāyāḥ samāpatter āvaraṇāpagamā{{pa}}d āśrayaparivṛttir ata eva dvitīye dhyāne duḥkhanirodhasyāvyavasthānam vaikārika veditasyāśeṣam aprahāṇāt\* | ata āha |
 
 **āniṃjyaṅ katamat\* | śubhakṛtsnavītarāgasya upari a{{a}}vītarāgasya ca sukhaduḥkhanirodhaḥ ||**
 

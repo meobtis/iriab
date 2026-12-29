@@ -186,7 +186,7 @@ api khalu trividhā śūnyatā | svabhāvaśūnyatā {|} ○ tathābhāvaśūnya
 
 anātmalakṣa¦○ṇaṃ katamat\* | yathātmavādina ātmānaṃ pra[jñā]payanti | tena lakṣaṇena skandhadhātvāyatanānāṃ vilakṣaṇatā iti | skandhadhātvā○yatanāny ātmalakṣaṇena anātmā | idañ ca saṃdhāyok[t]aṃ bhagavatā sarvve dharmā anātmāna iti |
 
-yad uktam bhagavatā sarvvaṃ naitat mama naiṣo (')ham asmi{n} naiṣa me ātmety evam etad yathābhūtaṃ samyak\*pra○jñayā draṣṭavyam iti | asya bhāṣitasya ko (')rthaḥ | «bāhye vastuni naitan mameti» ādhyāmike vastuni naiṣo (')ham asmi naiṣa me ātmeti sandhāyoktaṃ | tathā hi bāhye vastuni {|} ātmīyākāraḥ pratisiddhyate | ādhyātmike punar ā\<tmā>tmyākāraḥ |
+yad uktam bhagavatā sarvvaṃ naitat mama naiṣo (')ham asmi{n} naiṣa me ātmety evam etad yathābhūtaṃ samyak\*pra○jñayā draṣṭavyam iti | asya bhāṣitasya ko (')rthaḥ | «bāhye vastuni naitan mameti» ādhyāmike vastuni naiṣo (')ham asmi naiṣa me ātmeti sandhāyoktaṃ | tathā hi bāhye vastuni {|} ātmīyākāraḥ pratisiddhyate | ādhyātmike punar ā⟨tmā⟩tmyākāraḥ |
 
 yad uktaṃ kṣaṇikalakṣaṇā anityateti tat kathaṃ | yathā cittacaitasikāḥ kṣaṇikā evaṃrūpam api kṣa○ṇikaṃ draṣṭavyaṃ | cittopāttatām upādāya {|} cittaikayogakṣematām upādāya «cittavikāratadvikāratām upādāya» cittāśrayatām upādāya {|} cittādhipatya«saṃbhūta»tām upādāya {|} cittavaśavarttināś copādāya || api khalv ante vikāropalambitām upādāya |
 

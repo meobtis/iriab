@@ -95,13 +95,13 @@ bhūtapūrvvaṁ bhikṣavo Jabudvīpe manukṣāṇām aparimāṇam āyur bhav
 
 athānyatarasmin nagare Maitrāyajño nāma sārthavāhaputro babhūva | sa pañcaśatasahāya parivṛta udyānaṃ gataḥ | bhaiś ca sahāyair uktaḥ |
 
-"asmin nagare vaṇijas tava pittaraṃ pūrvvaṅgamaṃ kṛtvā samudram a«va»tīrya samudrabhūmiprabhṛtīni de;śāntarāṇi gatvā dvīpāntarāṇi ca paśyanti ○ dravyopā\<r>janañ ca kurvanti | vayam api tvāṁ pūrvvaṅgamaṁ kṛtvā samadram avatīrya
+"asmin nagare vaṇijas tava pittaraṃ pūrvvaṅgamaṃ kṛtvā samudram a«va»tīrya samudrabhūmiprabhṛtīni de;śāntarāṇi gatvā dvīpāntarāṇi ca paśyanti ○ dravyopā⟨r⟩janañ ca kurvanti | vayam api tvāṁ pūrvvaṅgamaṁ kṛtvā samadram avatīrya
 
 ## MS[B]: No. 1–1697
 
 32\. tatra katamaṃ karma deśāntaravipakṣaṃ || ucyate |
 
-yan karma tasminn eva janmāntare deśāntaragatasya vipacyate || śubhā vā <|> tan karma deśāntaravipakṣaṃ <|>
+yan karma tasminn eva janmāntare deśāntaragatasya vipacyate || śubhā vā ⟨|⟩ tan karma deśāntaravipakṣaṃ ⟨|⟩
 
 a) yathā {{ga}}Bhagavān\* kathayati ||
 
@@ -155,9 +155,9 @@ sa kruddho māttaḥ p«ā»daṃ mastake datvā atikrāntaḥ samudrakulañ ca 
 
 ## MS[B]: No. 1–1697
 
-\<dra>vyopārjanaṃ kariṣyāmaḥ dvīpāni ca, drakṣyāmas"
+⟨dra⟩vyopārjanaṃ kariṣyāmaḥ dvīpāni ca, drakṣyāmas"
 
-tatas tena "evam" iti pratiśrutaṃ <|>
+tatas tena "evam" iti pratiśrutaṃ ⟨|⟩
 
 sa rātrau gatvā + + + + + .. ti ||
 
@@ -175,7 +175,7 @@ tena "tathāstv" iti {|} pratiśrutaṃ |
 
 sa bhūyo mātaraṃ gatvā pṛcchati |
 
-bhūyaś ca mātrā āpādapatanā nipatitaḥ | evaṃ tṛtīyam api <|>
+bhūyaś ca mātrā āpādapatanā nipatitaḥ | evaṃ tṛtīyam api ⟨|⟩
 
 sa bhūyaḥ udyānaṃ gataḥ sahāyair uktaḥ
 
@@ -185,11 +185,11 @@ sa bhūyaḥ udyānaṃ gataḥ sahāyair uktaḥ
 
 tena sahāyā uktāḥ |
 
-"samudram avataratāṃ na jñāyate | jīvitaṃ maraṇeva ca <|> vayaṃ sarva{{e}}° evāṣṭāṅgasamanvāga\<ta>ṃ upoṣadhaṃ gṛhṇīmaḥ |"
+"samudram avataratāṃ na jñāyate | jīvitaṃ maraṇeva ca ⟨|⟩ vayaṃ sarva{{e}}° evāṣṭāṅgasamanvāga⟨ta⟩ṃ upoṣadhaṃ gṛhṇīmaḥ |"
 
-tai "tathāstv" iti pratipannaṃ | po<ṣa>dhañ ca gṛhītaṃ |
+tai "tathāstv" iti pratipannaṃ | po⟨ṣa⟩dhañ ca gṛhītaṃ |
 
-te samudram avatīrṇṇāḥ | sa«mu»dramadhyagatānā;ñ ca teṣāṃ viṣamavātādyāhataḥ | poto vinaṣṭa;○ḥ | tena sarve kālagatāḥ <|>
+te samudram avatīrṇṇāḥ | sa«mu»dramadhyagatānā;ñ ca teṣāṃ viṣamavātādyāhataḥ | poto vinaṣṭa;○ḥ | tena sarve kālagatāḥ ⟨|⟩
 
 Maitro yajñaś carmapraṭamukhyān avabaddhaṃ tāmaraghaṭañ ca gṛhya samudrakṛta utīrṇṇaḥ |
 
@@ -199,21 +199,21 @@ sa tābhir uktaḥ |
 
 "āryaputra tavāyaṃ pṛth(i)vīpradeśa apūrvam asmākam aviditaṃ na nirgantavyaṃ | yadi nirgacchasi sarvathā utta«rā»bhimukho na {r}gantavyam" iti ||
 
-sa tasmāt\* kālāntareṇa ○nirgataḥ | sa bhūyo gacchan nagaraṁ paśyiti | rūpyamayena prākāreṇa | ārā;masaṃpannaṁ | vanasaṁpanna || pūrvavad yāvat\* | ○ taśmād apy aṣṭau 'psaraso nirgatāḥ | tābhir apy asau gṛhya pravesataḥ | sa tā;bhi sārddha bahūni varṣāṇi krīḍi\<ta>vān\* | bahūni ○ «va»rṣaśatāni | bahūti varṣasahaśrāṇi | bahūni \<va>rṣaśataśahaśrāni | krīḍitavān\* | pūrvavat\* |
+sa tasmāt\* kālāntareṇa ○nirgataḥ | sa bhūyo gacchan nagaraṁ paśyiti | rūpyamayena prākāreṇa | ārā;masaṃpannaṁ | vanasaṁpanna || pūrvavad yāvat\* | ○ taśmād apy aṣṭau 'psaraso nirgatāḥ | tābhir apy asau gṛhya pravesataḥ | sa tā;bhi sārddha bahūni varṣāṇi krīḍi⟨ta⟩vān\* | bahūni ○ «va»rṣaśatāni | bahūti varṣasahaśrāṇi | bahūni ⟨va⟩rṣaśataśahaśrāni | krīḍitavān\* | pūrvavat\* |
 
-tato (')pi kālāntareṇa nirgataḥ | bhūyaś ca pa«rya»ta nagaraṁ paśyanti | vaidūryamayena prākāreṇa | ārāmasaṁpanna «vanasaṁpannaṃ» puṣkariṇīsaṃpanna | dhūpitadhūpannaṃ | «mu»ktapuṣpā\<va>kīrṇṇa | ava{{ca}}saktapaṭadāmakalāpaṃ | tasmād api ṣoḍa{{pa}}śāpsaraso nigatāḥ | tābhir api sārdhaṃ bahū;ni {{ṣa}}varṣāṇi krīḍitavān\* | pūrvavat\* |
+tato (')pi kālāntareṇa nirgataḥ | bhūyaś ca pa«rya»ta nagaraṁ paśyanti | vaidūryamayena prākāreṇa | ārāmasaṁpanna «vanasaṁpannaṃ» puṣkariṇīsaṃpanna | dhūpitadhūpannaṃ | «mu»ktapuṣpā⟨va⟩kīrṇṇa | ava{{ca}}saktapaṭadāmakalāpaṃ | tasmād api ṣoḍa{{pa}}śāpsaraso nigatāḥ | tābhir api sārdhaṃ bahū;ni {{ṣa}}varṣāṇi krīḍitavān\* | pūrvavat\* |
 
 sa tā○bhir uktaḥ |
 
-"āryaputra tavāyaṃ pṛth(i)vīpradeśo 'pūrvaḥ | asmād vihārāt tena na nirgantavyam <|> atha nirgacchasi {|} sarvathā utara;○mukhena na gantavyam" iti |
+"āryaputra tavāyaṃ pṛth(i)vīpradeśo 'pūrvaḥ | asmād vihārāt tena na nirgantavyam ⟨|⟩ atha nirgacchasi {|} sarvathā utara;○mukhena na gantavyam" iti |
 
-sa \<ta>smāt kālāntareṇa nirgataḥ | bhūyaḥ {|} paryata;mānaḥ | sphaṭikamayena prākāreṇa nagaraṃ | ○ tathaivārāmasaṁpannaṃ | vanasaṃpannaṃ | puṣka\<ri>ṇīsaṁpannaṃ | dhūpitadhūpannaṃ | mu;kta\<pu>ṣpāvakīrṇṇam avasaktapaṭadāmakā«lā»paṃ | tasmād api dvātriṃśad apsaraso nirgatāḥ | tābhir api sārddhaṃ {|} bahūni varṣāṇi bahūni varṣaśatāni | bahūni varṣaśatasahaśrāṇi krīḍitavān\* |
+sa ⟨ta⟩smāt kālāntareṇa nirgataḥ | bhūyaḥ {|} paryata;mānaḥ | sphaṭikamayena prākāreṇa nagaraṃ | ○ tathaivārāmasaṁpannaṃ | vanasaṃpannaṃ | puṣka⟨ri⟩ṇīsaṁpannaṃ | dhūpitadhūpannaṃ | mu;kta⟨pu⟩ṣpāvakīrṇṇam avasaktapaṭadāmakā«lā»paṃ | tasmād api dvātriṃśad apsaraso nirgatāḥ | tābhir api sārddhaṃ {|} bahūni varṣāṇi bahūni varṣaśatāni | bahūni varṣaśatasahaśrāṇi krīḍitavān\* |
 
 sa tābhir apy uktaḥ |
 
 "āryaputra tavāyaṃ pṛthivīpradeśaḥ {|} apūrvaḥ | asmād vihārāt tena na nigantavyaṃ | atha nirgacchasi {|} utarāmukhena na ○ gantavyaṁm" iti ||
 
-sa tāsāṁ pramādād ratikhiṃṇo nirgataḥ <|> utarābhimukhena ga;cchan\* kaṇṭakāṭavī prapannaḥ | atha kṛṣṇāyase○na prākāreṇa nagaram paśyati | sa tatra praviṣṭaḥ <|> praviṣṭamātrasya ca nagaradvāraṃ pithitaḥ | {m}ūrdhvaṃ paś\<y>ati | prākāre varddhate | bhairavañ ca ;○ śabdaṃ śṛṇoti | tatraṣṭhaś cintayati | 'kim etad' iti | sa tatra gataḥ | atha pasyati puruṣasyāsidharaṃ cakraṃ śiraṃsa cchinatti |
+sa tāsāṁ pramādād ratikhiṃṇo nirgataḥ ⟨|⟩ utarābhimukhena ga;cchan\* kaṇṭakāṭavī prapannaḥ | atha kṛṣṇāyase○na prākāreṇa nagaram paśyati | sa tatra praviṣṭaḥ ⟨|⟩ praviṣṭamātrasya ca nagaradvāraṃ pithitaḥ | {m}ūrdhvaṃ paś⟨y⟩ati | prākāre varddhate | bhairavañ ca ;○ śabdaṃ śṛṇoti | tatraṣṭhaś cintayati | 'kim etad' iti | sa tatra gataḥ | atha pasyati puruṣasyāsidharaṃ cakraṃ śiraṃsa cchinatti |
 
 sa {{bhītta}} bhītaḥ pṛcchati |
 
@@ -231,7 +231,7 @@ sa kathayati |
 
 "asmin{a} Jābudvīpe Mahākosalī nāma naga{{ta}}raṃ | tatrāhaṃ mahāsārthavāhaput.. abhūt\* | sa pañcabhiḥ sahāyasataiḥ sahodyā○naṁ gataḥ |
 
-te kathayanti <|>
+te kathayanti ⟨|⟩
 
 'tava pitā sārthavāhaḥ | asmākaṃ pūrvapuruṣāstaṃ pūrvaṃga«..» kṛ;tvā deśāntarāṇi gatvā dravyopārjaṇāni kurva○nti | Suvarṇṇabhūmi Siṃhaladvīpañ ca prabhṛtīni «ca» dvīpāṃtarāṇi paśyanta | vayam api tva;yā pūrvaṃgamena deśāntaraṁ paśyāma' iti |
 
@@ -255,9 +255,9 @@ ekaputrakaḥ | prabhūta gṛhe dravyan tiṣṭhati na gantavyam' iti |
 
 'mayā na gacchāmīti' pratiśrutaṃ |
 
-evaṃ dvitiyaṃ \<tṛ>tīyaṃ {{tṛtīyaṃ}} catutham apy āpādapatanan nivarttitaḥ |
+evaṃ dvitiyaṃ ⟨tṛ⟩tīyaṃ {{tṛtīyaṃ}} catutham apy āpādapatanan nivarttitaḥ |
 
-kālāṃtareṇāhaṃ bhūyo (')pi udyānaṃ gataḥ <|> sahāyair ukta○ḥ |
+kālāṃtareṇāhaṃ bhūyo (')pi udyānaṃ gataḥ ⟨|⟩ sahāyair ukta○ḥ |
 
 'avasyaṃ gantavyam' iti |
 
@@ -269,17 +269,17 @@ atha mama praṣṭhitasya mātā dvāre pādapadanaṃ kṛtvā ṣṭhitā |
 
 tasyā aha mastake pādaṃ datvā prakrāntaḥ |
 
-so (')haṃ pañcabhi sahāyaśatyaiḥ {|} sārddha śamudrakūla gataḥ | a○ṣṭā«ṅga»samanvāgataḥ poṣadhaṃ gṛhya samudram avatīrṇṇaḥ <|>
+so (')haṃ pañcabhi sahāyaśatyaiḥ {|} sārddha śamudrakūla gataḥ | a○ṣṭā«ṅga»samanvāgataḥ poṣadhaṃ gṛhya samudram avatīrṇṇaḥ ⟨|⟩
 
-Svavarṇṇabhūmipraṣṭh«i»tānām asmākaṃ viṣamavātādyāhataḥ | poto vinaṣṭhaḥ <|> te śarva kālagatāḥ | aharṇṇa bahubhi divasaiḥ | kathañcan samudrād utīrṇṇaḥ | atha prapī[ḍ]amā[n].+ + + + + + + .. na prākāreṇa nagaraṃ | ārāmasa(ṃ)pannaṃ | vanasapannaṃ | puṣkarīṇīsa{{ṃ}}panna «|» dhūp«i»tadhūpannaṃ | muktapuṣpāvakīrṇṇaṃ a[va]s.kt. ..+ + + + + + + .. t tasmāc catasro 'psa○raso nirgatā «tābhi»ḥ pra\<ve>sito asmin\* | yāva tābhir abhi sārddhaṃ bahūni vaṣāṇi ba;+ + + + + + + bahūni varṣasataśrā;○ṇi | bahūni varṣaśataśahaśrāṇi krīditaṁ |
+Svavarṇṇabhūmipraṣṭh«i»tānām asmākaṃ viṣamavātādyāhataḥ | poto vinaṣṭhaḥ ⟨|⟩ te śarva kālagatāḥ | aharṇṇa bahubhi divasaiḥ | kathañcan samudrād utīrṇṇaḥ | atha prapī[ḍ]amā[n].+ + + + + + + .. na prākāreṇa nagaraṃ | ārāmasa(ṃ)pannaṃ | vanasapannaṃ | puṣkarīṇīsa{{ṃ}}panna «|» dhūp«i»tadhūpannaṃ | muktapuṣpāvakīrṇṇaṃ a[va]s.kt. ..+ + + + + + + .. t tasmāc catasro 'psa○raso nirgatā «tābhi»ḥ pra⟨ve⟩sito asmin\* | yāva tābhir abhi sārddhaṃ bahūni vaṣāṇi ba;+ + + + + + + bahūni varṣasataśrā;○ṇi | bahūni varṣaśataśahaśrāṇi krīditaṁ |
 
-tataḥ kālāntareṇa nirgacchan\* {||} pa+ + + + + + ..ṃ | pūrvavat tasmād apsa○raso nigatāḥ <|> tābhiḥ pravesito (')smi <|> yāva tābhir api sārddhaṃ bahūni varṣāṇi ;+ + + + + + + + | bahūni varṣaśahaśrāṇi | bahūni varṣaśataśahasrāni {|} kīḍitaṃ |
+tataḥ kālāntareṇa nirgacchan\* {||} pa+ + + + + + ..ṃ | pūrvavat tasmād apsa○raso nigatāḥ ⟨|⟩ tābhiḥ pravesito (')smi ⟨|⟩ yāva tābhir api sārddhaṃ bahūni varṣāṇi ;+ + + + + + + + | bahūni varṣaśahaśrāṇi | bahūni varṣaśataśahasrāni {|} kīḍitaṃ |
 
-evaṃ vaiḍūryamayaṃ <|> tasmād api ṣoḍasāpsaraśau nirgatāḥ | + + + + + + + t. |
+evaṃ vaiḍūryamayaṃ ⟨|⟩ tasmād api ṣoḍasāpsaraśau nirgatāḥ | + + + + + + + t. |
 
-tasmād api ṇirgataḥ | sphatikamayaṃ nagaraṃ paśyāmi | pū«r»vavat tasma dvātri(ṃ)śad apsaraso nirgatāḥ | tābhir api saha tatheva krī;+ + + + + + + [k]aṇṭakāṭavī prapannaḥ yā○vad <|>
+tasmād api ṇirgataḥ | sphatikamayaṃ nagaraṃ paśyāmi | pū«r»vavat tasma dvātri(ṃ)śad apsaraso nirgatāḥ | tābhir api saha tatheva krī;+ + + + + + + [k]aṇṭakāṭavī prapannaḥ yā○vad ⟨|⟩
 
-āyasaṃ nagaraṃ paśyāmi | so (')ham atra praviṣṭaḥ <|> praviṣṭaśya me dvāraṃ pithitaṃ | atra ca pū+ + + + + + + raṃ cakraṁ siraśi pariva○rttamānaṁ pa«śyā»mi | tatra ca mamātrāvaṣṭhi«ta»sya śirasi asidhāraṃ cakraṃ saṃkrāntaṃ | yad ahaṃ mātta+ + + + + + + nivṛrttaḥ | atāṅgasama○nvāgatañ ca po<ṣa>dhaṃ gṛhītaṁ | tasya kramano vipākena cattaṣu mahānagareṣu pratyekasvargasva+ + + + + + .. māttaḥ siraśi pādaṁ datvā gataḥ | taśya karmmaṇo vipākena «ma»māsidhāraṁ cakraṁ śiraś chinati |"
+āyasaṃ nagaraṃ paśyāmi | so (')ham atra praviṣṭaḥ ⟨|⟩ praviṣṭaśya me dvāraṃ pithitaṃ | atra ca pū+ + + + + + + raṃ cakraṁ siraśi pariva○rttamānaṁ pa«śyā»mi | tatra ca mamātrāvaṣṭhi«ta»sya śirasi asidhāraṃ cakraṃ saṃkrāntaṃ | yad ahaṃ mātta+ + + + + + + nivṛrttaḥ | atāṅgasama○nvāgatañ ca po⟨ṣa⟩dhaṃ gṛhītaṁ | tasya kramano vipākena cattaṣu mahānagareṣu pratyekasvargasva+ + + + + + .. māttaḥ siraśi pādaṁ datvā gataḥ | taśya karmmaṇo vipākena «ma»māsidhāraṁ cakraṁ śiraś chinati |"
 
 Maitrāyajñaś cinta[yat]i 'śa ..yāpy aitad eva karmma kṛtaṃ | upaṣṭhito mamāpi karmavipāka' iti |
 
@@ -359,7 +359,7 @@ sarvaṁ sūtraṃ yojyaṃ ||
 
 yathā ca Śithālakasūtre Bhagavatā uktaṃ |
 
-"tam enaṃ gṛhapati;putra mātāpitarau pañcasva sthāneṣu pratyupasthitau {|} pañcasva sthāneṣu pratiṣṭhāpayatiḥ | tasya punar gṛhapatiputra{sya} mātāpitṛbhyāṃm anukaṃpitasya puruṣapudgalasya vṛddhir eva pratyāsaṃsitavyāḥ <|>"
+"tam enaṃ gṛhapati;putra mātāpitarau pañcasva sthāneṣu pratyupasthitau {|} pañcasva sthāneṣu pratiṣṭhāpayatiḥ | tasya punar gṛhapatiputra{sya} mātāpitṛbhyāṃm anukaṃpitasya puruṣapudgalasya vṛddhir eva pratyāsaṃsitavyāḥ ⟨|⟩"
 
 c) sa tatra pītyāhā○raḥ sthitvā {a}paripūrṇṇeṣu ṣaṣṭiṣu varṣasahasreṣu kālagataḥ |
 
@@ -381,7 +381,7 @@ avandhyatvāt karmaṇāṃ kadācid atīva śirorujā bhavati |
 
 e) + + + + + [ṇi]dhānasya Maitrāyajñasya mātāpitṛśuśrūṣā vaktavyā |
 
-yathā ○ Śyāmajātake tathā andhau mātāpitarau hastibhūtena paripālitau <|>
+yathā ○ Śyāmajātake tathā andhau mātāpitarau hastibhūtena paripālitau ⟨|⟩
 
 ## MS[A]: No. 4–20
 
@@ -389,37 +389,37 @@ anyeṣu Jātakaśateṣu ca |
 
 f) atha Bhagavān\* prāptakālaṁ bhikṣūṇ āmantrayate |
 
-"syād evaṃ bhikṣavo yusmākam anyaḥ sa tena kālena tena samayena Maitreyajñā nāma sārthavāhaputro babhūveti {|} naivaṃ draṣṭavyaṃ <|> ahaṃ sa tena kālena tena samayena Maitraiyajñā nāma sārthavāhaputra āśīt\* | tasmāt tarhi bhikṣavo mama vacana śra\<dda>ddhānair buddhe sagauravair bhavitavyaṃ{t\*} | dharmme sa(ṃ)ghe sagauravair bhavītavyaṃ ○ || mātāpitṛsv ācāryopādhyāyeṣu sageravai bhavitavyaṁ | evaṃ vo bhikṣava śikṣitavyaṁ | ya evaṃ deśāntaragata sukha duḥkha pratyanubhavati ○ |
+"syād evaṃ bhikṣavo yusmākam anyaḥ sa tena kālena tena samayena Maitreyajñā nāma sārthavāhaputro babhūveti {|} naivaṃ draṣṭavyaṃ ⟨|⟩ ahaṃ sa tena kālena tena samayena Maitraiyajñā nāma sārthavāhaputra āśīt\* | tasmāt tarhi bhikṣavo mama vacana śra⟨dda⟩ddhānair buddhe sagauravair bhavitavyaṃ{t\*} | dharmme sa(ṃ)ghe sagauravair bhavītavyaṃ ○ || mātāpitṛsv ācāryopādhyāyeṣu sageravai bhavitavyaṁ | evaṃ vo bhikṣava śikṣitavyaṁ | ya evaṃ deśāntaragata sukha duḥkha pratyanubhavati ○ |
 
-yathā Metreyajñena deśāntaragatena tasminn eva janmani prat\<y>ekasvarga pratyekanarakañ cānubhūtaṁ | ya evaṃ deśāntaragataḥ {sugataḥ} sukhaṃ du○ḥkhaṃ pratyanubhavati {{ḥ}} |"
+yathā Metreyajñena deśāntaragatena tasminn eva janmani prat⟨y⟩ekasvarga pratyekanarakañ cānubhūtaṁ | ya evaṃ deśāntaragataḥ {sugataḥ} sukhaṃ du○ḥkhaṃ pratyanubhavati {{ḥ}} |"
 
 idaṃ krama deśāntaravipakṣaṃ ||
 
 g) etad darśayati Bhagavān\* |
 
-"yathā mayi tathā mātāpit[ṛ]ṣ[u] ācāryopādh\<y>āyeṣu vacanakāriṇāṃ samo vipāka ihaloke paraloke ca |"
+"yathā mayi tathā mātāpit[ṛ]ṣ[u] ācāryopādh⟨y⟩āyeṣu vacanakāriṇāṃ samo vipāka ihaloke paraloke ca |"
 
 katham ihaloke samaḥ karmavipākaḥ |
 
-yathā {{bhā}} Śrāvastyān daridrapuruṣ[o] Bhagavantaṃ saśrāvakasaṃghaṃ bhujānaṃ dṛṣṭvā cittaṃ prasāditavān\* | mahāpuṇyasaṃbhāra upārjito rājyasaṃvarttanīyaṃ karma kṛtaṃ <|> tad eva ca mokṣabījaṃ | tac ca jñātvā Bhagavān\* gāthā bhāṣate |
+yathā {{bhā}} Śrāvastyān daridrapuruṣ[o] Bhagavantaṃ saśrāvakasaṃghaṃ bhujānaṃ dṛṣṭvā cittaṃ prasāditavān\* | mahāpuṇyasaṃbhāra upārjito rājyasaṃvarttanīyaṃ karma kṛtaṃ ⟨|⟩ tad eva ca mokṣabījaṃ | tac ca jñātvā Bhagavān\* gāthā bhāṣate |
 
 ## MS[B]: No. 1–1697
 
 anyeṣu ca Jātakaśateṣu punaḥ ||
 
-f) atha Bhagavāṃ + + + [laṃ] bhikṣūn āmantrayate <|>
+f) atha Bhagavāṃ + + + [laṃ] bhikṣūn āmantrayate ⟨|⟩
 
-"syād evaṃ bhikṣavo yusmākam anyaḥ sa ○ tena kālena tena samayena Maitrāyajño nāma sārthavāhaputro babhūveti naivaṃ draṣṭavyaṃ | ahaṃ sa tena kālena tena + + + + Maitrāyajño nāma sārthavāhaputro āsīt\* || tasmāt tarhi bhikṣa○vo mama vacanaṃ śraddhadhānaiḥ buddha sagauravair bhavitavyaṃ <|> dharme saṃghe sagauravair bhavitavyaṃ | mātāpitro cācāryopā+ + + + gauravair bhavitavyaṃ || evaṃ vo bhikṣavaḥ śikṣitavyaṃ | ya evaṃ deśāntaragataḥ sukha duḥkha pratyanubhavati ||"
+"syād evaṃ bhikṣavo yusmākam anyaḥ sa ○ tena kālena tena samayena Maitrāyajño nāma sārthavāhaputro babhūveti naivaṃ draṣṭavyaṃ | ahaṃ sa tena kālena tena + + + + Maitrāyajño nāma sārthavāhaputro āsīt\* || tasmāt tarhi bhikṣa○vo mama vacanaṃ śraddhadhānaiḥ buddha sagauravair bhavitavyaṃ ⟨|⟩ dharme saṃghe sagauravair bhavitavyaṃ | mātāpitro cācāryopā+ + + + gauravair bhavitavyaṃ || evaṃ vo bhikṣavaḥ śikṣitavyaṃ | ya evaṃ deśāntaragataḥ sukha duḥkha pratyanubhavati ||"
 
 idaṃ karma deśāntaravipakṣaṃ || ° ||
 
-g) etan darśayati Bhagavān\* <|>
+g) etan darśayati Bhagavān\* ⟨|⟩
 
 "yathā mayi mātāpitṛ+ + + ryopādhyāyeṣu vacanakāriṇāṃ {|} samo vipākaḥ {|} ihaike paraloke ca ||"
 
 atha ihaloke samasama karmavipāko bhavati ||
 
-yathā Śrāvastyāṃ daridrapuruṣaḥ Bhagavantaṃ saśrāvakasaṃghaṃ + + naṃ dṛṣṭvā cittaṃ prasāditavān\* | tena mahāpuṇyasaṃbhāra upārjita○ḥ <|> rājyasaṃvarttanīyañ ca karma kṛtaṃ <|> tad eva ca mokṣabījaṃ <|> tac ca jñātvā Bhagavatā gāthā bhāṣitā ||
+yathā Śrāvastyāṃ daridrapuruṣaḥ Bhagavantaṃ saśrāvakasaṃghaṃ + + naṃ dṛṣṭvā cittaṃ prasāditavān\* | tena mahāpuṇyasaṃbhāra upārjita○ḥ ⟨|⟩ rājyasaṃvarttanīyañ ca karma kṛtaṃ ⟨|⟩ tad eva ca mokṣabījaṃ ⟨|⟩ tac ca jñātvā Bhagavatā gāthā bhāṣitā ||
 
 ## MS[A]: No. 4–20
 
@@ -448,9 +448,9 @@ tataś cyutaś ca deveṣūpapannaḥ |
 
 ## MS[A]: No. 4–20
 
-yathā ca Tagarasi\<khī> nāma pra«tye»{{te}}kabu{{vo}}ddho du;○rbhikṣe draridra{ri}puruṣeṇa yūpaḥ pratipāditaḥ | sa ca tadaham eva nagare rājābhiṣiktaḥ <|> kālāṃtareṇa prat\<y>ekabuddhaḥ saṃvṛtaḥ <|> ya eṣa sūtrāntare paripaṭhitaḥ prat«y»ekabuddha Tagaraśikhī nīma |
+yathā ca Tagarasi⟨khī⟩ nāma pra«tye»{{te}}kabu{{vo}}ddho du;○rbhikṣe draridra{ri}puruṣeṇa yūpaḥ pratipāditaḥ | sa ca tadaham eva nagare rājābhiṣiktaḥ ⟨|⟩ kālāṃtareṇa prat⟨y⟩ekabuddhaḥ saṃvṛtaḥ ⟨|⟩ ya eṣa sūtrāntare paripaṭhitaḥ prat«y»ekabuddha Tagaraśikhī nīma |
 
-evan tāvad Bhagavati sāṃ«dṛ»{{tṛ}}ṣṭika cittaṃ prasāda phalavipāka <|>
+evan tāvad Bhagavati sāṃ«dṛ»{{tṛ}}ṣṭika cittaṃ prasāda phalavipāka ⟨|⟩
 
 h) + + + + + + ..
 
@@ -462,17 +462,17 @@ Devada+ + + + + + + + + + + [t].to 'vīcau mahāna○rake patitaḥ |
 
 ## MS[B]: No. 1–1697
 
-tathā ca Tagaraśikhī nāma{ḥ} pratyekabuddhaḥ <|> durbhikṣe daridrapuruṣeṇa yūṣaḥ + + + + + | sa ca tadahar eva tasmin nagare rājā abhiṣiktaḥ <|> tata kā○lāntareṇa pratyekabuddha saṃvṛttaḥ | ya eṣa sūtrāntare paripaṭhitaḥ pratyekabuddhaḥ Tagaraśikhī nāma <|>
+tathā ca Tagaraśikhī nāma{ḥ} pratyekabuddhaḥ ⟨|⟩ durbhikṣe daridrapuruṣeṇa yūṣaḥ + + + + + | sa ca tadahar eva tasmin nagare rājā abhiṣiktaḥ ⟨|⟩ tata kā○lāntareṇa pratyekabuddha saṃvṛttaḥ | ya eṣa sūtrāntare paripaṭhitaḥ pratyekabuddhaḥ Tagaraśikhī nāma ⟨|⟩
 
 evaṃ bhavi;+ + + + + + + [ś ci]ttaprasādasya phalavipākaḥ ||
 
-h) kathaṃ mātāpitṛṣu <|>
+h) kathaṃ mātāpitṛṣu ⟨|⟩
 
 yathā Maitrāyajñaḥ sārthavāhaputra ācaturthyām pratinivṛtto{r} mātur vacanena caturṣu mahānagareṣu pratyekasvargasu;+ + + + + + + [kṣa]bījam |
 
 evaṃ mātāpitṛṣv api sāndṛṣṭikaḥ phalavipāka iti |
 
-i) kathaṃ Bhagavato mātāpitṛṣu cittapradoṣeṇa narakagamanaṃ bhavati <|> ucyate |
+i) kathaṃ Bhagavato mātāpitṛṣu cittapradoṣeṇa narakagamanaṃ bhavati ⟨|⟩ ucyate |
 
 Devadatto Bhagavati cittaṃ {|} pra+ + + + + + taḥ Avīcau mahānarake patitaḥ ||
 
@@ -480,7 +480,7 @@ Devadatto Bhagavati cittaṃ {|} pra+ + + + + + taḥ Avīcau mahānarake patita
 
 tathā Sindhuviṣaye Rorukā nāma nagaraṃ | tatra Śikhyaṇḍī rājaputraḥ pitaraṃ + + + + + + + + + + + + [ṃ] Bhagavati mātāpi○tṛṣu ca cittapradoṣeṇa narakagamanaṁ bhavati |
 
-j) tena kāraṇena {na} kiñcin nāṣṭi nānākara+ + + + + + + + + + + + ..gavān\* | naikakalpaśataśahasropārjitaḥ kusalamūlaṃ saṁbhūtaḥ {|} saṃbhāro 'nupennasya mārgas\<y>opodayitā {|} buddho bodhā+ + + + + + + + + + + + + ..'pramāṇaphalavipākaḥ | ante ca nirvāṇaṃ | mātrāpitror mokṣāmārgo 'viditaḥ |
+j) tena kāraṇena {na} kiñcin nāṣṭi nānākara+ + + + + + + + + + + + ..gavān\* | naikakalpaśataśahasropārjitaḥ kusalamūlaṃ saṁbhūtaḥ {|} saṃbhāro 'nupennasya mārgas⟨y⟩opodayitā {|} buddho bodhā+ + + + + + + + + + + + + ..'pramāṇaphalavipākaḥ | ante ca nirvāṇaṃ | mātrāpitror mokṣāmārgo 'viditaḥ |
 
 api ca na sarva mātāpitror vacanaṃ kāryaṃ + + + + + + + + + + + ..śanopahatacittā○ḥ putrān\* bruvanti | 'ehi mām anasanaṃ naya | tava ca hitasukhyāya bhaviṣyati mama ca | pānīye;+ + + + + + + + + + .. yiti | tat tato na ka○rttavyaṃ | kiṅ kāraṇa mātāpitarau ghātayitvā avasyaṃ narakagamanaṃ |
 
@@ -488,15 +488,15 @@ ata eva Bhagavatā pra+ + + + + + + + .. [t].kaḥ pravrājayitavya{ṃ}ḥ | �
 
 ## MS[B]: No. 1–1697
 
-tathā Sindhuviṣa;○ye Raurukaṃ nāma nagaraṃ <|> tatra Śikhaṇḍī rā{{jā}}japutraḥ pitaraṃ ghātayitvā narake patitaḥ |
+tathā Sindhuviṣa;○ye Raurukaṃ nāma nagaraṃ ⟨|⟩ tatra Śikhaṇḍī rā{{jā}}japutraḥ pitaraṃ ghātayitvā narake patitaḥ |
 
 evaṃ Bhagavati mā+ + + + cittapradūṣaṇena narakagamanaṃ bhavati |
 
 j) tena kāraṇena kiṃ nā○sti nānākaraṇaṃ ucyate ||
 
-mahāntaṃ nānākaraṇaṃ <|> Bhagavān anekakalpaśatasahasropārjitakuśalamū+ + .[ūta]saṃbhāraḥ {|} anutpannasya mārgasyotpādayitā bodhāya mārgan de;○śayati | tasmiṃ kṛtaṃ prasādaḥ aprameyaphalavipākaḥ <|> ante ca nirvāṇaṃ <|> mātāpitroḥ mokṣamārga avi+ + |
+mahāntaṃ nānākaraṇaṃ ⟨|⟩ Bhagavān anekakalpaśatasahasropārjitakuśalamū+ + .[ūta]saṃbhāraḥ {|} anutpannasya mārgasyotpādayitā bodhāya mārgan de;○śayati | tasmiṃ kṛtaṃ prasādaḥ aprameyaphalavipākaḥ ⟨|⟩ ante ca nirvāṇaṃ ⟨|⟩ mātāpitroḥ mokṣamārga avi+ + |
 
-api ca na sarvaṃ mātāpitror vacanaṃ kāryaṃ | asti kecin mithyāda;○rśanopahatacittāḥ putrā bruvati | 'ehi mām avaśanaṃ naya tad vo bhaviṣyati hitāya sukhāyeti | mama ca pā+ + .[ā]taya agnau vā praveśateti' | tan naiva karttavyaṃ || kiṃ kāraṇaṃ <|> mātāpitarau ghātayitvā avaśyaṃ narakagamanaṃ <|>
+api ca na sarvaṃ mātāpitror vacanaṃ kāryaṃ | asti kecin mithyāda;○rśanopahatacittāḥ putrā bruvati | 'ehi mām avaśanaṃ naya tad vo bhaviṣyati hitāya sukhāyeti | mama ca pā+ + .[ā]taya agnau vā praveśateti' | tan naiva karttavyaṃ || kiṃ kāraṇaṃ ⟨|⟩ mātāpitarau ghātayitvā avaśyaṃ narakagamanaṃ ⟨|⟩
 
 ata eva Bhagavatā pratiṣiddhaḥ na mātāpitṛghātakaḥ pravrājayitavyaṃ | nā+ + [s]ya pravrajyā nāpy upasaṃpannāsti phalaprāptiḥ || evaṃvidhaṃ varjayitvā anyathā
 
@@ -512,9 +512,9 @@ kathaṃ «sa»masamāḥ | nanu Bhagavatā uktaṃ |
 
 samasamā mātāpitaraḥ ācāryopādhyāyāḥ |
 
-kathaṃ ca samasamāḥ <|> nanu Bhagavatā uktaṃ |
+kathaṃ ca samasamāḥ ⟨|⟩ nanu Bhagavatā uktaṃ |
 
-"mātāpitroḥ putrasnehaḥ yāva+ + [m]ajjām āśritya tiṣṭhati <|> ata eva mātāpitṛbhyām ananujñātasya nāsti pra○vrajyā |"
+"mātāpitroḥ putrasnehaḥ yāva+ + [m]ajjām āśritya tiṣṭhati ⟨|⟩ ata eva mātāpitṛbhyām ananujñātasya nāsti pra○vrajyā |"
 
 ## MS[A]: No. 4–20
 
@@ -524,7 +524,7 @@ adyā;pi tān ananujñātān na pravrājanti |
 
 ## MS[B]: No. 1–1697
 
-yathā āryaRāṣṭrapālaŚoṇaprabhṛtayaḥ Bhagavatā mātāpitarāv ananujñāpya na pravrājitāḥ <|>
+yathā āryaRāṣṭrapālaŚoṇaprabhṛtayaḥ Bhagavatā mātāpitarāv ananujñāpya na pravrājitāḥ ⟨|⟩
 
 adyā;+ + .. [na]nujñātā na pravrājyaṃte |
 
@@ -532,7 +532,7 @@ adyā;+ + .. [na]nujñātā na pravrājyaṃte |
 
 yathā ca Bha«ga»vati pra○vrijite rājñaḥ Śuddhodanasya patraśokena cakṣuṣī 'ntarhite |
 
-api ca <|>
+api ca ⟨|⟩
 
 "mātāpitaraḥ {|} pa;ñca sthānāni pratyāsaṁsamānāḥ putram icchanti saṁ○vṛrddhito no vṛddhībhūtān\* paripālayiṣyati | kāryañ ca {{ka}} {na} kariṣyati | dravyasvāmī ca ; bhaviṣyati | kālagatānāñ ca pitṛpiṇḍañ ca dā○syati | kulavaṃśaś ca cirasthitiko bhaviṣyati | imāṇi pañca sthānāni pratyāsaṃsamānā mātāpitaraḥ putram icchaṃti |"
 
@@ -542,11 +542,11 @@ yathā Bhagavati pravrajite rājñaḥ Śuddhodana○sya putrasokena cakṣuṣ�
 
 ucyate ||
 
-"mātāpitaraḥ pañca sthānāni pratyāśaṃsamānāḥ putram icchanti + + + + no vṛddhībhūtān pālayiṣyati <|> kāryañ ca kariṣyati <|> dravyasvāmī ca ○ bhaviṣyati | kālagatānāñ ca pitṛpiṇḍaṃ dāsyati | kulaṃvaṅśaś ca cirasthitiko bhaviṣyati || imāni pañca sthā+ + + + +ṃ[sa]mānāḥ mātāpitaraḥ putrān icchanti |"
+"mātāpitaraḥ pañca sthānāni pratyāśaṃsamānāḥ putram icchanti + + + + no vṛddhībhūtān pālayiṣyati ⟨|⟩ kāryañ ca kariṣyati ⟨|⟩ dravyasvāmī ca ○ bhaviṣyati | kālagatānāñ ca pitṛpiṇḍaṃ dāsyati | kulaṃvaṅśaś ca cirasthitiko bhaviṣyati || imāni pañca sthā+ + + + +ṃ[sa]mānāḥ mātāpitaraḥ putrān icchanti |"
 
 ## MS[A]: No. 4–20
 
-naivam ācāryopādhyāyaḥ <|> kevalam eva kāruṇyaṃ puraskṛtya kathayāmi | yasyānādikālapravṛttasya saṃsāracakrasya paryaṃnta kuryād iti |
+naivam ācāryopādhyāyaḥ ⟨|⟩ kevalam eva kāruṇyaṃ puraskṛtya kathayāmi | yasyānādikālapravṛttasya saṃsāracakrasya paryaṃnta kuryād iti |
 
 yathā Bhagavatā Vinaya uktaṃ |
 
@@ -556,11 +556,11 @@ evam ācāryopādhyāyāḥ samasamā ○ mātāpitṛbhiḥ |
 
 ## MS[B]: No. 1–1697
 
-na evam ācāryopā;○dhyāyāḥ <|> kevalam eva kāruṇyaṃ puraskṛtya katham asyānādikālavṛttasya saṃsārasya paryantaṃ kuryād iti |
+na evam ācāryopā;○dhyāyāḥ ⟨|⟩ kevalam eva kāruṇyaṃ puraskṛtya katham asyānādikālavṛttasya saṃsārasya paryantaṃ kuryād iti |
 
 yathā + + + + + + uktaṃ ḥ "upādhyāyasya śiṣye putrasaṃjñā bhavati, śiṣyasyāpy upādhyāye pitṛsaṃjñā bhaviṣyati | evam anyonyaniśritāḥ sukhino bhaviṣyati |"
 
-evam ācāryopādhyāyāḥ samasamā mā+ + + + <|>
+evam ācāryopādhyāyāḥ samasamā mā+ + + + ⟨|⟩
 
 ## MS[A]: No. 4–20
 
@@ -568,29 +568,29 @@ yathā Cakravṛrttisūtre ukta Bhagavatā |
 
 "kasya kamaṇo vipākato rājā cakravarttī hastiratnāny aśvaratnāni ca pratilabhate ○ | dīrgharātraṃ rājā cakravarttī {|} mātaraṃ vā pittaraṃ vā va«ha»ti vā vā«ha»yati vā | hastyaśvarathādi;bhir vāhayati | ācāyopādhyāyān\* {|} svayaṃ vahati ○ vā vāhayati vā | tasya kramaṇo vipākena rājā cakravarttī hastyaśvaratnāni pratilabhate |"
 
-anenāpi kāraṇena samasamā \<mā>tāpittara ācāryopādhyāyāś ca |
+anenāpi kāraṇena samasamā ⟨mā⟩tāpittara ācāryopādhyāyāś ca |
 
 api tv asty atra nānākaraṇaṃ | gṛhasthānāṃ mātāpitṛpravrajitā pūjyāḥ | pravrajitānā.[\*] [āc]āryopādhyāyā eva pūjanīyāḥ |
 
 ## MS[B]: No. 1–1697
 
-\+ + Cakravarttisūtre uktaṃ Bhagavatā <|>
+\+ + Cakravarttisūtre uktaṃ Bhagavatā ⟨|⟩
 
 "kasya karmaṇo vipākena rājā cakravarttī hastiratnāny aśvaratnāni ca pratilabhatīti |
 
-dīrgharātraṃ rājā cakravarttī mātaraṃ pitaraṃ vā svayaṃ vā skandhe + + + + rathādibhir vāhāpayati vā | ācāryopādhyāyāt svayaṃ vā vaha○ti {|} vāhāpayati vā <|>
+dīrgharātraṃ rājā cakravarttī mātaraṃ pitaraṃ vā svayaṃ vā skandhe + + + + rathādibhir vāhāpayati vā | ācāryopādhyāyāt svayaṃ vā vaha○ti {|} vāhāpayati vā ⟨|⟩
 
 tasya karmaṇo vipākena rājā cakravarttī hastyaśvaratnāni pratilabhati |"
 
-anenāpi kā+ + + + samā mātāpitaraḥ ācāryopādhyāyāśra <|>
+anenāpi kā+ + + + samā mātāpitaraḥ ācāryopādhyāyāśra ⟨|⟩
 
-api ṣv anyatra nānā○karaṇaṃ | gṛhasthānāṃ mātāpitṛpravrajitāḥ pūjyāḥ <|> pravrajitānām ācāryopādhyāyā evaṃ pūjyanīyāḥ |
+api ṣv anyatra nānā○karaṇaṃ | gṛhasthānāṃ mātāpitṛpravrajitāḥ pūjyāḥ ⟨|⟩ pravrajitānām ācāryopādhyāyā evaṃ pūjyanīyāḥ |
 
 ## MS[A]: No. 4–20
 
 yathā Mahīṣṭāsākā gotrāntarīyā riṇaye 'thetpatti dhārayanti |
 
-"yathāha{ṃ} Bhagavān\* <|> na bhikṣavaḥ {|} ācāryopādhāyā vinānapuṣṭvā deśāntaraṃ gantavyaṃ | kasmād bhavati | bhikṣo ○ jīvitāṃntarāyo bhavati | brahmacaryāntarāyo bhavati | pātracīvarāṃtarāyaḥ | bhūtapūrvaṁ bhikṣa;vo Maitreyayajño nāma sārthavāhaputro āsīd" iti |
+"yathāha{ṃ} Bhagavān\* ⟨|⟩ na bhikṣavaḥ {|} ācāryopādhāyā vinānapuṣṭvā deśāntaraṃ gantavyaṃ | kasmād bhavati | bhikṣo ○ jīvitāṃntarāyo bhavati | brahmacaryāntarāyo bhavati | pātracīvarāṃtarāyaḥ | bhūtapūrvaṁ bhikṣa;vo Maitreyayajño nāma sārthavāhaputro āsīd" iti |
 
 e○tad evāvadānaṃ yathāvasthitaṃ vaktavyaṃ |  
 evam api samasamā ācāryopādhyāyā mātāpitaraś ca ||
@@ -599,17 +599,17 @@ evam api samasamā ācāryopādhyāyā mātāpitaraś ca ||
 
 yathā + [h].śvāsa gotrāṃtarīyāḥ Vinaye athautpatti dhārayanti |
 
-"yathāha Bhaga;○vān\* <|> 'na bhikṣavaḥ ācāryopādhyāyān anāpṛṣṭvā deśāntaraṃ gantavyaṃ <|> kasmād bhavati || bhikṣavo jīvitāntarā+ [bh].vati ca brahmacaryāntarāyaḥ | bhavati ca cīvarāntarāyaḥ | bhūtapūrvaṃ Mai○trā\<ya>jño nāma sārthavāhaputro āśīd'" iti ||
+"yathāha Bhaga;○vān\* ⟨|⟩ 'na bhikṣavaḥ ācāryopādhyāyān anāpṛṣṭvā deśāntaraṃ gantavyaṃ ⟨|⟩ kasmād bhavati || bhikṣavo jīvitāntarā+ [bh].vati ca brahmacaryāntarāyaḥ | bhavati ca cīvarāntarāyaḥ | bhūtapūrvaṃ Mai○trā⟨ya⟩jño nāma sārthavāhaputro āśīd'" iti ||
 
 etad evāvadānaṃ karttavya |
 
-evam eva samasamāḥ ācāryopā;+ + mātāpitaraś ca<|>
+evam eva samasamāḥ ācāryopā;+ + mātāpitaraś ca⟨|⟩
 
 ## MS[A]: No. 4–20
 
 yathā coktaṃ Bhagavatā sūtre |
 
-"yo bhikṣavo mātāpita○raṁ skandhena gṛhya Jaṃbudvīpaṃ paryaṭamānaṃ sa\<r>vayogādvahanañ ca ku\<r>yāt\* | yac ca catuḥṣu dvīpe;ṣu hiraṇyasuvarṇṇan tad dadyāt\* | evam api mātāpitroḥ pratyupakāro na kṛto {{bha}}bhavati | yaś ca punar buddhe 'bhiprasāded dharmā saṁḍā | pañcasu śikṣāpadeṣu āryakānteṣu śīleṣu pratisthāpayet\* | evaṃ mātāpitṝṇāṃ putreḥ pratyupakāra kṛto bhavati |"
+"yo bhikṣavo mātāpita○raṁ skandhena gṛhya Jaṃbudvīpaṃ paryaṭamānaṃ sa⟨r⟩vayogādvahanañ ca ku⟨r⟩yāt\* | yac ca catuḥṣu dvīpe;ṣu hiraṇyasuvarṇṇan tad dadyāt\* | evam api mātāpitroḥ pratyupakāro na kṛto {{bha}}bhavati | yaś ca punar buddhe 'bhiprasāded dharmā saṁḍā | pañcasu śikṣāpadeṣu āryakānteṣu śīleṣu pratisthāpayet\* | evaṃ mātāpitṝṇāṃ putreḥ pratyupakāra kṛto bhavati |"
 
 tac ca sarvam ācāryopādhyāyā {|} kurvanti ||
 
@@ -617,7 +617,7 @@ tac ca sarvam ācāryopādhyāyā {|} kurvanti ||
 
 yathā coktaṃ Bhagavatā {{ḥ}} ||
 
-"yo bhikṣavo mātāpitarā skandhena gṛhya Jambūdvīpaṃ paryaṭeta sarvayogodvahanañ ca kuryāt\* | caturṣu {Jambū}dvīpeṣu hiraṇya{{ñca}}suvarṇṇañ ca dadyāt\* + .. va mātāpitroḥ pratyupakāro na kṛto bhavati || yaś ca punaḥ buddhe abhiprasādayet\* dharme saṃgha <|> \<pa>ñcasu śikṣāpadeṣu {|} āryakānteṣu śīleṣu pratiṣṭhāpayet\* | evaṃ mātāpitṝṇāṃ putraiḥ pratyupakā+ kṛto bhavati | tac ca sarvam ācāryopādhyāyāt\* kurvanti ||"
+"yo bhikṣavo mātāpitarā skandhena gṛhya Jambūdvīpaṃ paryaṭeta sarvayogodvahanañ ca kuryāt\* | caturṣu {Jambū}dvīpeṣu hiraṇya{{ñca}}suvarṇṇañ ca dadyāt\* + .. va mātāpitroḥ pratyupakāro na kṛto bhavati || yaś ca punaḥ buddhe abhiprasādayet\* dharme saṃgha ⟨|⟩ ⟨pa⟩ñcasu śikṣāpadeṣu {|} āryakānteṣu śīleṣu pratiṣṭhāpayet\* | evaṃ mātāpitṝṇāṃ putraiḥ pratyupakā+ kṛto bhavati | tac ca sarvam ācāryopādhyāyāt\* kurvanti ||"
 
 ## MS[A]: No. 4–20
 
@@ -627,9 +627,9 @@ yathā cāha Bhagavān\* Dakṣiṇāvibhaṃgasūtre |
 
 ## MS[B]: No. 1–1697
 
-yathā cāha Bhagavān\* ○ Dadiṇāṃvibhaṃgasūtre <|>
+yathā cāha Bhagavān\* ○ Dadiṇāṃvibhaṃgasūtre ⟨|⟩
 
-"yathĀnanda pudgala«ḥ» pudgalam āgamya buddhaṃ śaraṇaṃ gacchanti | yathoktāni ca śikṣāpadāni vakta; + ni | tena Ānanda pudgalena tasya pudgalasya na śaktaṃ pratikartuṃ | yad uta a○bhivādanavandanapratyutthānamātreṇa <|>"
+"yathĀnanda pudgala«ḥ» pudgalam āgamya buddhaṃ śaraṇaṃ gacchanti | yathoktāni ca śikṣāpadāni vakta; + ni | tena Ānanda pudgalena tasya pudgalasya na śaktaṃ pratikartuṃ | yad uta a○bhivādanavandanapratyutthānamātreṇa ⟨|⟩"
 
 evam api prativiśiṣṭatarāḥ {|} ācāryopādhyāyāḥ mātāpitṛbhyāṃ ||
 
@@ -641,33 +641,33 @@ athācāryaMadhyandinena uttarāpatha Kā;[ś].[īr]āyā[ṁ] pañca nāgasatā
 
 yathā ca āryaGavāmpatinā Svavarṇṇabhūmyā yojanaśataṃ janapado 'bhiprāsāditaḥ ḥ
 
-yathā cārya Maheṃdr«e»ṇa Si<ṃ>haladvīpe Vibhīṣaṇaprabhṛtayo rākṣasāḥ samaye sthāpitāḥ | deś{{c}}aś cābhiprasāditaḥ |
+yathā cārya Maheṃdr«e»ṇa Si⟨ṃ⟩haladvīpe Vibhīṣaṇaprabhṛtayo rākṣasāḥ samaye sthāpitāḥ | deś{{c}}aś cābhiprasāditaḥ |
 
 yathā cĀdi;○varddhaśatake sūtraṃ āryaPūrṇṇena Saurppārake nagare pañcopāśakaśatāny abhiprasāditāni | ca;ndanamālaś ca vihāraḥ kāritaḥ |
 
 yathā ca Bhagavān\* ○ pañca bhikṣuśataiḥ sārddhaṃ v«i»hāyasaṃ tatra gato janakāyaś cābhip.sādita«ḥ» |
 
-api ca {|} kim ekaikasya bhikṣo nāmag.[h].[n]e[n]. k.tena <|> yataḥ p[r]ati Bhagavā○n
+api ca {|} kim ekaikasya bhikṣo nāmag.[h].[n]e[n]. k.tena ⟨|⟩ yataḥ p[r]ati Bhagavā○n
 
 ## MS[B]: No. 1–1697
 
 yathā ca + + kātyāyanena Avantiprabhṛtayaḥ paścimajanapadābhiprasāditāḥ ○
 
-yathā ca āryaMadhyandine\<na> Kaśmīrāyāṃ pañca nāgaśatāni vinīya deśo (')bhipraśāditaḥ | Anavataptamahāsara + + + + [nī]ya Kasmīrāyāṃ pratiṣṭhāpitaṃ | tac cādyāpi lokopabhoktaṃ <|> vi○hāraś ca kāritaḥ <|> adyāpi ca tatraiva prativasanti |
+yathā ca āryaMadhyandine⟨na⟩ Kaśmīrāyāṃ pañca nāgaśatāni vinīya deśo (')bhipraśāditaḥ | Anavataptamahāsara + + + + [nī]ya Kasmīrāyāṃ pratiṣṭhāpitaṃ | tac cādyāpi lokopabhoktaṃ ⟨|⟩ vi○hāraś ca kāritaḥ ⟨|⟩ adyāpi ca tatraiva prativasanti |
 
 yathā āryaGavāmpratinā Suvarṇṇabhūmyāṃ yojanaśataṃ jana;+ + + + + + ..ḥ ||
 
-yathā ca Pūrvavidehāḥ āryaPiṇḍolabharadvājenābhiprasāditāḥ <|> {vihāraś ca kāritaḥ <|> adyāpi tatraiva prativasanti} ||
+yathā ca Pūrvavidehāḥ āryaPiṇḍolabharadvājenābhiprasāditāḥ ⟨|⟩ {vihāraś ca kāritaḥ ⟨|⟩ adyāpi tatraiva prativasanti} ||
 
-yathā āryaMahendreṇa Siṃhaladvīpe Vibhīṣaṇapra+ + + + + ..samaye sthāpitā <|> deśaś cābhipra{{dā}}sāditaḥ ||
+yathā āryaMahendreṇa Siṃhaladvīpe Vibhīṣaṇapra+ + + + + ..samaye sthāpitā ⟨|⟩ deśaś cābhipra{{dā}}sāditaḥ ||
 
-yathā cĀddhyarddhaśatake sūtre āryaPūrṇṇena Śū\<r>pārake pañcopāśakaśatāni {|} abhiprasāditāni <|> candanamālaś ca vihāraḥ kā+ + + + + [ga]vān pañcabhiḥ bhikṣuśataiḥ sārddham vihāyasā tatra gato ja○nakāyaś cābhiprasāditaḥ |
+yathā cĀddhyarddhaśatake sūtre āryaPūrṇṇena Śū⟨r⟩pārake pañcopāśakaśatāni {|} abhiprasāditāni ⟨|⟩ candanamālaś ca vihāraḥ kā+ + + + + [ga]vān pañcabhiḥ bhikṣuśataiḥ sārddham vihāyasā tatra gato ja○nakāyaś cābhiprasāditaḥ |
 
-api ca kim ekaikasya bhikṣoḥ nāmagrahanena kṛtena <|> yataḥ Bhagavān\* parinirvṛ;+ + + ntare yaḥ kaścid abhivinīto bhikṣu vā bhikṣuṇī vā upāsako ○ vā upāsikā vā sarve te bhikṣubhir eva vinītāḥ | yaś ca yenābhiprasāditāḥ sa tasyācāryopādhyāyaś ca <|>
+api ca kim ekaikasya bhikṣoḥ nāmagrahanena kṛtena ⟨|⟩ yataḥ Bhagavān\* parinirvṛ;+ + + ntare yaḥ kaścid abhivinīto bhikṣu vā bhikṣuṇī vā upāsako ○ vā upāsikā vā sarve te bhikṣubhir eva vinītāḥ | yaś ca yenābhiprasāditāḥ sa tasyācāryopādhyāyaś ca ⟨|⟩
 
 ## MS[A]: No. 4–20
 
-"mātāpitaraḥ pañca sthānāni pratyāśaṃsamānāḥ putram i[c].. .[i] + + .[o]pādhyāyās tu kāruṇyā[n] .[i]r[v]. .. .. .[i] + + + + + + + + + + + + raṇena mātāpitṛbhya ācāryopādh\<y>āyāḥ prativiśiṣṭatarā i[t]i" <|>
+"mātāpitaraḥ pañca sthānāni pratyāśaṃsamānāḥ putram i[c].. .[i] + + .[o]pādhyāyās tu kāruṇyā[n] .[i]r[v]. .. .. .[i] + + + + + + + + + + + + raṇena mātāpitṛbhya ācāryopādh⟨y⟩āyāḥ prativiśiṣṭatarā i[t]i" ⟨|⟩
 
 \+ + + + + + + ..vān
 
@@ -675,7 +675,7 @@ api ca kim ekaikasya bhikṣoḥ nāmagrahanena kṛtena <|> yataḥ Bhagavān\*
 
 33\. k[a]t[a]m[a]t karma yena samanvāgateḥ pu○dgalaḥ pūrvaṃ sukhito bhūtvā paścād duḥkhito bhavati || [u] .. ..
 
-[i]h[ai]katye dānaṃ yācitaṃ samānaḥ pūrvaṃ prakṛṣṭa pratijānīte | pramudita datvā ca ○ khalu «vi»punisārī bhavati <|> sa yadā manuṣyeṣūpapadyate | āḍhe kuleṣūpapadyate | mahādhaneṣu ; mahābhogeṣūpapadyate | tasya paścā te bhogāḥ pa○rikṣaya gacchanti | «sa» paścād daridro bhavati |
+[i]h[ai]katye dānaṃ yācitaṃ samānaḥ pūrvaṃ prakṛṣṭa pratijānīte | pramudita datvā ca ○ khalu «vi»punisārī bhavati ⟨|⟩ sa yadā manuṣyeṣūpapadyate | āḍhe kuleṣūpapadyate | mahādhaneṣu ; mahābhogeṣūpapadyate | tasya paścā te bhogāḥ pa○rikṣaya gacchanti | «sa» paścād daridro bhavati |
 
 ## MS[B]: No. 1–1697
 
@@ -683,9 +683,9 @@ eta+ + + t. Bhagavān\*
 
 "mātāpitarau pañca sthānāni pratyāśaṃsamānāḥ putram i○cchati | ācāryopādhyāyās tu kāruṇya nirvāṇaṃ dharmaṃ deśayati | anenāpi kāraṇena mātāpitṛbhyaḥ ācā;+ + dhyāyāḥ prativiśiṣṭatarā iti" ||
 
-ata evam āha Bhagavān\* <|>
+ata evam āha Bhagavān\* ⟨|⟩
 
-"mama ○ bhikṣavo vacanaṃ śraddadhā{nā}naiḥ buddhe Bhagavati para prasādaḥ kāryaḥ dharme saṃghe mātāpitṛṣu ācāryopā+ + + + raḥ prasādaḥ kāryaḥ <|> tad vo bhaviṣyati {|} dīrgharātraṃ hitāya sukhāyeti" || ◎ ||
+"mama ○ bhikṣavo vacanaṃ śraddadhā{nā}naiḥ buddhe Bhagavati para prasādaḥ kāryaḥ dharme saṃghe mātāpitṛṣu ācāryopā+ + + + raḥ prasādaḥ kāryaḥ ⟨|⟩ tad vo bhaviṣyati {|} dīrgharātraṃ hitāya sukhāyeti" || ◎ ||
 
 idaṃ karma deśāntaravipakṣaṃ || ||
 
@@ -697,13 +697,13 @@ ihaikatyo dānaṃ yācitaḥ samānaḥ pūrvaṃ prahṛṣṭaḥ prajānīte
 
 yathāyaGopakaḥ | tena kila Krakucchande samyak\*saṃbuddhe bhikṣusaṃghasya godhenur dattā | sa paścād vihīto "na sādhukṛto (')yaṁ datteti" | tena cittaṃ pradūṣitaṃ | sa yatra yat[r]opapadyate mahādhano bhavati | paścāt tena cittapradoṣeṇa daridrā bhavati |
 
-paścime (')pi Rājagahe nagare 'nyatamasmin\* gṛhe prajātaḥ | tasya jāyamānasya mātā kālagatā | "ane\<na> mātā māritā jāyamāne\<na> mūlenakṣatre {{yā}}«jā»yamāno (')yaṃ mā nirmūlaṃ kariṣyaty a○maṅgalo (')yam" iti mātrā sārddhaṃ
+paścime (')pi Rājagahe nagare 'nyatamasmin\* gṛhe prajātaḥ | tasya jāyamānasya mātā kālagatā | "ane⟨na⟩ mātā māritā jāyamāne⟨na⟩ mūlenakṣatre {{yā}}«jā»yamāno (')yaṃ mā nirmūlaṃ kariṣyaty a○maṅgalo (')yam" iti mātrā sārddhaṃ
 
 ## MS[B]: No. 1–1697
 
-yathā āryaGopakaḥ <|> tena Krakunsande samyaksaṃbuddhe bhikṣusaṃghasya godhenu + + [sa] paścāt parair grāhito "na sādhukṛtaṃ datteti" | tena cittaṃ pradūṣita <|> ○ sa yatra tatropapadyate {|} tatra tatra mahādhano bhavati | paścāt tena cittapradoṣeṇa daridro bhavati |
+yathā āryaGopakaḥ ⟨|⟩ tena Krakunsande samyaksaṃbuddhe bhikṣusaṃghasya godhenu + + [sa] paścāt parair grāhito "na sādhukṛtaṃ datteti" | tena cittaṃ pradūṣita ⟨|⟩ ○ sa yatra tatropapadyate {|} tatra tatra mahādhano bhavati | paścāt tena cittapradoṣeṇa daridro bhavati |
 
-paścime bhave + + + he nagare anyatarasmin gṛhe pratyājātaḥ <|> tasya jāyamānasya ;○ mātā kālagatā{ḥ} | "anena mātā māri{{u}}tā jāyamānena mūlanakṣetre jāto (')yaṃ mā nirmūlam eva kulaṃ kariṣya+ + + + ..[m]" iti || mātraiva saha
+paścime bhave + + + he nagare anyatarasmin gṛhe pratyājātaḥ ⟨|⟩ tasya jāyamānasya ;○ mātā kālagatā{ḥ} | "anena mātā māri{{u}}tā jāyamānena mūlanakṣetre jāto (')yaṃ mā nirmūlam eva kulaṃ kariṣya+ + + + ..[m]" iti || mātraiva saha
 
 ## MS[A]: No. 4–20
 
@@ -711,9 +711,9 @@ paścime bhave + + + he nagare anyatarasmin gṛhe pratyājātaḥ <|> tasya jā
 
 vivṛddhaś ca Bhagavatāgatya ;○ pravrājitaḥ | etac ca sarvvam anupūrveṇa Bhagavatā bhikṣuṇāṃ kathitaṁ |
 
-"evam anena pūrvaṃ godhenu prasādajātena dattā paścād vipratisārī saṃvṛttaḥ | tasye○«da»ṃ karmaphalaṃ <|> yas tv asau pūrvaṁ kaścit\* prasādas tad evāsya mokṣabījaṃ |"
+"evam anena pūrvaṃ godhenu prasādajātena dattā paścād vipratisārī saṃvṛttaḥ | tasye○«da»ṃ karmaphalaṃ ⟨|⟩ yas tv asau pūrvaṁ kaścit\* prasādas tad evāsya mokṣabījaṃ |"
 
-yathā ca Caṃpāyāṃ mahānagare Iśvaro gṛhapatiputras tena bhūtyānā haste sarvaṁ dhana[ṁ] caturdisaṃ vāṇijyena preṣitaṃ <|> tac ca sarva diśigataṃ vinaṣṭa | sa parakarmakṣatra saṃvṛttaḥ |
+yathā ca Caṃpāyāṃ mahānagare Iśvaro gṛhapatiputras tena bhūtyānā haste sarvaṁ dhana[ṁ] caturdisaṃ vāṇijyena preṣitaṃ ⟨|⟩ tac ca sarva diśigataṃ vinaṣṭa | sa parakarmakṣatra saṃvṛttaḥ |
 
 idaṃ karma yena samanvāgataḥ pudgalaḥ pūrvvaṃ sukhito bhūtvā paścād duḥkhito bhavati || ||
 
@@ -723,17 +723,17 @@ ihaikatyo dānaṃ samāpitaṁ mātra samānaḥ kṛ○ccheṇa dadāti « | �
 
 ## MS[B]: No. 1–1697
 
-śmaśāne utsṛṣṭaḥ <|> tatrāpi ca mātur e○kastanāt kṣīraṃ pragharati | tenaiva puṇyānubhāvena <|>
+śmaśāne utsṛṣṭaḥ ⟨|⟩ tatrāpi ca mātur e○kastanāt kṣīraṃ pragharati | tenaiva puṇyānubhāvena ⟨|⟩
 
 vivṛddhaś ca Bhagavatā gatvā pravrājitaḥ | etac ca sarvam anu+ + + + + + ..bhikṣūṇāṃ kathitaṃ |
 
-"evam anena pūrva kṣīradhenur jātaḥ prasādena dattā paścād vipratisāraṃ sa(ṃ)vṛttaṃ | tasyaidaṃ karmaphalaṃ | yas tv asau pūrvakaś cittaprasādas tad evāsya mokṣabī;+ <|>"
+"evam anena pūrva kṣīradhenur jātaḥ prasādena dattā paścād vipratisāraṃ sa(ṃ)vṛttaṃ | tasyaidaṃ karmaphalaṃ | yas tv asau pūrvakaś cittaprasādas tad evāsya mokṣabī;+ ⟨|⟩"
 
 \+ + + + + + [h]ānagaryāṃ Iśvaro gṛhapatiputras tena bhṛtyānāṃ haste sarvaṃ dhanañ caturdiśaṃ vāṇijyāya preṣitaṃ | tac ca sarva deśāntaragataṃ vinaṣṭaṃ | sarvañ ca parakarmakaraḥ saṃvṛttaḥ ||
 
 idaṃ karma + + + + + + [to] bhūtvā paścād duḥkhito bhavati || ||
 
-34\. tatra katamaṃ karma ;○ yena samanvāgataḥ pudgalaḥ pūrvaṃ duḥkhito bhūtvā paścāt sukhito bhavati | \<ucyate |>
+34\. tatra katamaṃ karma ;○ yena samanvāgataḥ pudgalaḥ pūrvaṃ duḥkhito bhūtvā paścāt sukhito bhavati | ⟨ucyate |⟩
 
 ihaikatyo dānaṃ samādāpitaḥ + + + .[r].tijānīte | kṛcchreṇa dadāti | datvā tu dānaṃ paścāt prītim utpāda○yati | sa yadā manuṣyeṣūpapadyate daridreṣu
 
@@ -741,13 +741,13 @@ ihaikatyo dānaṃ samādāpitaḥ + + + .[r].tijānīte | kṛcchreṇa dadāti
 
 kuleṣūtpadyate | tasya paścā te bhogā abhivṛrddhiṃ gacchaṃ○ti ḥ
 
-atrāthĀniruddhasyāvadānaṃ vaktavyaṁ | tena kila Rājagṛhe sāmakataṇḍalabhaktam Upāriṣṭhasya pratyekabuddhasya piṇḍapāto dattaḥ | taddi\<vasa>m e○va rājñā tuṣṭenāṣṭo mahāgrāmā dattāḥ | tac ca paścimaṁ dāridraṁ | yathā taseva vyākaraṇaṁ Pūrvāparāntake Sūtre |
+atrāthĀniruddhasyāvadānaṃ vaktavyaṁ | tena kila Rājagṛhe sāmakataṇḍalabhaktam Upāriṣṭhasya pratyekabuddhasya piṇḍapāto dattaḥ | taddi⟨vasa⟩m e○va rājñā tuṣṭenāṣṭo mahāgrāmā dattāḥ | tac ca paścimaṁ dāridraṁ | yathā taseva vyākaraṇaṁ Pūrvāparāntake Sūtre |
 
 ## MS[B]: No. 1–1697
 
 kuleṣūpapadyate | tasya paścāt te bhogā abhivṛddhiṃ gacchati |
 
-\+ [th]Āniruddhasyāvadāna vaktavyaṃ | tena kila Rājagṛhe nagare śyāmā○kataṇḍulabhaktaṃ | Upāriṣṭasya pratyekabuddhasya piṇḍapāto dattaḥ <|> taddivasam eva rājñā tuṣṭena aṣṭau mahadgrā+ dattā | tac ca paścimaka dāridryaṃ <|> yathā tasyaiva karaṇaṃ || Pūrvāparānte Sū○tre <|>
+\+ [th]Āniruddhasyāvadāna vaktavyaṃ | tena kila Rājagṛhe nagare śyāmā○kataṇḍulabhaktaṃ | Upāriṣṭasya pratyekabuddhasya piṇḍapāto dattaḥ ⟨|⟩ taddivasam eva rājñā tuṣṭena aṣṭau mahadgrā+ dattā | tac ca paścimaka dāridryaṃ ⟨|⟩ yathā tasyaiva karaṇaṃ || Pūrvāparānte Sū○tre ⟨|⟩
 
 ## MS[A]: No. 4–20
 
@@ -757,7 +757,7 @@ atha Bha{{ga}}vatā SāriputraMaudgalyāyane MahākāsyapaSubhūtiprabhūtayaḥ
 
 "atra gṛhapati gṛhe prathamato bhikṣaṃ gṛhītavyaṃ" iti |
 
-te ca sarve yathānupūrvaṁ tatra gatāḥ <|> sarvaiś ca tair bhaikṣyaṃ labdha |
+te ca sarve yathānupūrvaṁ tatra gatāḥ ⟨|⟩ sarvaiś ca tair bhaikṣyaṃ labdha |
 
 atha pa;○ścād Bhagavān api gataḥ | tayā striyā jātaprasādayā pariśiṣṭa bhaktaṃ sarva Bha{{vā}}gavato datvā pranidhānaṃ kṛtaṃ |
 
@@ -769,25 +769,25 @@ tadahany eva tasya mahānidhānaṃ prādurbhūtaṃ |
 
 ## MS[B]: No. 1–1697
 
-yathā ca Śrāvastyāṃ daridrapuruṣeṇa svajanakaphalāni yācitvā kṣetraṃ nītāni karṣaṇārthe <|> tasya patnyā para+ h. bhājanam ādhāyya vrīhim ānīya bhaktaṃ siddhaṃ ||
+yathā ca Śrāvastyāṃ daridrapuruṣeṇa svajanakaphalāni yācitvā kṣetraṃ nītāni karṣaṇārthe ⟨|⟩ tasya patnyā para+ h. bhājanam ādhāyya vrīhim ānīya bhaktaṃ siddhaṃ ||
 
-atha Bhagavatā ŚāriputraMaudgalyāyanaMahākāśyapa{|}Subhūtiprabhṛtayaḥ <|> ete uktāḥ <|>
+atha Bhagavatā ŚāriputraMaudgalyāyanaMahākāśyapa{|}Subhūtiprabhṛtayaḥ ⟨|⟩ ete uktāḥ ⟨|⟩
 
-"amukasya gṛ\<ha>pateḥ gṛhe prathamaṃ bhaikṣaṃ gṛhītavyam iti" ||
+"amukasya gṛ⟨ha⟩pateḥ gṛhe prathamaṃ bhaikṣaṃ gṛhītavyam iti" ||
 
 \+ + sarve yathānupūrveṇa tatra gatvā sarveś ca tasmād bhekṣaṃ labdhā ||
 
-atha paścād Bhagavato (')pi gataḥ <|> ta{{..}}yā striyā jātaprasādayā pariśiṣṭaṃ bhaktaṃ {|} sarvaṃ Bhagavato dattaṃ <|> praṇidhānañ ca karoti |
+atha paścād Bhagavato (')pi gataḥ ⟨|⟩ ta{{..}}yā striyā jātaprasādayā pariśiṣṭaṃ bhaktaṃ {|} sarvaṃ Bhagavato dattaṃ ⟨|⟩ praṇidhānañ ca karoti |
 
 "anena Bhagavan ku+ .. mūlena mā bhūyaḥ {|} kadācid dāridraṃ syād" iti ||
 
 "tathāstv" iti Bhagavatā śru○taṃ |
 
-tadahar eva tasya mahānidhā\<naṃ> prādurbhūtaṃ <|>
+tadahar eva tasya mahānidhā⟨naṃ⟩ prādurbhūtaṃ ⟨|⟩
 
 ## MS[A]: No. 4–20
 
-tata śrutvā rājā \<Pra>senajit tasmin\* gṛ○he gataḥ | tenoktam "asmākaṃ pūrvarājābhi teraite dīnārā sthāpitāḥ" |
+tata śrutvā rājā ⟨Pra⟩senajit tasmin\* gṛ○he gataḥ | tenoktam "asmākaṃ pūrvarājābhi teraite dīnārā sthāpitāḥ" |
 
 tatas tasya gṛhapatinā tato gṛhyāñjalipūro dattaḥ | aṅgārāḥ saṃvṛtāḥ | rājñā bhūyo gṛ«ha»pati dattāḥ | suvarṇṇaṃ saṃvṛtaṃ |
 
@@ -821,15 +821,15 @@ Bhagavān āha ||
 
 sarvañ ca tadānupūrveṇa kathitaṃ |
 
-evam eṣa yathā dātā bhavati {|} duḥkhena yācitaḥ samānaḥ pratijānāti <|> du+ + + + + .. tvā cittaṃ prasādayati | tena hetunā pūrvaṃ daridro bhūtvā ○ paścāt mahādhano bhavati ||
+evam eṣa yathā dātā bhavati {|} duḥkhena yācitaḥ samānaḥ pratijānāti ⟨|⟩ du+ + + + + .. tvā cittaṃ prasādayati | tena hetunā pūrvaṃ daridro bhūtvā ○ paścāt mahādhano bhavati ||
 
 idaṃ karma yena pudgalaḥ pūrvaṃ duḥkhito bhūtvā paścāt sukhito bhavati || ||
 
 35\. + + + + + + + + ..samanvāgataḥ pudgalaḥ pūrvam paścāt sukhito bhavati | ucyate ||
 
-ihaikatyo dānaṃ yācitaḥ sa prahṛṣṭaḥ pratijānīte <|> prahṛṣṭo dadāti | datvāpi ca prītimāṃ bhavati | sa ya;+ + + + + + + + te {|} āḍh\<y>eṣu kuleṣūpapadyate | mahādhaneṣu mahābhogeṣu <|>
+ihaikatyo dānaṃ yācitaḥ sa prahṛṣṭaḥ pratijānīte ⟨|⟩ prahṛṣṭo dadāti | datvāpi ca prītimāṃ bhavati | sa ya;+ + + + + + + + te {|} āḍh⟨y⟩eṣu kuleṣūpapadyate | mahādhaneṣu mahābhogeṣu ⟨|⟩
 
-atra Bhadrike nagare Miṇḍhakaprabhṛtīnāṃ caturṇṇāṃ dānapatīnāṃ vipāko vaktavyaḥ || te kila Tagaraśikhī pratyeka+ + + + + [t].na pratipāditaḥ <|>
+atra Bhadrike nagare Miṇḍhakaprabhṛtīnāṃ caturṇṇāṃ dānapatīnāṃ vipāko vaktavyaḥ || te kila Tagaraśikhī pratyeka+ + + + + [t].na pratipāditaḥ ⟨|⟩
 
 ## MS[A]: No. 4–20
 
@@ -839,11 +839,11 @@ idaṃ karmma yena samanvāgataḥ pūrvaṃñ ca paścāt sukhito bhavati || ||
 
 36\. katamat\* karmma yena samanvāgataḥ pudgalaḥ pūrvañ ca paścāc ca duḥkhito bhavati | ucya;○te |
 
-ihekatyo kalyāṇamitravirahito bhavati «|» sa dānaṃ dadāti <|> na ca tena pāpakaṃ karmma kṛtaṃ bhavati | sa yadā manuṣeṣūpapadyate {|} daridreṣu ○ kuleṣūpapadyate | alpannabhojaniṣu |
+ihekatyo kalyāṇamitravirahito bhavati «|» sa dānaṃ dadāti ⟨|⟩ na ca tena pāpakaṃ karmma kṛtaṃ bhavati | sa yadā manuṣeṣūpapadyate {|} daridreṣu ○ kuleṣūpapadyate | alpannabhojaniṣu |
 
 yathā Śrāvatyāṃ daridradārakasyāvadānaṃ varṇṇayanti |
 
-Śrāvastyāṃ kila Bhagavān\* piṇḍapātaṃ paryāṭati | ○ tadā ca Śrāvastyāṁm Ikṣudvādaśī nāma bhavati | Bhagavatā cekṣūṇi larthāni | yathānyata\<ra>smi;n\* gṛhadvāre daridradāraka tiṣṭhati | sa Bhagavāntam ikṣūṇi yācati | Bhagavatā ekaṃ dattaṁ | sa bhūyo yācati |
+Śrāvastyāṃ kila Bhagavān\* piṇḍapātaṃ paryāṭati | ○ tadā ca Śrāvastyāṁm Ikṣudvādaśī nāma bhavati | Bhagavatā cekṣūṇi larthāni | yathānyata⟨ra⟩smi;n\* gṛhadvāre daridradāraka tiṣṭhati | sa Bhagavāntam ikṣūṇi yācati | Bhagavatā ekaṃ dattaṁ | sa bhūyo yācati |
 
 Bhagavān āha |
 
@@ -865,11 +865,11 @@ idaṃ ○ karma yena samanvāgataḥ pudgalaḥ pūrvam paścāt sukhito bhavat
 
 36\. atra katamaṃ karma yena samanvāgata+ + + + + .[ca] paścāc ca duḥkhito bhavati | ucyate ||
 
-ihaikatyaḥ kalyāṇavirahi;○to bhavati | sa dānaṃ na \<da>dāti | na ca tena kiñcitpāpakaṃ karma kṛtaṃ bhavati | sa yadā manuṣyeṣūpapadyate {|} dari+ + [le]ṣūpapadyate | alpānnapānabhojaneṣu <|>
+ihaikatyaḥ kalyāṇavirahi;○to bhavati | sa dānaṃ na ⟨da⟩dāti | na ca tena kiñcitpāpakaṃ karma kṛtaṃ bhavati | sa yadā manuṣyeṣūpapadyate {|} dari+ + [le]ṣūpapadyate | alpānnapānabhojaneṣu ⟨|⟩
 
 yathā Śrāvastyān daridradā○rakasyāvadānaṃ varṇṇayanti |
 
-Śrāvastyāṃ kila Bhagavān piṇḍapātaṃ paryaṭati | tadā Śrāvastyām Ikṣudvādaśī nāma + [v]ati | Bhagavatā ñcakṛbhekṣaṃ labdhāṁ <|> anyatarasmiṃ gṛhadvāre daridraka○s tiṣṭhati <|> sa Bhagavantam ikṣūn\* yācati <|> Bhagavatā ekaṃ dattaṃ <|> sa bhūyo yācati ||
+Śrāvastyāṃ kila Bhagavān piṇḍapātaṃ paryaṭati | tadā Śrāvastyām Ikṣudvādaśī nāma + [v]ati | Bhagavatā ñcakṛbhekṣaṃ labdhāṁ ⟨|⟩ anyatarasmiṃ gṛhadvāre daridraka○s tiṣṭhati ⟨|⟩ sa Bhagavantam ikṣūn\* yācati ⟨|⟩ Bhagavatā ekaṃ dattaṃ ⟨|⟩ sa bhūyo yācati ||
 
 Bhagavān āha |
 
@@ -915,12 +915,12 @@ athāryĀnandaḥ pṛcchati |
 
 Bhagavān āha ||
 
-"na kadācid eṣa Ānanda rūpagandharasasparśādīnāṃ tṛptapūrvaḥ bhavatu <|> 'necchāmīti' {||} na kadācid uktapūrvvaṃ | tad eva tasya necchāmī+ hetupūrvaṃ bhaviṣyati |
+"na kadācid eṣa Ānanda rūpagandharasasparśādīnāṃ tṛptapūrvaḥ bhavatu ⟨|⟩ 'necchāmīti' {||} na kadācid uktapūrvvaṃ | tad eva tasya necchāmī+ hetupūrvaṃ bhaviṣyati |
 
 āha ca
 
 necchāmīty eṣa vyāhāro na ka{{ci}}dāci;○d udīritaḥ |  
-kuto rūpāṇi śabdāś ca gandhā \<s>parśāś ca vai kutaḥ |  
+kuto rūpāṇi śabdāś ca gandhā ⟨s⟩parśāś ca vai kutaḥ |  
 ity evaṃ prārthayan eṣa nityaṃ bhramati bāliśaḥ |  
 \+ [cch]āmīti praharṣaṇa yaiṣā vāk samudīritā |  
 hetur alpecchatā yaiṣā sa ○ evāha bhaviṣyati ||
@@ -963,9 +963,9 @@ pārukṣa 6 amanojñasvarasabdaduragandha
 ### Column D
 
 asaṃbhinapalāpa 7 anādeyavācya  
-\<avidyā 8 atmānam\*> vyāpāda 9 trīvradveṣamoha  
+⟨avidyā 8 atmānam\*⟩ vyāpāda 9 trīvradveṣamoha  
 mithyādṛṣṭi 10 trīvrahīnavarṇṇa
 
 ### The other side
 
-[Va]jrasūcīm uktaṃ | kharo dvādasajarmmāṇi ṣaṣṭ<\<i>>jarmāṇi [s]ūkaraḥ svānabhi saptajarmmāṇi jāyate .. ji .. .. .. rkaḥ | nirmalo nirhākaṅkāṃraṇisaṃgo [n]i + + grahaḥ | rāgadveṣavirnimuktaṃ māṇanda brāhmaṇa vidu[ḥ] | jitātmā yatti bhavati pañca jitvā .. .. .. ndr[i]yaḥ | tapasā tapaso jāto brahmacaryeṇa brāhmaṇa .. na te ṣā brahmaṇī mātā te ca lokasya brahmaṇāḥ | śīla○śocayaṃ brahma tasmāt .. .. .. ākāraṇaṁ || kṣāntyādi guṇayutkaṃ tyaktaṃ daṇḍādinirāmiśaḥ vadantr<\<i>> saṃghabhūtāni karuṇaṃ brahmalakṣaṇaṁ || ahiṃ○sā brahmacaryañ ca viśuddhāśrāśrapirigrahaḥ | phaleṣu na samarthañ ca sa brāhmaṇo kiṃ śra kala māṇavau || || siddha yā sarvvajñatayā na yaty upasamaṁ śānte ṣiṇaḥ śrāvakān\* yā sār..jñatayā jagad dhi takṣatāṃ lokārthasamyādikā | sarvvākāram idam vadanti munayo sa .. tās tasyai śrāvakabodhisatvamuninā buddhasā mātre namaḥ ||
+[Va]jrasūcīm uktaṃ | kharo dvādasajarmmāṇi ṣaṣṭ⟨⟨i⟩⟩jarmāṇi [s]ūkaraḥ svānabhi saptajarmmāṇi jāyate .. ji .. .. .. rkaḥ | nirmalo nirhākaṅkāṃraṇisaṃgo [n]i + + grahaḥ | rāgadveṣavirnimuktaṃ māṇanda brāhmaṇa vidu[ḥ] | jitātmā yatti bhavati pañca jitvā .. .. .. ndr[i]yaḥ | tapasā tapaso jāto brahmacaryeṇa brāhmaṇa .. na te ṣā brahmaṇī mātā te ca lokasya brahmaṇāḥ | śīla○śocayaṃ brahma tasmāt .. .. .. ākāraṇaṁ || kṣāntyādi guṇayutkaṃ tyaktaṃ daṇḍādinirāmiśaḥ vadantr⟨⟨i⟩⟩ saṃghabhūtāni karuṇaṃ brahmalakṣaṇaṁ || ahiṃ○sā brahmacaryañ ca viśuddhāśrāśrapirigrahaḥ | phaleṣu na samarthañ ca sa brāhmaṇo kiṃ śra kala māṇavau || || siddha yā sarvvajñatayā na yaty upasamaṁ śānte ṣiṇaḥ śrāvakān\* yā sār..jñatayā jagad dhi takṣatāṃ lokārthasamyādikā | sarvvākāram idam vadanti munayo sa .. tās tasyai śrāvakabodhisatvamuninā buddhasā mātre namaḥ ||

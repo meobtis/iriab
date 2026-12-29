@@ -59,7 +59,7 @@ svābhāvikaḥ sakāritras trikāyātmā yato muniḥ |
 
 na te tena vinā yasmāt tena syād āditaḥ stutiḥ ||
 
-sa hi dha◯rmmadhātuniṣpanna iti vacanāt\* sarvvākāraviśuddhānāśrava-buddha-dharmmaprakṛtya<\<nu>>tpādalakṣaṇa eveṣyate | ataḥ svābhāvikaḥ kāyaḥ svabhāvānutpā◯daśūnyatām ekatvāt |sarvvaṃ\* sugatasādhāraṇam iti mahājānādidharmmapāṭho (’)pi su ¦nīto bhavati |
+sa hi dha◯rmmadhātuniṣpanna iti vacanāt\* sarvvākāraviśuddhānāśrava-buddha-dharmmaprakṛtya⟨⟨nu⟩⟩tpādalakṣaṇa eveṣyate | ataḥ svābhāvikaḥ kāyaḥ svabhāvānutpā◯daśūnyatām ekatvāt |sarvvaṃ\* sugatasādhāraṇam iti mahājānādidharmmapāṭho (’)pi su ¦nīto bhavati |
 
 samuktistutyutpāghātāt stutiḥ svabhāvi¦◯kī matā |
 
@@ -67,25 +67,25 @@ tadanyās tadaviśeṣāś ca tadukopasamāśritāḥ ||
 
 catu(ḥ)stuti(ḥ) kṛtācāryair lla¦kṣmīdhenuprabhedataḥ |
 
-saṃ{{khe}}<\<kṣe>>pamukhabodhārthaṃ sātavāhanabhūbhujaḥ ||
+saṃ{{khe}}⟨⟨kṣe⟩⟩pamukhabodhārthaṃ sātavāhanabhūbhujaḥ ||
 
 [Commentary on Lokātītastava 1]
 
-tatra lokātīta namas tubhyam ityādiprathamaślokaḥ | loka<ḥ> pañcopādānaskandhāḥ | tam atīto lokātīto | yad āha abhidharmme bhavaḥ katamaḥ | pañcopādānaskandhāḥ sa ca lokaḥ | yadvā lokaśabdena sukhaduḥkhalābhālābhādi, aṣṭau lokadharmmā u¦cyante | yathā {{pa}}<\<ma>>ñcāḥ krośantīty āśraye āśritopacā◯raḥ | lokātīta tubhyaṃ namaḥ | kimviśiṣṭāya | viviktaṃ śūnyaṃ\* | tato jñānavedine śūnyatājñānaśākṣāt₀kāriṇe | nanu bhavatu svabhāvānutpā◯daśūnyataiva sarvvabuddhadharmāṇāṃ svabhāvaḥ | tathāpi kathaṃ tad atra sākṣāt\*kāritvena vinopāśvāsāt\* | buddhatvam iti cen naiṣa doṣaḥ | tathā ◯ cāha “prajñāpāramitāyogo {{kṣur}}<\<hy u>>pāyaḥ karuṇātmanam” iti pravacanāt\* | ata ¦ evāha
+tatra lokātīta namas tubhyam ityādiprathamaślokaḥ | loka⟨ḥ⟩ pañcopādānaskandhāḥ | tam atīto lokātīto | yad āha abhidharmme bhavaḥ katamaḥ | pañcopādānaskandhāḥ sa ca lokaḥ | yadvā lokaśabdena sukhaduḥkhalābhālābhādi, aṣṭau lokadharmmā u¦cyante | yathā {{pa}}⟨⟨ma⟩⟩ñcāḥ krośantīty āśraye āśritopacā◯raḥ | lokātīta tubhyaṃ namaḥ | kimviśiṣṭāya | viviktaṃ śūnyaṃ\* | tato jñānavedine śūnyatājñānaśākṣāt₀kāriṇe | nanu bhavatu svabhāvānutpā◯daśūnyataiva sarvvabuddhadharmāṇāṃ svabhāvaḥ | tathāpi kathaṃ tad atra sākṣāt\*kāritvena vinopāśvāsāt\* | buddhatvam iti cen naiṣa doṣaḥ | tathā ◯ cāha “prajñāpāramitāyogo {{kṣur}}⟨⟨hy u⟩⟩pāyaḥ karuṇātmanam” iti pravacanāt\* | ata ¦ evāha
 
 yas tvaṃ jagaddhitāyaiva khinnaḥ karuṇayā ciram
 
-iti | jagatyāṃ hitam āpatyāṃ\* buddhatvaṃ tadartham eva khinnaḥ | “svacittam ādyanutpannam apaśya duḥkhitaṃ jagad” iti hitānabhijñātam | paśyan jagataḥ karuṇayā taddhitakāmatayā khinno nārthataḥ | na hi khedotpādārthaṃ sukhaduḥkhaṃ kiñcil loke kāmyaṃ | kin tarhi paraduḥkhaduḥkhitayā | taddhitaṃ ciram āsaṃsāraṃ yāvat₀ ◯ | yadvā khinna sthita<<ḥ>> pratisattvaṃ tadabhiprāyasaṃpādanopāyārthaiṣaṇaparatvāt\* | {{tā}} ata eva nirāśrayadayāmayamānasasya bhagavataḥ “karu◯ṇāpūrvvakāḥ sarvve viṣyandā jñānanirmmalāḥ” iti ||
+iti | jagatyāṃ hitam āpatyāṃ\* buddhatvaṃ tadartham eva khinnaḥ | “svacittam ādyanutpannam apaśya duḥkhitaṃ jagad” iti hitānabhijñātam | paśyan jagataḥ karuṇayā taddhitakāmatayā khinno nārthataḥ | na hi khedotpādārthaṃ sukhaduḥkhaṃ kiñcil loke kāmyaṃ | kin tarhi paraduḥkhaduḥkhitayā | taddhitaṃ ciram āsaṃsāraṃ yāvat₀ ◯ | yadvā khinna sthita⟨⟨ḥ⟩⟩ pratisattvaṃ tadabhiprāyasaṃpādanopāyārthaiṣaṇaparatvāt\* | {{tā}} ata eva nirāśrayadayāmayamānasasya bhagavataḥ “karu◯ṇāpūrvvakāḥ sarvve viṣyandā jñānanirmmalāḥ” iti ||
 
 [Commentary on Lokātitastava 2]
 
-nanu yaḥ skandhātitaḥ sa sattva ā{{mno}}<\<tmā>>dair vvā bhaved ity āha ||
+nanu yaḥ skandhātitaḥ sa sattva ā{{mno}}⟨⟨tmā⟩⟩dair vvā bhaved ity āha ||
 
 skandhamātravinirmmukto na sattvo ’stī ◯ ti te matam
 
-ityādi | skandhā eva skandhamātram | yad āha | dvādaśaiva bhavāṅgāni skandhāyatanadhātavaḥ | vicintyetāni sarvvāṇi pudgalo nopalabhyate || iti pravacanāt\* | tanmātram eva {{ya}}<\<ja>>gat\* | tadvinirmmukto vyatiriktas tebhyo | na satvaḥ pudgalo ’stīti te mataṃ | atha ca asaty ātmany ahaṅ karttā bhokteti skandheṣv evāha kāratāpekṣayā sattvavyapadeśas |
+ityādi | skandhā eva skandhamātram | yad āha | dvādaśaiva bhavāṅgāni skandhāyatanadhātavaḥ | vicintyetāni sarvvāṇi pudgalo nopalabhyate || iti pravacanāt\* | tanmātram eva {{ya}}⟨⟨ja⟩⟩gat\* | tadvinirmmukto vyatiriktas tebhyo | na satvaḥ pudgalo ’stīti te mataṃ | atha ca asaty ātmany ahaṅ karttā bhokteti skandheṣv evāha kāratāpekṣayā sattvavyapadeśas |
 
-tadarthaṃ ca <\<paraṃ>> khedam āgamas tvaṃ mahāmune
+tadarthaṃ ca ⟨⟨paraṃ⟩⟩ khedam āgamas tvaṃ mahāmune
 
 iti | sattvārthaṃ ceti nirātmānaḥ sarvadharmmā ity āpādānārtham | ◯ caśabdaḥ pūrvvoktakhinnaśabdārthaṃ | khedaśabdena sūcayati paraṃ khedam agamas tvaṃ gatavān\* | priyaputrārthaṃ punar durbhikṣakāntāradeśagata◯puruṣavad vīryātīśayaṃ sūcayati | mahāmune | mahāṃś cāsau muniś ceti | mahatām vā śrāvakādīnāṃ maunād asyatiśayitvāt\* mahāmuni◯ḥ | pṛṣodarāditvenā{{va}} tvaṃ\* takārasya |
 

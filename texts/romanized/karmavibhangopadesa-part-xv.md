@@ -46,7 +46,7 @@ The fourth part (ARIRIAB 15, 2012, pp. 105–116), covering folios 68v.1–71r.3
 
 yathā ca Bhagavān\* dharmaprītyarthaṃ Nandakasya bhikṣādharmasramaṇīyopasaṃkrāntaḥ | yathā cÔpasthāpakasūtre uktaṃ |
 
-"paryeṣetha bhikṣavaḥ | upasthāpayati dharmañ ca me dhārayi○kṣati | sūtraṃ geyaṃ vyākaraṇaṃ itivṛttaṃ gāthodānaṃ <|> evan navāṅgaśāsanaṃ yo mama dhārayati tam mārgatha | na mātāpitṛsaṃbhava{ta}sya śa○rīrasya {|} upasthākaṃ mārgayati <<|" kīṃ>> kāraṇaṃ | yathā uktaṃ Ṛddhipādanipāte Mṛgāramātuḥ prāsāde <|> "eva\<m> bhāṣiteṣu bhikṣavaḥ | Tathāga○ta<ś> caturṣu ṛddhipādeṣu kalpaṃ vā tiṣṭhet\* kalpāvaśeṣaṃ vā |"
+"paryeṣetha bhikṣavaḥ | upasthāpayati dharmañ ca me dhārayi○kṣati | sūtraṃ geyaṃ vyākaraṇaṃ itivṛttaṃ gāthodānaṃ ⟨|⟩ evan navāṅgaśāsanaṃ yo mama dhārayati tam mārgatha | na mātāpitṛsaṃbhava{ta}sya śa○rīrasya {|} upasthākaṃ mārgayati ⟨⟨|" kīṃ⟩⟩ kāraṇaṃ | yathā uktaṃ Ṛddhipādanipāte Mṛgāramātuḥ prāsāde ⟨|⟩ "eva⟨m⟩ bhāṣiteṣu bhikṣavaḥ | Tathāga○ta⟨ś⟩ caturṣu ṛddhipādeṣu kalpaṃ vā tiṣṭhet\* kalpāvaśeṣaṃ vā |"
 
 etad darśayati | "na yūyaṃ; samarthā mama śarīraṃ kalpaṃ vā {d}dhārayituṃ | eṣa tu dharmo dhārayitavya{{ṃ}}ḥ etan mama śarīraṃ |"
 
@@ -54,22 +54,22 @@ yathā ca Mahādevasūtre uktaṃ | "mā mama bhaviṣyatha paści;
 
 [Folio no. 69 is missing]
 
-tānāṃ ya<\<d i>>daṃ Koḍinyaḥ <|> mahāprajñānāṃ Śāriputraḥ | ṛddhimatāṃ Modagalyāyanaḥ <|> yāvad dakṣiṇeyānāṃ Subhūtiḥ kulaputraḥ |
+tānāṃ ya⟨⟨d i⟩⟩daṃ Koḍinyaḥ ⟨|⟩ mahāprajñānāṃ Śāriputraḥ | ṛddhimatāṃ Modagalyāyanaḥ ⟨|⟩ yāvad dakṣiṇeyānāṃ Subhūtiḥ kulaputraḥ |
 
-evaṃ sarvasūtraṃ vaktavya | bhikṣuṇīnām Agra\<tā>sūtre uktam <|> evam upāsakānām upāsikānām Agratāsūtre; ○ uktaṃ |
+evaṃ sarvasūtraṃ vaktavya | bhikṣuṇīnām Agra⟨tā⟩sūtre uktam ⟨|⟩ evam upāsakānām upāsikānām Agratāsūtre; ○ uktaṃ |
 
-tathā Catusparṣadasūtraṃ <|>
+tathā Catusparṣadasūtraṃ ⟨|⟩
 
-"bhikṣavaḥ | vyakto vinītaḥ | \<viśāradaḥ> bahuśrutaḥ | dharmakathikaḥ | dharmārthapratipannaḥ saṃgha<ṃ> śobhayati <|> bhikṣuṇī upāśakaḥ | upā○sikā bhikṣavaḥ | vyaktā vinītā viśāradā bahuśrutā dhārmakathā dharmmānudharmapratipannā saṃghaṃ śo<\<bha>>yati |" tad api sūtraṃ vaktavyaṃ |
+"bhikṣavaḥ | vyakto vinītaḥ | ⟨viśāradaḥ⟩ bahuśrutaḥ | dharmakathikaḥ | dharmārthapratipannaḥ saṃgha⟨ṃ⟩ śobhayati ⟨|⟩ bhikṣuṇī upāśakaḥ | upā○sikā bhikṣavaḥ | vyaktā vinītā viśāradā bahuśrutā dhārmakathā dharmmānudharmapratipannā saṃghaṃ śo⟨⟨bha⟩⟩yati |" tad api sūtraṃ vaktavyaṃ |
 
-api ca | eka○pudgale (')pi tāvac ca āsmākaṃ vītarāga aprameya {|} dakṣiṇa <|> yathā uktaṃ Ugrasūtre |
+api ca | eka○pudgale (')pi tāvac ca āsmākaṃ vītarāga aprameya {|} dakṣiṇa ⟨|⟩ yathā uktaṃ Ugrasūtre |
 
-pasya Ugra bhikṣu cīvareṇa prāvṛtena apramāṇaṁ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ | tathā piṇḍapāta{{sya}}śayanāśanaglānapratyayabhaiṣajya paribhukt\<v>ā apramāṇaṃ samādhim upasaṃpadya viharati | tadyathā | Ugra \<gṛha>pate sām\<bahulā> mahānadya {|} ekībhāvam gacchamti <|> na sakyaṃ tad udakaṃ parisaṃkhyetuṃ | atha ca punar aprameyo 'saṁkhyeyo ma○hān udakaskandha iti saṁkhyā gacchanti | katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī <|> na śakyaṃ tadadukam parisaṃkhyātuṃ | atha ca punar apra○meyo 'saṃkhyeyo mahān udakaskandhaḥ sakhyāṃ gacchati | evam eva Ugra pasya bhikṣuś cīvaram paribhujann apramāṇaṃ samādhim upasaṃpadya viharati | evam pi○ṇḍapātaśayanāśanaglānabhaiṣajyaṃ paribhujann apramāṇaṁ samādhim upasa(ṃ)padya viharati | apramāṇas tasya puṇyasya puṇyābhisyandasya kuśalābhisyandasya sukhasyāhāraḥ | evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattam aprameyaphalaṃ bhavati | tathā ārāmadānavihāradānāni |
+pasya Ugra bhikṣu cīvareṇa prāvṛtena apramāṇaṁ samādhim upasaṃpadya viharati | aprameya tasya puṇyasya puṇyābhiṣyandaḥ kuśalābhiṣyandaḥ sukhasyāhāraḥ | tathā piṇḍapāta{{sya}}śayanāśanaglānapratyayabhaiṣajya paribhukt⟨v⟩ā apramāṇaṃ samādhim upasaṃpadya viharati | tadyathā | Ugra ⟨gṛha⟩pate sām⟨bahulā⟩ mahānadya {|} ekībhāvam gacchamti ⟨|⟩ na sakyaṃ tad udakaṃ parisaṃkhyetuṃ | atha ca punar aprameyo 'saṁkhyeyo ma○hān udakaskandha iti saṁkhyā gacchanti | katamā mahānadyaḥ | Gaṅgā Yamunā Sarayū Āryavatī Mahī ⟨|⟩ na śakyaṃ tadadukam parisaṃkhyātuṃ | atha ca punar apra○meyo 'saṃkhyeyo mahān udakaskandhaḥ sakhyāṃ gacchati | evam eva Ugra pasya bhikṣuś cīvaram paribhujann apramāṇaṃ samādhim upasaṃpadya viharati | evam pi○ṇḍapātaśayanāśanaglānabhaiṣajyaṃ paribhujann apramāṇaṁ samādhim upasa(ṃ)padya viharati | apramāṇas tasya puṇyasya puṇyābhisyandasya kuśalābhisyandasya sukhasyāhāraḥ | evam eva pudgale (')pi tāvac chīlavatya asmākaṃ dattam aprameyaphalaṃ bhavati | tathā ārāmadānavihāradānāni |
 
 Velāmasūtre | Dakṣiṇāsūtre vistaraḥ pratyavagantavyaḥ |
 
-tathā pariṇirvṛtasya Bhagavataḥ stūpe kṛtāyāḥ pūjāyāḥ aprameyo vipākaḥ <|> yathoktaṃ Karmavibhaṅge daśānusaṃsā Tathāga<\<ta>>pūjāyāḥ <|>
+tathā pariṇirvṛtasya Bhagavataḥ stūpe kṛtāyāḥ pūjāyāḥ aprameyo vipākaḥ ⟨|⟩ yathoktaṃ Karmavibhaṅge daśānusaṃsā Tathāga⟨⟨ta⟩⟩pūjāyāḥ ⟨|⟩
 
-<|> ki kāraṇaṃ | yaḥ ○ kaścid dānapati sa mahābhogavatāṃ vā prārthayataḥ dānaṃ dadati | svargasukhaṃ vā cintaya mo<\<kṣa>>nimittaṃ vā <|> tac ca sarvam uktaṃ <|> yathā mahābhogeś ca bhavati | sva○rgeṣūpapadyate | ṣiprañ ca pariṇirvāti | evam aprameya stūpe kṛtādhikārasya vipākaḥ |
+⟨|⟩ ki kāraṇaṃ | yaḥ ○ kaścid dānapati sa mahābhogavatāṃ vā prārthayataḥ dānaṃ dadati | svargasukhaṃ vā cintaya mo⟨⟨kṣa⟩⟩nimittaṃ vā ⟨|⟩ tac ca sarvam uktaṃ ⟨|⟩ yathā mahābhogeś ca bhavati | sva○rgeṣūpapadyate | ṣiprañ ca pariṇirvāti | evam aprameya stūpe kṛtādhikārasya vipākaḥ |
 
 (to be continued)

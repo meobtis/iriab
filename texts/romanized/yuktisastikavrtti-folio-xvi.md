@@ -54,7 +54,7 @@ The opening line of the Yuktiṣaṣṭikāvṛtti:
 (nam)[o] (Ma)ṃ(ju)[n]āthāya ||
 
 janasya yo muktipathānuyāyinīn  
-nirākṛtāntadvayayuktiṣaṣṭikāṃ <|>  
+nirākṛtāntadvayayuktiṣaṣṭikāṃ ⟨|⟩  
 cakāra{ḥ|} tasya praṇipatya sā mayā  
 vibhajyate madhyamakānusārataḥ |  
 (Vaṃśastha)
@@ -68,24 +68,24 @@ The newly found folio of the Yuktiṣaṣṭikāvṛtti:
 **paścād avagatārthasya**  
 **niḥsaṅgasya viviktatā|| 30)**
 
-pasvabhāvad bhaven nānyathety evam upādāya vā pratītya vā <|>
+pasvabhāvad bhaven nānyathety evam upādāya vā pratītya vā ⟨|⟩
 
-katham **avagatārthasya** <|>
+katham **avagatārthasya** ⟨|⟩
 
-kāryāṇām aparyavamānatvāt\* ekaikasya ca ○ kāryasyānekapratyayatvād ekaikasya ca pratyayasya nirūpyamāṇasya vādi saṃsāravat kāraṇasāmagriparasparāyāḥ ○ paryantādarśanāt kāryārambhabhayadarśinaḥ kāraṇasāmagriparasparasyopārjitānekapratyaya(jātakāryasyā)tmalābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya<ṃ> prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam \<an>abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgaṃ tityoktoḥ saṃsāraṃ prahātukāmasya śithilīkṛtātmasnehasya | evam **ava(gatārthasya** tata) uttarakālaṃ **viviktatā** yujyate | na prāk\* |
+kāryāṇām aparyavamānatvāt\* ekaikasya ca ○ kāryasyānekapratyayatvād ekaikasya ca pratyayasya nirūpyamāṇasya vādi saṃsāravat kāraṇasāmagriparasparāyāḥ ○ paryantādarśanāt kāryārambhabhayadarśinaḥ kāraṇasāmagriparasparasyopārjitānekapratyaya(jātakāryasyā)tmalābhānantaravināśitā{|}m a[dhī]tyātiprayatnasādhyam udaya⟨ṃ⟩ prayatnasādhitasyāyatnopanataṃ vināśaṃ cādhītya saṃskṛ○tadharmatām anuso[va] .. .aḥ bālajanacaritam ⟨an⟩abhinandataḥ | udaye 'nabhiratasya vināśe 'pratikūlavarttinaḥ | ○ saṃsāreṣu saṃgaṃ tityoktoḥ saṃsāraṃ prahātukāmasya śithilīkṛtātmasnehasya | evam **ava(gatārthasya** tata) uttarakālaṃ **viviktatā** yujyate | na prāk\* |
 
 evaṃ hi nācāryasya viphalaḥ śūnyatopadeśo bhavati | na cā○pi śiṣyāṇāṃ pratikṣemaviparītāvagamābhyāṃ vinipātaḥ {{pā}} syāt\* | evaṃ nv akriyamāṇe saṃvṛtiparamārtha○satyadvayavyavasthāvaicakṣaṇyābhāvād vinipātāyaiva śūnyatopadeśaḥ syāt | tathā hy a(śaktā akuśa)laṃ prahātuṃ śūnyam idaṃ jagad iti | avidagdhabuddhayaḥ samadhītyāvaśyopārjanīye kuśale ka○rmaṇi nirutsāhā e[v]a syuḥ | śūnyaṃ ced etat kim anena karttavyam iti | ta[dva]d a[j]ātapakṣasyeva śakuneḥ sva○nīḍaparityāgenotpatanaṃ vināśāyaiva syāt\*
 
 tathā hi pratyātmādhigamavihārāt\*
 
 **vi[v]i(ktārtham _ajānantaḥ_)**  
-**śrutamātrāvalaṃbinaḥ <|>**  
+**śrutamātrāvalaṃbinaḥ ⟨|⟩**  
 **ye na kurvanti puṇyāni**  
 **hatās te puruṣādhamāḥ | (31)**
 
 lau○kika eva hi paramārthasthitvā saṃvṛddhāviparītavyavadānapakṣasya pratyātmādhitaśūnyatāmatatvasya puṇyāpu○ṇyayor akāraṇaṃ nyāyaḥ |
 
-ye tu pratyātmam anavetya śūnyatāṃ śūnyatāśabdaśravaṇamātr(aṃ kṛtakṛtyānā)ñ caritam anukurvāṇā○ḥ pravarttante {|} akuśa\<la> eva karmaṇi na kuśale | niyataṃ te labdhapakṣāṇāṃ pakṣiṇāṃ pravyaktim anurodhya○mānā a[j]ātapakṣā iva śāvakā vyasanai\<r> aniṣṭā bhavanti |
+ye tu pratyātmam anavetya śūnyatāṃ śūnyatāśabdaśravaṇamātr(aṃ kṛtakṛtyānā)ñ caritam anukurvāṇā○ḥ pravarttante {|} akuśa⟨la⟩ eva karmaṇi na kuśale | niyataṃ te labdhapakṣāṇāṃ pakṣiṇāṃ pravyaktim anurodhya○mānā a[j]ātapakṣā iva śāvakā vyasanai⟨r⟩ aniṣṭā bhavanti |
 
 na hy udakaśruti[m]\(ātraṃ pipāsām a)pahanti | na cāpy annaśrutimātraṃ ji○ghatsāṃ | tannikāyasevayā tu te hanyatā(ṃ) | tadvad etad iti matvāha
 
