@@ -22,7 +22,8 @@ parallels:
     title: 雜阿含經
     url: https://cbetaonline.dila.edu.tw/en/T0099_020
 intro_updated: 2026-12-30
-category: sutra/early-discourses
+category: sutra/core-discourses
+source_category: sutra/early-discourses
 ---
 
 # \*Saṃbādhāvakāśasūtra (six anusmṛtis; Mahākātyāyana), fragment MS 2380/1/1 + 2

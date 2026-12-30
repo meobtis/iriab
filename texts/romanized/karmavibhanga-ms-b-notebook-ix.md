@@ -47,7 +47,8 @@ parallels:
     title: Las kyis rnam par 'gyur ba zhes bya ba'i chos kyi gzhung
     url: https://84000.co/translation/toh339
 intro_updated: 2026-12-30
-category: sutra/early-discourses
+category: sutra/core-discourses
+source_category: sutra/early-discourses
 ---
 
 # Karmavibhaṅga, Hemraj Sharman's notebook transcription of MS B (romanized text of fourth folio, pp. 1 and 3 of the notebook)

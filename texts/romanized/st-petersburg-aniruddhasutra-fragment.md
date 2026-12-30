@@ -27,7 +27,8 @@ parallels:
     title: Anuruddhasaṃyutta, Dutiyavagga
     url: https://tipitaka2500.github.io/tipitaka/14S5/8/8.2.html
 intro_updated: 2026-12-30
-category: sutra/early-discourses
+category: sutra/core-discourses
+source_category: sutra/early-discourses
 ---
 
 # \*Aniruddhasūtra (St. Petersburg fragment SI P/80)

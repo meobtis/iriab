@@ -31,7 +31,8 @@ parallels:
     title: 佛說大迦葉問大寶積正法經
     url: https://cbetaonline.dila.edu.tw/en/T0352_001
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
+source_category: sutra/mahayana-sutra
 ---
 
 # Kāśyapaparivarta (Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39)

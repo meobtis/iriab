@@ -34,7 +34,8 @@ parallels:
     title: 摩訶般若波羅蜜經
     url: https://cbetaonline.dila.edu.tw/en/T0223_027
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: other/modern
+source_category: sutra/mahayana-sutra
 ---
 
 # Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)

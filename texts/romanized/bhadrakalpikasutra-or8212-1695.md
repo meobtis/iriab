@@ -22,7 +22,8 @@ parallels:
     title: འཕགས་པ་བསྐལ་པ་བཟང་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh94
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
+source_category: sutra/mahayana-sutra
 ---
 
 # Bhadrakalpikasūtra (fragment Or.8212/1695 + BH4-11)

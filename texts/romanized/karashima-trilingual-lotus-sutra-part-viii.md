@@ -31,7 +31,8 @@ parallels:
     title: dam pa'i chos pad ma dkar po
     url: https://84000.co/translation/toh113
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
+source_category: sutra/mahayana-sutra
 ---
 
 # Saddharmapuṇḍarīkasūtra, ch. XIII (Sukhavihāraparivarta) §§ 19–25 (KN 287.11–296.3): Sanskrit versions G/N, O, Khā, F

@@ -27,7 +27,8 @@ parallels:
     title: "'phags pa don rnam par nges pa zhes bya ba'i chos kyi rnam grangs"
     url: https://84000.co/translation/toh317
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/core-discourses
+source_category: sutra/mahayana-sutra
 ---
 
 # Arthaviniścayasūtra (fragment 3, Sackler Museum, Peking University)

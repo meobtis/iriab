@@ -22,7 +22,8 @@ parallels:
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0374_001
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/yogacara
+source_category: sutra/mahayana-sutra
 ---
 
 # Mahāparinirvāṇa-mahāsūtra (Petrovsky Collection fragments, 1)
