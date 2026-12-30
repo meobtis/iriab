@@ -12,6 +12,7 @@ source_pdf: Vol. XVIII (2015)A______Vol. XIX (2016) Texts.pdf
 omitted: Introduction, notes and bibliography are not reproduced.
 summary: Five broken Sanskrit Abhidharma passages from the northern grottoes of Dunhuang debating Sāṃkhya principles, defilement acquisition and extinguishment, Vaiśeṣika and grammatical theories of universals, Sarvāstivāda doctrine, and atomic combinations.
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Unidentified Sanskrit fragments of Abhidharma texts found in Dunhuang (D0865, D0866+0867, D0868, D0869, D0871)

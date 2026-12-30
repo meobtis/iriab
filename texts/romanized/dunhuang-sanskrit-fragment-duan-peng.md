@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and commentary are not reproduced. Foo
 proofread: third pass against page images, 2026-12-06
 summary: An unidentified Sanskrit fragment from Dunhuang discussing Buddhist ways of reckoning months, seasons, and the omitted night for timing the fortnightly poṣatha observance, quoting Guṇaprabha and Vasubandhu, and turning at the end to world ages.
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Fragment 464:18 from the Northern Grottoes of Dunhuang (Buddhist calendar; quotations of Vasubandhu and Guṇaprabha)

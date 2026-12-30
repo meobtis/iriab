@@ -14,6 +14,7 @@ omitted: Introduction, translation, discussion and notes are not reproduced.
 english_title: Four Donations Made by Maṅgalahaṃsikā, Queen of Palola
 summary: A fragmentary manuscript colophon and three Sanskrit bronze image dedications recording religious gifts made by or with Maṅgalahaṃsikā, a queen of the Palola Ṣāhi dynasty of Gilgit.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Maṅgalahaṃsikā donation colophon and bronze inscriptions (Palola Ṣāhi, Gilgit)

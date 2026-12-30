@@ -26,6 +26,7 @@ parallels:
     title: sTag rna'i rtogs pa brjod pa
     url: https://84000.co/translation/toh358
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Śārdūlakarṇāvadāna: vāyasaruta, śivāruta and khañjarīṭakajñāna (animal omens)

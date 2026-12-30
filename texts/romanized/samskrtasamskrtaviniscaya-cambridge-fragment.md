@@ -13,6 +13,7 @@ omitted: Introduction, Tibetan translations (of the fragment and of the Munimat�
 english_title: An Analysis of the Constructed and the Unconstructed
 summary: A surviving Sanskrit fragment of chapters 29 and 30 from Daśabalaśrīmitra's thirty-five-chapter compendium, setting out explanations of a buddha's qualities alongside the thirty-two major and eighty minor physical characteristics of a great person.
 intro_updated: 2026-12-30
+category: sastra/lekha
 ---
 
 # Saṃskṛtāsaṃskṛtaviniścaya (fragment, chapters 29 and 30)

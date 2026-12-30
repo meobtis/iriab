@@ -14,6 +14,7 @@ omitted: Introduction, translation, remarks, notes and the Prakrit closing formu
 english_title: The Phanigiri Pillar Inscription of Rudrapuruṣadatta
 summary: The Sanskrit portion of a pillar inscription from Phanigiri dated to the reign of the Ikṣvāku king Rudrapuruṣadatta, comprising a regnal date and four verses recording the raising of a Dharma wheel and praising the Buddha's victories over desire, hatred, and defilements.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Phanigiri octagonal-pillar inscription of Rudrapuruṣadatta (Buddhist poem), Sanskrit part

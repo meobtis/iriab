@@ -18,6 +18,7 @@ parallels:
     title: 撰集百緣經 (Zhuanji baiyuan jing)
     url: https://cbetaonline.dila.edu.tw/en/T0200_001
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Avadānaśataka § 72 Supriyā (Gilgit fragments FE 3281–3282)

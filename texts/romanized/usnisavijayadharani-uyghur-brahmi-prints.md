@@ -13,6 +13,7 @@ omitted: Only the (Skt.) line of each four-line unit is given. The Uyghur romani
 english_title: The Uṣṇīṣavijayā Dhāraṇī
 summary: A Sanskrit recitation formula invoking the buddhas for purification, long life, protection from lower rebirths, and an adamantine body, preserved in Nepalese, Uyghur woodblock, and enlarged Yüan recensions.
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Uṣṇīṣavijayādhāraṇī (dhāraṇī section; Sanskrit text underlying the Uyghur woodblock prints with interlinear Brāhmī)

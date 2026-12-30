@@ -43,6 +43,7 @@ parallels:
     title: འཕགས་པ་སྒོ་མཐའ་ཡས་པ་སྒྲུབ་པ་ཞེས་བྱ་བའི་གཟུངས།
     url: https://84000.co/translation/toh140
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Anantamukhanirhāradhāraṇī (Otani Collection / Lüshun Museum fragment)

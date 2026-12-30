@@ -12,6 +12,7 @@ source_pdf: Vol. XXI (2018).pdf
 omitted: Introduction, translation, notes and apparatus are not reproduced.
 summary: A nine-line Sanskrit copper-plate charter from Bāgh in which King Subandhu of Māhiṣmatī grants fields, a hamlet, parks, and wells for the upkeep of Ajitasena's monastery, Buddha offerings, and the community's requisites.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Second Copper-Plate Grant of King Subandhu

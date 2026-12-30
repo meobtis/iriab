@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and apparatus are not reproduced. The 
 english_title: Garland of Birth Stories
 summary: Mixed prose-and-verse birth stories from Haribhaṭṭa's thirty-five-chapter Jātakamālā, depicting the bodhisattva's practice of the perfections alongside his final life up to his awakening and first teaching.
 intro_updated: 2026-12-30
+category: narratives/jataka
 ---
 
 # Haribhaṭṭa's Jātakamālā (Siṃhajātaka, Jātakamālā 32): fragment among the Gilgit manuscripts, stanzas 79–91

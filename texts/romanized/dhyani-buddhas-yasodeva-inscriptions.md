@@ -12,6 +12,7 @@ source_pdf: Vol. XXVI (2023).pdf
 omitted: Introduction, translations, commentary and notes are not reproduced.
 summary: Five Sanskrit dedicatory inscriptions on bronze statues of Vairocana, Akṣobhya, Ratnasambhava, Amitābha, and Amoghasiddhi, each pairing the ye dharmā stanza with a śloka verse recording the gift of the novice Yaśodeva.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Inscriptions on the five Dhyāni-Buddhas (Vairocana, Akṣobhya, Ratnasambhava, Amitābha, Amoghasiddhi) donated by Yaśodeva

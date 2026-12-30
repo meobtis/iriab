@@ -46,6 +46,7 @@ parallels:
     title: Las kyis rnam par 'gyur ba zhes bya ba'i chos kyi gzhung
     url: https://84000.co/translation/toh339
 intro_updated: 2026-12-30
+category: sutra/early-discourses
 ---
 
 # Karmavibhaṅga: Sanskrit fragments in the Schøyen Collection (SC 2382/49a, 176, 252, 255, 258a, uf1/1b, uf19/1b)

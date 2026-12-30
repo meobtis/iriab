@@ -17,6 +17,7 @@ parallels:
     title: Arahantasutta
     url: https://tipitaka2500.github.io/tipitaka/13S3/1/1.2/1.2.3/1.2.3.4.html
 intro_updated: 2026-12-30
+category: other/modern
 ---
 
 # Sanskrit Fragments in the Hirayama Collection (Hir. Skt. 1–9)

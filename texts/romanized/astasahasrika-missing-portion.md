@@ -48,6 +48,7 @@ parallels:
     title: འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་བརྒྱད་སྟོང་པ།
     url: https://84000.co/translation/toh12
 intro_updated: 2026-12-30
+category: sutra/prajnaparamita
 ---
 
 # Aṣṭasāhasrikā Prajñāpāramitā, the “missing” portion (Mitra 1887–88, p. 464/465 = Vaidya 1960, p. 229)

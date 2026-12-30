@@ -22,6 +22,7 @@ parallels:
     title: Sāriputtamoggallānapabbajjākathā, translated by Chris Tham
     url: https://tidipa.github.io/khandhaka/1-14/
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Hemis Avalokiteśvara inscription (ye dharmā formula with donation)

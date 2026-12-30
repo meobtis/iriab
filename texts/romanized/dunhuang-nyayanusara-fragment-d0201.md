@@ -18,6 +18,7 @@ parallels:
     title: 阿毘達磨順正理論 (Apidamo shunzhengli lun)
     url: https://cbetaonline.dila.edu.tw/en/T1562_001
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Nyāyānusāra (Dunhuang fragment D0201)

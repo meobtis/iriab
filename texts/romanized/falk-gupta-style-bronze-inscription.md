@@ -12,6 +12,7 @@ source_pdf: Vol. XXI (2018).pdf
 omitted: Introduction, translation, notes and apparatus are not reproduced.
 summary: A short Sanskrit dedicatory inscription in Gupta-derived Brāhmī on the lotus pedestal of a standing bronze Buddha from the north-western Himalaya, recording the image as the religious gift of three bhikṣus together with their parents.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Inscription on a standing bronze Buddha in Gupta style (London)

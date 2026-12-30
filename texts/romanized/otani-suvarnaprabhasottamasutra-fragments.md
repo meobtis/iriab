@@ -39,6 +39,7 @@ parallels:
     title: gser 'od dam pa mdo sde'i dbang po'i rgyal po
     url: https://84000.co/translation/toh557
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Suvarṇaprabhāsottamasūtra (Otani Collection Nos. 622a & 624a, with Lüshun Museum parallels)

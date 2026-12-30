@@ -19,6 +19,7 @@ parallels:
     title: 大寶積經 寶梁聚會
     url: https://cbetaonline.dila.edu.tw/en/T0310_113
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Ratnarāśisūtra (St. Petersburg fragment SI P/20/1)

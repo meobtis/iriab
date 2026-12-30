@@ -14,6 +14,7 @@ omitted: Introduction, translation, discussion, notes, and D. R. Sahni's earlier
 english_title: The Pedestal Inscription of Śirika and the Saheth-Maheth Bodhisattva Inscription
 summary: "Four Kuṣāṇa-era Buddhist pedestal inscriptions brought together by Oskar von Hinüber: Śirika's Mathurā-style Mahāsāṃghika dedication, a revised reading of the Saheth-Maheth inscription naming the sculptor Śivamitra, and two Kauśāmbī dedications of year 83."
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Pedestal inscription of Śirika (Bodhisatva image from Mathurā) and the Saheth-Maheth Bodhisatva inscription (provisional new reading), with two Kauśāmbī pedestal inscriptions

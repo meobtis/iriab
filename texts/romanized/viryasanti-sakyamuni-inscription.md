@@ -12,6 +12,7 @@ source_pdf: Vol. XXVI (2023).pdf
 omitted: Introduction, translation, commentary and notes are not reproduced.
 summary: A single-line Sanskrit dedicatory inscription on the pedestal of a bronze Śākyamuni statue, recording the image as the religious gift of the bhikṣu Vīryaśanti.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Dedicatory inscription of the Śākyamuni statue donated by the monk Vīryaśanti

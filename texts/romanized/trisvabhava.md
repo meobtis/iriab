@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and apparatus are not reproduced.
 english_title: Treatise on the Three Intrinsic Natures
 summary: A short Yogācāra verse treatise, traditionally attributed to Vasubandhu, explaining experience through the imagined, dependent, and perfected intrinsic natures and illustrating them with a magician's illusory elephant.
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Trisvabhāvaḥ

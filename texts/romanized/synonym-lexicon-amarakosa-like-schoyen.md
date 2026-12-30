@@ -11,6 +11,7 @@ source_pdf: Vol. XXI (2018).pdf
 omitted: Introduction, reconstruction, translation, Amarakośa comparanda, notes and apparatus are not reproduced.
 summary: A fragmentary Sanskrit verse lexicon of synonyms grouped by topic in śloka metre, giving each headword in the genitive after its synonyms and showing close parallels to the Amarakośa.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Synonym lexicon similar to the Amarakośa (Schøyen MS 2382/9)

@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and apparatus are not reproduced.
 english_title: The Colophon of the Larger Perfection of Wisdom from Gilgit
 summary: A royal and lay donors' colophon closing the eighty-second chapter of the Larger Prajñāpāramitā, naming the principal sponsor Nāmasiṃha, the Paṭola Ṣāhi king Vikramādityanandin, queens, relatives, court officials, and deceased companions who share in the merit.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Colophon of the 'Larger Prajñāpāramitā' (Gilgit, fol. 308)

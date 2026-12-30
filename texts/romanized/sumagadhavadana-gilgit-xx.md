@@ -34,6 +34,7 @@ parallels:
     title: མ་ག་དྷཱ་བཟང་མོའི་རྟོགས་པ་བརྗོད་པ། (ma ga dhā bzang mo’i rtogs pa brjod pa)
     url: https://84000.co/translation/toh346
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Sumāgadhāvadāna (Gilgit version)

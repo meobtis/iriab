@@ -27,6 +27,7 @@ parallels:
     title: འཕགས་པ་འདུས་པ་ཆེན་པོ་རིན་པོ་ཆེ་ཏོག་གི་གཟུངས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh138
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Ratnaketuparivarta (Mahāsaṃnipātasūtra), new fragment (Xinjiang), folio with chapter 2

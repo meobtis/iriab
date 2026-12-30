@@ -12,6 +12,7 @@ source_pdf: Vol. XXI (2018).pdf
 omitted: Introduction, translation, notes and apparatus are not reproduced.
 summary: A single-line Sanskrit dedicatory inscription in Proto-Śāradā script on the base of a bronze preaching Buddha, recording it as the religious gift of the śākyabhikṣu Pekapharṇa together with Sumanaśrī.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Inscription on the bronze of Pekapharṇa

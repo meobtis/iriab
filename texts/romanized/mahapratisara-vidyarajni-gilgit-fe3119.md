@@ -26,6 +26,7 @@ parallels:
     title: སོ་སོར་འབྲང་བ་ཆེན་མོ། (Mahāpratisarāvidyārājñī)
     url: https://84000.co/translation/toh561
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Mahāpratisarāvidyārājñī (Gilgit fragments FE 3119/3120)

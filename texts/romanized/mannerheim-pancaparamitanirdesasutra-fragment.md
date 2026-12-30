@@ -23,6 +23,7 @@ parallels:
     title: ཕར་ཕྱིན་ལྔ་བསྟན་པའི་མདོ།
     url: https://84000.co/translation/toh181
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Pañcapāramitānirdeśasūtra (Mannerheim Fragment No. 9)

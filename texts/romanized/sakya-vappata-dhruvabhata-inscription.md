@@ -13,6 +13,7 @@ omitted: Introduction, translation, commentary and notes are not reproduced.
 english_title: The Inscribed Buddha Image Donated by Vappaṭa and Dhruvabhaṭā
 summary: A Sanskrit dedicatory inscription dated to year 46 (about AD 670/1) on the pedestal of a north-west Indian bronze image of Śākyamuni in Sakya Monastery, recording the gift of four generations of one family for the merit of both families and all beings.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Dedicatory inscription of the Buddha image donated by Vappaṭa and Dhruvabhaṭā (Sakya Monastery)

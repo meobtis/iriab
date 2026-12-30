@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and apparatus are not reproduced.
 english_title: Clear Words
 summary: Candrakīrti's twenty-seven-chapter prose commentary on Nāgārjuna's Mūlamadhyamakakārikā, defending Buddhapālita's consequence method against Bhāviveka and explaining emptiness and the two truths.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Prasannapadā (fragment, chapter 24)

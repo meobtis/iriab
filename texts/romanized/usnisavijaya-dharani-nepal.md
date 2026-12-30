@@ -14,6 +14,7 @@ proofread: third pass against page images, 2026-12-06
 english_title: The Uṣṇīṣavijayā Dhāraṇī
 summary: A Sanskrit recitation formula invoking the buddhas for purification, long life, protection from lower rebirths, and an adamantine body, preserved in Nepalese, Uyghur woodblock, and enlarged Yüan recensions.
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Uṣṇīṣavijayā Dhāraṇī (version from Nepal)

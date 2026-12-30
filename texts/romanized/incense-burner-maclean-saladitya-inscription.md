@@ -13,6 +13,7 @@ source_pdf: Vol. XIII (2010).pdf
 omitted: Introduction, translation, discussion and notes are not reproduced.
 summary: A corroded Sanskrit dedication along the handle of an incense burner in Chicago, dated to the third day of a second Āṣāḍha in year 7 and recording the religious gift of Śrī Śīlādityanandin.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Inscription on the incense burner from the MacLean Collection, Chicago (Śīlādityanandin, AD 532)

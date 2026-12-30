@@ -14,6 +14,7 @@ proofread: third pass against page images, 2026-12-06
 english_title: Buddhapālita's Commentary on Nāgārjuna's Middle Way
 summary: Buddhapālita's prose commentary on Nāgārjuna's Mūlamadhyamakakārikā using consequence arguments; the Sanskrit fragments on disk cover portions of chapters 2, 7–10, 13–14, and 20.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Buddhapālita-mūlamadhyamaka-vṛtti, Sanskrit manuscript from Tibet (formerly China Ethnic Library, Beijing; now Tibet Museum, Lhasa)

@@ -23,6 +23,7 @@ parallels:
     title: 摩訶僧祇律 (Mohe sengqi lü)
     url: https://cbetaonline.dila.edu.tw/en/T1425_001
 intro_updated: 2026-12-30
+category: vinaya/pratimoksa
 ---
 
 # Prātimokṣasūtra of the Mahāsāṃghika-(Lokottara)vādins (fragments of a manuscript, 1)

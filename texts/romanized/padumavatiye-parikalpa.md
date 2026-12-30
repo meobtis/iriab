@@ -34,6 +34,7 @@ parallels:
     title: Mahāvagga (Vinayapiṭaka)
     url: https://tipitaka2500.github.io/tipitaka/3V/1.html
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Padumāvatīye parikalpaḥ (Mahāvastu)

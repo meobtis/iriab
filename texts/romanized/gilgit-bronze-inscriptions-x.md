@@ -13,6 +13,7 @@ omitted: Introduction, translations, discussion and notes are not reproduced.
 proofread: third pass against page images, 2026-12-06
 summary: Four short Sanskrit inscriptions on three Gilgit bronzes—two on a Prajñāpāramitā statue, one on a dated image of the Buddha Viśvabhū, and one on an empty pedestal naming Queen Maṅgalahaṃsikā and King Vajrādityanandin.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Inscriptions on three new bronzes from Gilgit (Prajñāpāramitā; Buddha Viśvabhū; Rubin Museum pedestal)

@@ -13,6 +13,7 @@ omitted: Introduction, translations, discussion, notes and the quoted comparison
 english_title: Three Brief Dated Inscriptions
 summary: Three short Sanskrit stone inscriptions of unknown provenance—two secular or royal records and one mentioning Buddhas and personal names—all bearing dates whose eras and readings remain partly uncertain.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Three brief dated inscriptions

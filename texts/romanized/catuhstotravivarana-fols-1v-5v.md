@@ -13,6 +13,7 @@ omitted: Introduction, translation, notes and apparatus are not reproduced. The 
 english_title: Commentary on the Four Hymns
 summary: An anonymous Sanskrit prose commentary on the Catuḥstava hymns attributed to Nāgārjuna, covering the preamble, the Lokātītastava, the Niraupamyastava, verses 1–24 of the Acintyastava, and the closing colophon.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Catuḥstotravivaraṇa (fols. 1v1–5v5, on Lokātītastava 1–13; colophon 47r–v)

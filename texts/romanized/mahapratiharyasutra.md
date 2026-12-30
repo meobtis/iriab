@@ -18,6 +18,7 @@ parallels:
     title: 根本說一切有部毘奈耶雜事
     url: https://cbetaonline.dila.edu.tw/en/T1451_026
 intro_updated: 2026-12-30
+category: sutra/early-discourses
 ---
 
 # Mahāprātihāryasūtra (Gilgit manuscripts, New Delhi Collection nos. 21 and 56h)

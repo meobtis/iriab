@@ -18,6 +18,7 @@ parallels:
     title: 大乘阿毘達磨雜集論 (Dasheng apidamo zaji lun)
     url: https://cbetaonline.dila.edu.tw/en/T1606_001
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Abhidharmasamuccayavyākhyā (diplomatic transcription, fols. 2v4–8v4)

@@ -22,6 +22,7 @@ parallels:
     title: 佛說首楞嚴三昧經
     url: https://cbetaonline.dila.edu.tw/en/T0642_002
 intro_updated: 2026-12-30
+category: other/modern
 ---
 
 # Sanskrit fragments from the Stein and Hoernle collections, British Library, London (1): northern and southern Silk Road

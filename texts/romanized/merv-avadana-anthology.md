@@ -18,6 +18,7 @@ parallels:
     title: 雜寶藏經 (Zabaozang jing)
     url: https://cbetaonline.dila.edu.tw/en/T0203_001
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Avadāna Anthology from Merv (Merv Avadānasaṃgraha)

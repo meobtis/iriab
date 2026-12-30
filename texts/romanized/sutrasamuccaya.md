@@ -18,6 +18,7 @@ parallels:
     title: 大乘寶要義論 (Dasheng baoyao yi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1635_001
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Sūtrasamuccaya

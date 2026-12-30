@@ -35,6 +35,7 @@ parallels:
     title: "'Phags pa shes rab kyi pha rol tu phyin pa stong phrag nyi shu lnga pa"
     url: https://84000.co/translation/toh9
 intro_updated: 2026-12-30
+category: sutra/prajnaparamita
 ---
 
 # Pañcaviṃśatisāhasrikā Prajñāpāramitā, Mannerheim Fragments Nos. 7 and 8 (Helsinki University Library, Finno-Ugrian Society deposit)

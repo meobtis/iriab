@@ -31,6 +31,7 @@ parallels:
     title: dam pa'i chos pad ma dkar po
     url: https://84000.co/translation/toh113
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Saddharmapuṇḍarīkasūtra, recently identified fragments in the British Library (London)

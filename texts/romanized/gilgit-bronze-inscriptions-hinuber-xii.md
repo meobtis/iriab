@@ -13,6 +13,7 @@ source_pdf: Vol. XII (2009).pdf
 omitted: Introduction, translations, discussion, notes and comparison passages quoted from other inscriptions are not reproduced.
 summary: Eight short Sanskrit dedicatory and commemorative inscriptions on three bronzes, four upper Indus rock faces, and a Nārāyaṇa bronze pedestal from Kashmir Smast, connected with the Palola Ṣāhi period.
 intro_updated: 2026-12-30
+category: other/inscriptions
 ---
 
 # Gilgit bronze inscriptions and further Palola Ṣāhi inscriptions (More on Gilgit Bronzes)
